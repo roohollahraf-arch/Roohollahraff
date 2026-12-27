@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">رصد عبری · ایکس و یوتیوب</string>
+    <string name="app_desc">رصد شبانه‌روزی ویدئوهای عبری‌زبان ایکس و یوتیوب با ترجمهٔ فارسی</string>
+    <string name="tab_dashboard">داشبورد</string>
+    <string name="tab_feed">فید اخبار</string>
+    <string name="tab_videos">ویدیوها</string>
+    <string name="tab_saved">نشان‌شده‌ها</string>
+    <string name="tab_sources">منابع و تنظیمات</string>
+    <string name="notification_channel_name">هشدارهای فوری</string>
+    <string name="notification_channel_desc">اعلان موارد فوری جدید هنگام همگام‌سازی</string>
+</resources>

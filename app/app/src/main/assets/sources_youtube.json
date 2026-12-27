@@ -1,0 +1,278 @@
+{
+ "version": 1,
+ "updated_at": "2026-12-27",
+ "note_fa": "کانال‌های عبری‌زبان یوتیوب که RSS رسمی آن‌ها با پاسخ ۲۰۰ و ویدئوهای واقعی عبری تأیید شده است؛ هیچ کانال ساختگی وجود ندارد.",
+ "total": 27,
+ "channels": [
+  {
+   "name": "כאן | חדשות - תאגיד השידור הישראלי",
+   "name_fa": "کان | اخبار — سازمان پخش عمومی اسرائیل",
+   "handle": "@kan_news",
+   "channel_id": "UC_HwfTAcjBESKZRJq6BTCpg",
+   "url": "https://www.youtube.com/channel/UC_HwfTAcjBESKZRJq6BTCpg",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اخبار، امنیت، ایران، جبهه شمالی"
+  },
+  {
+   "name": "חדשות 13",
+   "name_fa": "اخبار ۱۳ (شبکه ۱۳)",
+   "handle": "@news13",
+   "channel_id": "UCvQmPpU20hw1Trss_CVwaew",
+   "url": "https://www.youtube.com/channel/UCvQmPpU20hw1Trss_CVwaew",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اخبار، امنیت، سیاسی"
+  },
+  {
+   "name": "C14",
+   "name_fa": "سی۱۴ — شبکه ۱۴",
+   "handle": "@c14news",
+   "channel_id": "UCKEImtWikw9usC1pl_9m1nQ",
+   "url": "https://www.youtube.com/channel/UCKEImtWikw9usC1pl_9m1nQ",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اخبار، راست سیاسی، امنیت"
+  },
+  {
+   "name": "ישראל היום - Israel Hayom",
+   "name_fa": "اسرائیل هیوم",
+   "handle": "@israelhayom",
+   "channel_id": "UCYNmQ9W-0CYoW8a4thzxB0g",
+   "url": "https://www.youtube.com/channel/UCYNmQ9W-0CYoW8a4thzxB0g",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اخبار، سیاسی، امنیت"
+  },
+  {
+   "name": "ynet",
+   "name_fa": "ینیوت (یديعوت آحرونوت)",
+   "handle": "@ynet",
+   "channel_id": "UCpSSzrovhI4fA2PQNItecUA",
+   "url": "https://www.youtube.com/channel/UCpSSzrovhI4fA2PQNItecUA",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اخبار، امنیت، اقتصادی"
+  },
+  {
+   "name": "GLZ Radio גלצ",
+   "name_fa": "رادیو گالیم تساهال (گلگ‌تز)",
+   "handle": "@glzradio",
+   "channel_id": "UCDqXTwewuU7YkmrpCousIIg",
+   "url": "https://www.youtube.com/channel/UCDqXTwewuU7YkmrpCousIIg",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "رادیو، اخبار، امنیت"
+  },
+  {
+   "name": "ערוץ כנסת 99",
+   "name_fa": "کانال کنست ۹۹",
+   "handle": "@knesset99",
+   "channel_id": "UCpjNXONNE-JUz7QACB1Cgcw",
+   "url": "https://www.youtube.com/channel/UCpjNXONNE-JUz7QACB1Cgcw",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "کنست، قانون‌گذاری، سیاسی"
+  },
+  {
+   "name": "רשת 13",
+   "name_fa": "شبکه ۱۳ (رشت)",
+   "handle": "@reshet13",
+   "channel_id": "UCOyYs3ZtsGMmt3L5eaywsXA",
+   "url": "https://www.youtube.com/channel/UCOyYs3ZtsGMmt3L5eaywsXA",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اخبار، سرگرمی، سیاسی"
+  },
+  {
+   "name": "i24NEWS עברית",
+   "name_fa": "آی۲۴ نیوز عبری",
+   "handle": "@i24NEWS_HE",
+   "channel_id": "UCisowXt5wZkp2sR3rFh9lnQ",
+   "url": "https://www.youtube.com/channel/UCisowXt5wZkp2sR3rFh9lnQ",
+   "category": "iran",
+   "category_label_fa": "ایران و تحولات مرتبط",
+   "focus_fa": "اخبار، ایران، منطقه"
+  },
+  {
+   "name": "ערוץ 10",
+   "name_fa": "کانال ۱۰ اسرائیل",
+   "handle": "@tv10israel",
+   "channel_id": "UCMw0hN39IPLXbHDknSLM04A",
+   "url": "https://www.youtube.com/channel/UCMw0hN39IPLXbHDknSLM04A",
+   "category": "cyber",
+   "category_label_fa": "حملات سایبری و هک",
+   "focus_fa": "اخبار، فناوری، سایبری"
+  },
+  {
+   "name": "מעריב אונליין Maariv Online",
+   "name_fa": "معاریو آنلاین",
+   "handle": "@MaarivOnline",
+   "channel_id": "UC_8c9z45ij9CUOUp14xz-dA",
+   "url": "https://www.youtube.com/channel/UC_8c9z45ij9CUOUp14xz-dA",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اخبار، سیاسی، امنیت"
+  },
+  {
+   "name": "Calcalist | כלכליסט",
+   "name_fa": "کالکالیست",
+   "handle": "@calcalist",
+   "channel_id": "UCnl6VjqWdAIqbuhPb7XR7LA",
+   "url": "https://www.youtube.com/channel/UCnl6VjqWdAIqbuhPb7XR7LA",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اقتصاد، فناوری، بازار"
+  },
+  {
+   "name": "גלובס Globes",
+   "name_fa": "گلوبس",
+   "handle": "@Globes",
+   "channel_id": "UCnX_m_iaFUvIjGSZ1K1fsAA",
+   "url": "https://www.youtube.com/channel/UCnX_m_iaFUvIjGSZ1K1fsAA",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اقتصاد، فناوری، بازار"
+  },
+  {
+   "name": "כאן | דיגיטל - תאגיד השידור הישראלי",
+   "name_fa": "کان دیجیتال — سازمان پخش عمومی اسرائیل",
+   "handle": "@kan_digital",
+   "channel_id": "UCDJ6HHS5wkNaSREumdJRYhg",
+   "url": "https://www.youtube.com/channel/UCDJ6HHS5wkNaSREumdJRYhg",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اخبار دیجیتال، تحلیل"
+  },
+  {
+   "name": "ערוץ 7",
+   "name_fa": "کانال ۷ (عروتس ۷)",
+   "handle": "@arutz7",
+   "channel_id": "UCdURFUatW3GUF_0k1F0tcxA",
+   "url": "https://www.youtube.com/channel/UCdURFUatW3GUF_0k1F0tcxA",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اخبار، راست سیاسی"
+  },
+  {
+   "name": "כיכר השבת",
+   "name_fa": "کیکار هشابات",
+   "handle": "@kikar",
+   "channel_id": "UCKK1JzwJzAVVJToQ4ezjDtg",
+   "url": "https://www.youtube.com/channel/UCKK1JzwJzAVVJToQ4ezjDtg",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اخبار، حریدی، سیاسی"
+  },
+  {
+   "name": "סרוגים",
+   "name_fa": "سروگیم",
+   "handle": "@srugim",
+   "channel_id": "UCT_fHXxrIlPq6UEz4b64J6g",
+   "url": "https://www.youtube.com/channel/UCT_fHXxrIlPq6UEz4b64J6g",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اخبار، مذهبی-ملی، سیاسی"
+  },
+  {
+   "name": "103fm",
+   "name_fa": "رادیو ۱۰۳ اف‌ام",
+   "handle": "@radio103fm",
+   "channel_id": "UCW4jrUdKsLeZ42v0oonhMXA",
+   "url": "https://www.youtube.com/channel/UCW4jrUdKsLeZ42v0oonhMXA",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "رادیو، گفت‌وگو، سیاسی"
+  },
+  {
+   "name": "עדכוני צה״ל",
+   "name_fa": "به‌روزرسانی‌های ارتش اسرائیل (دובר تساهال)",
+   "handle": "@idfupdates",
+   "channel_id": "UCmDmEyDk1hIz60_YgFwpkJw",
+   "url": "https://www.youtube.com/channel/UCmDmEyDk1hIz60_YgFwpkJw",
+   "category": "conflict",
+   "category_label_fa": "جنگ و تقابل ایران و اسرائیل",
+   "focus_fa": "ارتش، عملیات، رسمی"
+  },
+  {
+   "name": "שירות הביטחון הכללי - Israeli Security Agency",
+   "name_fa": "شاباک — سازمان امنیت داخلی اسرائیل",
+   "handle": "@shabak",
+   "channel_id": "UCL_ch4us9Gnx9H5uw8iBFKw",
+   "url": "https://www.youtube.com/channel/UCL_ch4us9Gnx9H5uw8iBFKw",
+   "category": "intel",
+   "category_label_fa": "اطلاعات، جاسوسی و نفوذ",
+   "focus_fa": "اطلاعات، امنیت داخلی، رسمی"
+  },
+  {
+   "name": "Haaretz.com",
+   "name_fa": "هاآرتس",
+   "handle": "@Haaretz",
+   "channel_id": "UCJboXXfoy9Ik4MKU9cpA-Uw",
+   "url": "https://www.youtube.com/channel/UCJboXXfoy9Ik4MKU9cpA-Uw",
+   "category": "expose",
+   "category_label_fa": "افشاگری‌ها و گزارش‌های اختصاصی",
+   "focus_fa": "اخبار، تحقیقی، سیاسی"
+  },
+  {
+   "name": "קשת 12",
+   "name_fa": "کشت ۱۲ (شبکه ۱۲)",
+   "handle": "@keshet12",
+   "channel_id": "UC5KbmHkBV59FzJ-Dr5wfrKg",
+   "url": "https://www.youtube.com/channel/UC5KbmHkBV59FzJ-Dr5wfrKg",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اخبار، سرگرمی، سیاسی"
+  },
+  {
+   "name": "החדשות",
+   "name_fa": "اخبار N12 (شبکه ۱۲)",
+   "handle": "@N12news",
+   "channel_id": "UCZH1ZFHSLSZEh_Ek2L-vrgA",
+   "url": "https://www.youtube.com/channel/UCZH1ZFHSLSZEh_Ek2L-vrgA",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اخبار، امنیت، سیاسی"
+  },
+  {
+   "name": "TheMarker Online",
+   "name_fa": "دِ مارکر (تمارکر)",
+   "handle": "@TheMarker",
+   "channel_id": "UCRln2i4J8S7L8apCoGuCDzg",
+   "url": "https://www.youtube.com/channel/UCRln2i4J8S7L8apCoGuCDzg",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اقتصاد، بازار، فناوری"
+  },
+  {
+   "name": "INSS ISRAEL",
+   "name_fa": "موسسه مطالعات امنیت ملی اسرائیل (INSS)",
+   "handle": "@INSSIsrael",
+   "channel_id": "UC_pnbWCKZ4TJaMAYiX1FfbQ",
+   "url": "https://www.youtube.com/channel/UC_pnbWCKZ4TJaMAYiX1FfbQ",
+   "category": "intel",
+   "category_label_fa": "اطلاعات، جاسوسی و نفوذ",
+   "focus_fa": "تحلیل راهبردی، امنیت ملی، اطلاعات"
+  },
+  {
+   "name": "The Knesset",
+   "name_fa": "کنست اسرائیل (کانال رسمی)",
+   "handle": "@knesset",
+   "channel_id": "UC4elaDPpw25TipG2U33paLA",
+   "url": "https://www.youtube.com/channel/UC4elaDPpw25TipG2U33paLA",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "کنست، قانون‌گذاری، کمیته‌ها"
+  },
+  {
+   "name": "כאן 11 - תאגיד השידור הישראלי",
+   "name_fa": "کان ۱۱ — سازمان پخش عمومی اسرائیل",
+   "handle": "@Kan11News",
+   "channel_id": "UCKqFqiCe1dCUxRe0_YNZ6gg",
+   "url": "https://www.youtube.com/channel/UCKqFqiCe1dCUxRe0_YNZ6gg",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "focus_fa": "اخبار، مستند، سیاسی"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+name: Hebrew OSINT Monitor (X + YouTube only)
+
+on:
+  schedule:
+    # Every 30 minutes, 24/7 (UTC cron; Tehran = UTC+3:30)
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hebrew-osint-monitor
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      X_COOKIES_JSON: ${{ secrets.X_COOKIES_JSON }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install twikit (only when X_COOKIES_JSON is set)
+        if: ${{ env.X_COOKIES_JSON != '' }}
+        run: pip install --quiet twikit
+
+      - name: Run collector (stdlib only, no pip install needed)
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python3 collector/monitor.py
+
+      - name: Publish to docs/ and app assets
+        run: python3 collector/publish.py
+
+      - name: Commit updated data files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/feed.json data/stats.json data/seen_ids.json data/translations_cache.json \
+                  docs/data/feed.json docs/data/stats.json \
+                  app/app/src/main/assets/feed_snapshot.json \
+                  app/app/src/main/assets/sources_youtube.json \
+                  app/app/src/main/assets/sources_x.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore(data): update Persian X+YouTube OSINT feed [skip ci]"
+            git push
+          fi
+
+      - name: Job summary
+        run: |
+          python3 - <<'PY'
+          import json
+          s = json.load(open('data/stats.json', encoding='utf-8'))
+          print('### رصد عبری — ایکس و یوتیوب (Persian)')
+          print(f"- Last run (Tehran): {s['last_run_tehran']}")
+          print(f"- Items in feed: {s['total_items']} (new this run: {s['new_items_this_run']})")
+          print(f"- By source type: {s['by_source_type']}  (must be youtube/x ONLY)")
+          print(f"- Sources OK: {s['sources']['ok']}/{s['sources']['total_configured']} (failed: {s['sources']['failed']})")
+          print(f"- By priority: {s['by_priority']}")
+          print(f"- By category: {s['by_category']}")
+          print(f"- Translation: {s['by_translation_source']}")
+          print(f"- X API enabled: {s['x_api_enabled']} | X free search links: {s['x_free_search'].get('links_found', 0)}")
+          print(f"- X twikit: {s.get('x_twikit_status', 'not_configured')} (items: {s.get('x_twikit_items', 0)})")
+          PY

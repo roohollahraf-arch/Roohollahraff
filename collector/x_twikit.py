@@ -429,26 +429,54 @@ async def _search_by_raw_query(client: Any, query: str, count: int) -> Tuple[Lis
     instructions = find_dict(response, "instructions", find_one=True)
     if not instructions:
         return [], raw_diag + " no_instructions"
-    instructions = instructions[0]
-    entries = find_dict(instructions, "entries", find_one=True)
-    items = entries[0] if entries else []
+
+    # 2026 timeline entries no longer carry `entryId`-prefixed ids (X renamed
+    # them to snake_case and the entry content shape changed).  Instead of
+    # matching entry ids, walk the whole instruction tree and parse every
+    # tweet_results.result object with twikit's own parser.
+    nodes: List[Any] = []
+    _extract_tweet_nodes(response, nodes)
     out: List[Any] = []
+    seen_ids = set()
     parse_errors = 0
-    for item in items if isinstance(items, list) else []:
-        if not isinstance(item, dict):
-            continue
-        eid = str(item.get("entryId") or "")
-        if not eid.startswith(("tweet", "search-grid")):
-            continue
+    for node in nodes:
         try:
-            tw = tweet_from_data(client, item)
+            tw = tweet_from_data(client, node)
         except Exception:  # noqa: BLE001
             tw = None
             parse_errors += 1
         if tw is not None:
-            out.append(tw)
-    diag = raw_diag + (f" parse_errors={parse_errors}" if parse_errors else "")
+            tid = str(getattr(tw, "id", "") or "")
+            if tid and tid not in seen_ids:
+                seen_ids.add(tid)
+                out.append(tw)
+    diag = raw_diag + (f" nodes={len(nodes)} parse_errors={parse_errors}" if not out else "")
+    if not out and nodes:
+        r0 = nodes[0].get("result") if isinstance(nodes[0], dict) else None
+        if isinstance(r0, dict):
+            diag += (
+                f" node0_keys={list(r0.keys())[:12]} "
+                f"has_legacy={'legacy' in r0} has_core={'core' in r0}"
+            )
     return out, (diag if not out else "")
+
+
+def _extract_tweet_nodes(node: Any, out: List[Any], depth: int = 0) -> None:
+    """Collect every `tweet_results` payload (plus `result`) from a timeline."""
+    if depth > 16 or len(out) >= 200:
+        return
+    if isinstance(node, dict):
+        for k, v in node.items():
+            if k == "tweet_results" and isinstance(v, dict):
+                out.append(v)
+                continue
+            if k in ("user_results", "core", "legacy", "entities", "media"):
+                continue
+            if isinstance(v, (dict, list)):
+                _extract_tweet_nodes(v, out, depth + 1)
+    elif isinstance(node, list):
+        for x in node:
+            _extract_tweet_nodes(x, out, depth + 1)
 
 
 def _raw_query_diag(response: Any) -> str:

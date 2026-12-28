@@ -1,54 +1,54 @@
 {
- "last_run_utc": "2026-12-28T20:07:59+00:00",
- "last_run_tehran": "2026-12-28T23:37:59+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۷ ۲۳:۳۷",
- "last_successful_run_utc": "2026-12-28T20:07:59+00:00",
- "last_successful_run_tehran": "2026-12-28T23:37:59+03:30",
- "duration_seconds": 37.32,
+ "last_run_utc": "2026-12-28T21:07:10+00:00",
+ "last_run_tehran": "2026-12-29T00:37:10+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۸ ۰۰:۳۷",
+ "last_successful_run_utc": "2026-12-28T21:07:10+00:00",
+ "last_successful_run_tehran": "2026-12-29T00:37:10+03:30",
+ "duration_seconds": 37.96,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
- "total_items": 412,
- "new_items_this_run": 27,
- "fetched_items_this_run": 825,
+ "total_items": 435,
+ "new_items_this_run": 21,
+ "fetched_items_this_run": 827,
  "by_source_type": {
-  "youtube": 281,
-  "x": 131
+  "youtube": 289,
+  "x": 146
  },
  "by_category": {
-  "internal": 239,
-  "resistance": 41,
-  "intel": 38,
+  "internal": 254,
+  "resistance": 44,
+  "intel": 39,
   "expose": 36,
   "iran": 27,
-  "conflict": 22,
-  "cyber": 9
+  "conflict": 25,
+  "cyber": 10
  },
  "by_priority": {
-  "critical": 162,
-  "high": 150,
-  "supplemental": 100
+  "critical": 172,
+  "high": 161,
+  "supplemental": 102
  },
  "by_translation_source": {
-  "google_free": 412
+  "google_free": 435
  },
  "last_24h": {
-  "total": 204,
+  "total": 222,
   "by_priority": {
-   "high": 94,
-   "critical": 77,
-   "supplemental": 33
+   "high": 101,
+   "critical": 86,
+   "supplemental": 35
   },
   "by_category": {
-   "internal": 122,
+   "internal": 135,
+   "resistance": 29,
    "intel": 27,
-   "resistance": 26,
    "expose": 16,
-   "conflict": 9,
+   "conflict": 10,
    "iran": 3,
-   "cyber": 1
+   "cyber": 2
   },
   "by_source_type": {
-   "x": 111,
-   "youtube": 93
+   "x": 125,
+   "youtube": 97
   }
  },
  "sources": {
@@ -103,13 +103,13 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 1195,
-  "translated_this_run": 46,
+  "cache_entries": 1238,
+  "translated_this_run": 43,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 46,
+  "free_calls_this_run": 43,
   "failed_this_run": 0,
   "by_source_in_feed": {
-   "google_free": 412
+   "google_free": 435
   },
   "errors": []
  },
@@ -121,5 +121,5 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 1446
+ "seen_ids_total": 1493
 }

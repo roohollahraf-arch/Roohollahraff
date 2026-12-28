@@ -648,26 +648,6 @@ def _schema_lines(obj: Any, prefix: str = "", depth: int = 0, out: Optional[List
     return out
 
 
-def _first_entries_sample(obj: Any, depth: int = 0) -> str:
-    """JSON snippet of the first entry-like object found in a response."""
-    if depth > 12:
-        return ""
-    if isinstance(obj, dict):
-        for k, v in obj.items():
-            if k == "entries" and isinstance(v, list) and v:
-                return json.dumps(v[0], ensure_ascii=False)[:360]
-            if isinstance(v, (dict, list)):
-                s = _first_entries_sample(v, depth + 1)
-                if s:
-                    return s
-    elif isinstance(obj, list):
-        for x in obj[:5]:
-            s = _first_entries_sample(x, depth + 1)
-            if s:
-                return s
-    return ""
-
-
 async def _search_all(
     cookies: Dict[str, str],
     queries: List[Dict[str, Any]],

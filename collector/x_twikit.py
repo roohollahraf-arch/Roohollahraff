@@ -36,7 +36,8 @@ import json
 import re
 import threading
 import time
-from datetime import datetime
+import types
+from datetime import datetime, timezone
 from typing import Any, Callable, Dict, List, Optional, Tuple
 
 
@@ -441,13 +442,19 @@ async def _search_by_raw_query(client: Any, query: str, count: int) -> Tuple[Lis
     parse_errors = 0
     first_err = ""
     for node in nodes:
+        tw = None
         try:
-            tw = tweet_from_data(client, node)
+            tw = _parse_tweet_node(node)
         except Exception as exc:  # noqa: BLE001
-            tw = None
             parse_errors += 1
             if not first_err:
                 first_err = f"{type(exc).__name__}: {_short(exc, 90)}"
+        if tw is None:
+            # fallback to twikit's own parser (older payload shapes)
+            try:
+                tw = tweet_from_data(client, node)
+            except Exception:  # noqa: BLE001
+                tw = None
         if tw is not None:
             tid = str(getattr(tw, "id", "") or "")
             if tid and tid not in seen_ids:
@@ -457,6 +464,94 @@ async def _search_by_raw_query(client: Any, query: str, count: int) -> Tuple[Lis
     if not out and nodes:
         diag += _node_diag(nodes)
     return out, (diag if not out else "")
+
+
+def _parse_tweet_node(node: Any) -> Optional[Any]:
+    """Parse X's 2026 `tweet_results.result` payload into a twikit-compatible shim.
+
+    2026 payload layout (SearchByRawQuery):
+      {rest_id, id: base64('Tweet:<rest_id>'), details: {full_text, created_at_ms},
+       legacy: {lang, conversation_id_str, entities: {media: [...]}},
+       media_entities2: [{type: 'video'|'photo', media_url_https, video_info}],
+       core: {user_results: {result: {core: {screen_name, name}}}}}
+    The shim exposes id / text / created_at / lang / user / _legacy exactly as
+    twikit's Tweet does, so the rest of this collector works unchanged.
+    """
+    if not isinstance(node, dict):
+        return None
+    r = node.get("result") if isinstance(node.get("result"), dict) else node
+    if isinstance(r.get("tweet"), dict):  # TweetWithVisibilityResults wrapper
+        r = r["tweet"]
+    if not isinstance(r, dict):
+        return None
+
+    rid = str(r.get("rest_id") or "")
+    if not rid and isinstance(r.get("id"), str):
+        try:
+            dec = base64.b64decode(r["id"] + "==").decode("utf-8", "ignore")
+            if dec.startswith("Tweet:"):
+                rid = dec.split(":", 1)[1]
+        except Exception:  # noqa: BLE001
+            rid = ""
+    if not rid:
+        return None
+
+    details = r.get("details") if isinstance(r.get("details"), dict) else {}
+    legacy = r.get("legacy") if isinstance(r.get("legacy"), dict) else {}
+
+    text = details.get("full_text") or legacy.get("full_text") or legacy.get("text") or ""
+    if not text and isinstance(r.get("note_tweet"), dict):
+        ntr = r["note_tweet"].get("note_tweet_results") or {}
+        if isinstance(ntr, dict):
+            res = ntr.get("result") if isinstance(ntr.get("result"), dict) else {}
+            ntext = res.get("text") if isinstance(res, dict) else None
+            if isinstance(ntext, str):
+                text = ntext
+
+    created_at = None
+    ms = details.get("created_at_ms")
+    if ms is not None:
+        try:
+            created_at = datetime.fromtimestamp(float(ms) / 1000.0, tz=timezone.utc).isoformat()
+        except Exception:  # noqa: BLE001
+            created_at = None
+    if not created_at:
+        created_at = legacy.get("created_at") or r.get("created_at")
+
+    lang = legacy.get("lang") or r.get("lang") or ""
+
+    user = None
+    core = r.get("core") if isinstance(r.get("core"), dict) else {}
+    ur: Any = {}
+    if isinstance(core.get("user_results"), dict):
+        ur = core["user_results"].get("result") or {}
+    if isinstance(ur, dict):
+        ucore = ur.get("core") if isinstance(ur.get("core"), dict) else {}
+        ulg = ur.get("legacy") if isinstance(ur.get("legacy"), dict) else {}
+        screen = ucore.get("screen_name") or ulg.get("screen_name") or ""
+        name = ucore.get("name") or ulg.get("name") or ""
+        if screen or name:
+            user = types.SimpleNamespace(screen_name=str(screen), name=str(name))
+
+    media_items: List[Dict[str, Any]] = []
+    m2 = r.get("media_entities2")
+    if isinstance(m2, list):
+        media_items = [m for m in m2 if isinstance(m, dict)]
+    if not media_items and isinstance(legacy.get("entities"), dict):
+        em = legacy["entities"].get("media")
+        if isinstance(em, list):
+            media_items = [m for m in em if isinstance(m, dict)]
+
+    legacy_shim = {"entities": {"media": media_items}, "lang": lang, "full_text": text}
+    return types.SimpleNamespace(
+        id=str(rid),
+        text=str(text),
+        created_at=created_at,
+        lang=lang,
+        user=user,
+        _legacy=legacy_shim,
+        media=[],
+    )
 
 
 def _node_diag(nodes: List[Any]) -> str:

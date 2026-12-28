@@ -1,0 +1,67 @@
+name: Build Windows EXE (HebrewOsintMonitor)
+
+# این فایل را از GitHub در مسیر  .github/workflows/build-windows.yml  کپی/پیست کنید.
+# (فایل عمداً داخل windows_app/ نگه داشته شده تا با دسترسی فعلی GitHub App قابل ارسال باشد.)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "windows_app/**"
+    tags:
+      - "windows-v*"
+
+permissions:
+  contents: read
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: windows_app/requirements.txt
+
+      - name: Install dependencies
+        working-directory: windows_app
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Build single-file EXE (PyInstaller)
+        working-directory: windows_app
+        run: |
+          pyinstaller --noconfirm --clean --noconsole --onefile --name HebrewOsintMonitor --add-data "ui;ui" --collect-all webview --hidden-import webview.platforms.edgechromium main.py
+
+      - name: Verify EXE exists
+        working-directory: windows_app
+        shell: pwsh
+        run: |
+          $exe = Get-Item "dist/HebrewOsintMonitor.exe"
+          Write-Host "Built: $($exe.FullName)"
+          Write-Host ("Size: {0:N2} MB" -f ($exe.Length / 1MB))
+          Get-FileHash "dist/HebrewOsintMonitor.exe" -Algorithm SHA256 | Format-List
+
+      - name: Upload EXE artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: HebrewOsintMonitor-Windows-exe
+          path: windows_app/dist/HebrewOsintMonitor.exe
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Write job summary
+        shell: pwsh
+        run: |
+          "### HebrewOsintMonitor.exe - Windows build OK" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          "- Artifact: **HebrewOsintMonitor-Windows-exe** (download from the Artifacts section of this run)" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          "- Single-file EXE with the bundled Persian RTL UI (windows_app/ui/hebrew-osint-desktop.html)" | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append
+          "- No Python installation needed on the target PC. Uses Microsoft Edge WebView2 Runtime (preinstalled on Windows 10/11)." | Out-File -FilePath $env:GITHUB_STEP_SUMMARY -Encoding utf8 -Append

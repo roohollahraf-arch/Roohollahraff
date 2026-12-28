@@ -1,57 +1,59 @@
 {
- "last_run_utc": "2026-12-28T18:33:17+00:00",
- "last_run_tehran": "2026-12-28T22:03:17+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۷ ۲۲:۰۳",
- "last_successful_run_utc": "2026-12-28T18:33:17+00:00",
- "last_successful_run_tehran": "2026-12-28T22:03:17+03:30",
- "duration_seconds": 25.58,
+ "last_run_utc": "2026-12-28T18:34:38+00:00",
+ "last_run_tehran": "2026-12-28T22:04:38+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۷ ۲۲:۰۴",
+ "last_successful_run_utc": "2026-12-28T18:34:38+00:00",
+ "last_successful_run_tehran": "2026-12-28T22:04:38+03:30",
+ "duration_seconds": 49.77,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
- "total_items": 266,
- "new_items_this_run": 1,
- "fetched_items_this_run": 718,
+ "total_items": 352,
+ "new_items_this_run": 86,
+ "fetched_items_this_run": 820,
  "by_source_type": {
-  "youtube": 266
+  "youtube": 266,
+  "x": 86
  },
  "by_category": {
-  "internal": 179,
-  "expose": 24,
-  "conflict": 16,
-  "resistance": 15,
-  "intel": 12,
-  "iran": 11,
+  "internal": 201,
+  "resistance": 34,
+  "expose": 33,
+  "intel": 31,
+  "iran": 27,
+  "conflict": 17,
   "cyber": 9
  },
  "by_priority": {
-  "critical": 99,
-  "supplemental": 90,
-  "high": 77
+  "critical": 138,
+  "high": 123,
+  "supplemental": 91
  },
  "by_translation_source": {
-  "google_free": 266
+  "google_free": 352
  },
  "last_24h": {
-  "total": 100,
+  "total": 165,
   "by_priority": {
-   "critical": 37,
-   "high": 33,
-   "supplemental": 30
+   "high": 71,
+   "critical": 63,
+   "supplemental": 31
   },
   "by_category": {
-   "internal": 78,
+   "internal": 96,
+   "intel": 23,
+   "resistance": 21,
+   "expose": 14,
    "conflict": 7,
-   "expose": 5,
-   "intel": 5,
-   "iran": 3,
-   "resistance": 2
+   "iran": 4
   },
   "by_source_type": {
-   "youtube": 100
+   "youtube": 99,
+   "x": 66
   }
  },
  "sources": {
   "total_configured": 43,
   "ok": 44,
-  "failed": 7,
+  "failed": 0,
   "by_kind_ok": {
    "youtube": 27,
    "youtube_search": 16,
@@ -62,58 +64,14 @@
    "youtube": 27,
    "youtube_search": 16
   },
-  "errors": [
-   {
-    "kind": "x",
-    "source": "twikit",
-    "error": "tw_iran: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=109843, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.t"
-   },
-   {
-    "kind": "x",
-    "source": "twikit",
-    "error": "tw_conflict: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=116755, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeli"
-   },
-   {
-    "kind": "x",
-    "source": "twikit",
-    "error": "tw_resistance: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=95444, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timel"
-   },
-   {
-    "kind": "x",
-    "source": "twikit",
-    "error": "tw_internal: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=92399, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timelin"
-   },
-   {
-    "kind": "x",
-    "source": "twikit",
-    "error": "tw_intel: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=136195, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline."
-   },
-   {
-    "kind": "x",
-    "source": "twikit",
-    "error": "tw_cyber: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=76485, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.t"
-   },
-   {
-    "kind": "x",
-    "source": "twikit",
-    "error": "tw_expose: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=107741, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline"
-   }
-  ]
+  "errors": []
  },
  "x_accounts_total": 87,
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 0,
- "x_twikit_errors": [
-  "tw_iran: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=109843, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time nodes=20 parse_errors=20 first_err=[KeyError: 'legacy'] node0: id=VHdlZXQ6MjEzNzQzOTE1MDQ3M legacy_keys=['conversation_id_str', 'entities', 'lang', 'possibly_sensitive'] core_keys=['user_results'] user_keys=['__typename', 'avatar', 'core', 'follow_request_sent', 'id', 'identity_profile_labels_highlighted_label', 'is_following', 'location', 'parody_commentary_fan_label', 'pinned_items'] user_legacy_keys=[] user_core_keys=['name', 'screen_name'] all_keys=['__isTweetResult', '__typename', 'cashtag_attachments', 'conversation_muted', 'core', 'counts', 'details', 'edit_control', 'grok_annotations', 'id', 'legacy', 'media_entities2', 'mention_entities', 'note_tweet', 'perspective', 'quick_promote_eligibility', 'rest_id', 'unmention_data', 'url_entities', 'views'] scalars={'__isTweetResult': 'Tweet', '__typename': 'Tweet', 'conversation_muted': 'False', 'id': 'VHdlZXQ6MjEzNzQzOTE1MDQ3MTAxMjQ0MA==', 'rest_id': '2137439150471012440'} details_keys=['cashtag_entities', 'created_at_ms', 'display_text_range', 'full_text', 'hashtag_entities', 'smarttags'] details_scalars={'created_at_ms': '1798440179000', 'full_text': 'בכתבה מעניינת ששודרה בטלוויזיה האיראנית, מאחת מ\"ערי הטילים\" במערב איראן (טרם אית'} media2_keys=['__typename', 'additional_media_info', 'allow_download_status', 'expanded_url', 'ext_media_availability', 'ext_playlists', 'id_str', 'indices', 'media_url_https', 'original_info', 'type', 'video_info'] media2_scalars={'__typename': 'ApiMediaEntity', 'expanded_url': 'https://x.com/BenTzionMacales/status/2137439150471012440/vid', 'id_str': '2137438942131527681', 'media_url_https': 'https://pbs.twimg.com/amplify_video_thumb/213743894213152768', 'type': 'video'} emedia_keys=['expanded_url'] note_tweet_keys=['is_expandable', 'note_tweet_results'] user_core={\"name\": \"Ben Tzion Macales\", \"screen_name\": \"BenTzionMacales\"}",
-  "tw_conflict: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=116755, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time nodes=20 parse_errors=20 first_err=[KeyError: 'legacy'] node0: id=VHdlZXQ6MjEzNTQ5NTkwNjU4N legacy_keys=['conversation_id_str', 'entities', 'lang', 'possibly_sensitive'] core_keys=['user_results'] user_keys=['__typename', 'avatar', 'core', 'follow_request_sent', 'id', 'identity_profile_labels_highlighted_label', 'is_following', 'location', 'parody_commentary_fan_label', 'pinned_items'] user_legacy_keys=[] user_core_keys=['name', 'screen_name'] all_keys=['__isTweetResult', '__typename', 'cashtag_attachments', 'conversation_muted', 'core', 'counts', 'details', 'edit_control', 'grok_annotations', 'id', 'legacy', 'media_entities2', 'mention_entities', 'note_tweet', 'perspective', 'quick_promote_eligibility', 'rest_id', 'unmention_data', 'url_entities', 'views'] scalars={'__isTweetResult': 'Tweet', '__typename': 'Tweet', 'conversation_muted': 'False', 'id': 'VHdlZXQ6MjEzNTQ5NTkwNjU4NTk0ODM3NA==', 'rest_id': '2135495906585948374'} details_keys=['cashtag_entities', 'created_at_ms', 'display_text_range', 'full_text', 'hashtag_entities', 'smarttags'] details_scalars={'created_at_ms': '1797976874000', 'full_text': '🔴🔴 בחמישים הדקות האחרונות פגעו בקייב ובמחוז קייב יותר מ 25 טילים מסוגים שונים שש'} media2_keys=['__typename', 'additional_media_info', 'allow_download_status', 'expanded_url', 'ext_media_availability', 'ext_playlists', 'id_str', 'indices', 'media_url_https', 'original_info', 'type', 'video_info'] media2_scalars={'__typename': 'ApiMediaEntity', 'expanded_url': 'https://x.com/Navot_Yair/status/2135495906585948374/video/1', 'id_str': '2135495892547358720', 'media_url_https': 'https://pbs.twimg.com/amplify_video_thumb/213549589254735872', 'type': 'video'} emedia_keys=['expanded_url'] note_tweet_keys=['is_expandable', 'note_tweet_results'] user_core={\"name\": \"Yair Navot - יאיר נבות\", \"screen_name\": \"Navot_Yair\"}",
-  "tw_resistance: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=95444, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time nodes=20 parse_errors=20 first_err=[KeyError: 'legacy'] node0: id=VHdlZXQ6MjEzNzYxNDUwMjk1M legacy_keys=['conversation_id_str', 'entities', 'lang', 'possibly_sensitive'] core_keys=['user_results'] user_keys=['__typename', 'avatar', 'core', 'follow_request_sent', 'id', 'identity_profile_labels_highlighted_label', 'is_following', 'location', 'parody_commentary_fan_label', 'pinned_items'] user_legacy_keys=[] user_core_keys=['name', 'screen_name'] all_keys=['__isTweetResult', '__typename', 'cashtag_attachments', 'conversation_muted', 'core', 'counts', 'details', 'edit_control', 'grok_annotations', 'id', 'legacy', 'media_entities2', 'mention_entities', 'perspective', 'quick_promote_eligibility', 'rest_id', 'unmention_data', 'url_entities', 'views'] scalars={'__isTweetResult': 'Tweet', '__typename': 'Tweet', 'conversation_muted': 'False', 'id': 'VHdlZXQ6MjEzNzYxNDUwMjk1MDgwNTkzNw==', 'rest_id': '2137614502950805937'} details_keys=['cashtag_entities', 'created_at_ms', 'display_text_range', 'full_text', 'hashtag_entities', 'smarttags'] details_scalars={'created_at_ms': '1798481987000', 'full_text': 'סוריה מושיטה יד לממשלה החדשה: \"רוצים לפתוח בשיחות ישירות\" | פרסום ראשון\\nhttps://'} media2_keys=['__typename', 'additional_media_info', 'expanded_url', 'ext_media_availability', 'ext_playlists', 'id_str', 'indices', 'media_url_https', 'original_info', 'type', 'video_info'] media2_scalars={'__typename': 'ApiMediaEntity', 'expanded_url': 'https://x.com/newsisrael13/status/2137614502950805937/video/', 'id_str': '2137614073671876609', 'media_url_https': 'https://pbs.twimg.com/amplify_video_thumb/213761407367187660', 'type': 'video'} emedia_keys=['expanded_url'] note_tweet_keys=[] user_core={\"name\": \"חדשות 13\", \"screen_name\": \"newsisrael13\"}",
-  "tw_internal: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=92399, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time nodes=20 parse_errors=20 first_err=[KeyError: 'legacy'] node0: id=VHdlZXQ6MjEzNzYxNzU5Njc2N legacy_keys=['conversation_id_str', 'entities', 'lang', 'possibly_sensitive'] core_keys=['user_results'] user_keys=['__typename', 'avatar', 'core', 'follow_request_sent', 'id', 'identity_profile_labels_highlighted_label', 'is_following', 'location', 'parody_commentary_fan_label', 'pinned_items'] user_legacy_keys=[] user_core_keys=['name', 'screen_name'] all_keys=['__isTweetResult', '__typename', 'cashtag_attachments', 'conversation_muted', 'core', 'counts', 'details', 'edit_control', 'grok_annotations', 'id', 'legacy', 'media_entities2', 'mention_entities', 'perspective', 'quick_promote_eligibility', 'rest_id', 'unmention_data', 'url_entities', 'views'] scalars={'__isTweetResult': 'Tweet', '__typename': 'Tweet', 'conversation_muted': 'False', 'id': 'VHdlZXQ6MjEzNzYxNzU5Njc2NTkzNzc1Mw==', 'rest_id': '2137617596765937753'} details_keys=['cashtag_entities', 'created_at_ms', 'display_text_range', 'full_text', 'hashtag_entities', 'smarttags'] details_scalars={'created_at_ms': '1798482724000', 'full_text': 'שב\"כ הזהיר את איזנקוט: \"איראן מזהה את הסדק היהודי-ערבי כנקודת תורפה\" | פרסום ראש'} media2_keys=['__typename', 'additional_media_info', 'expanded_url', 'ext_media_availability', 'ext_playlists', 'id_str', 'indices', 'media_url_https', 'original_info', 'type', 'video_info'] media2_scalars={'__typename': 'ApiMediaEntity', 'expanded_url': 'https://x.com/newsisrael13/status/2137617596765937753/video/', 'id_str': '2137616650484457472', 'media_url_https': 'https://pbs.twimg.com/amplify_video_thumb/213761665048445747', 'type': 'video'} emedia_keys=['expanded_url'] note_tweet_keys=[] user_core={\"name\": \"חדשות 13\", \"screen_name\": \"newsisrael13\"}",
-  "tw_intel: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=136195, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time nodes=20 parse_errors=20 first_err=[KeyError: 'legacy'] node0: id=VHdlZXQ6MjEzNzYxMjgxMTA0O legacy_keys=['conversation_id_str', 'entities', 'lang', 'possibly_sensitive'] core_keys=['user_results'] user_keys=['__typename', 'avatar', 'core', 'follow_request_sent', 'id', 'identity_profile_labels_highlighted_label', 'is_following', 'location', 'parody_commentary_fan_label', 'pinned_items'] user_legacy_keys=[] user_core_keys=['name', 'screen_name'] all_keys=['__isTweetResult', '__typename', 'cashtag_attachments', 'conversation_muted', 'core', 'counts', 'details', 'edit_control', 'grok_annotations', 'id', 'legacy', 'media_entities2', 'mention_entities', 'note_tweet', 'perspective', 'quick_promote_eligibility', 'rest_id', 'unmention_data', 'url_entities', 'views'] scalars={'__isTweetResult': 'Tweet', '__typename': 'Tweet', 'conversation_muted': 'False', 'id': 'VHdlZXQ6MjEzNzYxMjgxMTA0ODE5MDQ0Mw==', 'rest_id': '2137612811048190443'} details_keys=['cashtag_entities', 'created_at_ms', 'display_text_range', 'full_text', 'hashtag_entities', 'smarttags'] details_scalars={'created_at_ms': '1798481583000', 'full_text': 'פרסמנו בחדשות 13: הסורים מושיטים יד לממשלת איזנקוט ומבקשים לקיים שיח ישיר בתיווך'} media2_keys=['__typename', 'additional_media_info', 'allow_download_status', 'expanded_url', 'ext_media_availability', 'ext_playlists', 'id_str', 'indices', 'media_url_https', 'original_info', 'type', 'video_info'] media2_scalars={'__typename': 'ApiMediaEntity', 'expanded_url': 'https://x.com/SuleimanMas1/status/2137612811048190443/video/', 'id_str': '2137612648036327424', 'media_url_https': 'https://pbs.twimg.com/amplify_video_thumb/213761264803632742', 'type': 'video'} emedia_keys=['expanded_url'] note_tweet_keys=['is_expandable', 'note_tweet_results'] user_core={\"name\": \"Suleiman Maswadeh\", \"screen_name\": \"SuleimanMas1\"}",
-  "tw_cyber: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=76485, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time nodes=10 parse_errors=10 first_err=[KeyError: 'legacy'] node0: id=VHdlZXQ6MjEyMzA3MDQzNDU5N legacy_keys=['conversation_id_str', 'entities', 'lang', 'possibly_sensitive'] core_keys=['user_results'] user_keys=['__typename', 'avatar', 'core', 'follow_request_sent', 'id', 'identity_profile_labels_highlighted_label', 'is_following', 'location', 'parody_commentary_fan_label', 'pinned_items'] user_legacy_keys=[] user_core_keys=['name', 'screen_name'] all_keys=['__isTweetResult', '__typename', 'cashtag_attachments', 'conversation_muted', 'core', 'counts', 'details', 'edit_control', 'grok_annotations', 'id', 'legacy', 'media_entities2', 'mention_entities', 'note_tweet', 'perspective', 'quick_promote_eligibility', 'rest_id', 'unmention_data', 'url_entities', 'views'] scalars={'__isTweetResult': 'Tweet', '__typename': 'Tweet', 'conversation_muted': 'False', 'id': 'VHdlZXQ6MjEyMzA3MDQzNDU5Nzg3OTg3Mw==', 'rest_id': '2123070434597879873'} details_keys=['cashtag_entities', 'created_at_ms', 'display_text_range', 'full_text', 'hashtag_entities', 'smarttags'] details_scalars={'created_at_ms': '1795014411000', 'full_text': '☠️📲 ממשל ארה\"ב מתקשה למצוא תשובות בעוד בהלה גוברת ברשת בעקבות השיבושים\\n\\nשרשרת של'} media2_keys=['__typename', 'additional_media_info', 'allow_download_status', 'expanded_url', 'ext_media_availability', 'ext_playlists', 'id_str', 'indices', 'media_url_https', 'original_info', 'type', 'video_info'] media2_scalars={'__typename': 'ApiMediaEntity', 'expanded_url': 'https://x.com/kobybeny/status/2123070434597879873/video/1', 'id_str': '2123070306512195584', 'media_url_https': 'https://pbs.twimg.com/amplify_video_thumb/212307030651219558', 'type': 'video'} emedia_keys=['expanded_url'] note_tweet_keys=['is_expandable', 'note_tweet_results'] user_core={\"name\": \"בני קובי-Benny Koby\", \"screen_name\": \"kobybeny\"}",
-  "tw_expose: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=107741, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time nodes=20 parse_errors=20 first_err=[KeyError: 'legacy'] node0: id=VHdlZXQ6MjEzNzYxNzU5Njc2N legacy_keys=['conversation_id_str', 'entities', 'lang', 'possibly_sensitive'] core_keys=['user_results'] user_keys=['__typename', 'avatar', 'core', 'follow_request_sent', 'id', 'identity_profile_labels_highlighted_label', 'is_following', 'location', 'parody_commentary_fan_label', 'pinned_items'] user_legacy_keys=[] user_core_keys=['name', 'screen_name'] all_keys=['__isTweetResult', '__typename', 'cashtag_attachments', 'conversation_muted', 'core', 'counts', 'details', 'edit_control', 'grok_annotations', 'id', 'legacy', 'media_entities2', 'mention_entities', 'perspective', 'quick_promote_eligibility', 'rest_id', 'unmention_data', 'url_entities', 'views'] scalars={'__isTweetResult': 'Tweet', '__typename': 'Tweet', 'conversation_muted': 'False', 'id': 'VHdlZXQ6MjEzNzYxNzU5Njc2NTkzNzc1Mw==', 'rest_id': '2137617596765937753'} details_keys=['cashtag_entities', 'created_at_ms', 'display_text_range', 'full_text', 'hashtag_entities', 'smarttags'] details_scalars={'created_at_ms': '1798482724000', 'full_text': 'שב\"כ הזהיר את איזנקוט: \"איראן מזהה את הסדק היהודי-ערבי כנקודת תורפה\" | פרסום ראש'} media2_keys=['__typename', 'additional_media_info', 'expanded_url', 'ext_media_availability', 'ext_playlists', 'id_str', 'indices', 'media_url_https', 'original_info', 'type', 'video_info'] media2_scalars={'__typename': 'ApiMediaEntity', 'expanded_url': 'https://x.com/newsisrael13/status/2137617596765937753/video/', 'id_str': '2137616650484457472', 'media_url_https': 'https://pbs.twimg.com/amplify_video_thumb/213761665048445747', 'type': 'video'} emedia_keys=['expanded_url'] note_tweet_keys=[] user_core={\"name\": \"חדשות 13\", \"screen_name\": \"newsisrael13\"}"
- ],
+ "x_twikit_items": 123,
+ "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند.",
  "x_free_search": {
   "attempted": true,
@@ -144,13 +102,13 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 957,
-  "translated_this_run": 2,
+  "cache_entries": 1091,
+  "translated_this_run": 134,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 2,
+  "free_calls_this_run": 134,
   "failed_this_run": 0,
   "by_source_in_feed": {
-   "google_free": 266
+   "google_free": 352
   },
   "errors": []
  },
@@ -162,5 +120,5 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 1189
+ "seen_ids_total": 1319
 }

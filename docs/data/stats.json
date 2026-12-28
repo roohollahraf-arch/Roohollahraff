@@ -1,14 +1,14 @@
 {
- "last_run_utc": "2026-12-28T18:34:38+00:00",
- "last_run_tehran": "2026-12-28T22:04:38+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۷ ۲۲:۰۴",
- "last_successful_run_utc": "2026-12-28T18:34:38+00:00",
- "last_successful_run_tehran": "2026-12-28T22:04:38+03:30",
- "duration_seconds": 49.77,
+ "last_run_utc": "2026-12-28T18:37:10+00:00",
+ "last_run_tehran": "2026-12-28T22:07:10+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۷ ۲۲:۰۷",
+ "last_successful_run_utc": "2026-12-28T18:37:10+00:00",
+ "last_successful_run_tehran": "2026-12-28T22:07:10+03:30",
+ "duration_seconds": 18.09,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
  "total_items": 352,
- "new_items_this_run": 86,
- "fetched_items_this_run": 820,
+ "new_items_this_run": 0,
+ "fetched_items_this_run": 715,
  "by_source_type": {
   "youtube": 266,
   "x": 86
@@ -16,8 +16,8 @@
  "by_category": {
   "internal": 201,
   "resistance": 34,
-  "expose": 33,
-  "intel": 31,
+  "expose": 32,
+  "intel": 32,
   "iran": 27,
   "conflict": 17,
   "cyber": 9
@@ -39,9 +39,9 @@
   },
   "by_category": {
    "internal": 96,
-   "intel": 23,
+   "intel": 24,
    "resistance": 21,
-   "expose": 14,
+   "expose": 13,
    "conflict": 7,
    "iran": 4
   },
@@ -53,7 +53,7 @@
  "sources": {
   "total_configured": 43,
   "ok": 44,
-  "failed": 0,
+  "failed": 6,
   "by_kind_ok": {
    "youtube": 27,
    "youtube_search": 16,
@@ -64,14 +64,52 @@
    "youtube": 27,
    "youtube_search": 16
   },
-  "errors": []
+  "errors": [
+   {
+    "kind": "x",
+    "source": "twikit",
+    "error": "tw_conflict: TooManyRequests: status: 429, message: \"Rate limit exceeded \""
+   },
+   {
+    "kind": "x",
+    "source": "twikit",
+    "error": "tw_resistance: TooManyRequests: status: 429, message: \"Rate limit exceeded \""
+   },
+   {
+    "kind": "x",
+    "source": "twikit",
+    "error": "tw_internal: TooManyRequests: status: 429, message: \"Rate limit exceeded \""
+   },
+   {
+    "kind": "x",
+    "source": "twikit",
+    "error": "tw_intel: TooManyRequests: status: 429, message: \"Rate limit exceeded \""
+   },
+   {
+    "kind": "x",
+    "source": "twikit",
+    "error": "tw_cyber: TooManyRequests: status: 429, message: \"Rate limit exceeded \""
+   },
+   {
+    "kind": "x",
+    "source": "twikit",
+    "error": "tw_expose: TooManyRequests: status: 429, message: \"Rate limit exceeded \""
+   }
+  ]
  },
  "x_accounts_total": 87,
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 123,
- "x_twikit_errors": [],
+ "x_twikit_items": 20,
+ "x_twikit_errors": [
+  "tw_conflict: TooManyRequests: status: 429, message: \"Rate limit exceeded \"",
+  "tw_resistance: TooManyRequests: status: 429, message: \"Rate limit exceeded \"",
+  "tw_internal: TooManyRequests: status: 429, message: \"Rate limit exceeded \"",
+  "tw_intel: TooManyRequests: status: 429, message: \"Rate limit exceeded \"",
+  "tw_cyber: TooManyRequests: status: 429, message: \"Rate limit exceeded \"",
+  "tw_expose: TooManyRequests: status: 429, message: \"Rate limit exceeded \""
+ ],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند.",
  "x_free_search": {
   "attempted": true,
@@ -103,9 +141,9 @@
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
   "cache_entries": 1091,
-  "translated_this_run": 134,
+  "translated_this_run": 0,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 134,
+  "free_calls_this_run": 0,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 352
@@ -120,5 +158,5 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 1319
+ "seen_ids_total": 1335
 }

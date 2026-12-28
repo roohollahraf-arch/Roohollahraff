@@ -215,6 +215,26 @@ _ANIM_FRAME_ID_RE = re.compile(r"""^loading-x-anim-(\d+)$""")
 _SEARCH_BY_RAW_QUERY_URL = (
     "https://x.com/i/api/graphql/wpr2r_G_rNu2D8tj6_LEnA/SearchByRawQuery"
 )
+# Relay-provided variables of that artifact (params.providedVariables).  X's
+# GraphQL schema requires them to be present in `variables`; without them the
+# API answers 422 GRAPHQL_VALIDATION_FAILED "must be defined".
+_SEARCH_RAW_QUERY_RELAY_VARS = (
+    "__relay_internal__pv__xclientsfeaturesappviewerisloggedinrelayprovider",
+    "__relay_internal__pv__xclientsfeaturestweetcomponentssupplementaryframeenabledrelayprovider",
+    "__relay_internal__pv__replydownvoteenabledrelayprovider",
+    "__relay_internal__pv__xclientsfeaturestweetcomponentspostctapostctafetchenabledrelayprovider",
+    "__relay_internal__pv__xclientsfeaturestweetcomponentsgrokanalyzepostrelayprovider",
+    "__relay_internal__pv__xclientsfeaturestranslationgroktranslatedpostenabledrelayprovider",
+    "__relay_internal__pv__xclientsfeaturestranslationnoteautotranslationenabledrelayprovider",
+    "__relay_internal__pv__brandpartnerlabelenabledrelayprovider",
+    "__relay_internal__pv__brandpartnerreviewenabledrelayprovider",
+    "__relay_internal__pv__xclientsfeaturestweetcomponentsmediavideochaptersfetchenabledrelayprovider",
+    "__relay_internal__pv__brandpartnertaggingenabledrelayprovider",
+    "__relay_internal__pv__composerv2enabledrelayprovider",
+    "__relay_internal__pv__xclientsfeaturestweetliveeventpostcontextliveeventpostcontextenabledrelayprovider",
+    "__relay_internal__pv__xclientsfeaturestweetsportspostcontextenabledrelayprovider",
+    "__relay_internal__pv__timelineuserbioautotranslationrelayprovider",
+)
 
 
 def _homepage_diag(body: str) -> str:
@@ -397,6 +417,8 @@ async def _search_by_raw_query(client: Any, query: str, count: int) -> List[Any]
         "product": "Latest",
         "withMediaGridTweet": False,
     }
+    for name in _SEARCH_RAW_QUERY_RELAY_VARS:
+        variables[name] = name.endswith("appviewerisloggedinrelayprovider")
     response, _ = await client.gql.gql_get(_SEARCH_BY_RAW_QUERY_URL, variables, FEATURES)
     if not isinstance(response, dict):
         return []

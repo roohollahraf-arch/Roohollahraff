@@ -1,51 +1,51 @@
 {
- "last_run_utc": "2026-12-28T18:29:44+00:00",
- "last_run_tehran": "2026-12-28T21:59:44+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۷ ۲۱:۵۹",
- "last_successful_run_utc": "2026-12-28T18:29:44+00:00",
- "last_successful_run_tehran": "2026-12-28T21:59:44+03:30",
- "duration_seconds": 24.49,
+ "last_run_utc": "2026-12-28T18:30:58+00:00",
+ "last_run_tehran": "2026-12-28T22:00:58+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۷ ۲۲:۰۰",
+ "last_successful_run_utc": "2026-12-28T18:30:58+00:00",
+ "last_successful_run_tehran": "2026-12-28T22:00:58+03:30",
+ "duration_seconds": 28.25,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
- "total_items": 258,
- "new_items_this_run": 2,
- "fetched_items_this_run": 713,
+ "total_items": 262,
+ "new_items_this_run": 4,
+ "fetched_items_this_run": 710,
  "by_source_type": {
-  "youtube": 258
+  "youtube": 262
  },
  "by_category": {
   "internal": 177,
-  "expose": 23,
+  "expose": 24,
   "conflict": 16,
   "resistance": 15,
-  "intel": 13,
-  "iran": 8,
-  "cyber": 6
+  "intel": 12,
+  "iran": 10,
+  "cyber": 8
  },
  "by_priority": {
-  "critical": 92,
+  "critical": 96,
   "supplemental": 90,
   "high": 76
  },
  "by_translation_source": {
-  "google_free": 258
+  "google_free": 262
  },
  "last_24h": {
-  "total": 101,
+  "total": 99,
   "by_priority": {
-   "critical": 38,
+   "critical": 36,
    "high": 33,
    "supplemental": 30
   },
   "by_category": {
-   "internal": 79,
+   "internal": 78,
    "conflict": 7,
-   "intel": 6,
-   "expose": 4,
-   "resistance": 3,
-   "iran": 2
+   "expose": 5,
+   "intel": 5,
+   "iran": 2,
+   "resistance": 2
   },
   "by_source_type": {
-   "youtube": 101
+   "youtube": 99
   }
  },
  "sources": {
@@ -81,12 +81,12 @@
    {
     "kind": "x",
     "source": "twikit",
-    "error": "tw_internal: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=91923, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timelin"
+    "error": "tw_internal: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=91959, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timelin"
    },
    {
     "kind": "x",
     "source": "twikit",
-    "error": "tw_intel: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=136194, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline."
+    "error": "tw_intel: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=136195, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline."
    },
    {
     "kind": "x",
@@ -106,13 +106,13 @@
  "x_twikit_status": "ok",
  "x_twikit_items": 0,
  "x_twikit_errors": [
-  "tw_iran: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=109843, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time, entry_sample={\"content\": {\"__typename\": \"TimelineTimelineItem\", \"client_event_info\": {\"component\": \"latest_nightowl_recency\", \"details\": {\"timelines_details\": {\"controller_data\": \"DAACDAAFDAABDAABDAABCgABAAAAAEAAAAAAAAwAAgoAAQAAAAAAAAABCgACZ0L7VridJj8KAAV/3+5Gp2PfcggABgAAAAEKAAfpTD1PaHyjtQoACAAAAaK96irbAAAAAAA=\"}}, \"element\": \"tweet\"}, \"itemContent\": {\"__isTimelineTimeli nodes=20 parse_errors=20 node0_keys=['__isTweetResult', '__typename', 'cashtag_attachments', 'conversation_muted', 'core', 'counts', 'details', 'edit_control', 'grok_annotations', 'id', 'legacy', 'media_entities2'] has_legacy=True has_core=True",
-  "tw_conflict: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=116755, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time, entry_sample={\"content\": {\"__typename\": \"TimelineTimelineItem\", \"client_event_info\": {\"component\": \"latest_nightowl_recency\", \"details\": {\"timelines_details\": {\"controller_data\": \"DAACDAAFDAABDAABDAABCgABAAAAAEAAAAAAAAwAAgoAAQAAAAAAAAABCgACwvXJBIO1FugKAAV5ul/svF9uqAgABgAAAAEKAAfTeS4fy+65tQoACAAAAaK96jLNAAAAAAA=\"}}, \"element\": \"tweet\"}, \"itemContent\": {\"__isTimelineTimeli nodes=20 parse_errors=20 node0_keys=['__isTweetResult', '__typename', 'cashtag_attachments', 'conversation_muted', 'core', 'counts', 'details', 'edit_control', 'grok_annotations', 'id', 'legacy', 'media_entities2'] has_legacy=True has_core=True",
-  "tw_resistance: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=95410, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time, entry_sample={\"content\": {\"__typename\": \"TimelineTimelineItem\", \"client_event_info\": {\"component\": \"latest_nightowl_recency\", \"details\": {\"timelines_details\": {\"controller_data\": \"DAACDAAFDAABDAABDAABCgABAAAAAEAAAAAAAAwAAgoAAQAAAAAAAAABCgAC+eJGZMhUwKQKAAUdGdoX8aP7+ggABgAAAAEKAAfU/mwu46CapAoACAAAAaK96jtRAAAAAAA=\"}}, \"element\": \"tweet\"}, \"itemContent\": {\"__isTimelineTimeli nodes=20 parse_errors=20 node0_keys=['__isTweetResult', '__typename', 'cashtag_attachments', 'conversation_muted', 'core', 'counts', 'details', 'edit_control', 'grok_annotations', 'id', 'legacy', 'media_entities2'] has_legacy=True has_core=True",
-  "tw_internal: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=91923, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time, entry_sample={\"content\": {\"__typename\": \"TimelineTimelineItem\", \"client_event_info\": {\"component\": \"latest_nightowl_recency\", \"details\": {\"timelines_details\": {\"controller_data\": \"DAACDAAFDAABDAABDAABCgABAAAAAEAAAAAAAAwAAgoAAQAAAAAAAAABCgACSe5jZXfgUbsKAAVTXDXEfPopTQgABgAAAAEKAAeyNiKssejhdAoACAAAAaK96kL4AAAAAAA=\"}}, \"element\": \"tweet\"}, \"itemContent\": {\"__isTimelineTimeli nodes=20 parse_errors=20 node0_keys=['__isTweetResult', '__typename', 'cashtag_attachments', 'conversation_muted', 'core', 'counts', 'details', 'edit_control', 'grok_annotations', 'id', 'legacy', 'media_entities2'] has_legacy=True has_core=True",
-  "tw_intel: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=136194, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time, entry_sample={\"content\": {\"__typename\": \"TimelineTimelineItem\", \"client_event_info\": {\"component\": \"latest_nightowl_recency\", \"details\": {\"timelines_details\": {\"controller_data\": \"DAACDAAFDAABDAABDAABCgABAAAAAEAAAAAAAAwAAgoAAQAAAAAAAAABCgACR93YLVSz4OEKAAU2QPhOK5FkhggABgAAAAEKAAcVZcziSy3V4goACAAAAaK96krIAAAAAAA=\"}}, \"element\": \"tweet\"}, \"itemContent\": {\"__isTimelineTimeli nodes=20 parse_errors=20 node0_keys=['__isTweetResult', '__typename', 'cashtag_attachments', 'conversation_muted', 'core', 'counts', 'details', 'edit_control', 'grok_annotations', 'id', 'legacy', 'media_entities2'] has_legacy=True has_core=True",
-  "tw_cyber: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=76485, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time, entry_sample={\"content\": {\"__typename\": \"TimelineTimelineItem\", \"client_event_info\": {\"component\": \"latest_nightowl_recency\", \"details\": {\"timelines_details\": {\"controller_data\": \"DAACDAAFDAABDAABDAABCgABAAAAAEAAAAAAAAwAAgoAAQAAAAAAAAABCgACtlWL0Lj+ud8KAAUxXfm6mPF+8ggABgAAAAEKAAdSjw7vFxSL/goACAAAAaK96lMCAAAAAAA=\"}}, \"element\": \"tweet\"}, \"itemContent\": {\"__isTimelineTimeli nodes=10 parse_errors=10 node0_keys=['__isTweetResult', '__typename', 'cashtag_attachments', 'conversation_muted', 'core', 'counts', 'details', 'edit_control', 'grok_annotations', 'id', 'legacy', 'media_entities2'] has_legacy=True has_core=True",
-  "tw_expose: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=107653, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time, entry_sample={\"content\": {\"__typename\": \"TimelineTimelineItem\", \"client_event_info\": {\"component\": \"latest_nightowl_recency\", \"details\": {\"timelines_details\": {\"controller_data\": \"DAACDAAFDAABDAABDAABCgABAAAAAEAAAAAAAAwAAgoAAQAAAAAAAAABCgACOtJBpEOicPkKAAVI1YF2/vP3fAgABgAAAAEKAAexvG6rb3P0agoACAAAAaK96lsyAAAAAAA=\"}}, \"element\": \"tweet\"}, \"itemContent\": {\"__isTimelineTimeli nodes=20 parse_errors=20 node0_keys=['__isTweetResult', '__typename', 'cashtag_attachments', 'conversation_muted', 'core', 'counts', 'details', 'edit_control', 'grok_annotations', 'id', 'legacy', 'media_entities2'] has_legacy=True has_core=True"
+  "tw_iran: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=109843, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time nodes=20 parse_errors=20 first_err=[KeyError: 'legacy'] node0: id=VHdlZXQ6MjEzNzQzOTE1MDQ3M legacy_keys=['conversation_id_str', 'entities', 'lang', 'possibly_sensitive'] core_keys=['user_results'] user_keys=['__typename', 'avatar', 'core', 'follow_request_sent', 'id', 'identity_profile_labels_highlighted_label', 'is_following', 'location', 'parody_commentary_fan_label', 'pinned_items'] user_legacy_keys=[] user_core_keys=['name', 'screen_name']",
+  "tw_conflict: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=116755, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time nodes=20 parse_errors=20 first_err=[KeyError: 'legacy'] node0: id=VHdlZXQ6MjEzNTQ5NTkwNjU4N legacy_keys=['conversation_id_str', 'entities', 'lang', 'possibly_sensitive'] core_keys=['user_results'] user_keys=['__typename', 'avatar', 'core', 'follow_request_sent', 'id', 'identity_profile_labels_highlighted_label', 'is_following', 'location', 'parody_commentary_fan_label', 'pinned_items'] user_legacy_keys=[] user_core_keys=['name', 'screen_name']",
+  "tw_resistance: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=95410, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time nodes=20 parse_errors=20 first_err=[KeyError: 'legacy'] node0: id=VHdlZXQ6MjEzNzYxNDUwMjk1M legacy_keys=['conversation_id_str', 'entities', 'lang', 'possibly_sensitive'] core_keys=['user_results'] user_keys=['__typename', 'avatar', 'core', 'follow_request_sent', 'id', 'identity_profile_labels_highlighted_label', 'is_following', 'location', 'parody_commentary_fan_label', 'pinned_items'] user_legacy_keys=[] user_core_keys=['name', 'screen_name']",
+  "tw_internal: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=91959, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time nodes=20 parse_errors=20 first_err=[KeyError: 'legacy'] node0: id=VHdlZXQ6MjEzNzYxNjgzNjYwM legacy_keys=['conversation_id_str', 'entities', 'lang', 'possibly_sensitive'] core_keys=['user_results'] user_keys=['__typename', 'avatar', 'core', 'follow_request_sent', 'id', 'identity_profile_labels_highlighted_label', 'is_following', 'location', 'parody_commentary_fan_label', 'pinned_items'] user_legacy_keys=[] user_core_keys=['name', 'screen_name']",
+  "tw_intel: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=136195, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time nodes=20 parse_errors=20 first_err=[KeyError: 'legacy'] node0: id=VHdlZXQ6MjEzNzYxMjgxMTA0O legacy_keys=['conversation_id_str', 'entities', 'lang', 'possibly_sensitive'] core_keys=['user_results'] user_keys=['__typename', 'avatar', 'core', 'follow_request_sent', 'id', 'identity_profile_labels_highlighted_label', 'is_following', 'location', 'parody_commentary_fan_label', 'pinned_items'] user_legacy_keys=[] user_core_keys=['name', 'screen_name']",
+  "tw_cyber: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=76485, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time nodes=10 parse_errors=10 first_err=[KeyError: 'legacy'] node0: id=VHdlZXQ6MjEyMzA3MDQzNDU5N legacy_keys=['conversation_id_str', 'entities', 'lang', 'possibly_sensitive'] core_keys=['user_results'] user_keys=['__typename', 'avatar', 'core', 'follow_request_sent', 'id', 'identity_profile_labels_highlighted_label', 'is_following', 'location', 'parody_commentary_fan_label', 'pinned_items'] user_legacy_keys=[] user_core_keys=['name', 'screen_name']",
+  "tw_expose: note: data_keys=['search_by_raw_query'], instructions=True, entryIds=0, tweet_results=True, len=107653, shape=search_by_raw_query:dict | search_by_raw_query.id:str | search_by_raw_query.search_timeline:dict | search_by_raw_query.search_timeline.id:str | search_by_raw_query.search_timeline.timeline:dict | search_by_raw_query.search_timeline.timeline.id:str | search_by_raw_query.search_timeline.timeline.instructions:list | search_by_raw_query.search_timeline.timeline.instructions[0].__typename:str | search_by_raw_query.search_timeline.timeline.instructions[0].entries:list | search_by_raw_query.search_time nodes=20 parse_errors=20 first_err=[KeyError: 'legacy'] node0: id=VHdlZXQ6MjEzNzYxNTI4MjExO legacy_keys=['conversation_id_str', 'entities', 'lang', 'possibly_sensitive'] core_keys=['user_results'] user_keys=['__typename', 'avatar', 'core', 'follow_request_sent', 'id', 'identity_profile_labels_highlighted_label', 'is_following', 'location', 'parody_commentary_fan_label', 'pinned_items'] user_legacy_keys=[] user_core_keys=['name', 'screen_name']"
  ],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند.",
  "x_free_search": {
@@ -144,13 +144,13 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 935,
-  "translated_this_run": 8,
+  "cache_entries": 946,
+  "translated_this_run": 11,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 8,
+  "free_calls_this_run": 11,
   "failed_this_run": 0,
   "by_source_in_feed": {
-   "google_free": 258
+   "google_free": 262
   },
   "errors": []
  },
@@ -162,5 +162,5 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 1130
+ "seen_ids_total": 1159
 }

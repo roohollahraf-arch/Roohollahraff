@@ -1,51 +1,51 @@
 {
- "last_run_utc": "2026-12-28T18:20:04+00:00",
- "last_run_tehran": "2026-12-28T21:50:04+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۷ ۲۱:۵۰",
- "last_successful_run_utc": "2026-12-28T18:20:04+00:00",
- "last_successful_run_tehran": "2026-12-28T21:50:04+03:30",
- "duration_seconds": 18.91,
+ "last_run_utc": "2026-12-28T18:23:27+00:00",
+ "last_run_tehran": "2026-12-28T21:53:27+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۷ ۲۱:۵۳",
+ "last_successful_run_utc": "2026-12-28T18:23:27+00:00",
+ "last_successful_run_tehran": "2026-12-28T21:53:27+03:30",
+ "duration_seconds": 18.97,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
- "total_items": 250,
+ "total_items": 253,
  "new_items_this_run": 3,
- "fetched_items_this_run": 699,
+ "fetched_items_this_run": 700,
  "by_source_type": {
-  "youtube": 250
+  "youtube": 253
  },
  "by_category": {
-  "internal": 174,
-  "expose": 22,
-  "conflict": 14,
-  "intel": 13,
+  "internal": 176,
+  "expose": 23,
+  "conflict": 15,
   "resistance": 13,
+  "intel": 12,
   "iran": 8,
   "cyber": 6
  },
  "by_priority": {
-  "supplemental": 89,
-  "critical": 88,
-  "high": 73
+  "supplemental": 90,
+  "critical": 89,
+  "high": 74
  },
  "by_translation_source": {
-  "google_free": 250
+  "google_free": 253
  },
  "last_24h": {
-  "total": 97,
+  "total": 100,
   "by_priority": {
-   "critical": 36,
-   "high": 31,
-   "supplemental": 30
+   "critical": 37,
+   "high": 32,
+   "supplemental": 31
   },
   "by_category": {
-   "internal": 77,
-   "intel": 6,
-   "conflict": 5,
-   "expose": 4,
+   "internal": 79,
+   "conflict": 6,
+   "expose": 5,
+   "intel": 5,
    "iran": 3,
    "resistance": 2
   },
   "by_source_type": {
-   "youtube": 97
+   "youtube": 100
   }
  },
  "sources": {
@@ -66,53 +66,53 @@
    {
     "kind": "x",
     "source": "twikit",
-    "error": "tw_iran: NotFound: status: 404, message: \"\""
+    "error": "tw_iran: legacy=NotFound 404; raw_query=TwitterException: status: 422, message: \"{\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"__relay_inte"
    },
    {
     "kind": "x",
     "source": "twikit",
-    "error": "tw_conflict: NotFound: status: 404, message: \"\""
+    "error": "tw_conflict: legacy=NotFound 404; raw_query=TwitterException: status: 422, message: \"{\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"__relay_inte"
    },
    {
     "kind": "x",
     "source": "twikit",
-    "error": "tw_resistance: NotFound: status: 404, message: \"\""
+    "error": "tw_resistance: legacy=NotFound 404; raw_query=TwitterException: status: 422, message: \"{\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"__relay_inte"
    },
    {
     "kind": "x",
     "source": "twikit",
-    "error": "tw_internal: NotFound: status: 404, message: \"\""
+    "error": "tw_internal: legacy=NotFound 404; raw_query=TwitterException: status: 422, message: \"{\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"__relay_inte"
    },
    {
     "kind": "x",
     "source": "twikit",
-    "error": "tw_intel: NotFound: status: 404, message: \"\""
+    "error": "tw_intel: legacy=NotFound 404; raw_query=TwitterException: status: 422, message: \"{\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"__relay_inte"
    },
    {
     "kind": "x",
     "source": "twikit",
-    "error": "tw_cyber: NotFound: status: 404, message: \"\""
+    "error": "tw_cyber: legacy=NotFound 404; raw_query=TwitterException: status: 422, message: \"{\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"__relay_inte"
    },
    {
     "kind": "x",
     "source": "twikit",
-    "error": "tw_expose: NotFound: status: 404, message: \"\""
+    "error": "tw_expose: legacy=NotFound 404; raw_query=TwitterException: status: 422, message: \"{\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"__relay_inte"
    }
   ]
  },
  "x_accounts_total": 87,
  "x_api_enabled": false,
  "x_api_items": 0,
- "x_twikit_status": "error: tw_iran: NotFound: status: 404, message: \"\"",
+ "x_twikit_status": "error: tw_iran: legacy=NotFound 404; raw_query=TwitterException: status: 422, message: \"{\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"__relay_inte",
  "x_twikit_items": 0,
  "x_twikit_errors": [
-  "tw_iran: NotFound: status: 404, message: \"\"",
-  "tw_conflict: NotFound: status: 404, message: \"\"",
-  "tw_resistance: NotFound: status: 404, message: \"\"",
-  "tw_internal: NotFound: status: 404, message: \"\"",
-  "tw_intel: NotFound: status: 404, message: \"\"",
-  "tw_cyber: NotFound: status: 404, message: \"\"",
-  "tw_expose: NotFound: status: 404, message: \"\""
+  "tw_iran: legacy=NotFound 404; raw_query=TwitterException: status: 422, message: \"{\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"__relay_inte",
+  "tw_conflict: legacy=NotFound 404; raw_query=TwitterException: status: 422, message: \"{\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"__relay_inte",
+  "tw_resistance: legacy=NotFound 404; raw_query=TwitterException: status: 422, message: \"{\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"__relay_inte",
+  "tw_internal: legacy=NotFound 404; raw_query=TwitterException: status: 422, message: \"{\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"__relay_inte",
+  "tw_intel: legacy=NotFound 404; raw_query=TwitterException: status: 422, message: \"{\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"__relay_inte",
+  "tw_cyber: legacy=NotFound 404; raw_query=TwitterException: status: 422, message: \"{\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"__relay_inte",
+  "tw_expose: legacy=NotFound 404; raw_query=TwitterException: status: 422, message: \"{\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"__relay_inte"
  ],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند.",
  "x_free_search": {
@@ -144,13 +144,13 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 918,
-  "translated_this_run": 7,
+  "cache_entries": 924,
+  "translated_this_run": 6,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 7,
+  "free_calls_this_run": 6,
   "failed_this_run": 0,
   "by_source_in_feed": {
-   "google_free": 250
+   "google_free": 253
   },
   "errors": []
  },
@@ -162,5 +162,5 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 1037
+ "seen_ids_total": 1062
 }

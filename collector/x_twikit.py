@@ -210,6 +210,12 @@ _INDICES_LEGACY_RE = re.compile(r"""\((\w{1,2})\[(\d{1,2})\],\s*16\)""")
 _INDICES_SPLIT_RE = re.compile(r"""\[(\d{1,2})\],\s*16""")
 _ANIM_FRAME_ID_RE = re.compile(r"""^loading-x-anim-(\d+)$""")
 
+# Query id of x.com's current search operation, read from x-web's own Relay
+# artifact (assets/c48f167b8176c.js): name=SearchByRawQuery.
+_SEARCH_BY_RAW_QUERY_URL = (
+    "https://x.com/i/api/graphql/wpr2r_G_rNu2D8tj6_LEnA/SearchByRawQuery"
+)
+
 
 def _homepage_diag(body: str) -> str:
     """Short, secret-free description of what x.com's HTML looked like."""
@@ -370,6 +376,53 @@ def _install_twikit_compat() -> None:
         pass
 
 
+async def _search_by_raw_query(client: Any, query: str, count: int) -> List[Any]:
+    """Fallback for twikit 2.3.3's stale SearchTimeline operation.
+
+    x.com (2026) serves search through the Relay operation `SearchByRawQuery`
+    (query id below was read from x-web's own bundle:
+    assets/c48f167b8176c.js -> params.id).  twikit 2.3.3 still calls the 2025
+    `SearchTimeline` id and gets HTTP 404 NotFound.  We call the current
+    operation with twikit's authenticated session and reuse twikit's own
+    timeline-entry parser.
+    """
+    from twikit.constants import FEATURES
+    from twikit.tweet import tweet_from_data
+    from twikit.utils import find_dict
+
+    variables = {
+        "rawQuery": query,
+        "count": count,
+        "querySource": "typed_query",
+        "product": "Latest",
+        "withMediaGridTweet": False,
+    }
+    response, _ = await client.gql.gql_get(_SEARCH_BY_RAW_QUERY_URL, variables, FEATURES)
+    if not isinstance(response, dict):
+        return []
+
+    instructions = find_dict(response, "instructions", find_one=True)
+    if not instructions:
+        return []
+    instructions = instructions[0]
+    entries = find_dict(instructions, "entries", find_one=True)
+    items = entries[0] if entries else []
+    out: List[Any] = []
+    for item in items if isinstance(items, list) else []:
+        if not isinstance(item, dict):
+            continue
+        eid = str(item.get("entryId") or "")
+        if not eid.startswith(("tweet", "search-grid")):
+            continue
+        try:
+            tw = tweet_from_data(client, item)
+        except Exception:  # noqa: BLE001
+            tw = None
+        if tw is not None:
+            out.append(tw)
+    return out
+
+
 async def _search_all(
     cookies: Dict[str, str],
     queries: List[Dict[str, Any]],
@@ -399,9 +452,24 @@ async def _search_all(
             tweets = list(res) if res is not None else []
             succeeded += 1
         except Exception as exc:  # noqa: BLE001
-            errors.append(f"{qcfg.get('id', 'query')}: {type(exc).__name__}: {_short(exc, 200)}")
-            await asyncio.sleep(min(sleep_s, 1.0))
-            continue
+            tweets = None
+            if type(exc).__name__ == "NotFound":
+                # twikit 2.3.3 uses the stale 2025 SearchTimeline operation id.
+                # Retry with x.com's current SearchByRawQuery operation.
+                try:
+                    tweets = await _search_by_raw_query(client, query, count)
+                    succeeded += 1
+                except Exception as exc2:  # noqa: BLE001
+                    errors.append(
+                        f"{qcfg.get('id', 'query')}: legacy={type(exc).__name__} 404; "
+                        f"raw_query={type(exc2).__name__}: {_short(exc2, 180)}"
+                    )
+                    await asyncio.sleep(min(sleep_s, 1.0))
+                    continue
+            if tweets is None:
+                errors.append(f"{qcfg.get('id', 'query')}: {type(exc).__name__}: {_short(exc, 200)}")
+                await asyncio.sleep(min(sleep_s, 1.0))
+                continue
 
         for tw in tweets[: count * 2]:
             try:

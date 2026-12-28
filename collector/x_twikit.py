@@ -396,7 +396,7 @@ def _install_twikit_compat() -> None:
         pass
 
 
-async def _search_by_raw_query(client: Any, query: str, count: int) -> List[Any]:
+async def _search_by_raw_query(client: Any, query: str, count: int) -> Tuple[List[Any], str]:
     """Fallback for twikit 2.3.3's stale SearchTimeline operation.
 
     x.com (2026) serves search through the Relay operation `SearchByRawQuery`
@@ -405,6 +405,8 @@ async def _search_by_raw_query(client: Any, query: str, count: int) -> List[Any]
     `SearchTimeline` id and gets HTTP 404 NotFound.  We call the current
     operation with twikit's authenticated session and reuse twikit's own
     timeline-entry parser.
+
+    Returns (tweets, sanitized diagnostic string for empty results).
     """
     from twikit.constants import FEATURES
     from twikit.tweet import tweet_from_data
@@ -421,15 +423,17 @@ async def _search_by_raw_query(client: Any, query: str, count: int) -> List[Any]
         variables[name] = name.endswith("appviewerisloggedinrelayprovider")
     response, _ = await client.gql.gql_get(_SEARCH_BY_RAW_QUERY_URL, variables, FEATURES)
     if not isinstance(response, dict):
-        return []
+        return [], f"response_type={type(response).__name__} len={len(str(response))}"
 
+    raw_diag = _raw_query_diag(response)
     instructions = find_dict(response, "instructions", find_one=True)
     if not instructions:
-        return []
+        return [], raw_diag + " no_instructions"
     instructions = instructions[0]
     entries = find_dict(instructions, "entries", find_one=True)
     items = entries[0] if entries else []
     out: List[Any] = []
+    parse_errors = 0
     for item in items if isinstance(items, list) else []:
         if not isinstance(item, dict):
             continue
@@ -440,9 +444,26 @@ async def _search_by_raw_query(client: Any, query: str, count: int) -> List[Any]
             tw = tweet_from_data(client, item)
         except Exception:  # noqa: BLE001
             tw = None
+            parse_errors += 1
         if tw is not None:
             out.append(tw)
-    return out
+    diag = raw_diag + (f" parse_errors={parse_errors}" if parse_errors else "")
+    return out, (diag if not out else "")
+
+
+def _raw_query_diag(response: Any) -> str:
+    """Small secret-free summary of a SearchByRawQuery JSON response."""
+    try:
+        blob = json.dumps(response, ensure_ascii=False)
+        data = response.get("data") if isinstance(response, dict) else None
+        data_keys = list(data.keys())[:8] if isinstance(data, dict) else []
+        return (
+            f"data_keys={data_keys}, instructions={'instructions' in blob}, "
+            f"entryIds={blob.count(chr(34) + 'entryId' + chr(34))}, "
+            f"tweet_results={'tweet_results' in blob}, len={len(blob)}"
+        )
+    except Exception:  # noqa: BLE001
+        return "diag_unavailable"
 
 
 async def _search_all(
@@ -479,8 +500,10 @@ async def _search_all(
                 # twikit 2.3.3 uses the stale 2025 SearchTimeline operation id.
                 # Retry with x.com's current SearchByRawQuery operation.
                 try:
-                    tweets = await _search_by_raw_query(client, query, count)
+                    tweets, rq_diag = await _search_by_raw_query(client, query, count)
                     succeeded += 1
+                    if rq_diag:
+                        errors.append(f"{qcfg.get('id', 'query')}: note: {rq_diag}")
                 except Exception as exc2:  # noqa: BLE001
                     errors.append(
                         f"{qcfg.get('id', 'query')}: legacy={type(exc).__name__} 404; "

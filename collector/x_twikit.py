@@ -439,26 +439,47 @@ async def _search_by_raw_query(client: Any, query: str, count: int) -> Tuple[Lis
     out: List[Any] = []
     seen_ids = set()
     parse_errors = 0
+    first_err = ""
     for node in nodes:
         try:
             tw = tweet_from_data(client, node)
-        except Exception:  # noqa: BLE001
+        except Exception as exc:  # noqa: BLE001
             tw = None
             parse_errors += 1
+            if not first_err:
+                first_err = f"{type(exc).__name__}: {_short(exc, 90)}"
         if tw is not None:
             tid = str(getattr(tw, "id", "") or "")
             if tid and tid not in seen_ids:
                 seen_ids.add(tid)
                 out.append(tw)
-    diag = raw_diag + (f" nodes={len(nodes)} parse_errors={parse_errors}" if not out else "")
+    diag = raw_diag + (f" nodes={len(nodes)} parse_errors={parse_errors} first_err=[{first_err}]" if not out else "")
     if not out and nodes:
-        r0 = nodes[0].get("result") if isinstance(nodes[0], dict) else None
-        if isinstance(r0, dict):
-            diag += (
-                f" node0_keys={list(r0.keys())[:12]} "
-                f"has_legacy={'legacy' in r0} has_core={'core' in r0}"
-            )
+        diag += _node_diag(nodes)
     return out, (diag if not out else "")
+
+
+def _node_diag(nodes: List[Any]) -> str:
+    """Compact summary of the first tweet node (keys only, no content)."""
+    try:
+        r0 = nodes[0].get("result") if isinstance(nodes[0], dict) else None
+        if not isinstance(r0, dict):
+            return ""
+        lg = r0.get("legacy") if isinstance(r0.get("legacy"), dict) else {}
+        core = r0.get("core") if isinstance(r0.get("core"), dict) else {}
+        ur = {}
+        if isinstance(core.get("user_results"), dict):
+            ur = core["user_results"].get("result") or {}
+        ur = ur if isinstance(ur, dict) else {}
+        ulg = ur.get("legacy") if isinstance(ur.get("legacy"), dict) else {}
+        ucore = ur.get("core") if isinstance(ur.get("core"), dict) else {}
+        return (
+            f" node0: id={str(r0.get('id'))[:25]} legacy_keys={list(lg.keys())[:18]} "
+            f"core_keys={list(core.keys())[:8]} user_keys={list(ur.keys())[:10]} "
+            f"user_legacy_keys={list(ulg.keys())[:14]} user_core_keys={list(ucore.keys())[:6]}"
+        )
+    except Exception:  # noqa: BLE001
+        return ""
 
 
 def _extract_tweet_nodes(node: Any, out: List[Any], depth: int = 0) -> None:
@@ -486,13 +507,11 @@ def _raw_query_diag(response: Any) -> str:
         data = response.get("data") if isinstance(response, dict) else None
         data_keys = list(data.keys())[:8] if isinstance(data, dict) else []
         shape = _schema_lines(data)[:24]
-        sample = _first_entries_sample(data)
         return (
             f"data_keys={data_keys}, instructions={'instructions' in blob}, "
             f"entryIds={blob.count(chr(34) + 'entryId' + chr(34))}, "
             f"tweet_results={'tweet_results' in blob}, len={len(blob)}, "
             f"shape={' | '.join(shape)[:500]}"
-            + (f", entry_sample={sample}" if sample else "")
         )
     except Exception:  # noqa: BLE001
         return "diag_unavailable"

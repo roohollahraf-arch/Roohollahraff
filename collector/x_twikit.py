@@ -473,14 +473,22 @@ def _node_diag(nodes: List[Any]) -> str:
         ur = ur if isinstance(ur, dict) else {}
         ulg = ur.get("legacy") if isinstance(ur.get("legacy"), dict) else {}
         ucore = ur.get("core") if isinstance(ur.get("core"), dict) else {}
+        details = r0.get("details") if isinstance(r0.get("details"), dict) else {}
+        m2 = r0.get("media_entities2") if isinstance(r0.get("media_entities2"), list) else []
+        m2keys = list(m2[0].keys()) if m2 and isinstance(m2[0], dict) else []
+        ents = lg.get("entities") if isinstance(lg.get("entities"), dict) else {}
+        emedia = ents.get("media") if isinstance(ents.get("media"), list) else []
+        emkeys = list(emedia[0].keys()) if emedia and isinstance(emedia[0], dict) else []
+        nt = r0.get("note_tweet") if isinstance(r0.get("note_tweet"), dict) else {}
         return (
             f" node0: id={str(r0.get('id'))[:25]} legacy_keys={list(lg.keys())[:18]} "
             f"core_keys={list(core.keys())[:8]} user_keys={list(ur.keys())[:10]} "
             f"user_legacy_keys={list(ulg.keys())[:14]} user_core_keys={list(ucore.keys())[:6]} "
             f"all_keys={list(r0.keys())} "
             f"scalars={ {k: str(v)[:60] for k, v in r0.items() if isinstance(v, (str, int, bool, float))} } "
-            f"entities_keys={list((lg.get('entities') or {}).keys()) if isinstance(lg.get('entities'), dict) else None} "
-            f"media2={json.dumps(r0.get('media_entities2'), ensure_ascii=False)[:500]} "
+            f"details_keys={list(details.keys())[:15]} details_scalars={ {k: str(v)[:80] for k, v in details.items() if isinstance(v, (str, int, bool, float))} } "
+            f"media2_keys={m2keys} media2_scalars={ {k: str(v)[:60] for k, v in (m2[0] if m2 and isinstance(m2[0], dict) else {}).items() if isinstance(v, (str, int, bool, float))} } "
+            f"emedia_keys={emkeys} note_tweet_keys={list(nt.keys())[:6]} "
             f"user_core={json.dumps(ucore, ensure_ascii=False)[:200]}"
         )
     except Exception:  # noqa: BLE001

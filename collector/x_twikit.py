@@ -476,7 +476,12 @@ def _node_diag(nodes: List[Any]) -> str:
         return (
             f" node0: id={str(r0.get('id'))[:25]} legacy_keys={list(lg.keys())[:18]} "
             f"core_keys={list(core.keys())[:8]} user_keys={list(ur.keys())[:10]} "
-            f"user_legacy_keys={list(ulg.keys())[:14]} user_core_keys={list(ucore.keys())[:6]}"
+            f"user_legacy_keys={list(ulg.keys())[:14]} user_core_keys={list(ucore.keys())[:6]} "
+            f"all_keys={list(r0.keys())} "
+            f"scalars={ {k: str(v)[:60] for k, v in r0.items() if isinstance(v, (str, int, bool, float))} } "
+            f"entities_keys={list((lg.get('entities') or {}).keys()) if isinstance(lg.get('entities'), dict) else None} "
+            f"media2={json.dumps(r0.get('media_entities2'), ensure_ascii=False)[:500]} "
+            f"user_core={json.dumps(ucore, ensure_ascii=False)[:200]}"
         )
     except Exception:  # noqa: BLE001
         return ""

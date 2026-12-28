@@ -418,6 +418,263 @@ class Classifier:
 
 
 # --------------------------------------------------------------------------- #
+# strict mission-relevance gate + off-topic / music filter (YouTube + X)
+# --------------------------------------------------------------------------- #
+# The mission is limited to 7 axes: Iran; Iran–Israel war/confrontation;
+# resistance axis and regional fronts; Israel's internal crises/divisions;
+# intelligence/spying/influence; cyber attacks/hacking; exposes/investigative
+# reports. Every item (YouTube AND X) must pass BOTH conditions:
+#   1) it contains at least one concrete mission topic term (not only a generic
+#      format word such as "ראיון", "צפו", "תיעוד", "חשיפה", "נחשף" ...), and
+#   2) it does NOT match a hard off-topic rule (music/auto-generated Topic,
+#      sports, entertainment/TV/culture, lifestyle/food/health/travel, real
+#      estate, finance/business promos, personal-finance fluff, human interest,
+#      foreign off-topic stories, local crime without a political/security
+#      angle, or ads/promos).
+# This gate deliberately runs for both source_type == "youtube" and "x", so
+# X API / twikit / X free-search items pass through the exact same rules.
+_HEB_WCH = r"[\u0590-\u05FFA-Za-z0-9]"
+_HEB_PREFIX = r"[הבולמשכה]{0,3}"
+
+
+def _word_re(term: str) -> str:
+    """Whole-word regex for a normalized term (0-3 attached Hebrew prefixes allowed)."""
+    t = normalize(term)
+    parts = [re.escape(p) for p in t.split()]
+    body = r"\s+".join(parts)
+    return rf"(?<!{_HEB_WCH}){_HEB_PREFIX}{body}(?!{_HEB_WCH})"
+
+
+CORE_GROUPS: Dict[str, List[str]] = {
+    "iran": [
+        "איראן", "איראני", "איראנית", "איראנים", "טהרן", "טהראן", "משמרות המהפכה", "חמינאי", "כוח קודס",
+        "הגרעין האיראני", "תוכנית הגרעין", "הסכם הגרעין", "טילים בליסטיים", "נפט איראני",
+    ],
+    "conflict": [
+        "מלחמה", "מלחמת", "מלחמות", "תקיפה", "תקיפות", "תקיפת", "חיל האוויר", "חהא", "מטוסי קרב", "פשיטה",
+        "מבצע צבאי", "רקטה", "רקטות", "טיל", "טילים", "מיירטים", "יירוט", "יירוטים", "אזעקה", "אזעקות",
+        "פיקוד העורף", "העורף", "העורף הישראלי", "מקלטים", "צהל", "דובר צהל", "כוננות", "גיוס מילואים",
+        "גיוס נרחב", "כיפת ברזל", "הגנה אווירית", "מבצע שאגת הארי", "פיצוץ", "פיצוצים", "תקיפה אווירית",
+        "טייס", "טייסות", "טייסת", "חירום", "מצבי חירום", "החזית האזרחית", "רשות החירום הלאומית", "רחל",
+    ],
+    "resistance": [
+        "ציר ההתנגדות", "ציר איראן", "הציר האיראני", "שלוחות איראן", "חיזבאללה", "חזבאללה", "לבנון",
+        "דרום לבנון", "החזית הצפונית", "החותים", "החות׳ים", "תימן", "עיראק", "המיליציות בעיראק",
+        "המיליציות השיעיות", "ההתנגדות האיסלאמית", "סוריה", "חמאס", "הג׳יהאד האיסלאמי",
+        "הג'יהאד האיסלאמי", "רצועת עזה", "עזה", "מלחמה רב זירתית", "הים האדום", "באב אל מנדב", "בירות",
+        "דאחיה", "גבול לבנון", "מחנה פליטים", "טולכרם", "ג׳נין", "ג'נין", "שכם", "יהודה ושומרון", "הגדה",
+        "כיסופים", "עוטף עזה", "פיגוע", "טרור", "מחבל", "מחבלים", "חטוף", "חטופים", "חטופה", "חטופות",
+        "משפחות החטופים", "עסקת חטופים", "חיסול", "חיסולים", "חיסל",
+    ],
+    "internal": [
+        "משבר פוליטי", "משבר פנימי", "משבר ממשלתי", "משבר קואליציוני", "משבר אמון", "משבר כלכלי", "מחלוקת",
+        "עימות בקבינט", "הקבינט הביטחוני", "הקבינט", "נתניהו", "איזנקוט", "אייזנקוט", "ליברמן", "שר הביטחון",
+        "הרמטכל", "הרמטכ״ל", "הרמטכ\"ל", "מחדל", "קרע בעם", "פילוג", "מחאה", "מחאת", "מחאות", "הפגנה",
+        "הפגנות", "הפגנת", "מפגין", "מפגינים", "מפגינות", "סרבנות", "מילואים", "מילואימניק", "מילואימניקים",
+        "משבר המילואים", "גיוס חרדים", "גיוס המילואים", "התפטרות", "התפטר", "הדחה", "ועדת חקירה", "מפונים",
+        "ירידה מהארץ", "קריסת עסקים", "בחירות", "קואליציה", "קואליציית", "אופוזיציה", "כנסת", "הכנסת",
+        "הליכוד", "יש עתיד", "הדמוקרטים", "עוצמה יהודית", "ש\"ס", "יהדות התורה", "אגודת ישראל", "דגל התורה",
+        "הציונות הדתית", "ציונות הדתית", "העבודה", "מרצ", "חרדים", "חילונים", "משטרת ישראל", "אלימות שוטרים",
+        "אלימות משטרתית", "שביתה", "ממשלה", "הממשלה", "ממשלת", "ממשלתי", "ראש הממשלה", "שר האוצר",
+        "משרד האוצר", "תקציב הביטחון", "תקציב המדינה", "בג\"ץ", "בג״ץ", "היועץ המשפטי", "רפורמה משפטית",
+        "ערוץ כנסת", "מליאת הכנסת", "ועדות הכנסת", "ועדת החוץ והביטחון", "ועדת החוקה", "הכנסת ה-",
+        "יאיר גולן", "החוק הנורווגי", "החוק הנורבגי", "חוק הגיוס", "פרעות", "ועדה לביטחון לאומי",
+        "ביטחון לאומי", "אמיר ירון",
+    ],
+    "intel": [
+        "המוסד", "שב״כ", "שב\"כ", "שירות הביטחון הכללי", "אמ״ן", "אמ\"ן", "אגף המודיעין", "יחידה 8200", "8200",
+        "מודיעין איראני", "המודיעין האיראני", "משרד המודיעין האיראני", "ריגול", "מרגל", "מרגלים", "מרגלת",
+        "סוכן איראני", "סוכנים איראנים", "גיוס סוכנים", "רשת ריגול", "פרשת ריגול", "חדירה מודיעינית",
+        "חדירה ביטחונית", "חפרפרת", "סוכן כפול", "סיכול ריגול", "כשל מודיעיני", "מחדל מודיעיני", "מבצע חשאי",
+        "חשיפת מסמכים", "הדלפת מידע", "מידע מסווג", "צנזורה צבאית", "מודיעין", "האגף החשאי", "סיכול ממוקד",
+        "לשכת ראש הממשלה", "מועצה לביטחון לאומי", "מל\"ל", "יחידה 504", "יחידה 9900", "שבכ",
+    ],
+    "cyber": [
+        "סייבר", "מתקפת סייבר", "תקיפת סייבר", "האקרים", "האקר", "האקינג", "פריצה למחשבים", "פריצה למערכות",
+        "פריצה לטלפון", "פריצה לחשבון", "דליפת מידע", "דליפת נתונים", "גניבת מידע", "לוחמת סייבר",
+        "מערך הסייבר", "אבטחת מידע", "תשתיות קריטיות", "שיבושי GPS", "לוחמה אלקטרונית", "כופרה", "נוזקה",
+        "וירוס", "פישינג", "חדירה למחשבים", "רוגלות", "רוגלה",
+    ],
+    "expose": [
+        "חשיפת מסמכים", "הדלפת מידע", "מידע מסווג", "דליפת מידע", "דליפת נתונים", "הותר לפרסום",
+    ],
+    "english": [
+        "iran", "iranian", "hamas", "hezbollah", "hizballah", "gaza", "lebanon", "syria", "yemen", "netanyahu",
+        "eisenkot", "knesset", "mossad", "shin bet", "8200", "cyber", "cyberattack", "hack", "hacked", "hacker",
+        "hackers", "ransomware", "malware", "data leak", "missile", "missiles", "airstrike", "strike", "war",
+        "hostage", "hostages", "protest", "protesters", "election", "elections", "intelligence", "terror",
+        "terrorist", "terrorism", "attack", "drone", "drones", "irgc", "nuclear", "idf", "rocket", "rockets",
+    ],
+}
+CORE_TERMS = sorted({t for lst in CORE_GROUPS.values() for t in lst})
+
+
+def _core_pattern(term: str) -> str:
+    if term == "מודיעין":
+        # Exclude the city Modi'in Illit (מודיעין עילית) from the intelligence keyword.
+        return rf"(?<!{_HEB_WCH}){_HEB_PREFIX}מודיעין(?! עילית)(?!{_HEB_WCH})"
+    return _word_re(term)
+
+
+CORE_RE = re.compile("|".join(_core_pattern(t) for t in CORE_TERMS))
+
+# YouTube auto-generated music/Topic detection (conservative).
+MUSIC_CHANNEL_RE = re.compile(r"(?:^|[\s\-–—])-\s*topic\s*$", re.I)
+MUSIC_TITLE_RE = re.compile(
+    r"(official\s+music\s+video|\bmusic\s+video\b|\bofficial\s+audio\b|\bofficial\s+lyrics\b|\blyric\s+video\b|"
+    r"קליפ\s+רשמי|שיר\s+חדש|ליריקס)",
+    re.I,
+)
+MUSIC_NEWS_GUARD_RE = re.compile(
+    r"(חדשות|מבזק|דיווח|ראיון|שידור\s+חי|כתב\s+השטח|חקירה|חיסול|תקיפה|אזעקה|"
+    r"\bnews\b|\bbreaking\b|\breport\b|\binterview\b)",
+    re.I,
+)
+
+NEG_RULES: List[Tuple[str, List[str]]] = [
+    ("music", [
+        r"(?<![א-ת])(?:[הבולמשכה]{0,3})?שירים(?![א-ת])", r"(?<![א-ת])[הבולמשכה]{0,3}לשיר(?![א-ת])",
+        r"(?<![א-ת])[הבולמשכה]{0,3}השיר(?![א-ת])", r"(?<![א-ת])[הבולמשכה]{0,3}בשיר(?![א-ת])",
+        _word_re("זמר"), _word_re("זמרת"), r"מוזיקה", r"מוסיקה", r"מוזיקלי", r"מוזיקלית", r"מוזיקאי", r"מוזיקאית",
+        r"אלבום", r"סינגל", r"להקה", r"הופעה", r"להופיע", r"סילבסטר", r"קאבר", r"גיטרה", r"קלידן", r"קלידים",
+        r"מחרוזת", r"קסטות", r"הזמר במסכה", r"מידד טסה", r"חנן בן ארי", r"איציק קלה", r"איצי קלה", r"יותם ששוני",
+        r"הקשב\s*[!|]", r"\bsongs?\b", r"\bsinger\b", r"\balbum\b", r"\bconcert\b",
+    ]),
+    ("sports", [_word_re(t) for t in [
+        "כדורגל", "כדורסל", "טניס", "ספורט", "ליגת העל", "ליגת האלופות", "הפועל", "מכבי", "דרבי",
+        "גביע המדינה", "אולימפיאדה", "מרתון", "גולף", "כדוריד", "משחקי",
+    ]] + [
+        r"מכבי(?! אש)", r"\bfootball\b", r"\bsoccer\b", r"\bbasketball\b", r"\btennis\b", r"\bsports?\b",
+    ]),
+    ("entertainment_tv", [
+        r"קופה ראשית", r"זהו זה", r"הכוורת\s*\|", r"שעשועון", r"טריוויה", r"להב 433", r"יוצרת הסדרה",
+        r"סדרת דוקו", r"בת של מי את", r"ערב עם שי שטרן", r"פגישה עם רוני קובן", r"סוכן תרבות", r"מה שתגידו",
+        r"הכוכב הבא", r"ריאליטי", r"דוקותיים", r"תיאטרון", r"קולנוע", r"סינמה", r"השחקן", r"השחקנית",
+        r"שחקנית", r"קומיקאי", r"סטנדאפ", r"במאית", r"רועי ניק", r"ווארט", r"כוכב הרשת", r"כוכבת",
+        r"ברי סרטונים", r"הצינור", r"טוב שבאתם", r"הפרגים", r"מלך הקסטות", r"הופעת אורח", r"פסטיבל",
+        r"גורי אלפי", r"מושיקו גמליאלי", r"בת חן סבג", r"תכנית הצהריים של גלי צהל",
+        _word_re("שחקן"), _word_re("שחקנים"), _word_re("שחקנית"),
+        r"\bmovie\b", r"\btrailer\b", r"\bcelebrity\b", r"\btv\s+show\b", r"\bbox\s+office\b", r"\bactor\b",
+        r"\bactress\b",
+    ]),
+    ("lifestyle_food_health", [
+        r"קולינריה", r"מסעד", r"מטבח", _word_re("השף"), _word_re("שפים"), r"מתכון", r"מתכונים",
+        r"(?<![א-ת])אוכל(?![א-ת])", _word_re("אוכל"), r"משלוחי האוכל", r"תיירות", r"מלון", r"חופשה",
+        r"שלג", r"גשם", r"מזג האוויר", r"טמפרטורות", r"החרמון", r"כיסא גלגלים", r"סרטן", r"אלפא טאו",
+        r"אישור השיווק", r"אשוח", r"חג המולד", r"צבא אוקראינה", r"אוקראינה",
+        r"\brecipe\b", r"\bcooking\b", r"\brestaurant\b", r"\btravel\b", r"\bweather\b", r"\bhoroscope\b",
+    ]),
+    ("real_estate", [
+        r"נדלן", r"(?<![א-ת])(?<!שכר )[הבולמשכה]{0,3}דירה(?![א-ת])", _word_re("דירות"),
+        _word_re("יחידות דיור"), r"מחירי הבתים", r"מחירי הדירות", _word_re("משכנתא"), r"שכונת רקפות",
+        r"מכרז לדיור", r"רוכשי דירות", r"קבלנים", r"למגורים", r"הדיירים", r"שוק הנדלן", r"נדלן 10",
+        r"תנופת נדלן", r"הזדמנות בבאר שבע", r"\breal\s+estate\b", r"\bapartment\b", r"\bhousing\b",
+        r"\bmortgage\b", r"\brent\b",
+    ]),
+    ("finance_business", [
+        r"בורסה", r"וול סטריט", r"מניות", r"מניית", r"שווי הוגן", r"השקעה", r"השקעות", r"הזדמנות השקעה",
+        r"קרן סל", r"אגח", r"מטח", r"פארמה", r"מיליארדר", r"אקזיט", r"הייטק", r"מדעי המחשב",
+        _word_re("הסבה"), r"בנק אש", r"הבנקאות", r"מס עושר", r"מס העיזבון", r"הערכת שווי",
+        r"תל אביב ניו יורק", r"אנתרופיק", r"claude", r"שבבים", r"השבב", r"מלחמת השבבים", r"רובוט", r"רובוטים",
+        r"טסלה", r"סייברקאב", r"\bstocks?\b", r"\bstock\s+market\b", r"\bwall\s+street\b", r"\bcrypto\b",
+        r"\bbitcoin\b", r"\binvestment\b", r"\bipo\b", r"\btesla\b", r"\bcybercab\b",
+    ]),
+    ("personal_finance_lifestyle", [
+        r"משקי הבית", r"תעריפי", r"ארנונה", r"חסכונות", r"המחיר הכלכלי", r"הפסיקו לעבוד", r"משפחת רוזנר",
+        r"כמה תקבלו", r"התייקרויות", r"ההוצאות שגדלות", r"\bsavings\b", r"\bcost\s+of\s+living\b",
+        r"\bhousehold\s+budget\b",
+    ]),
+    ("human_interest", [
+        r"מפגש מרגש", r"רכבה נתקע", r"סניף הדואר", r"כיסא גלגלים", r"עניין[_ ]אישי", r"רב הכותל", r"קבר רשב",
+        r"מירון", r"הספיד", r"מצפה יריחו",
+    ]),
+    ("foreign_offtopic", [_word_re("קובה"), _word_re("הוואנה"), r"\bcuba\b", r"\bhavana\b"]),
+    ("local_crime", [
+        r"במודיעין עילית", r"נהג האוטובוס שהותקף", r"תקפו באלימות את הנהג", r"נהגי האוטובוס הערבים חוששים",
+        r"היכו נהג", r"חטף כדור", r"נורה כשאכל", r"קליע פגע בבית", _word_re("קורקינט"),
+        r"תאונת דרכים", r"תאונת עבודה", _word_re("שוד"), _word_re("רכילות"), _word_re("סלבס"),
+        _word_re("הישרדות"), _word_re("ליגה"),
+    ]),
+    ("ads_promo", [
+        r"פרסומת", r"ממומן", _word_re("קופון"), _word_re("הנחה"), r"מבצע מיוחד", r"להזמין עכשיו", r"משלוח חינם",
+        r"\bpromo\b", r"\bdiscount\b", r"\bcoupon\b", r"\bbuy\s+now\b", r"\bsponsored\b", r"\badvertisement\b",
+        r"\bgiveaway\b",
+    ]),
+]
+_COMPILED_NEG = [(name, re.compile("|".join(patterns))) for name, patterns in NEG_RULES]
+
+
+def youtube_music_reason(item: Dict[str, Any]) -> Optional[str]:
+    """Conservative YouTube auto-generated music / Topic detection."""
+    if item.get("source_type") != "youtube":
+        return None
+    source_name = (item.get("source_name") or "").strip()
+    title = (item.get("title") or "").strip()
+    summary = (item.get("summary") or "").strip()
+    if MUSIC_CHANNEL_RE.search(source_name):
+        return "auto-generated YouTube Topic channel"
+    blob = f"{title}\n{summary}"
+    low = blob.lower()
+    if "provided to youtube by" in low:
+        return "YouTube auto-generated music description (Provided to YouTube by)"
+    if "auto-generated by youtube" in low:
+        return "YouTube auto-generated music description (Auto-generated by YouTube)"
+    if "℗" in blob:
+        return "YouTube music copyright marker (℗)"
+    if "released on:" in low or "licensed to youtube by" in low:
+        return "YouTube auto-generated music description (Released on:/Licensed to YouTube by)"
+    return None
+
+
+def music_title_reason(item: Dict[str, Any]) -> Optional[str]:
+    """Obvious music-only title marker, only when not a verified news channel and no news guard terms."""
+    norm_title = normalize(item.get("title") or "")
+    m = MUSIC_TITLE_RE.search(norm_title)
+    if not m:
+        return None
+    if item.get("source_type") == "youtube" and item.get("_verified_channel"):
+        return None
+    norm_text = normalize(f"{item.get('title') or ''} {item.get('summary') or ''}")
+    if MUSIC_NEWS_GUARD_RE.search(norm_text):
+        return None
+    return f"music-only title marker ({m.group(0)})"
+
+
+def off_topic_reasons(item: Dict[str, Any]) -> List[Tuple[str, str]]:
+    """Return [(rule_name, matched_text), ...] for hard off-topic rules (YouTube + X)."""
+    norm_text = normalize(f"{item.get('title') or ''} {item.get('summary') or ''}")
+    out: List[Tuple[str, str]] = []
+    for name, rx in _COMPILED_NEG:
+        m = rx.search(norm_text)
+        if m:
+            out.append((name, m.group(0)))
+    return out
+
+
+def mission_relevance_hits(item: Dict[str, Any]) -> List[str]:
+    """Concrete mission-topic hits in title/summary (not generic format words)."""
+    norm_text = normalize(f"{item.get('title') or ''} {item.get('summary') or ''}")
+    return sorted({m.group(0) for m in CORE_RE.finditer(norm_text)})
+
+
+def mission_filter_decision(item: Dict[str, Any]) -> Tuple[bool, str]:
+    """Return (keep, reason). Applied to every YouTube and X item before it enters the feed."""
+    if item.get("source_type") not in ("youtube", "x"):
+        return False, "unsupported source_type"
+    m_reason = youtube_music_reason(item) or music_title_reason(item)
+    if m_reason:
+        return False, f"music filter: {m_reason}"
+    off = off_topic_reasons(item)
+    if off:
+        joined = "; ".join(f"{name}: {match}" for name, match in off[:4])
+        return False, f"off-topic filter: {joined}"
+    hits = mission_relevance_hits(item)
+    if not hits:
+        return False, "strict mission-relevance gate: no 7-axis topic keyword"
+    return True, ""
+
+
+# --------------------------------------------------------------------------- #
 # raw item factory
 # --------------------------------------------------------------------------- #
 def make_item(
@@ -521,6 +778,7 @@ def parse_youtube_feed(data: bytes, channel_cfg: Dict[str, Any]) -> List[Dict[st
             item["_category_hint"] = channel_cfg.get("category_hint")
             item["channel_id"] = channel_id
             item["source_url"] = f"https://www.youtube.com/channel/{channel_id}"
+            item["_verified_channel"] = True
             items.append(item)
     return items
 
@@ -705,6 +963,7 @@ def parse_youtube_search_page(page: str, query_cfg: Dict[str, Any], channel_cfg_
             if item:
                 item["_category_hint"] = query_cfg.get("category_hint")
                 item["channel_id"] = cid
+                item["_verified_channel"] = bool(cid and cid in channel_cfg_map)
                 if cid:
                     item["source_url"] = f"https://www.youtube.com/channel/{cid}"
                 item["_discovered_by"] = "youtube_search"
@@ -1213,12 +1472,11 @@ def enrich(item: Dict[str, Any], clf: Classifier) -> Dict[str, Any]:
     # to the 7 mission axes and is dropped (relevance-first, per the mission prompt).
     generic_only = {"ישראל", "צפו", "שר", "צבא"}
     has_axis_signal = any(k not in generic_only for k in matched) or (clf.category_match(text_for_match) is not None)
-    drop = False
-    if not has_critical:
-        if clf.is_noise(text_for_match):
-            drop = True
-        elif score == 0 and not has_axis_signal:
-            drop = True
+    # strict mission gate + off-topic/music filter — applies to BOTH YouTube and X items.
+    # (This replaces the old score==0/no-axis relevance heuristic, which missed non-Hebrew
+    # X items and bypassed noise rules when a generic "critical" format word matched.)
+    filter_ok, _filter_reason = mission_filter_decision(item)
+    drop = not filter_ok
     item["drop_flag"] = drop
     item["category"] = category
     item["category_label_fa"] = CATEGORY_LABEL_FA.get(category, category)
@@ -1259,15 +1517,21 @@ def run(args: argparse.Namespace) -> int:
 
     prev_feed = load_json(DATA_DIR / "feed.json", {"items": []})
     prev_seen = load_json(DATA_DIR / "seen_ids.json", {"ids": {}})
-    # ONLY keep X/YouTube items from the previous archive — anything else (legacy rss/telegram) is dropped.
-    prev_items: Dict[str, Dict[str, Any]] = {
-        it["id"]: it for it in prev_feed.get("items", [])
-        if isinstance(it, dict) and it.get("id") and it.get("source_type") in ("youtube", "x")
-    }
-    seen_ids: Dict[str, str] = dict(prev_seen.get("ids", {}))
-
     yt_channels = cfg.get("youtube_channels", [])
     channel_cfg_map = {ch["channel_id"]: ch for ch in yt_channels}
+    # ONLY keep X/YouTube items from the previous archive — anything else (legacy rss/telegram) is dropped.
+    # Also re-apply the strict mission/off-topic filter so any older junk item is pruned automatically.
+    prev_items: Dict[str, Dict[str, Any]] = {}
+    for it in prev_feed.get("items", []):
+        if not (isinstance(it, dict) and it.get("id") and it.get("source_type") in ("youtube", "x")):
+            continue
+        probe = dict(it)
+        if probe.get("source_type") == "youtube" and probe.get("channel_id") in channel_cfg_map:
+            probe["_verified_channel"] = True
+        keep_prev, _prev_reason = mission_filter_decision(probe)
+        if keep_prev:
+            prev_items[it["id"]] = it
+    seen_ids: Dict[str, str] = dict(prev_seen.get("ids", {}))
     channel_names_fa = {}
     for ch in yt_channels:
         if ch.get("name"):

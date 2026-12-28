@@ -31,6 +31,7 @@ The caller writes it to data/stats.json as `x_twikit_status`.
 from __future__ import annotations
 
 import asyncio
+import base64
 import json
 import re
 import threading
@@ -174,6 +175,201 @@ def _extract_media(tweet: Any) -> Tuple[bool, Optional[str], Optional[str]]:
     return has_video, thumb, duration
 
 
+# ---------------------------------------------------------------------------
+# twikit compatibility shim (2026-12-28)
+# ---------------------------------------------------------------------------
+# `pip install twikit` currently resolves to twikit 2.3.3 (the last upstream
+# PyPI release).  Its ClientTransaction (twikit/x_client_transaction/
+# transaction.py) breaks against X's current front-end for two reasons:
+#
+#   1. 2026-03-18: X split the webpack chunk metadata into two maps, so the old
+#      inline regex  'ondemand.s': 'hash'  no longer matches.  X now emits
+#      `,20113:"ondemand.s"` in one map and `,20113:"2c5bb94"` in a separate
+#      hash map (upstream d60/twikit issues #408 / #409; unmerged PRs #411 /
+#      #416; iSarabjitDhiman/XClientTransaction commit 2ff8438).
+#      -> get_indices() raises "Couldn't get KEY_BYTE indices" on the first
+#      query; because upstream sets `home_page_response` BEFORE get_indices(),
+#      every later query then dies with AttributeError: 'ClientTransaction'
+#      object has no attribute 'key'.
+#   2. Late 2026: x.com serves the new Vite "x-web" shell, whose HTML does not
+#      reference `ondemand.s` at all.  It still carries the classic
+#      `twitter-site-verification` meta and four `loading-x-anim-N` SVG frames,
+#      so the classic animation-key path can still be exercised with
+#      deterministic fallback indices.  That yields a well-formed
+#      X-Client-Transaction-Id (best effort: only X can confirm whether it
+#      accepts a fallback-index id).
+#
+# The shim patches twikit's ClientTransaction class in memory right before the
+# Client is created (no workflow / dependency change needed) and never raises
+# the confusing AttributeError cascade again.
+
+_ON_DEMAND_INLINE_RE = re.compile(r"""['"]ondemand\.s['"]\s*:\s*['"]([\w.-]+)['"]""")
+_ON_DEMAND_CHUNK_ID_RE = re.compile(r"""[,\s](\d{1,7})\s*:\s*['"]ondemand\.s['"]""")
+_ON_DEMAND_HASH_FMT = r"""[,\s]{}\s*:\s*['"]([0-9a-fA-F]{{4,}})['"]"""
+_INDICES_LEGACY_RE = re.compile(r"""\((\w{1,2})\[(\d{1,2})\],\s*16\)""")
+_INDICES_SPLIT_RE = re.compile(r"""\[(\d{1,2})\],\s*16""")
+_ANIM_FRAME_ID_RE = re.compile(r"""^loading-x-anim-(\d+)$""")
+
+
+def _homepage_diag(body: str) -> str:
+    """Short, secret-free description of what x.com's HTML looked like."""
+    try:
+        anim = len(re.findall(r"id=['\"]loading-x-anim-\d+['\"]", body or ""))
+        return (
+            f"html_len={len(body or '')}, "
+            f"site_verification={'twitter-site-verification' in (body or '')}, "
+            f"anim_frames={anim}, "
+            f"x_web={'/x-web/' in (body or '')}"
+        )
+    except Exception:  # noqa: BLE001
+        return "html=<uninspectable>"
+
+
+def _anim_frames(response: Any) -> List[Any]:
+    """Return exactly the loading-x-anim-0..3 SVG frames (x-web adds 2 extra
+    elements sharing the prefix: loading-x-anim-css and loading-x-anim-svgs)."""
+    frames = [
+        f for f in response.select("[id^='loading-x-anim-']")
+        if _ANIM_FRAME_ID_RE.match(f.get("id") or "")
+    ]
+    if not frames:
+        frames = response.select("[id^='loading-x-anim']")
+    return frames
+
+
+def _fallback_indices(response: Any) -> Optional[Tuple[int, List[int]]]:
+    """Driven when x.com has no ondemand.s chunk (new x-web shell).
+
+    The classic algorithm needs a row index and a few key-byte indices that
+    used to live in ondemand.s.<hash>a.js.  Without that bundle we derive
+    deterministic in-range indices from the page's own key bytes; the rest of
+    the animation-key computation (site-verification key + 4 SVG frames) is
+    unchanged.
+    """
+    try:
+        el = response.select_one("[name='twitter-site-verification']")
+        if not el:
+            return None
+        key = el.get("content") or ""
+        kb = list(base64.b64decode(bytes(key, "utf-8")))
+        if not kb or len(kb) < 16:
+            return None
+        if not _anim_frames(response):
+            return None
+        n = len(kb)
+        row_index = kb[0] % n
+        indices = sorted({kb[1] % n, kb[2] % n, kb[3] % n})
+        return row_index, indices
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def _install_twikit_compat() -> None:
+    """Monkey-patch twikit's ClientTransaction before any Client is created."""
+    try:
+        from twikit.x_client_transaction import transaction as tx_mod
+        from twikit.x_client_transaction.utils import handle_x_migration
+    except Exception:  # noqa: BLE001
+        return
+
+    CTS = tx_mod.ClientTransaction
+    if getattr(CTS, "_x_twikit_compat_patched", False):
+        return
+
+    async def _get_indices(self, home_page_response, session, headers):
+        response = self.validate_response(home_page_response) or self.home_page_response
+        body = str(response)
+        file_hash: Optional[str] = None
+        how: Optional[str] = None
+
+        # Legacy inline layout: 'ondemand.s': '<hash>'
+        m = _ON_DEMAND_INLINE_RE.search(body)
+        if m:
+            file_hash, how = m.group(1), "inline"
+
+        # 2026-03-18 split layout: ,<chunk_id>:"ondemand.s" + ,<chunk_id>:"<hash>"
+        if not file_hash:
+            cm = _ON_DEMAND_CHUNK_ID_RE.search(body)
+            if cm:
+                chunk_id = cm.group(1)
+                hm = re.search(_ON_DEMAND_HASH_FMT.format(chunk_id), body)
+                if hm:
+                    file_hash, how = hm.group(1), f"chunkmap:{chunk_id}"
+
+        key_byte_indices: List[str] = []
+        if file_hash:
+            url = (
+                "https://abs.twimg.com/responsive-web/client-web/"
+                f"ondemand.s.{file_hash}a.js"
+            )
+            try:
+                r = await session.request(method="GET", url=url, headers=headers)
+                js = str(getattr(r, "text", "") or "")
+            except Exception:  # noqa: BLE001
+                js = ""
+            # Legacy JS shape:  (e[12], 16)
+            found = [x.group(2) for x in _INDICES_LEGACY_RE.finditer(js)]
+            # Newer JS shape:   [12], 16
+            if not found:
+                found = [x.group(1) for x in _INDICES_SPLIT_RE.finditer(js)]
+            key_byte_indices = found
+
+        if key_byte_indices:
+            nums = list(map(int, key_byte_indices))
+            return nums[0], nums[1:]
+
+        # Fallback for the new x-web shell (no ondemand.s reference at all).
+        fb = _fallback_indices(response)
+        if fb is not None:
+            return fb
+
+        raise Exception(
+            f"Couldn't get KEY_BYTE indices "
+            f"[{(how or 'no ondemand.s chunk found')}; {_homepage_diag(body)}]"
+        )
+
+    async def _init(self, session, headers):
+        # Reset every field first: a failed init must not leave a half-built
+        # transaction that only produces AttributeError('key') afterwards.
+        self.home_page_response = None
+        self.key = None
+        self.key_bytes = None
+        self.animation_key = None
+
+        home_page_response = await handle_x_migration(session, headers)
+        self.home_page_response = self.validate_response(home_page_response)
+        try:
+            self.DEFAULT_ROW_INDEX, self.DEFAULT_KEY_BYTES_INDICES = await self.get_indices(
+                self.home_page_response, session, headers
+            )
+            self.key = self.get_key(response=self.home_page_response)
+            self.key_bytes = self.get_key_bytes(key=self.key)
+            self.animation_key = self.get_animation_key(
+                key_bytes=self.key_bytes, response=self.home_page_response
+            )
+        except Exception:
+            self.home_page_response = None
+            self.key = None
+            self.key_bytes = None
+            self.animation_key = None
+            raise
+
+    def _get_frames(self, response=None):
+        response = self.validate_response(response) or self.home_page_response
+        return _anim_frames(response)
+
+    CTS.get_indices = _get_indices
+    CTS.init = _init
+    CTS.get_frames = _get_frames
+    CTS._x_twikit_compat_patched = True
+
+    # Also refresh the module-level regex objects for anything reading them.
+    try:
+        tx_mod.ON_DEMAND_FILE_REGEX = _ON_DEMAND_CHUNK_ID_RE
+    except Exception:  # noqa: BLE001
+        pass
+
+
 async def _search_all(
     cookies: Dict[str, str],
     queries: List[Dict[str, Any]],
@@ -183,6 +379,8 @@ async def _search_all(
     parse_date: Callable[[Any], Optional[datetime]],
 ) -> Tuple[List[Dict[str, Any]], List[str], int, List[str]]:
     from twikit import Client  # imported only here so the module is optional
+
+    _install_twikit_compat()
 
     items: List[Dict[str, Any]] = []
     errors: List[str] = []
@@ -201,7 +399,7 @@ async def _search_all(
             tweets = list(res) if res is not None else []
             succeeded += 1
         except Exception as exc:  # noqa: BLE001
-            errors.append(f"{qcfg.get('id', 'query')}: {type(exc).__name__}: {_short(exc, 120)}")
+            errors.append(f"{qcfg.get('id', 'query')}: {type(exc).__name__}: {_short(exc, 200)}")
             await asyncio.sleep(min(sleep_s, 1.0))
             continue
 
@@ -307,5 +505,5 @@ def fetch_x_twikit(
 
     if succeeded == 0:
         reason = errors[0] if errors else "all queries failed"
-        return [], f"error: {_short(reason, 160)}", errors[:10]
+        return [], f"error: {_short(reason, 280)}", errors[:10]
     return items, "ok", errors[:10]

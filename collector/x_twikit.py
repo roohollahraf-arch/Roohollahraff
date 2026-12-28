@@ -457,13 +457,60 @@ def _raw_query_diag(response: Any) -> str:
         blob = json.dumps(response, ensure_ascii=False)
         data = response.get("data") if isinstance(response, dict) else None
         data_keys = list(data.keys())[:8] if isinstance(data, dict) else []
+        shape = _schema_lines(data)[:24]
+        sample = _first_entries_sample(data)
         return (
             f"data_keys={data_keys}, instructions={'instructions' in blob}, "
             f"entryIds={blob.count(chr(34) + 'entryId' + chr(34))}, "
-            f"tweet_results={'tweet_results' in blob}, len={len(blob)}"
+            f"tweet_results={'tweet_results' in blob}, len={len(blob)}, "
+            f"shape={' | '.join(shape)[:500]}"
+            + (f", entry_sample={sample}" if sample else "")
         )
     except Exception:  # noqa: BLE001
         return "diag_unavailable"
+
+
+def _schema_lines(obj: Any, prefix: str = "", depth: int = 0, out: Optional[List[str]] = None) -> List[str]:
+    skip = {"legacy", "core", "user_results", "tweet_results", "entities", "edit_control", "media", "avatar"}
+    if out is None:
+        out = []
+    if depth > 8 or len(out) >= 60:
+        return out
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if len(out) >= 60:
+                break
+            p = f"{prefix}.{k}" if prefix else str(k)
+            if str(k) in skip and depth > 0:
+                out.append(f"{p}:{type(v).__name__}")
+                continue
+            out.append(f"{p}:{type(v).__name__}")
+            if isinstance(v, (dict, list)):
+                _schema_lines(v, p, depth + 1, out)
+    elif isinstance(obj, list):
+        if obj:
+            _schema_lines(obj[0], prefix + "[0]", depth + 1, out)
+    return out
+
+
+def _first_entries_sample(obj: Any, depth: int = 0) -> str:
+    """JSON snippet of the first entry-like object found in a response."""
+    if depth > 12:
+        return ""
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k == "entries" and isinstance(v, list) and v:
+                return json.dumps(v[0], ensure_ascii=False)[:360]
+            if isinstance(v, (dict, list)):
+                s = _first_entries_sample(v, depth + 1)
+                if s:
+                    return s
+    elif isinstance(obj, list):
+        for x in obj[:5]:
+            s = _first_entries_sample(x, depth + 1)
+            if s:
+                return s
+    return ""
 
 
 async def _search_all(

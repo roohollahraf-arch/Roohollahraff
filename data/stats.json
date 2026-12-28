@@ -1,38 +1,38 @@
 {
- "last_run_utc": "2026-12-28T18:06:23+00:00",
- "last_run_tehran": "2026-12-28T21:36:23+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۷ ۲۱:۳۶",
- "last_successful_run_utc": "2026-12-28T18:06:23+00:00",
- "last_successful_run_tehran": "2026-12-28T21:36:23+03:30",
- "duration_seconds": 10.29,
+ "last_run_utc": "2026-12-28T18:13:54+00:00",
+ "last_run_tehran": "2026-12-28T21:43:54+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۷ ۲۱:۴۳",
+ "last_successful_run_utc": "2026-12-28T18:13:54+00:00",
+ "last_successful_run_tehran": "2026-12-28T21:43:54+03:30",
+ "duration_seconds": 18.39,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
- "total_items": 244,
- "new_items_this_run": 1,
- "fetched_items_this_run": 714,
+ "total_items": 247,
+ "new_items_this_run": 3,
+ "fetched_items_this_run": 699,
  "by_source_type": {
-  "youtube": 244
+  "youtube": 247
  },
  "by_category": {
-  "internal": 170,
+  "internal": 172,
   "expose": 23,
-  "conflict": 15,
-  "resistance": 12,
+  "conflict": 14,
+  "resistance": 13,
   "intel": 11,
-  "iran": 7,
+  "iran": 8,
   "cyber": 6
  },
  "by_priority": {
-  "critical": 86,
-  "supplemental": 85,
+  "critical": 87,
+  "supplemental": 87,
   "high": 73
  },
  "by_translation_source": {
-  "google_free": 244
+  "google_free": 247
  },
  "last_24h": {
-  "total": 99,
+  "total": 98,
   "by_priority": {
-   "critical": 39,
+   "critical": 38,
    "high": 31,
    "supplemental": 29
   },
@@ -42,16 +42,16 @@
    "expose": 5,
    "intel": 4,
    "iran": 3,
-   "resistance": 3
+   "resistance": 2
   },
   "by_source_type": {
-   "youtube": 99
+   "youtube": 98
   }
  },
  "sources": {
   "total_configured": 43,
   "ok": 43,
-  "failed": 0,
+  "failed": 7,
   "by_kind_ok": {
    "youtube": 27,
    "youtube_search": 16,
@@ -62,14 +62,58 @@
    "youtube": 27,
    "youtube_search": 16
   },
-  "errors": []
+  "errors": [
+   {
+    "kind": "x",
+    "source": "twikit",
+    "error": "tw_iran: Exception: Couldn't get KEY_BYTE indices"
+   },
+   {
+    "kind": "x",
+    "source": "twikit",
+    "error": "tw_conflict: AttributeError: 'ClientTransaction' object has no attribute 'key'"
+   },
+   {
+    "kind": "x",
+    "source": "twikit",
+    "error": "tw_resistance: AttributeError: 'ClientTransaction' object has no attribute 'key'"
+   },
+   {
+    "kind": "x",
+    "source": "twikit",
+    "error": "tw_internal: AttributeError: 'ClientTransaction' object has no attribute 'key'"
+   },
+   {
+    "kind": "x",
+    "source": "twikit",
+    "error": "tw_intel: AttributeError: 'ClientTransaction' object has no attribute 'key'"
+   },
+   {
+    "kind": "x",
+    "source": "twikit",
+    "error": "tw_cyber: AttributeError: 'ClientTransaction' object has no attribute 'key'"
+   },
+   {
+    "kind": "x",
+    "source": "twikit",
+    "error": "tw_expose: AttributeError: 'ClientTransaction' object has no attribute 'key'"
+   }
+  ]
  },
  "x_accounts_total": 87,
  "x_api_enabled": false,
  "x_api_items": 0,
- "x_twikit_status": "not_configured",
+ "x_twikit_status": "error: tw_iran: Exception: Couldn't get KEY_BYTE indices",
  "x_twikit_items": 0,
- "x_twikit_errors": [],
+ "x_twikit_errors": [
+  "tw_iran: Exception: Couldn't get KEY_BYTE indices",
+  "tw_conflict: AttributeError: 'ClientTransaction' object has no attribute 'key'",
+  "tw_resistance: AttributeError: 'ClientTransaction' object has no attribute 'key'",
+  "tw_internal: AttributeError: 'ClientTransaction' object has no attribute 'key'",
+  "tw_intel: AttributeError: 'ClientTransaction' object has no attribute 'key'",
+  "tw_cyber: AttributeError: 'ClientTransaction' object has no attribute 'key'",
+  "tw_expose: AttributeError: 'ClientTransaction' object has no attribute 'key'"
+ ],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند.",
  "x_free_search": {
   "attempted": true,
@@ -100,13 +144,13 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 905,
-  "translated_this_run": 3,
+  "cache_entries": 911,
+  "translated_this_run": 6,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 3,
+  "free_calls_this_run": 6,
   "failed_this_run": 0,
   "by_source_in_feed": {
-   "google_free": 244
+   "google_free": 247
   },
   "errors": []
  },
@@ -118,5 +162,5 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 1018
+ "seen_ids_total": 1029
 }

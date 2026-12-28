@@ -1,52 +1,52 @@
 {
- "last_run_utc": "2026-12-27T21:07:15+00:00",
- "last_run_tehran": "2026-12-28T00:37:15+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۷ ۰۰:۳۷",
- "last_successful_run_utc": "2026-12-27T21:07:15+00:00",
- "last_successful_run_tehran": "2026-12-28T00:37:15+03:30",
- "duration_seconds": 10.09,
+ "last_run_utc": "2026-12-28T17:25:33+00:00",
+ "last_run_tehran": "2026-12-28T20:55:33+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۷ ۲۰:۵۵",
+ "last_successful_run_utc": "2026-12-28T17:25:33+00:00",
+ "last_successful_run_tehran": "2026-12-28T20:55:33+03:30",
+ "duration_seconds": 53.13,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
- "total_items": 210,
- "new_items_this_run": 208,
- "fetched_items_this_run": 704,
+ "total_items": 311,
+ "new_items_this_run": 101,
+ "fetched_items_this_run": 699,
  "by_source_type": {
-  "youtube": 210
+  "youtube": 311
  },
  "by_category": {
-  "internal": 118,
-  "expose": 38,
-  "conflict": 19,
-  "intel": 12,
-  "resistance": 9,
-  "iran": 8,
-  "cyber": 6
+  "internal": 181,
+  "expose": 58,
+  "conflict": 26,
+  "intel": 16,
+  "resistance": 14,
+  "iran": 9,
+  "cyber": 7
  },
  "by_priority": {
-  "supplemental": 79,
-  "critical": 69,
-  "high": 62
+  "supplemental": 111,
+  "critical": 102,
+  "high": 98
  },
  "by_translation_source": {
-  "google_free": 210
+  "google_free": 311
  },
  "last_24h": {
-  "total": 108,
+  "total": 139,
   "by_priority": {
-   "supplemental": 42,
-   "critical": 37,
-   "high": 29
+   "critical": 50,
+   "high": 47,
+   "supplemental": 42
   },
   "by_category": {
-   "internal": 67,
-   "expose": 12,
-   "conflict": 11,
-   "resistance": 7,
-   "intel": 6,
-   "iran": 3,
+   "internal": 84,
+   "expose": 24,
+   "conflict": 13,
+   "intel": 7,
+   "resistance": 5,
+   "iran": 4,
    "cyber": 2
   },
   "by_source_type": {
-   "youtube": 108
+   "youtube": 139
   }
  },
  "sources": {
@@ -56,7 +56,8 @@
   "by_kind_ok": {
    "youtube": 27,
    "youtube_search": 16,
-   "x_api": 0
+   "x_api": 0,
+   "x_twikit": 0
   },
   "by_kind_configured": {
    "youtube": 27,
@@ -67,6 +68,10 @@
  "x_accounts_total": 87,
  "x_api_enabled": false,
  "x_api_items": 0,
+ "x_twikit_status": "not_configured",
+ "x_twikit_items": 0,
+ "x_twikit_errors": [],
+ "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند.",
  "x_free_search": {
   "attempted": true,
   "engines": {
@@ -96,13 +101,13 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 701,
-  "translated_this_run": 16,
+  "cache_entries": 877,
+  "translated_this_run": 176,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 16,
+  "free_calls_this_run": 176,
   "failed_this_run": 0,
   "by_source_in_feed": {
-   "google_free": 210
+   "google_free": 311
   },
   "errors": []
  },
@@ -111,7 +116,8 @@
   "بدون X_BEARER_TOKEN، جمع‌آوری مستقیم از X API انجام نمی‌شود و لایهٔ رایگان موتور جست‌وجو تأخیر/پوشش ناقص دارد و ممکن است مسدود شود؛ همهٔ ۸۷ حساب واقعی ایکس برای باز کردن دستی و جست‌وجوی ویدئو در اپ موجودند.",
   "بررسی محتوای داخل ویدئو انجام نمی‌شود؛ خلاصه و ترجمه بر اساس عنوان و توضیحات است (وضعیت بررسی: «بررسی براساس توضیحات و عنوان ویدئو»).",
   "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، GEMINI_API_KEY یا GROQ_API_KEY رایگان را در GitHub Secrets بگذارید.",
-  "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند."
+  "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
+  "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 697
+ "seen_ids_total": 923
 }

@@ -1,54 +1,54 @@
 {
- "last_run_utc": "2026-12-29T14:41:45+00:00",
- "last_run_tehran": "2026-12-29T18:11:45+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۸ ۱۸:۱۱",
- "last_successful_run_utc": "2026-12-29T14:41:45+00:00",
- "last_successful_run_tehran": "2026-12-29T18:11:45+03:30",
- "duration_seconds": 49.93,
+ "last_run_utc": "2026-12-29T15:40:25+00:00",
+ "last_run_tehran": "2026-12-29T19:10:25+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۸ ۱۹:۱۰",
+ "last_successful_run_utc": "2026-12-29T15:40:25+00:00",
+ "last_successful_run_tehran": "2026-12-29T19:10:25+03:30",
+ "duration_seconds": 53.91,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
  "total_items": 500,
- "new_items_this_run": 34,
- "fetched_items_this_run": 888,
+ "new_items_this_run": 39,
+ "fetched_items_this_run": 881,
  "by_source_type": {
-  "x": 362,
-  "youtube": 138
+  "x": 384,
+  "youtube": 116
  },
  "by_category": {
-  "internal": 341,
-  "resistance": 61,
-  "intel": 36,
-  "expose": 28,
-  "conflict": 21,
+  "internal": 336,
+  "resistance": 59,
+  "intel": 37,
+  "expose": 30,
+  "conflict": 25,
   "iran": 10,
   "cyber": 3
  },
  "by_priority": {
-  "high": 233,
-  "critical": 163,
-  "supplemental": 104
+  "high": 226,
+  "critical": 162,
+  "supplemental": 112
  },
  "by_translation_source": {
   "google_free": 500
  },
  "last_24h": {
-  "total": 480,
+  "total": 500,
   "by_priority": {
    "high": 226,
-   "critical": 156,
-   "supplemental": 98
+   "critical": 162,
+   "supplemental": 112
   },
   "by_category": {
-   "internal": 324,
+   "internal": 336,
    "resistance": 59,
-   "intel": 36,
-   "expose": 27,
-   "conflict": 21,
+   "intel": 37,
+   "expose": 30,
+   "conflict": 25,
    "iran": 10,
    "cyber": 3
   },
   "by_source_type": {
-   "x": 362,
-   "youtube": 118
+   "x": 384,
+   "youtube": 116
   }
  },
  "sources": {
@@ -71,28 +71,28 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 183,
+ "x_twikit_items": 186,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. در هر اجرا ۷ کوئری موضوعی گسترده + ۳ دستهٔ from: (از ۸ دستهٔ ۴۸۰ کاراکتری که همهٔ حساب‌های تأییدشده را پوشش می‌دهند) با چرخش قطعی cursor اجرا می‌شود؛ در صورت ۴۲۹ دسته‌های اختیاری باقی‌مانده به اجرای بعد موکول می‌شوند.",
  "x_twikit_rotation": {
-  "cursor": 0,
+  "cursor": 3,
   "batch_count": 8,
   "batches_per_run": 3,
-  "sequence": 8,
-  "runs": 8,
+  "sequence": 9,
+  "runs": 9,
   "handles_total": 161,
   "last_selected_ids": [
-   "from_batch_06",
-   "from_batch_07",
-   "from_batch_08"
+   "from_batch_01",
+   "from_batch_02",
+   "from_batch_03"
   ],
   "last_completed_ids": [
-   "from_batch_06",
-   "from_batch_07",
-   "from_batch_08"
+   "from_batch_01",
+   "from_batch_02",
+   "from_batch_03"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2026-12-29T14:41:45.582915+00:00",
+  "last_run_utc": "2026-12-29T15:40:25.250278+00:00",
   "note_fa": "چرخش دسته‌های from: (پوشش همهٔ حساب‌های تأییدشده) — cursor بعد از هر اجرا به اندازهٔ دسته‌های واقعاً مصرف‌شده جلو می‌رود و با رسیدن به ۴۲۹ متوقف می‌شود تا اجرای بعد ادامه دهد."
  },
  "x_free_search": {
@@ -124,10 +124,10 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 1809,
-  "translated_this_run": 59,
+  "cache_entries": 1867,
+  "translated_this_run": 58,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 59,
+  "free_calls_this_run": 58,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 500
@@ -142,13 +142,13 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 2140,
+ "seen_ids_total": 2212,
  "candidate_sources_summary": {
-  "total_tracked": 163,
-  "recommended_count": 12,
-  "x_recommended_count": 12,
+  "total_tracked": 167,
+  "recommended_count": 15,
+  "x_recommended_count": 15,
   "youtube_recommended_count": 0,
-  "watching_count": 151,
+  "watching_count": 152,
   "promotion_threshold": 3,
   "top_recommended": [
    {
@@ -167,6 +167,20 @@
    },
    {
     "source_type": "x",
+    "key": "x:saher_news_24_7",
+    "handle_or_id": "Saher_News_24_7",
+    "name": "כל החדשות בזמן אמת",
+    "url": "https://x.com/Saher_News_24_7",
+    "status": "recommended",
+    "count": 4,
+    "critical_count": 3,
+    "high_count": 1,
+    "sample_title_fa": "ششمین حمله در جنوب لبنان",
+    "sample_url": "https://x.com/Saher_News_24_7/status/2137933779175878850",
+    "last_seen_at": "2026-12-29T15:40:25+00:00"
+   },
+   {
+    "source_type": "x",
     "key": "x:meirlevy_22",
     "handle_or_id": "MeirLevy_22",
     "name": "מאיר לוי",
@@ -178,6 +192,48 @@
     "sample_title_fa": "\"هر چقدر به من فشار بیاوری، من فقط قوی تر می شوم",
     "sample_url": "https://x.com/MeirLevy_22/status/2137641049115775424",
     "last_seen_at": "2026-12-29T07:40:24+00:00"
+   },
+   {
+    "source_type": "x",
+    "key": "x:contentonow1",
+    "handle_or_id": "contentonow1",
+    "name": "קונטנטו נאו - מו\"ל נתנאל סמריק",
+    "url": "https://x.com/contentonow1",
+    "status": "recommended",
+    "count": 3,
+    "critical_count": 3,
+    "high_count": 0,
+    "sample_title_fa": "دنی یاتوم، رئیس سابق موساد: \"من به عنوان یک نمونه شخصی و برای یادگیری از طریق انجام کار وارد میدان شدم. دیدن من در کنار مبارزان زن و مرد بسیار زیاد بود.\" Contento Now در مصاحبه ای با ناتانیل سامریک ناشر:",
+    "sample_url": "https://x.com/contentonow1/status/2137927455059173613",
+    "last_seen_at": "2026-12-29T15:40:25+00:00"
+   },
+   {
+    "source_type": "x",
+    "key": "x:meluchadim",
+    "handle_or_id": "Meluchadim",
+    "name": "מלוכדים News",
+    "url": "https://x.com/Meluchadim",
+    "status": "recommended",
+    "count": 4,
+    "critical_count": 2,
+    "high_count": 2,
+    "sample_title_fa": "«این به دست نتانیاهو می‌شود» • رسانه‌های آلمانی اینگونه به نقض وعده‌های آیزنکوت و پیوستن به حامیان تروریست می‌پردازند.",
+    "sample_url": "https://x.com/Meluchadim/status/2137624796695273757",
+    "last_seen_at": "2026-12-29T15:40:25+00:00"
+   },
+   {
+    "source_type": "x",
+    "key": "x:hgbehh",
+    "handle_or_id": "hgbehh",
+    "name": "קוביס",
+    "url": "https://x.com/hgbehh",
+    "status": "recommended",
+    "count": 3,
+    "critical_count": 2,
+    "high_count": 1,
+    "sample_title_fa": "نوام امیر: \"عناصر متخاصم ظاهراً در تظاهرات اسرائیل مانند طیبه دخالت می کنند. آیزنکوت باید درک کند که اگر به جدا کردن ما از درون ادامه دهد، این هدیه ای است که به دشمنان ما می دهد.\"",
+    "sample_url": "https://x.com/hgbehh/status/2137917517670625313",
+    "last_seen_at": "2026-12-29T15:40:25+00:00"
    },
    {
     "source_type": "x",
@@ -206,20 +262,6 @@
     "sample_title_fa": "ولید طه یماش یکی از حامیان معروف تروریسم و ​​حماس است و واضح است که به دولت اسرائیل وفادار نیست.",
     "sample_url": "https://x.com/EladHumi/status/2137803832042070486",
     "last_seen_at": "2026-12-29T09:44:27+00:00"
-   },
-   {
-    "source_type": "x",
-    "key": "x:meluchadim",
-    "handle_or_id": "Meluchadim",
-    "name": "מלוכדים News",
-    "url": "https://x.com/Meluchadim",
-    "status": "recommended",
-    "count": 3,
-    "critical_count": 2,
-    "high_count": 1,
-    "sample_title_fa": "«این به دست نتانیاهو می‌شود» • رسانه‌های آلمانی اینگونه به نقض وعده‌های آیزنکوت و پیوستن به حامیان تروریست می‌پردازند.",
-    "sample_url": "https://x.com/Meluchadim/status/2137624796695273757",
-    "last_seen_at": "2026-12-29T07:40:24+00:00"
    },
    {
     "source_type": "x",
@@ -265,6 +307,20 @@
    },
    {
     "source_type": "x",
+    "key": "x:dday200125",
+    "handle_or_id": "Dday200125",
+    "name": "OrKarni",
+    "url": "https://x.com/Dday200125",
+    "status": "recommended",
+    "count": 4,
+    "critical_count": 1,
+    "high_count": 3,
+    "sample_title_fa": "هر مادر عبری می داند",
+    "sample_url": "https://x.com/Dday200125/status/2137934507890085912",
+    "last_seen_at": "2026-12-29T15:40:25+00:00"
+   },
+   {
+    "source_type": "x",
     "key": "x:liorharari100",
     "handle_or_id": "liorharari100",
     "name": "ליאור הררי - Lior harari 🐼",
@@ -304,27 +360,13 @@
     "sample_title_fa": "\"Daylana\" ... \"سیاهی مثل ما\"",
     "sample_url": "https://x.com/kaw7pOq3pPQtSWi/status/2137185195472142434",
     "last_seen_at": "2026-12-29T07:40:24+00:00"
-   },
-   {
-    "source_type": "x",
-    "key": "x:dday200125",
-    "handle_or_id": "Dday200125",
-    "name": "OrKarni",
-    "url": "https://x.com/Dday200125",
-    "status": "recommended",
-    "count": 3,
-    "critical_count": 0,
-    "high_count": 3,
-    "sample_title_fa": "حق با نتانیاهو است",
-    "sample_url": "https://x.com/Dday200125/status/2137920016498495919",
-    "last_seen_at": "2026-12-29T14:41:45+00:00"
    }
   ]
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 10,
-  "updated_at_utc": "2026-12-29T14:41:45+00:00",
+  "sequence": 11,
+  "updated_at_utc": "2026-12-29T15:40:25+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -359,6 +401,38 @@
    },
    {
     "source_type": "x",
+    "key": "x:saher_news_24_7",
+    "handle_or_id": "Saher_News_24_7",
+    "name": "כל החדשות בזמן אמת",
+    "url": "https://x.com/Saher_News_24_7",
+    "item_ids": [
+     "x_70819dbce9a7c51b",
+     "x_d6ab64430abae661",
+     "x_dcc13d7c0e9998c9",
+     "x_78c20824322590d9"
+    ],
+    "item_id_hashes": [
+     "f2d25931a4500aea",
+     "b48a707ef5445014",
+     "cf42aaa827bfad98",
+     "678cfa8d0253b31f"
+    ],
+    "count": 4,
+    "critical_count": 3,
+    "high_count": 1,
+    "categories": {
+     "iran": 1,
+     "resistance": 3
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T15:40:25+00:00",
+    "sample_title_fa": "ششمین حمله در جنوب لبنان",
+    "sample_url": "https://x.com/Saher_News_24_7/status/2137933779175878850",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:meirlevy_22",
     "handle_or_id": "MeirLevy_22",
     "name": "מאיר לוי",
@@ -385,6 +459,99 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "\"هر چقدر به من فشار بیاوری، من فقط قوی تر می شوم",
     "sample_url": "https://x.com/MeirLevy_22/status/2137641049115775424",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:contentonow1",
+    "handle_or_id": "contentonow1",
+    "name": "קונטנטו נאו - מו\"ל נתנאל סמריק",
+    "url": "https://x.com/contentonow1",
+    "item_ids": [
+     "x_4e60b4c61859d2f5",
+     "x_7f10db674f089dd1",
+     "x_bc947b87039851fa"
+    ],
+    "item_id_hashes": [
+     "46735ef4f99976ec",
+     "cf881d85be935f0a",
+     "8bed84e616ae6dc8"
+    ],
+    "count": 3,
+    "critical_count": 3,
+    "high_count": 0,
+    "categories": {
+     "conflict": 1,
+     "expose": 2
+    },
+    "first_seen_at": "2026-12-29T10:44:13+00:00",
+    "last_seen_at": "2026-12-29T15:40:25+00:00",
+    "sample_title_fa": "دنی یاتوم، رئیس سابق موساد: \"من به عنوان یک نمونه شخصی و برای یادگیری از طریق انجام کار وارد میدان شدم. دیدن من در کنار مبارزان زن و مرد بسیار زیاد بود.\" Contento Now در مصاحبه ای با ناتانیل سامریک ناشر:",
+    "sample_url": "https://x.com/contentonow1/status/2137927455059173613",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:meluchadim",
+    "handle_or_id": "Meluchadim",
+    "name": "מלוכדים News",
+    "url": "https://x.com/Meluchadim",
+    "item_ids": [
+     "x_e7a700a1723256c2",
+     "x_43600ad207a49af3",
+     "x_9bf703e08b356406",
+     "x_f4e09e0fb8ad993f"
+    ],
+    "item_id_hashes": [
+     "e7b975d06ef44957",
+     "17c1c6c2e7592b7e",
+     "18e51d95f66afcd8",
+     "1137da051fbe6396"
+    ],
+    "count": 4,
+    "critical_count": 2,
+    "high_count": 2,
+    "categories": {
+     "intel": 1,
+     "internal": 3
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T15:40:25+00:00",
+    "sample_title_fa": "«این به دست نتانیاهو می‌شود» • رسانه‌های آلمانی اینگونه به نقض وعده‌های آیزنکوت و پیوستن به حامیان تروریست می‌پردازند.",
+    "sample_url": "https://x.com/Meluchadim/status/2137624796695273757",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:hgbehh",
+    "handle_or_id": "hgbehh",
+    "name": "קוביס",
+    "url": "https://x.com/hgbehh",
+    "item_ids": [
+     "x_6720221dfa840d16",
+     "x_d4f131a4b8af7b22",
+     "x_19205f95d302e967"
+    ],
+    "item_id_hashes": [
+     "abf2069267461900",
+     "c1576d852e503bf0",
+     "91bf481140430c3e"
+    ],
+    "count": 3,
+    "critical_count": 2,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1,
+     "internal": 1,
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T15:40:25+00:00",
+    "sample_title_fa": "نوام امیر: \"عناصر متخاصم ظاهراً در تظاهرات اسرائیل مانند طیبه دخالت می کنند. آیزنکوت باید درک کند که اگر به جدا کردن ما از درون ادامه دهد، این هدیه ای است که به دشمنان ما می دهد.\"",
+    "sample_url": "https://x.com/hgbehh/status/2137917517670625313",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -446,36 +613,6 @@
     "last_seen_at": "2026-12-29T09:44:27+00:00",
     "sample_title_fa": "ولید طه یماش یکی از حامیان معروف تروریسم و ​​حماس است و واضح است که به دولت اسرائیل وفادار نیست.",
     "sample_url": "https://x.com/EladHumi/status/2137803832042070486",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:meluchadim",
-    "handle_or_id": "Meluchadim",
-    "name": "מלוכדים News",
-    "url": "https://x.com/Meluchadim",
-    "item_ids": [
-     "x_e7a700a1723256c2",
-     "x_43600ad207a49af3",
-     "x_9bf703e08b356406"
-    ],
-    "item_id_hashes": [
-     "e7b975d06ef44957",
-     "17c1c6c2e7592b7e",
-     "18e51d95f66afcd8"
-    ],
-    "count": 3,
-    "critical_count": 2,
-    "high_count": 1,
-    "categories": {
-     "intel": 1,
-     "internal": 2
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "«این به دست نتانیاهو می‌شود» • رسانه‌های آلمانی اینگونه به نقض وعده‌های آیزنکوت و پیوستن به حامیان تروریست می‌پردازند.",
-    "sample_url": "https://x.com/Meluchadim/status/2137624796695273757",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -573,6 +710,37 @@
    },
    {
     "source_type": "x",
+    "key": "x:dday200125",
+    "handle_or_id": "Dday200125",
+    "name": "OrKarni",
+    "url": "https://x.com/Dday200125",
+    "item_ids": [
+     "x_0a03373d06e8c549",
+     "x_3e0a7dd7ecc1537c",
+     "x_7235fd3b8d50fb96",
+     "x_d0e100127f7ee6a4"
+    ],
+    "item_id_hashes": [
+     "d2d78de4e86bdeb5",
+     "072859c67fd19556",
+     "982a5f125b693e67",
+     "9960bb05d8378a60"
+    ],
+    "count": 4,
+    "critical_count": 1,
+    "high_count": 3,
+    "categories": {
+     "internal": 4
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T15:40:25+00:00",
+    "sample_title_fa": "هر مادر عبری می داند",
+    "sample_url": "https://x.com/Dday200125/status/2137934507890085912",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:liorharari100",
     "handle_or_id": "liorharari100",
     "name": "ליאור הררי - Lior harari 🐼",
@@ -664,63 +832,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:dday200125",
-    "handle_or_id": "Dday200125",
-    "name": "OrKarni",
-    "url": "https://x.com/Dday200125",
-    "item_ids": [
-     "x_0a03373d06e8c549",
-     "x_3e0a7dd7ecc1537c",
-     "x_7235fd3b8d50fb96"
-    ],
-    "item_id_hashes": [
-     "d2d78de4e86bdeb5",
-     "072859c67fd19556",
-     "982a5f125b693e67"
-    ],
-    "count": 3,
-    "critical_count": 0,
-    "high_count": 3,
-    "categories": {
-     "internal": 3
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T14:41:45+00:00",
-    "sample_title_fa": "حق با نتانیاهو است",
-    "sample_url": "https://x.com/Dday200125/status/2137920016498495919",
-    "sample_priority": "high",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:hgbehh",
-    "handle_or_id": "hgbehh",
-    "name": "קוביס",
-    "url": "https://x.com/hgbehh",
-    "item_ids": [
-     "x_6720221dfa840d16",
-     "x_d4f131a4b8af7b22"
-    ],
-    "item_id_hashes": [
-     "abf2069267461900",
-     "c1576d852e503bf0"
-    ],
-    "count": 2,
-    "critical_count": 2,
-    "high_count": 0,
-    "categories": {
-     "resistance": 1,
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T14:41:45+00:00",
-    "sample_title_fa": "نوام امیر: \"عناصر متخاصم ظاهراً در تظاهرات اسرائیل مانند طیبه دخالت می کنند. آیزنکوت باید درک کند که اگر به جدا کردن ما از درون ادامه دهد، این هدیه ای است که به دشمنان ما می دهد.\"",
-    "sample_url": "https://x.com/hgbehh/status/2137917517670625313",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:leon__007",
     "handle_or_id": "leon__007",
     "name": "Leon mimran - ליאון מימרן",
@@ -770,34 +881,6 @@
     "last_seen_at": "2026-12-29T12:45:20+00:00",
     "sample_title_fa": "اینجا الاغ جواب الاغ را می دهد. این یکی دیگر است که در حال حاضر به عنوان وزیر دفاع خدمت می کند، پس از آن که او نیز یک چرخش را انجام داد و خود را برگرداند! و این جسارت را دارند که با نتانیاهو شوخی کنند که حاضر است کشور را به آتش بکشد تا روی ",
     "sample_url": "https://x.com/BiBistPowes/status/2137880920300642797",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:contentonow1",
-    "handle_or_id": "contentonow1",
-    "name": "קונטנטו נאו - מו\"ל נתנאל סמריק",
-    "url": "https://x.com/contentonow1",
-    "item_ids": [
-     "x_4e60b4c61859d2f5",
-     "x_7f10db674f089dd1"
-    ],
-    "item_id_hashes": [
-     "46735ef4f99976ec",
-     "cf881d85be935f0a"
-    ],
-    "count": 2,
-    "critical_count": 2,
-    "high_count": 0,
-    "categories": {
-     "conflict": 1,
-     "expose": 1
-    },
-    "first_seen_at": "2026-12-29T10:44:13+00:00",
-    "last_seen_at": "2026-12-29T12:45:20+00:00",
-    "sample_title_fa": "دنی یاتوم، رئیس سابق موساد: \"کلاه گیس خارش داشت و عینک خوب نمی نشست. یک بار یک نگهبان به من نزدیک شد و خوشبختانه یک محافظ اسرائیلی بین ما قرار گرفت.\" Contento Now در مصاحبه ای با ناتانیل سامریک ناشر:",
-    "sample_url": "https://x.com/contentonow1/status/2137881652559012107",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -1044,34 +1127,6 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "مصاحبه ددی بارنیا در «اودا» بیشتر غم انگیز بود. مایه تاسف است که ببینیم این مؤسسه در دوره بیبیسم کجا رو به وخامت گذاشت. اما آنچه بیش از همه ظالمانه است، تلاش بارنیا برای کاهش دستاوردهای اطلاعاتی قطر (با هدایت ایران) در معرفی عواملی است که ت",
     "sample_url": "https://x.com/MahapachIsraeli/status/2137606301790199826",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:saher_news_24_7",
-    "handle_or_id": "Saher_News_24_7",
-    "name": "כל החדשות בזמן אמת",
-    "url": "https://x.com/Saher_News_24_7",
-    "item_ids": [
-     "x_70819dbce9a7c51b",
-     "x_d6ab64430abae661"
-    ],
-    "item_id_hashes": [
-     "f2d25931a4500aea",
-     "b48a707ef5445014"
-    ],
-    "count": 2,
-    "critical_count": 1,
-    "high_count": 1,
-    "categories": {
-     "iran": 1,
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "سپاه پاسداران: انفجار در دو نفتکش دیگر در غرب تنگه هرمز",
-    "sample_url": "https://x.com/Saher_News_24_7/status/2136777838304923817",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -2352,6 +2407,33 @@
    },
    {
     "source_type": "x",
+    "key": "x:user80482",
+    "handle_or_id": "user80482",
+    "name": "Friends",
+    "url": "https://x.com/user80482",
+    "item_ids": [
+     "x_5e8e9e958435e3b8",
+     "x_dbf9fb5c732b7dca"
+    ],
+    "item_id_hashes": [
+     "8c615cde3e43b718",
+     "ec8d3741aa2268cc"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "resistance": 2
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T15:40:25+00:00",
+    "sample_title_fa": "حماس را با هزینه مردم تامین می کند! از یک اقتصاد پر رونق در طول جنگ، شما قصد دارید شهروندان را با مالیات های بیشتر و بیشتر تخریب کنید. تغییر!",
+    "sample_url": "https://x.com/user80482/status/2137932516501627081",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:hezkeib",
     "handle_or_id": "HezkeiB",
     "name": "חזקי ברוך",
@@ -2485,6 +2567,106 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "به مرز استقامت رسیده ایم. دیگر نمی توان مجروحان و مجروحان ارتش اسرائیل را که جان و جان خود را فدای ما کردند، اینگونه ذلیل، ذلیل و متلاشی شده دید. دیگر تحمل آن غیرممکن است. بله. به خیابان ها بیایید. حامیان حماس کشور ما را فتح کرده اند.",
     "sample_url": "https://x.com/mendi_eilat/status/2137607090285727757",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:harel_shenkman",
+    "handle_or_id": "Harel_Shenkman",
+    "name": "הראל שנקמן",
+    "url": "https://x.com/Harel_Shenkman",
+    "item_ids": [
+     "x_e02828cd8bbb00a7"
+    ],
+    "item_id_hashes": [
+     "71f2219476686afb"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T15:40:25+00:00",
+    "last_seen_at": "2026-12-29T15:40:25+00:00",
+    "sample_title_fa": "الف اشتباه است. هیچ ادغامی صورت نگرفت (فقط در مورد ادغام صحبت کردند و اصلاً مشخص نیست که این اتفاق بیفتد) و 21 MK به طور مستقیم وجود دارد.",
+    "sample_url": "https://x.com/Harel_Shenkman/status/2137931749594202507",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:knavot",
+    "handle_or_id": "KNavot",
+    "name": "KeremNavot",
+    "url": "https://x.com/KNavot",
+    "item_ids": [
+     "x_b5ea6efa6cf585c3"
+    ],
+    "item_id_hashes": [
+     "186f0d2c06a93e7e"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T15:40:25+00:00",
+    "last_seen_at": "2026-12-29T15:40:25+00:00",
+    "sample_title_fa": "دو روز قبل از آغاز به کار دولت ایزنکوت، اداره مدنی نقشه ای را ترسیم کرد که مساحت شهرک شیره را از 440 هزار دونم افزایش داد. این شهرک که برای \"آموزش\" یک پایگاه خشونت‌آمیز در منطقه آتش‌سوزی ایجاد شده است، در دو طرف حصار جدایی گسترش می‌یابد و ع",
+    "sample_url": "https://x.com/KNavot/status/2137927516094427457",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:laki1946",
+    "handle_or_id": "laki1946",
+    "name": "צביקה גרינבאום",
+    "url": "https://x.com/laki1946",
+    "item_ids": [
+     "x_c0c4cfea4d5101dc"
+    ],
+    "item_id_hashes": [
+     "8537d4867a60b081"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T15:40:25+00:00",
+    "last_seen_at": "2026-12-29T15:40:25+00:00",
+    "sample_title_fa": "دنیا گزارش می دهد که نتانیاهو نتایج انتخابات را تکذیب می کند.",
+    "sample_url": "https://x.com/laki1946/status/2137923895269458326",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:mcl_bgn",
+    "handle_or_id": "mcl_bgn",
+    "name": "Michal Behagen",
+    "url": "https://x.com/mcl_bgn",
+    "item_ids": [
+     "x_532b0d3de2decd6d"
+    ],
+    "item_id_hashes": [
+     "c8a88553988a9030"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T15:40:25+00:00",
+    "last_seen_at": "2026-12-29T15:40:25+00:00",
+    "sample_title_fa": "در اسرائیل، دولت شامد، دولت نابودگر اسرائیل، با فریب و تقلب تأسیس شد.",
+    "sample_url": "https://x.com/mcl_bgn/status/2137931512637219000",
     "sample_priority": "high",
     "status": "watching"
    },
@@ -4365,31 +4547,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:user80482",
-    "handle_or_id": "user80482",
-    "name": "Friends",
-    "url": "https://x.com/user80482",
-    "item_ids": [
-     "x_5e8e9e958435e3b8"
-    ],
-    "item_id_hashes": [
-     "8c615cde3e43b718"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "حماس را با هزینه مردم تامین می کند",
-    "sample_url": "https://x.com/user80482/status/2137637288054284766",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:wq0oqjmusfzunt5",
     "handle_or_id": "Wq0oQJmUSfZunt5",
     "name": "🟢or keren",
@@ -4515,5 +4672,5 @@
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-29T14:41:45+00:00"
+ "candidate_sources_updated_utc": "2026-12-29T15:40:25+00:00"
 }

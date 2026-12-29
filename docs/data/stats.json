@@ -1,54 +1,54 @@
 {
- "last_run_utc": "2026-12-29T20:35:40+00:00",
- "last_run_tehran": "2026-12-30T00:05:40+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۰۰:۰۵",
- "last_successful_run_utc": "2026-12-29T20:35:40+00:00",
- "last_successful_run_tehran": "2026-12-30T00:05:40+03:30",
- "duration_seconds": 56.65,
+ "last_run_utc": "2026-12-29T21:31:16+00:00",
+ "last_run_tehran": "2026-12-30T01:01:16+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۰۱:۰۱",
+ "last_successful_run_utc": "2026-12-29T21:31:16+00:00",
+ "last_successful_run_tehran": "2026-12-30T01:01:16+03:30",
+ "duration_seconds": 47.97,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
  "total_items": 500,
- "new_items_this_run": 32,
- "fetched_items_this_run": 902,
+ "new_items_this_run": 17,
+ "fetched_items_this_run": 885,
  "by_source_type": {
-  "x": 399,
-  "youtube": 101
+  "x": 396,
+  "youtube": 104
  },
  "by_category": {
-  "internal": 341,
-  "resistance": 60,
-  "conflict": 31,
-  "intel": 28,
-  "expose": 27,
+  "internal": 340,
+  "resistance": 62,
+  "conflict": 32,
+  "expose": 29,
+  "intel": 24,
   "iran": 10,
   "cyber": 3
  },
  "by_priority": {
-  "high": 227,
-  "critical": 147,
-  "supplemental": 126
+  "high": 226,
+  "critical": 149,
+  "supplemental": 125
  },
  "by_translation_source": {
   "google_free": 500
  },
  "last_24h": {
-  "total": 492,
+  "total": 480,
   "by_priority": {
-   "high": 223,
-   "critical": 145,
-   "supplemental": 124
+   "high": 215,
+   "critical": 142,
+   "supplemental": 123
   },
   "by_category": {
-   "internal": 337,
-   "resistance": 60,
-   "conflict": 30,
-   "expose": 26,
-   "intel": 26,
+   "internal": 329,
+   "resistance": 58,
+   "conflict": 31,
+   "expose": 28,
+   "intel": 22,
    "iran": 10,
-   "cyber": 3
+   "cyber": 2
   },
   "by_source_type": {
-   "x": 394,
-   "youtube": 98
+   "x": 381,
+   "youtube": 99
   }
  },
  "sources": {
@@ -71,20 +71,20 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 194,
+ "x_twikit_items": 178,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 4,
-  "tier2_cursor": 4,
+  "cursor": 2,
+  "tier2_cursor": 2,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 3,
-  "runs": 3,
+  "sequence": 4,
+  "runs": 4,
   "queries_per_run": 10,
   "handles_total": 161,
   "tier1_handles_total": 56,
@@ -93,9 +93,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_05",
+   "from_t2_01",
    "from_t2_02",
-   "from_t2_03",
-   "from_t2_04",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -105,9 +105,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_05",
+   "from_t2_01",
    "from_t2_02",
-   "from_t2_03",
-   "from_t2_04",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -119,14 +119,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_02",
-   "from_t2_03",
-   "from_t2_04"
+   "from_t2_05",
+   "from_t2_01",
+   "from_t2_02"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_02",
-   "from_t2_03",
-   "from_t2_04"
+   "from_t2_05",
+   "from_t2_01",
+   "from_t2_02"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -135,7 +135,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2026-12-29T20:35:40.970525+00:00",
+  "last_run_utc": "2026-12-29T21:31:16.092133+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -167,10 +167,10 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 2197,
-  "translated_this_run": 56,
+  "cache_entries": 2229,
+  "translated_this_run": 32,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 56,
+  "free_calls_this_run": 32,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 500
@@ -185,25 +185,25 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 2620,
+ "seen_ids_total": 2660,
  "dedup": {
-  "input_items": 647,
-  "output_items": 615,
-  "removed_this_run": 32,
-  "clusters_merged": 25,
-  "cross_platform_clusters": 11,
+  "input_items": 630,
+  "output_items": 594,
+  "removed_this_run": 36,
+  "clusters_merged": 29,
+  "cross_platform_clusters": 10,
   "removed_by_source_type": {
-   "x": 12,
-   "youtube": 20
+   "youtube": 20,
+   "x": 16
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس و یوتیوب: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
  "candidate_sources_summary": {
   "total_tracked": 200,
-  "recommended_count": 32,
-  "x_recommended_count": 32,
+  "recommended_count": 34,
+  "x_recommended_count": 34,
   "youtube_recommended_count": 0,
-  "watching_count": 168,
+  "watching_count": 166,
   "promotion_threshold": 3,
   "top_recommended": [
    {
@@ -227,12 +227,12 @@
     "name": "מה חדש. What's new❓",
     "url": "https://x.com/Gloz111",
     "status": "recommended",
-    "count": 8,
+    "count": 9,
     "critical_count": 6,
-    "high_count": 2,
+    "high_count": 3,
     "sample_title_fa": "آیزنکوت در دیدار با رئیس شین بت: «من به رئیس شین بت و به شین بت به عنوان یک سازمان حرفه ای دولتی اعتماد دارم که به ماموریت خود در مقابله با تروریسم و ​​حفظ نظم دولت دموکراتیک عمل خواهد کرد.",
     "sample_url": "https://x.com/Gloz111/status/2137980217436352890",
-    "last_seen_at": "2026-12-29T18:40:17+00:00"
+    "last_seen_at": "2026-12-29T21:31:16+00:00"
    },
    {
     "source_type": "x",
@@ -250,6 +250,20 @@
    },
    {
     "source_type": "x",
+    "key": "x:hamoked_il",
+    "handle_or_id": "hamoked_il",
+    "name": "חדשות המוקד",
+    "url": "https://x.com/hamoked_il",
+    "status": "recommended",
+    "count": 7,
+    "critical_count": 3,
+    "high_count": 4,
+    "sample_title_fa": "نتانیاهو رهبر اپوزیسیون در ویدئویی علیه \"دولت ایزنکوت\"",
+    "sample_url": "https://x.com/hamoked_il/status/2137957987150884867",
+    "last_seen_at": "2026-12-29T21:31:16+00:00"
+   },
+   {
+    "source_type": "x",
     "key": "x:hashtiblach",
     "handle_or_id": "Hashtiblach",
     "name": "השטיבלאך",
@@ -260,20 +274,6 @@
     "high_count": 4,
     "sample_title_fa": "انفجار در منطقه الداحه بیروت: به گزارش فاکس نیوز، انفجار بیروت در یک کارخانه تولید پهپادهای حزب الله رخ داد و نه در یک کارخانه کفش. در لبنان، موساد مقصر شناخته شد، در حالی که در اسرائیل اعتقاد بر این است که این یک خطای داخلی است - گزارش آلو",
     "sample_url": "https://x.com/Hashtiblach/status/2137986300246733216",
-    "last_seen_at": "2026-12-29T19:43:17+00:00"
-   },
-   {
-    "source_type": "x",
-    "key": "x:hamoked_il",
-    "handle_or_id": "hamoked_il",
-    "name": "חדשות המוקד",
-    "url": "https://x.com/hamoked_il",
-    "status": "recommended",
-    "count": 6,
-    "critical_count": 3,
-    "high_count": 3,
-    "sample_title_fa": "نتانیاهو رهبر اپوزیسیون در ویدئویی علیه \"دولت ایزنکوت\"",
-    "sample_url": "https://x.com/hamoked_il/status/2137957987150884867",
     "last_seen_at": "2026-12-29T19:43:17+00:00"
    },
    {
@@ -376,6 +376,20 @@
    },
    {
     "source_type": "x",
+    "key": "x:embargo1news",
+    "handle_or_id": "embargo1news",
+    "name": "אמברגו",
+    "url": "https://x.com/embargo1news",
+    "status": "recommended",
+    "count": 4,
+    "critical_count": 2,
+    "high_count": 2,
+    "sample_title_fa": "تحریم: وقتی از کما بیدار شد به او قول داد و امروز توانست به آن عمل کند: بوعز که در جنگ با حزب الله لبنان به شدت مجروح شده بود به همسرش قول داد روزی که از بیمارستان مرخص شود، خودش و در حالی که او بر دوشش است راه برود. پس از یک دوره طولانی تو",
+    "sample_url": "https://x.com/embargo1news/status/2138017004334264375",
+    "last_seen_at": "2026-12-29T21:31:16+00:00"
+   },
+   {
+    "source_type": "x",
     "key": "x:eladhumi",
     "handle_or_id": "EladHumi",
     "name": "אלעד הוּמינר 🇮🇱 العاد هومينر",
@@ -401,27 +415,13 @@
     "sample_title_fa": "بنیامین نتانیاهو نخست وزیر سابق:",
     "sample_url": "https://x.com/yemin_blikud/status/2137949659880415735",
     "last_seen_at": "2026-12-29T18:40:17+00:00"
-   },
-   {
-    "source_type": "x",
-    "key": "x:8bg94uaybqvyfdn",
-    "handle_or_id": "8bg94uayBqvYfDN",
-    "name": "תמיר שלום",
-    "url": "https://x.com/8bg94uayBqvYfDN",
-    "status": "recommended",
-    "count": 3,
-    "critical_count": 2,
-    "high_count": 1,
-    "sample_title_fa": "نفاق جشن می گیرد😡",
-    "sample_url": "https://x.com/8bg94uayBqvYfDN/status/2137937940714271009",
-    "last_seen_at": "2026-12-29T16:40:22+00:00"
    }
   ]
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 16,
-  "updated_at_utc": "2026-12-29T20:35:40+00:00",
+  "sequence": 17,
+  "updated_at_utc": "2026-12-29T21:31:16+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -474,7 +474,8 @@
      "x_adfbaf7bc39b805f",
      "x_4cd3aefebf21665f",
      "x_43613c48170e12b6",
-     "x_3bfcced0f0f425a4"
+     "x_3bfcced0f0f425a4",
+     "x_8d620152d3377231"
     ],
     "item_id_hashes": [
      "faead4f33391d41a",
@@ -484,20 +485,21 @@
      "5dd02bc32c4322ab",
      "78ab15e33f62f588",
      "58400f9fcefd376c",
-     "1459fd1cc1ff56bd"
+     "1459fd1cc1ff56bd",
+     "f0116954dd83ead1"
     ],
-    "count": 8,
+    "count": 9,
     "critical_count": 6,
-    "high_count": 2,
+    "high_count": 3,
     "categories": {
      "internal": 1,
      "iran": 2,
-     "resistance": 3,
+     "resistance": 4,
      "conflict": 1,
      "intel": 1
     },
     "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-29T18:40:17+00:00",
+    "last_seen_at": "2026-12-29T21:31:16+00:00",
     "sample_title_fa": "آیزنکوت در دیدار با رئیس شین بت: «من به رئیس شین بت و به شین بت به عنوان یک سازمان حرفه ای دولتی اعتماد دارم که به ماموریت خود در مقابله با تروریسم و ​​حفظ نظم دولت دموکراتیک عمل خواهد کرد.",
     "sample_url": "https://x.com/Gloz111/status/2137980217436352890",
     "sample_priority": "critical",
@@ -541,6 +543,45 @@
    },
    {
     "source_type": "x",
+    "key": "x:hamoked_il",
+    "handle_or_id": "hamoked_il",
+    "name": "חדשות המוקד",
+    "url": "https://x.com/hamoked_il",
+    "item_ids": [
+     "x_a6f01ec320b0a3f5",
+     "x_ccea75405eda56d8",
+     "x_1d340ab97e63edc6",
+     "x_84ddde2cd73e4c61",
+     "x_c5b494fbed262de2",
+     "x_c460aa3a072a3bc7",
+     "x_23937c2c96ea3663"
+    ],
+    "item_id_hashes": [
+     "3f06b11838e9bd4e",
+     "d09a223ba806fb8d",
+     "291c032eebe80219",
+     "6888443658983de9",
+     "3a5834810d9e79f5",
+     "ccb0bfe30d2dc415",
+     "ffd6e47c6ae8be13"
+    ],
+    "count": 7,
+    "critical_count": 3,
+    "high_count": 4,
+    "categories": {
+     "internal": 5,
+     "iran": 1,
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T21:31:16+00:00",
+    "sample_title_fa": "نتانیاهو رهبر اپوزیسیون در ویدئویی علیه \"دولت ایزنکوت\"",
+    "sample_url": "https://x.com/hamoked_il/status/2137957987150884867",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:hashtiblach",
     "handle_or_id": "Hashtiblach",
     "name": "השטיבלאך",
@@ -574,43 +615,6 @@
     "last_seen_at": "2026-12-29T19:43:17+00:00",
     "sample_title_fa": "انفجار در منطقه الداحه بیروت: به گزارش فاکس نیوز، انفجار بیروت در یک کارخانه تولید پهپادهای حزب الله رخ داد و نه در یک کارخانه کفش. در لبنان، موساد مقصر شناخته شد، در حالی که در اسرائیل اعتقاد بر این است که این یک خطای داخلی است - گزارش آلو",
     "sample_url": "https://x.com/Hashtiblach/status/2137986300246733216",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:hamoked_il",
-    "handle_or_id": "hamoked_il",
-    "name": "חדשות המוקד",
-    "url": "https://x.com/hamoked_il",
-    "item_ids": [
-     "x_a6f01ec320b0a3f5",
-     "x_ccea75405eda56d8",
-     "x_1d340ab97e63edc6",
-     "x_84ddde2cd73e4c61",
-     "x_c5b494fbed262de2",
-     "x_c460aa3a072a3bc7"
-    ],
-    "item_id_hashes": [
-     "3f06b11838e9bd4e",
-     "d09a223ba806fb8d",
-     "291c032eebe80219",
-     "6888443658983de9",
-     "3a5834810d9e79f5",
-     "ccb0bfe30d2dc415"
-    ],
-    "count": 6,
-    "critical_count": 3,
-    "high_count": 3,
-    "categories": {
-     "internal": 4,
-     "iran": 1,
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T19:43:17+00:00",
-    "sample_title_fa": "نتانیاهو رهبر اپوزیسیون در ویدئویی علیه \"دولت ایزنکوت\"",
-    "sample_url": "https://x.com/hamoked_il/status/2137957987150884867",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -843,6 +847,38 @@
    },
    {
     "source_type": "x",
+    "key": "x:embargo1news",
+    "handle_or_id": "embargo1news",
+    "name": "אמברגו",
+    "url": "https://x.com/embargo1news",
+    "item_ids": [
+     "x_373230209e231c67",
+     "x_d419067f0586d40a",
+     "x_3678f7f849f81b2c",
+     "x_8c3e39fd78b86d83"
+    ],
+    "item_id_hashes": [
+     "3a1b817e6182e3bf",
+     "d60292fe428a54a6",
+     "4301e382f7ec29f9",
+     "38b4e82db6da5451"
+    ],
+    "count": 4,
+    "critical_count": 2,
+    "high_count": 2,
+    "categories": {
+     "internal": 2,
+     "resistance": 2
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T21:31:16+00:00",
+    "sample_title_fa": "تحریم: وقتی از کما بیدار شد به او قول داد و امروز توانست به آن عمل کند: بوعز که در جنگ با حزب الله لبنان به شدت مجروح شده بود به همسرش قول داد روزی که از بیمارستان مرخص شود، خودش و در حالی که او بر دوشش است راه برود. پس از یک دوره طولانی تو",
+    "sample_url": "https://x.com/embargo1news/status/2138017004334264375",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:eladhumi",
     "handle_or_id": "EladHumi",
     "name": "אלעד הוּמינר 🇮🇱 العاد هومينر",
@@ -902,6 +938,35 @@
     "last_seen_at": "2026-12-29T18:40:17+00:00",
     "sample_title_fa": "بنیامین نتانیاهو نخست وزیر سابق:",
     "sample_url": "https://x.com/yemin_blikud/status/2137949659880415735",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:ziratnews",
+    "handle_or_id": "ZiratNews",
+    "name": "זירת החדשות",
+    "url": "https://x.com/ZiratNews",
+    "item_ids": [
+     "x_33b1e22e1fa7fa69",
+     "x_d399896212da5af8",
+     "x_7aac73630a6fcb77"
+    ],
+    "item_id_hashes": [
+     "80c395894a2b5210",
+     "f2205bee53a81e39",
+     "8318510b94d55698"
+    ],
+    "count": 3,
+    "critical_count": 2,
+    "high_count": 1,
+    "categories": {
+     "internal": 3
+    },
+    "first_seen_at": "2026-12-29T18:40:17+00:00",
+    "last_seen_at": "2026-12-29T21:31:16+00:00",
+    "sample_title_fa": "زوج نتانیاهو هنوز در اقامتگاه موقتی که این ایالت در اورشلیم اجاره کرده است زندگی می کنند، آیزنکوت هنوز جایی برای زندگی پیدا نکرده است.",
+    "sample_url": "https://x.com/ZiratNews/status/2138019892011893098",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -1022,6 +1087,40 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "پیندروس درباره دولت نتانیاهو: ما خودمان را به مدت 4 سال فروختیم، حتی برای یک شاید. فقط به صورت رایگان\"",
     "sample_url": "https://x.com/YakiAdamker/status/2137661937013981291",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:haskupim",
+    "handle_or_id": "Haskupim",
+    "name": "חדשות הסקופים",
+    "url": "https://x.com/Haskupim",
+    "item_ids": [
+     "x_fd9d7b5ec952ae54",
+     "x_0b4e7499da176fe9",
+     "x_7a9c13843eead9c3",
+     "x_17789f765baad61e",
+     "x_bedc1fd8a1257fd2"
+    ],
+    "item_id_hashes": [
+     "8c696a1a14a45b23",
+     "c9ba0b7914e73452",
+     "f12bad99c5787896",
+     "667cd9dd8500b88a",
+     "24d5933f821df39f"
+    ],
+    "count": 5,
+    "critical_count": 1,
+    "high_count": 4,
+    "categories": {
+     "internal": 4,
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T18:40:17+00:00",
+    "last_seen_at": "2026-12-29T21:31:16+00:00",
+    "sample_title_fa": "ما خودمان را به مدت 4 سال فروختیم، حتی برای اولی.",
+    "sample_url": "https://x.com/Haskupim/status/2137666527335727571",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -1187,37 +1286,6 @@
     "last_seen_at": "2026-12-29T16:40:22+00:00",
     "sample_title_fa": "لیکود در واکنش به انتشار گفتگوی مستقیم بین سوریه و اسرائیل:",
     "sample_url": "https://x.com/liorharari100/status/2137611339023425688",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:haskupim",
-    "handle_or_id": "Haskupim",
-    "name": "חדשות הסקופים",
-    "url": "https://x.com/Haskupim",
-    "item_ids": [
-     "x_fd9d7b5ec952ae54",
-     "x_0b4e7499da176fe9",
-     "x_7a9c13843eead9c3",
-     "x_17789f765baad61e"
-    ],
-    "item_id_hashes": [
-     "8c696a1a14a45b23",
-     "c9ba0b7914e73452",
-     "f12bad99c5787896",
-     "667cd9dd8500b88a"
-    ],
-    "count": 4,
-    "critical_count": 1,
-    "high_count": 3,
-    "categories": {
-     "internal": 4
-    },
-    "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-29T18:40:17+00:00",
-    "sample_title_fa": "ما خودمان را به مدت 4 سال فروختیم، حتی برای اولی.",
-    "sample_url": "https://x.com/Haskupim/status/2137666527335727571",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -1818,60 +1886,6 @@
     "last_seen_at": "2026-12-29T18:40:17+00:00",
     "sample_title_fa": "شهروند ایدیت سیلمان، که به عنوان وزیر در وزارت حفاظت از محیط زیست در دولت نتانیاهو خدمت می کرد، در کنار گذاشتن عنوان خود با مشکل مواجه است.",
     "sample_url": "https://x.com/shakuf1/status/2137948429812695414",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:ziratnews",
-    "handle_or_id": "ZiratNews",
-    "name": "זירת החדשות",
-    "url": "https://x.com/ZiratNews",
-    "item_ids": [
-     "x_33b1e22e1fa7fa69",
-     "x_d399896212da5af8"
-    ],
-    "item_id_hashes": [
-     "80c395894a2b5210",
-     "f2205bee53a81e39"
-    ],
-    "count": 2,
-    "critical_count": 1,
-    "high_count": 1,
-    "categories": {
-     "internal": 2
-    },
-    "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-29T18:40:17+00:00",
-    "sample_title_fa": "گفتگوی غیرمعمول آیزنکوت و نتانیاهو: «بحث اعتراضات را آرام کنید، از تحریک بپرهیزید»",
-    "sample_url": "https://x.com/ZiratNews/status/2137632900535427085",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:embargo1news",
-    "handle_or_id": "embargo1news",
-    "name": "אמברגו",
-    "url": "https://x.com/embargo1news",
-    "item_ids": [
-     "x_373230209e231c67",
-     "x_d419067f0586d40a"
-    ],
-    "item_id_hashes": [
-     "3a1b817e6182e3bf",
-     "d60292fe428a54a6"
-    ],
-    "count": 2,
-    "critical_count": 1,
-    "high_count": 1,
-    "categories": {
-     "internal": 2
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T13:52:54+00:00",
-    "sample_title_fa": "تحریم: طیبی و نتانیاهو در زمان‌های دیگر: اسناد آرشیوی نشان می‌دهد احمد طیبی، مشاور یاسر عرفات، تلفن را به بنیامین نتانیاهو، نخست‌وزیر وقت، برای گفتگو با رئیس تشکیلات خودگردان فلسطین تحویل می‌دهد. شنیده می شود که نتانیاهو با مهربانی با عرفات",
-    "sample_url": "https://x.com/embargo1news/status/2137662229201781023",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -3571,6 +3585,31 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "به مرز استقامت رسیده ایم. دیگر نمی توان مجروحان و مجروحان ارتش اسرائیل را که جان و جان خود را فدای ما کردند، اینگونه ذلیل، ذلیل و متلاشی شده دید. دیگر تحمل آن غیرممکن است. بله. به خیابان ها بیایید. حامیان حماس کشور ما را فتح کرده اند.",
     "sample_url": "https://x.com/mendi_eilat/status/2137607090285727757",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:ishayhadas",
+    "handle_or_id": "ishayhadas",
+    "name": "ishay hadas ישי הדס crime minister",
+    "url": "https://x.com/ishayhadas",
+    "item_ids": [
+     "x_847a13ec618735cc"
+    ],
+    "item_id_hashes": [
+     "307993fe901caa27"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T21:31:16+00:00",
+    "last_seen_at": "2026-12-29T21:31:16+00:00",
+    "sample_title_fa": "امروز، کاملاً تصادفی، من شخصاً و از نزدیک، نتانیاهو را در بوفه کنست، به عنوان بخشی از دیدارم با نوه بزرگم (13) آنجا ملاقات کردم.",
+    "sample_url": "https://x.com/ishayhadas/status/2138013760576999916",
     "sample_priority": "high",
     "status": "watching"
    },
@@ -5698,33 +5737,8 @@
     "sample_url": "https://x.com/moshefeiglin/status/2137639729017332219",
     "sample_priority": "high",
     "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:motiohana1",
-    "handle_or_id": "motiohana1",
-    "name": "מוטי אוחנה",
-    "url": "https://x.com/motiohana1",
-    "item_ids": [
-     "x_744426d5fcc83714"
-    ],
-    "item_id_hashes": [
-     "e6330ca15bf71f80"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "پیندروس درباره دولت نتانیاهو: ما خودمان را به مدت 4 سال فروختیم، حتی برای یک شاید. فقط به صورت رایگان\"",
-    "sample_url": "https://x.com/motiohana1/status/2137729124420489583",
-    "sample_priority": "high",
-    "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-29T20:35:40+00:00"
+ "candidate_sources_updated_utc": "2026-12-29T21:31:16+00:00"
 }

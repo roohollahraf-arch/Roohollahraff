@@ -27,7 +27,7 @@ How it works
       channel wrote a description (`summary` / `summary_orig` / `text`) it must
       be Hebrew too; an English description marks the channel as non-Hebrew.
 * Known sources are skipped:
-    - X: lowercase handles from `collector/sources_x.json` (161)
+    - X: lowercase handles from `collector/sources_x.json` (163: 57 Priority 1 + 106 Priority 2)
     - YouTube: channel IDs + normalized names/handles from `collector/sources_config.json` (27)
 * Each unknown source is keyed by `x:{handle_lower}` or `yt:{channel_id_or_name}`.
   The same `item_id` is NEVER counted twice (checked via `item_id_hashes`, so the

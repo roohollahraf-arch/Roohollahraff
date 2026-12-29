@@ -105,16 +105,22 @@ def parse_cookies(raw: str) -> Optional[Dict[str, str]]:
 
 
 # --------------------------------------------------------------------------- #
-# Batched `from:` queries (161 real accounts) + rate-limit-safe rotation
+# Two-tier batched `from:` queries (163 real accounts: 57 Priority 1 + 106 Priority 2)
+# + rate-limit-safe rotation
 # --------------------------------------------------------------------------- #
-# Every real account in collector/sources_x.json is packed into compact
-# `(from:h1 OR from:h2 OR ...) filter:videos -is:retweet` batches, each strictly
-# <= 480 chars (safe under X's ~512-char search limit).  The 7 broad mission
-# queries run every time; on each run only `from_batches_per_run` (default 3)
-# `from:` batches are selected with a deterministic cursor, so (with 8 batches)
-# all 161 accounts are swept in 3 consecutive runs with minimal API load.
-# A 429 on one query stops the remaining optional `from:` batches for that run;
-# the cursor only advances past batches that were actually consumed.
+# Priority 1 (Israeli TV/networks, newspapers/news sites, radio, official/
+# military/security/Knesset) is ALWAYS polled FIRST on every run: all 3 compact
+# `(from:h1 OR from:h2 OR ...) filter:videos -is:retweet` batches (<= 480 chars
+# each) cover every active Priority 1 account on every single run.
+# Priority 2 (journalists, military/security/intel reporters, Arab/Iran
+# reporters, analysts/experts, politicians, Hebrew bloggers) runs SECOND with a
+# deterministic cursor: 3 of 5 batches per run -> full active Priority 2 sweep
+# every 2 runs.  The 4 lean broad Hebrew topic queries run LAST.  Total per run
+# = 3 + 3 + 4 = 10 queries (same budget as the previous 7 + 3 that ran with
+# zero 429s).  Inactive accounts (strictly: @mossad_career, @ilanadayan1) stay
+# in sources_x.json but are excluded from `from:` polling.
+# A 429 stops the remaining queries for that run; the cursor advances only past
+# Priority 2 batches that were actually consumed.
 
 _COLLECTOR_DIR = Path(__file__).resolve().parent
 _REPO_ROOT = _COLLECTOR_DIR.parent
@@ -123,6 +129,20 @@ ROTATION_STATE_PATH = _REPO_ROOT / "data" / "x_rotation_state.json"
 STATS_PATH = _REPO_ROOT / "data" / "stats.json"
 FROM_QUERY_SUFFIX = " filter:videos -is:retweet"
 FROM_QUERY_DEFAULT_MAX_CHARS = 480
+DEFAULT_TIER2_BATCHES_PER_RUN = 3
+ROTATION_STATE_VERSION = 2
+# Matches both "غیرفعال (از ۲۰۲۰)" and "تقریباً غیرفعال (...)"; "کم‌فعالیت" stays active.
+_INACTIVE_STATUS_RE = re.compile(r"غیر\s*فعال")
+
+
+def is_active_account(acc: Any) -> bool:
+    """An account is polled via `from:` only when its status is not inactive."""
+    if not isinstance(acc, dict):
+        return False
+    status = str(acc.get("status") or "").strip()
+    if not status:
+        return True
+    return _INACTIVE_STATUS_RE.search(status) is None
 
 
 class _RateLimitHit(Exception):
@@ -137,13 +157,21 @@ def _is_rate_limit_error(exc: BaseException) -> bool:
     return ("429" in s) or ("rate limit" in s) or ("too many requests" in s)
 
 
-def build_from_batches(handles: List[str], max_chars: int = FROM_QUERY_DEFAULT_MAX_CHARS) -> List[Dict[str, Any]]:
+def build_from_batches(
+    handles: List[str],
+    max_chars: int = FROM_QUERY_DEFAULT_MAX_CHARS,
+    *,
+    id_prefix: str = "from_batch_",
+    priority_tier: Optional[int] = None,
+    group: Optional[str] = None,
+) -> List[Dict[str, Any]]:
     """Deterministically pack unique handles into balanced `from:` batches.
 
     Each batch is `(from:h1 OR from:h2 OR ...) filter:videos -is:retweet` and
-    must stay <= max_chars.  Targets 20-21 handles per batch (161 handles -> 8
-    balanced batches of 20-21, longest 435 chars), splitting further only if a
-    batch would exceed max_chars.
+    must stay <= max_chars.  Targets at most 21 handles per batch (56 Priority 1
+    handles -> 3 batches max 381 chars; 105 active Priority 2 handles -> 5
+    batches max 438 chars), splitting further only if a batch would exceed
+    max_chars.
     """
     uniq: List[str] = []
     seen = set()
@@ -170,15 +198,20 @@ def build_from_batches(handles: List[str], max_chars: int = FROM_QUERY_DEFAULT_M
         if n >= len(uniq) or all(len(_query(c)) <= max_chars for c in chunks):
             break
         n += 1
-    return [
-        {
-            "id": f"from_batch_{k:02d}",
+    out: List[Dict[str, Any]] = []
+    for k, hs in enumerate(chunks, 1):
+        b: Dict[str, Any] = {
+            "id": f"{id_prefix}{k:02d}",
             "handles": hs,
             "chars": len(_query(hs)),
             "query": _query(hs),
         }
-        for k, hs in enumerate(chunks, 1)
-    ]
+        if priority_tier is not None:
+            b["priority_tier"] = int(priority_tier)
+        if group:
+            b["group"] = group
+        out.append(b)
+    return out
 
 
 def _load_json(path: Path, default: Any) -> Any:
@@ -188,108 +221,208 @@ def _load_json(path: Path, default: Any) -> Any:
         return default
 
 
-def _batches_from_sources_x(max_chars: int) -> List[Dict[str, Any]]:
+def _tier_handles_from_sources_x() -> Dict[str, List[str]]:
+    """Active handles split by priority_tier from collector/sources_x.json.
+
+    Accounts whose status is inactive (matches «غیرفعال», incl. «تقریباً غیرفعال»)
+    are skipped for `from:` polling; low-activity («کم‌فعالیت») accounts stay.
+    """
     doc = _load_json(SOURCES_X_PATH, {})
     accounts = doc.get("accounts") if isinstance(doc, dict) else None
-    handles = [a.get("handle", "") for a in accounts if isinstance(a, dict)] if isinstance(accounts, list) else []
-    return build_from_batches(handles, max_chars=max_chars)
+    out: Dict[str, List[str]] = {"tier1": [], "tier2": []}
+    if not isinstance(accounts, list):
+        return out
+    has_tier = any(isinstance(a, dict) and a.get("priority_tier") in (1, 2) for a in accounts)
+    for a in accounts:
+        if not isinstance(a, dict) or not is_active_account(a):
+            continue
+        h = str(a.get("handle") or "").strip().lstrip("@")
+        if not h:
+            continue
+        t = a.get("priority_tier")
+        if not has_tier or t == 1:
+            out["tier1"].append(h)
+        elif t == 2:
+            out["tier2"].append(h)
+    return out
 
 
-def load_from_batches(cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
-    """Read `x_twikit.from_batches` from config, validating every batch.
+def _batches_from_sources_x(max_chars: int) -> List[Dict[str, Any]]:
+    tiers = _tier_handles_from_sources_x()
+    return (
+        build_from_batches(tiers["tier1"], max_chars=max_chars,
+                           id_prefix="from_t1_", priority_tier=1, group="from_tier1")
+        + build_from_batches(tiers["tier2"], max_chars=max_chars,
+                             id_prefix="from_t2_", priority_tier=2, group="from_tier2")
+    )
 
-    Falls back to building batches from collector/sources_x.json when the config
-    block is missing or invalid (e.g. handles changed).
+
+def _validate_batches(
+    raw: Any,
+    *,
+    max_chars: int,
+    priority_tier: int,
+    group: str,
+    id_prefix: str,
+    seen: set,
+) -> Optional[List[Dict[str, Any]]]:
+    """Validate one tier's configured batch list; return None if invalid."""
+    if not isinstance(raw, list) or not raw:
+        return None
+    out: List[Dict[str, Any]] = []
+    for i, b in enumerate(raw):
+        if not isinstance(b, dict) or not isinstance(b.get("query"), str):
+            return None
+        q = b["query"]
+        hs = b.get("handles") if isinstance(b.get("handles"), list) else []
+        if not hs or len(q) > max_chars or "filter:videos" not in q:
+            return None
+        for h in hs:
+            hl = str(h).strip().lower().lstrip("@")
+            if not hl or hl in seen or f"from:{hl}" not in q.lower():
+                return None
+            seen.add(hl)
+        out.append({
+            "id": str(b.get("id") or f"{id_prefix}{i + 1:02d}"),
+            "priority_tier": priority_tier,
+            "group": group,
+            "handles": [str(h).strip().lstrip("@") for h in hs],
+            "chars": len(q),
+            "query": q,
+        })
+    return out
+
+
+def load_tier_batches(cfg: Dict[str, Any]) -> Dict[str, List[Dict[str, Any]]]:
+    """Read `x_twikit.from_batches_tier1` / `from_batches_tier2`, validating every batch.
+
+    Validates: non-empty handles, every query <= from_query_max_chars and
+    containing filter:videos, no duplicate handle (case-insensitive) across
+    both tiers.  Falls back to building the two tiers from
+    collector/sources_x.json when a config block is missing/invalid.
     """
     tw_cfg = cfg.get("x_twikit", {}) if isinstance(cfg.get("x_twikit"), dict) else {}
     max_chars = int(tw_cfg.get("from_query_max_chars", FROM_QUERY_DEFAULT_MAX_CHARS))
-    raw = tw_cfg.get("from_batches")
-    out: List[Dict[str, Any]] = []
-    if isinstance(raw, list) and raw:
-        seen = set()
-        ok = True
-        for i, b in enumerate(raw):
-            if not isinstance(b, dict) or not isinstance(b.get("query"), str):
-                ok = False
-                break
-            q = b["query"]
-            hs = b.get("handles") if isinstance(b.get("handles"), list) else []
-            if not hs or len(q) > max_chars or "filter:videos" not in q:
-                ok = False
-                break
-            for h in hs:
-                hl = str(h).lower()
-                if hl in seen:
-                    ok = False
-                    break
-                seen.add(hl)
-            if not ok:
-                break
-            out.append({
-                "id": str(b.get("id") or f"from_batch_{i + 1:02d}"),
-                "handles": [str(h) for h in hs],
-                "chars": len(q),
-                "query": q,
-            })
-        if ok and out:
-            return out
-    return _batches_from_sources_x(max_chars)
+    seen: set = set()
+    t1 = _validate_batches(tw_cfg.get("from_batches_tier1"), max_chars=max_chars,
+                           priority_tier=1, group="from_tier1", id_prefix="from_t1_", seen=seen)
+    t2 = _validate_batches(tw_cfg.get("from_batches_tier2"), max_chars=max_chars,
+                           priority_tier=2, group="from_tier2", id_prefix="from_t2_", seen=seen) if t1 is not None else None
+    if t1 is not None and t2 is not None:
+        return {"tier1": t1, "tier2": t2}
+    tiers = _tier_handles_from_sources_x()
+    return {
+        "tier1": build_from_batches(tiers["tier1"], max_chars=max_chars,
+                                    id_prefix="from_t1_", priority_tier=1, group="from_tier1"),
+        "tier2": build_from_batches(tiers["tier2"], max_chars=max_chars,
+                                    id_prefix="from_t2_", priority_tier=2, group="from_tier2"),
+    }
 
 
-def _coerce_rotation_state(obj: Any, batch_count: int) -> Optional[Dict[str, Any]]:
-    if not isinstance(obj, dict) or batch_count <= 0:
+def load_from_batches(cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """Legacy combined view: all Priority 1 batches followed by all Priority 2 batches."""
+    tiers = load_tier_batches(cfg)
+    return list(tiers["tier1"]) + list(tiers["tier2"])
+
+
+def _fresh_rotation_state(tier2_batch_count: int, tier2_batches_per_run: int, tier1_batch_count: int = 0) -> Dict[str, Any]:
+    return {
+        "version": ROTATION_STATE_VERSION,
+        "sequence": 0,
+        "cursor": 0,
+        "tier2_cursor": 0,
+        "batch_count": tier2_batch_count,
+        "tier2_batch_count": tier2_batch_count,
+        "tier1_batch_count": tier1_batch_count,
+        "batches_per_run": tier2_batches_per_run,
+        "tier2_batches_per_run": tier2_batches_per_run,
+        "runs": 0,
+        "queries_per_run": 0,
+        "handles_total": 0,
+        "tier1_handles_total": 0,
+        "tier2_handles_total": 0,
+        "last_run_utc": None,
+        "last_selected_ids": [],
+        "last_completed_ids": [],
+        "last_tier1_ids": [],
+        "last_tier2_selected_ids": [],
+        "last_tier2_completed_ids": [],
+        "last_broad_ids": [],
+        "last_rate_limited": False,
+    }
+
+
+def _coerce_rotation_state(
+    obj: Any,
+    tier2_batch_count: int,
+    tier2_batches_per_run: int,
+    tier1_batch_count: int = 0,
+) -> Optional[Dict[str, Any]]:
+    if not isinstance(obj, dict) or tier2_batch_count <= 0:
         return None
     try:
-        if int(obj.get("batch_count", batch_count)) != batch_count:
+        if int(obj.get("version", 0) or 0) != ROTATION_STATE_VERSION:
+            return None  # stale single-tier state (v1) is ignored; start fresh at cursor 0
+        if int(obj.get("tier2_batch_count", obj.get("batch_count", -1))) != tier2_batch_count:
             return None
         seq = int(obj.get("sequence", 0))
-        cursor = int(obj.get("cursor", 0)) % batch_count
+        cursor = int(obj.get("tier2_cursor", obj.get("cursor", 0))) % tier2_batch_count
         runs = int(obj.get("runs", 0))
     except Exception:  # noqa: BLE001
         return None
+    def _list(key: str) -> List[str]:
+        val = obj.get(key)
+        return [str(x) for x in val] if isinstance(val, list) else []
     return {
-        "version": 1,
+        "version": ROTATION_STATE_VERSION,
         "sequence": seq,
         "cursor": cursor,
-        "batch_count": batch_count,
-        "batches_per_run": int(obj.get("batches_per_run", 0) or 0),
+        "tier2_cursor": cursor,
+        "batch_count": tier2_batch_count,
+        "tier2_batch_count": tier2_batch_count,
+        "tier1_batch_count": int(obj.get("tier1_batch_count", tier1_batch_count) or 0),
+        "batches_per_run": tier2_batches_per_run,
+        "tier2_batches_per_run": tier2_batches_per_run,
         "runs": runs,
+        "queries_per_run": int(obj.get("queries_per_run", 0) or 0),
         "handles_total": int(obj.get("handles_total", 0) or 0),
+        "tier1_handles_total": int(obj.get("tier1_handles_total", 0) or 0),
+        "tier2_handles_total": int(obj.get("tier2_handles_total", 0) or 0),
         "last_run_utc": obj.get("last_run_utc"),
-        "last_selected_ids": obj.get("last_selected_ids") if isinstance(obj.get("last_selected_ids"), list) else [],
-        "last_completed_ids": obj.get("last_completed_ids") if isinstance(obj.get("last_completed_ids"), list) else [],
+        "last_selected_ids": _list("last_selected_ids"),
+        "last_completed_ids": _list("last_completed_ids"),
+        "last_tier1_ids": _list("last_tier1_ids"),
+        "last_tier2_selected_ids": _list("last_tier2_selected_ids"),
+        "last_tier2_completed_ids": _list("last_tier2_completed_ids"),
+        "last_broad_ids": _list("last_broad_ids"),
         "last_rate_limited": bool(obj.get("last_rate_limited", False)),
     }
 
 
-def load_rotation_state(batch_count: int, batches_per_run: int) -> Dict[str, Any]:
-    """Load the furthest-along rotation state.
+def load_rotation_state(
+    tier2_batch_count: int,
+    tier2_batches_per_run: int,
+    tier1_batch_count: int = 0,
+) -> Dict[str, Any]:
+    """Load the furthest-along Priority-2 rotation state (schema v2).
 
     State is written both to data/x_rotation_state.json and (as
     stats.json -> x_twikit_rotation) inside an already-committed file, because
     the workflow only commits data/stats.json and never adds new files.
     """
-    candidates: List[Dict[str, Any]] = []
-    fresh = {
-        "version": 1, "sequence": 0, "cursor": 0, "batch_count": batch_count,
-        "batches_per_run": batches_per_run, "runs": 0, "handles_total": 0,
-        "last_run_utc": None, "last_selected_ids": [], "last_completed_ids": [],
-        "last_rate_limited": False,
-    }
-    if batch_count <= 0:
+    fresh = _fresh_rotation_state(tier2_batch_count, tier2_batches_per_run, tier1_batch_count)
+    if tier2_batch_count <= 0:
         return fresh
-    for obj in (
-        _load_json(ROTATION_STATE_PATH, None),
-        (_load_json(STATS_PATH, {}) or {}).get("x_twikit_rotation") if isinstance(_load_json(STATS_PATH, {}), dict) else None,
-    ):
-        st = _coerce_rotation_state(obj, batch_count)
+    candidates: List[Dict[str, Any]] = []
+    stats_doc = _load_json(STATS_PATH, {})
+    stats_rot = stats_doc.get("x_twikit_rotation") if isinstance(stats_doc, dict) else None
+    for obj in (_load_json(ROTATION_STATE_PATH, None), stats_rot):
+        st = _coerce_rotation_state(obj, tier2_batch_count, tier2_batches_per_run, tier1_batch_count)
         if st is not None:
             candidates.append(st)
     if not candidates:
         return fresh
-    best = max(candidates, key=lambda s: (s["sequence"], s["runs"]))
-    # Sanity: a cursor beyond batch_count is impossible after coercion; keep.
-    return best
+    return max(candidates, key=lambda s: (s["sequence"], s["runs"]))
 
 
 def save_rotation_state(state: Dict[str, Any]) -> None:
@@ -873,12 +1006,13 @@ async def _twikit_query(client: Any, query: str, count: int) -> Tuple[List[Any],
 
 async def _search_all(
     cookies: Dict[str, str],
-    queries: List[Dict[str, Any]],
+    tier1_queries: List[Dict[str, Any]],
+    tier2_queries: List[Dict[str, Any]],
+    broad_queries: List[Dict[str, Any]],
     count: int,
     sleep_s: float,
     make_item: Callable[..., Optional[Dict[str, Any]]],
     parse_date: Callable[[Any], Optional[datetime]],
-    from_queries: Optional[List[Dict[str, Any]]] = None,
     sleep_from_s: Optional[float] = None,
 ) -> Tuple[List[Dict[str, Any]], List[str], int, List[str], Dict[str, Any]]:
     from twikit import Client  # imported only here so the module is optional
@@ -889,22 +1023,27 @@ async def _search_all(
     errors: List[str] = []
     succeeded = 0
     seen_ids = set()
-    from_queries = list(from_queries or [])
     if sleep_from_s is None:
         sleep_from_s = sleep_s
 
-    # Broad mission queries first (always run), then optional `from:` batches.
-    plan: List[Tuple[Dict[str, Any], bool]] = [(q, False) for q in queries] + [(q, True) for q in from_queries]
-    optional_consumed = 0
-    optional_completed: List[str] = []
+    # Execution order (fixed): ALL Priority 1 batches FIRST -> rotating
+    # Priority 2 batches SECOND -> lean broad topic queries LAST.
+    plan: List[Tuple[Dict[str, Any], str]] = (
+        [(q, "from_tier1") for q in tier1_queries]
+        + [(q, "from_tier2") for q in tier2_queries]
+        + [(q, "broad") for q in broad_queries]
+    )
+    completed: Dict[str, List[str]] = {"from_tier1": [], "from_tier2": [], "broad": []}
+    tier2_consumed = 0
     rate_limited = False
 
     client = Client("en-US")
     client.set_cookies(cookies)
 
-    for qcfg, optional in plan:
+    for qcfg, group in plan:
         qid = qcfg.get("id", "query")
         query = qcfg["query"]
+        is_from = group in ("from_tier1", "from_tier2")
         if "filter:videos" not in query and "has:videos" not in query:
             query = query + " filter:videos"
         try:
@@ -915,22 +1054,26 @@ async def _search_all(
         except _RateLimitHit as exc:
             rate_limited = True
             errors.append(f"{qid}: rate-limited (429): {_short(exc, 160)}")
-            if optional:
-                skipped = [str(q.get("id", "?")) for q, opt in plan if opt and q is not qcfg
-                           and str(q.get("id", "?")) not in optional_completed]
+            if group == "from_tier2":
+                skipped = [str(q.get("id", "?")) for q in tier2_queries
+                           if str(q.get("id", "?")) not in completed["from_tier2"]]
                 errors.append(
-                    "from rotation: 429 hit; remaining optional from: batches deferred to next run"
+                    "from rotation: 429 hit; remaining Tier-2 batches deferred to next run"
                     + (f" (skipped: {', '.join(skipped)})" if skipped else "")
+                )
+            elif group == "from_tier1":
+                errors.append(
+                    "priority-1 first: 429 hit; remaining Priority 1 / Priority 2 / broad queries deferred to next run"
                 )
             else:
                 errors.append("rate-limited: stopping remaining queries for this run instead of hammering X")
             break
         except Exception as exc:  # noqa: BLE001
             errors.append(f"{qid}: {type(exc).__name__}: {_short(exc, 200)}")
-            if optional:
+            if group == "from_tier2":
                 # A non-429 failure still consumes the batch so no account starves forever.
-                optional_consumed += 1
-                optional_completed.append(str(qid))
+                tier2_consumed += 1
+                completed["from_tier2"].append(str(qid))
             await asyncio.sleep(min(sleep_s, 1.0))
             continue
 
@@ -967,23 +1110,28 @@ async def _search_all(
                     item["_category_hint"] = qcfg.get("category_hint")
                     item["_x_handle"] = username
                     item["_discovered_by"] = "x_twikit"
+                    item["_source_tier"] = qcfg.get("priority_tier")  # 1 | 2 | None (broad)
                     items.append(item)
                     seen_ids.add(tw_id)
             except Exception:  # noqa: BLE001
                 continue
-        if optional:
-            optional_consumed += 1
-            optional_completed.append(str(qid))
-        delay = sleep_from_s if optional else sleep_s
+        completed[group].append(str(qid))
+        if group == "from_tier2":
+            tier2_consumed += 1
+        delay = sleep_from_s if is_from else sleep_s
         if delay > 0:
             await asyncio.sleep(delay)
     rotation_info = {
-        "optional_consumed": optional_consumed,
-        "completed_ids": optional_completed,
+        "tier2_consumed": tier2_consumed,
+        "tier1_completed_ids": completed["from_tier1"],
+        "tier2_completed_ids": completed["from_tier2"],
+        "broad_completed_ids": completed["broad"],
         "rate_limited": rate_limited,
-        "selected_ids": [str(q.get("id", "?")) for q in from_queries],
+        "selected_tier1_ids": [str(q.get("id", "?")) for q in tier1_queries],
+        "selected_tier2_ids": [str(q.get("id", "?")) for q in tier2_queries],
+        "broad_ids": [str(q.get("id", "?")) for q in broad_queries],
     }
-    return items, errors, succeeded, [q.get("id", "?") for q in queries], rotation_info
+    return items, errors, succeeded, [q.get("id", "?") for q in broad_queries], rotation_info
 
 
 def _run_coro(coro: Any) -> Any:
@@ -1038,52 +1186,97 @@ def fetch_x_twikit(
     count = max(5, min(50, int(tw_cfg.get("max_results_per_query", 20))))
     sleep_s = float(tw_cfg.get("sleep_between_queries_seconds", 2.0))
     sleep_from_s = float(tw_cfg.get("sleep_between_from_queries_seconds", sleep_s))
-    queries = _queries_from_cfg(cfg)
+    broad_queries = _queries_from_cfg(cfg)
+    # Re-check broad/topic queries are capped by config (default 4 lean queries).
 
-    # Batched from: queries covering all verified accounts (rate-limit-safe rotation)
-    batches = load_from_batches(cfg)
-    n_batches = len(batches)
-    per_run = int(tw_cfg.get("from_batches_per_run", 3))
-    per_run = max(0, min(n_batches, per_run))
-    rotation_state = load_rotation_state(n_batches, per_run)
-    cursor = int(rotation_state.get("cursor", 0)) if n_batches else 0
-    selected = [batches[(cursor + i) % n_batches] for i in range(per_run)] if n_batches and per_run else []
-    from_queries = [
+    # Two-tier `from:` batches: Priority 1 FIRST (all every run), Priority 2
+    # SECOND (deterministic cursor rotation).
+    tier_batches = load_tier_batches(cfg)
+    tier1_batches = tier_batches["tier1"]
+    tier2_batches = tier_batches["tier2"]
+    n_tier1 = len(tier1_batches)
+    n_tier2 = len(tier2_batches)
+    tier2_per_run = int(tw_cfg.get(
+        "tier2_batches_per_run",
+        tw_cfg.get("from_batches_per_run", DEFAULT_TIER2_BATCHES_PER_RUN),
+    ))
+    tier2_per_run = max(0, min(n_tier2, tier2_per_run))
+    rotation_state = load_rotation_state(n_tier2, tier2_per_run, n_tier1)
+    cursor = int(rotation_state.get("tier2_cursor", rotation_state.get("cursor", 0))) if n_tier2 else 0
+    selected_tier2 = [
+        tier2_batches[(cursor + i) % n_tier2] for i in range(tier2_per_run)
+    ] if n_tier2 and tier2_per_run else []
+
+    tier1_queries = [
         {
             "id": b["id"],
             "category_hint": None,
             "query": b["query"],
+            "priority_tier": 1,
+            "group": "from_tier1",
             "_handles": b.get("handles", []),
         }
-        for b in selected
+        for b in tier1_batches
+    ]
+    tier2_queries = [
+        {
+            "id": b["id"],
+            "category_hint": None,
+            "query": b["query"],
+            "priority_tier": 2,
+            "group": "from_tier2",
+            "_handles": b.get("handles", []),
+        }
+        for b in selected_tier2
     ]
 
     try:
         items, errors, succeeded, _, rotation_info = _run_coro(
             _search_all(
-                cookies, queries, count, sleep_s, make_item, parse_date,
-                from_queries=from_queries, sleep_from_s=sleep_from_s,
+                cookies, tier1_queries, tier2_queries, broad_queries,
+                count, sleep_s, make_item, parse_date,
+                sleep_from_s=sleep_from_s,
             )
         )
     except Exception as exc:  # noqa: BLE001
         return [], f"error: {type(exc).__name__}: {_short(exc, 140)}", []
 
-    # Advance the deterministic cursor only past batches actually consumed.
-    if n_batches:
-        consumed = int(rotation_info.get("optional_consumed", 0))
-        new_cursor = (cursor + consumed) % n_batches
-        handles_total = len({h for b in batches for h in b.get("handles", [])})
+    # Advance the deterministic Priority-2 cursor only past batches actually consumed.
+    if n_tier2 or n_tier1:
+        consumed = int(rotation_info.get("tier2_consumed", 0))
+        new_cursor = (cursor + consumed) % n_tier2 if n_tier2 else 0
+        tier1_handles = {str(h).lower() for b in tier1_batches for h in b.get("handles", [])}
+        tier2_handles = {str(h).lower() for b in tier2_batches for h in b.get("handles", [])}
         new_state = {
-            "version": 1,
+            "version": ROTATION_STATE_VERSION,
             "sequence": int(rotation_state.get("sequence", 0)) + 1,
             "cursor": new_cursor,
-            "batch_count": n_batches,
-            "batches_per_run": per_run,
+            "tier2_cursor": new_cursor,
+            "batch_count": n_tier2,
+            "tier2_batch_count": n_tier2,
+            "tier1_batch_count": n_tier1,
+            "batches_per_run": tier2_per_run,
+            "tier2_batches_per_run": tier2_per_run,
             "runs": int(rotation_state.get("runs", 0)) + 1,
-            "handles_total": handles_total,
+            "queries_per_run": len(tier1_queries) + len(tier2_queries) + len(broad_queries),
+            "handles_total": len(tier1_handles | tier2_handles),
+            "tier1_handles_total": len(tier1_handles),
+            "tier2_handles_total": len(tier2_handles),
             "last_run_utc": datetime.now(timezone.utc).isoformat(),
-            "last_selected_ids": rotation_info.get("selected_ids", []),
-            "last_completed_ids": rotation_info.get("completed_ids", []),
+            "last_selected_ids": (
+                rotation_info.get("selected_tier1_ids", [])
+                + rotation_info.get("selected_tier2_ids", [])
+                + rotation_info.get("broad_ids", [])
+            ),
+            "last_completed_ids": (
+                rotation_info.get("tier1_completed_ids", [])
+                + rotation_info.get("tier2_completed_ids", [])
+                + rotation_info.get("broad_completed_ids", [])
+            ),
+            "last_tier1_ids": rotation_info.get("tier1_completed_ids", []),
+            "last_tier2_selected_ids": rotation_info.get("selected_tier2_ids", []),
+            "last_tier2_completed_ids": rotation_info.get("tier2_completed_ids", []),
+            "last_broad_ids": rotation_info.get("broad_completed_ids", []),
             "last_rate_limited": bool(rotation_info.get("rate_limited", False)),
         }
         save_rotation_state(new_state)

@@ -3,8 +3,9 @@
 """
 Duplicate / near-duplicate collapsing for the Hebrew OSINT feed (X + YouTube).
 
-The feed aggregates 161 X accounts, X twikit keyword/from: batches and 43 YouTube
-sources.  The same clip, quote or headline is frequently reposted by several
+The feed aggregates 163 X accounts (57 Priority 1 + 106 Priority 2), X twikit
+keyword/from: batches and 43 YouTube sources.  The same clip, quote or headline
+is frequently reposted by several
 accounts/channels (and the same outlet often posts the clip on both X and
 YouTube).  This module collapses such reposts into the best single card while
 recording how many other sources carried the same story.
@@ -21,15 +22,21 @@ Design (calibrated on the real 500-item feed):
     paraphrased by different accounts.
   * Works inside X, inside YouTube and cross-platform (X <-> YouTube).
   * Winner ranking: priority > source authority > richer content > earliest
-    published timestamp.
+    published timestamp.  Authority comes first from the two-tier X source bank:
+    any handle with `priority_tier == 1` in `collector/sources_x.json` is
+    authoritative Tier 1 (score 3), `priority_tier == 2` is Tier 2 (score 2),
+    and any other account is score 1 (the static TIER1_X_HANDLES set is only a
+    fallback when sources_x.json is unreadable).
   * The winner gets `dup_count`, `dup_sources` and a short Persian note
     (`پوشش هم‌زمان در N منبع دیگر`) appended to note_fa once (idempotent).
 """
 from __future__ import annotations
 
+import json
 import math
 import re
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Set, Tuple
 
 # --------------------------------------------------------------------------- #
@@ -293,8 +300,51 @@ def x_handle(item: Dict[str, Any]) -> str:
     return name
 
 
+# legacy static Tier-1 handles kept as a fallback only (used when
+# collector/sources_x.json cannot be read); the live ranking reads
+# `priority_tier` straight from sources_x.json via _tier_lookup_from_sources_x().
+SOURCES_X_PATH = Path(__file__).resolve().parent / "sources_x.json"
+_TIER_LOOKUP_CACHE: Optional[Dict[str, int]] = None
+
+
+def _tier_lookup_from_sources_x() -> Dict[str, int]:
+    """handle(lower) -> priority_tier (1 or 2) from collector/sources_x.json."""
+    global _TIER_LOOKUP_CACHE
+    if _TIER_LOOKUP_CACHE is not None:
+        return _TIER_LOOKUP_CACHE
+    lookup: Dict[str, int] = {}
+    try:
+        doc = json.loads(SOURCES_X_PATH.read_text(encoding="utf-8"))
+        accounts = doc.get("accounts") if isinstance(doc, dict) else None
+        if isinstance(accounts, list):
+            for acc in accounts:
+                if not isinstance(acc, dict):
+                    continue
+                handle = str(acc.get("handle") or "").strip().lstrip("@").lower()
+                tier = acc.get("priority_tier")
+                if handle and tier in (1, 2):
+                    lookup[handle] = int(tier)
+    except Exception:  # noqa: BLE001
+        lookup = {}
+    _TIER_LOOKUP_CACHE = lookup
+    return lookup
+
+
+def _reset_tier_lookup_cache() -> None:
+    """Test helper: drop the cached priority-tier lookup."""
+    global _TIER_LOOKUP_CACHE
+    _TIER_LOOKUP_CACHE = None
+
+
 def authority_score(item: Dict[str, Any]) -> int:
-    """3 = tier-1 official/major outlet, 2 = recognized channel/media, 1 = other."""
+    """3 = Priority-1 / tier-1 official/major outlet, 2 = Priority-2 X source,
+    1 = other.
+
+    Priority tiers come from `priority_tier` in collector/sources_x.json:
+    `priority_tier == 1` is always authoritative Tier 1.  The static
+    TIER1_X_HANDLES set is only consulted when a handle is absent from
+    sources_x.json (or the file is unreadable).
+    """
     st = str(item.get("source_type") or "")
     if st == "youtube":
         cid = str(item.get("channel_id") or "")
@@ -306,6 +356,11 @@ def authority_score(item: Dict[str, Any]) -> int:
                 return 3
         return 1
     handle = x_handle(item)
+    tier = _tier_lookup_from_sources_x().get(handle)
+    if tier == 1:
+        return 3
+    if tier == 2:
+        return 2
     if handle in TIER1_X_HANDLES:
         return 3
     return 1

@@ -254,5 +254,40 @@ class TestWinnerSelection(unittest.TestCase):
         self.assertEqual(kept3[0]["note_fa"].count("پوشش هم‌زمان در"), 1)
 
 
+class TestSourcesXPriorityTier(unittest.TestCase):
+    """dedup authority must follow `priority_tier` in sources_x.json."""
+
+    def test_priority_tier_1_from_sources_x_is_authoritative_tier1(self):
+        import json
+        sx = json.loads((COLLECTOR_DIR / "sources_x.json").read_text(encoding="utf-8"))
+        t1 = [a["handle"] for a in sx["accounts"] if a.get("priority_tier") == 1]
+        t2 = [a["handle"] for a in sx["accounts"] if a.get("priority_tier") == 2]
+        # handles absent from the legacy static TIER1_X_HANDLES set
+        t1_handle = next(h for h in t1 if h.lower() not in dedup.TIER1_X_HANDLES)
+        t2_handle = next(h for h in t2 if h.lower() not in dedup.TIER1_X_HANDLES)
+
+        self.assertEqual(dedup.authority_score(x_item("a", t1_handle, title="כותרת")), 3)
+        self.assertEqual(dedup.authority_score(x_item("b", t2_handle, title="כותרת")), 2)
+        self.assertEqual(dedup.authority_score(x_item("c", "random_agg_x", title="כותרת")), 1)
+
+        quote = 'השרים מפעילים לחץ על השב"כ להתערב בהפגנות'
+        items = [
+            x_item("p2", t2_handle, title=quote, priority="critical"),
+            x_item("p1", t1_handle, title=quote, priority="critical"),
+        ]
+        kept, rep = dedup.dedupe_items(items)
+        self.assertEqual(rep["removed"], 1)
+        self.assertEqual(kept[0]["id"], "p1")  # Priority 1 beats Priority 2
+
+        # Priority 2 still beats an unknown/aggregator handle
+        items2 = [
+            x_item("agg", "random_agg_x", title=quote, priority="critical"),
+            x_item("p2b", t2_handle, title=quote, priority="critical"),
+        ]
+        kept2, rep2 = dedup.dedupe_items(items2)
+        self.assertEqual(rep2["removed"], 1)
+        self.assertEqual(kept2[0]["id"], "p2b")
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

@@ -1894,6 +1894,12 @@ def run(args: argparse.Namespace) -> int:
 
     x_rotation_raw = load_json(DATA_DIR / "x_rotation_state.json", {})
     x_rotation = x_rotation_raw if isinstance(x_rotation_raw, dict) else {}
+    # Fallback: stats.json -> x_twikit_rotation is the committed mirror (schema v2).
+    if int(x_rotation.get("version", 0) or 0) < 2:
+        prev_stats = load_json(DATA_DIR / "stats.json", {})
+        prev_rot = prev_stats.get("x_twikit_rotation") if isinstance(prev_stats, dict) else None
+        if isinstance(prev_rot, dict) and int(prev_rot.get("version", 0) or 0) >= 2:
+            x_rotation = prev_rot
     x_accounts_count = len(sources_x.get("accounts", [])) if isinstance(sources_x, dict) else 0
 
     # ---- candidate source discovery tracker (new X handles / YouTube channels) ---- #
@@ -1961,23 +1967,38 @@ def run(args: argparse.Namespace) -> int:
             "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود "
             "(کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: "
             "not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. "
-            "در هر اجرا ۷ کوئری موضوعی گسترده + ۳ دستهٔ from: (از ۸ دستهٔ ۴۸۰ کاراکتری که همهٔ حساب‌های تأییدشده را پوشش می‌دهند) "
-            "با چرخش قطعی cursor اجرا می‌شود؛ در صورت ۴۲۹ دسته‌های اختیاری باقی‌مانده به اجرای بعد موکول می‌شوند."
+            "ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ "
+            "(۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ "
+            "(۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. "
+            "با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود."
         ),
         "x_twikit_rotation": {
-            "cursor": x_rotation.get("cursor", 0),
-            "batch_count": x_rotation.get("batch_count", 0),
-            "batches_per_run": x_rotation.get("batches_per_run", 0),
+            "version": x_rotation.get("version", 2),
+            "cursor": x_rotation.get("tier2_cursor", x_rotation.get("cursor", 0)),
+            "tier2_cursor": x_rotation.get("tier2_cursor", x_rotation.get("cursor", 0)),
+            "batch_count": x_rotation.get("tier2_batch_count", x_rotation.get("batch_count", 0)),
+            "tier2_batch_count": x_rotation.get("tier2_batch_count", x_rotation.get("batch_count", 0)),
+            "tier1_batch_count": x_rotation.get("tier1_batch_count", 0),
+            "batches_per_run": x_rotation.get("tier2_batches_per_run", x_rotation.get("batches_per_run", 0)),
+            "tier2_batches_per_run": x_rotation.get("tier2_batches_per_run", x_rotation.get("batches_per_run", 0)),
             "sequence": x_rotation.get("sequence", 0),
             "runs": x_rotation.get("runs", 0),
+            "queries_per_run": x_rotation.get("queries_per_run", 0),
             "handles_total": x_rotation.get("handles_total", x_accounts_count),
+            "tier1_handles_total": x_rotation.get("tier1_handles_total", 0),
+            "tier2_handles_total": x_rotation.get("tier2_handles_total", 0),
             "last_selected_ids": x_rotation.get("last_selected_ids", []),
             "last_completed_ids": x_rotation.get("last_completed_ids", []),
+            "last_tier1_ids": x_rotation.get("last_tier1_ids", []),
+            "last_tier2_selected_ids": x_rotation.get("last_tier2_selected_ids", []),
+            "last_tier2_completed_ids": x_rotation.get("last_tier2_completed_ids", []),
+            "last_broad_ids": x_rotation.get("last_broad_ids", []),
             "last_rate_limited": bool(x_rotation.get("last_rate_limited", False)),
             "last_run_utc": x_rotation.get("last_run_utc"),
             "note_fa": (
-                "چرخش دسته‌های from: (پوشش همهٔ حساب‌های تأییدشده) — cursor بعد از هر اجرا به اندازهٔ دسته‌های "
-                "واقعاً مصرف‌شده جلو می‌رود و با رسیدن به ۴۲۹ متوقف می‌شود تا اجرای بعد ادامه دهد."
+                "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor "
+                "(۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. "
+                "cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
             ),
         },
         "x_free_search": x_free_status,

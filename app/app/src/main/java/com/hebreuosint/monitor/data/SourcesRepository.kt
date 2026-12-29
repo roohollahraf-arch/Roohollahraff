@@ -3,7 +3,7 @@ package com.hebreuosint.monitor.data
 import android.content.Context
 import org.json.JSONObject
 
-/** Loads the bundled source banks: 161 real X accounts + verified Hebrew YouTube channels. */
+/** Loads the bundled source banks: 163 real X accounts (57 Priority 1 + 106 Priority 2) + verified Hebrew YouTube channels. */
 object SourcesRepository {
 
     @Volatile

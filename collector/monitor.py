@@ -367,7 +367,7 @@ class Classifier:
 
         matched: List[Tuple[str, int]] = []
         for kw, w in self.weight_map.items():
-            if kw in norm_text:
+            if _keyword_present(kw, norm_text):
                 matched.append((kw, w))
         matched.sort(key=lambda kv: (-kv[1], -len(kv[0])))
         raw_score = sum(w for _, w in matched)
@@ -387,7 +387,7 @@ class Classifier:
         for cid in self.cat_order:
             cnt = 0
             for kw in self.cat_keywords.get(cid, []):
-                if kw in norm_text:
+                if _keyword_present(kw, norm_text):
                     cnt += 1
             cat_scores[cid] = cnt
 
@@ -412,7 +412,7 @@ class Classifier:
         norm_text = normalize(text)
         for cid in self.cat_order:
             for kw in self.cat_keywords.get(cid, []):
-                if kw in norm_text:
+                if _keyword_present(kw, norm_text):
                     return cid
         return None
 
@@ -433,16 +433,71 @@ class Classifier:
 #      angle, or ads/promos).
 # This gate deliberately runs for both source_type == "youtube" and "x", so
 # X API / twikit / X free-search items pass through the exact same rules.
-_HEB_WCH = r"[\u0590-\u05FFA-Za-z0-9]"
+_WCH_CHARS = r"\u0590-\u05FFA-Za-z0-9"
+_HEB_WCH = rf"[{_WCH_CHARS}]"
 _HEB_PREFIX = r"[הבולמשכה]{0,3}"
+# CJK scripts, currency signs and numeric-suffix characters that must never sit
+# directly next to a numeric keyword (e.g. "8200円", "8200枚", "8200 thb", "$8200"):
+# a bare number touching one of these is a price/amount, not an intelligence reference.
+_CJK_CURRENCY_CHARS = (
+    r"\u3000-\u30FF\u3400-\u4DBF\u4E00-\u9FFF\uAC00-\uD7AF\u1100-\u11FF"
+    r"\u3130-\u318F\u0E00-\u0E7F\uFF00-\uFFEF円¥￥$€£₩₹₪฿元원"
+)
 
 
 def _word_re(term: str) -> str:
-    """Whole-word regex for a normalized term (0-3 attached Hebrew prefixes allowed)."""
+    """Whole-word regex for a normalized term (0-3 attached Hebrew prefixes allowed).
+
+    Terms starting/ending with a digit also get CJK/currency/suffix boundary guards,
+    so a numeric keyword (8200, יחידה 504, יחידה 9900 ...) can never match inside a
+    Japanese/Thai/Korean/Chinese price like "8200円" or "8200 thb".
+    """
     t = normalize(term)
     parts = [re.escape(p) for p in t.split()]
     body = r"\s+".join(parts)
-    return rf"(?<!{_HEB_WCH}){_HEB_PREFIX}{body}(?!{_HEB_WCH})"
+    left_cls = _WCH_CHARS + (_CJK_CURRENCY_CHARS if t[:1].isdigit() else "")
+    right_cls = _WCH_CHARS + (_CJK_CURRENCY_CHARS if t[-1:].isdigit() else "")
+    return rf"(?<![{left_cls}]){_HEB_PREFIX}{body}(?![{right_cls}])"
+
+
+# --- Unit 8200 contextual matching ---------------------------------------- #
+# Bare "8200" is a common price/quantity in Japanese/Thai/Korean/Chinese ads
+# (e.g. "#ギア付27インチ自転車8200円" from @kauzojp2). It counts as a mission
+# keyword only when it explicitly names Unit 8200:
+#   * an explicit "Unit 8200" phrase (Hebrew or other common languages), or
+#   * a standalone 8200 NOT attached to digits/CJK/currency where the text
+#     contains Hebrew characters (Hebrew-language news context).
+# A bare 8200 inside a Japanese/Korean/Chinese/Thai ad is never accepted.
+_UNIT_8200_LEFT = rf"(?<![{_WCH_CHARS}])"
+_UNIT_8200_RIGHT = rf"(?![{_WCH_CHARS}{_CJK_CURRENCY_CHARS}])"
+_UNIT_8200_RE = re.compile(
+    rf"{_UNIT_8200_LEFT}[הבולמשכה]{{0,3}}יחידה\s+8200{_UNIT_8200_RIGHT}"
+    rf"|{_UNIT_8200_LEFT}(?:unit|unidad|unite|unité|unità|einheit|unidade)\s+8200{_UNIT_8200_RIGHT}"
+    rf"|{_UNIT_8200_LEFT}(?:подразделени[ея]|отряд)\s+8200{_UNIT_8200_RIGHT}"
+    rf"|(?:ال)?وحدة\s*8200{_UNIT_8200_RIGHT}"
+    rf"|(?:یگان|واحد)\s*8200{_UNIT_8200_RIGHT}"
+)
+_BARE_8200_RE = re.compile(
+    rf"(?<![{_WCH_CHARS}{_CJK_CURRENCY_CHARS}])[הבולמשכה]{{0,2}}8200"
+    rf"(?![{_WCH_CHARS}{_CJK_CURRENCY_CHARS}])"
+    rf"(?!\s*(?:שקל|שקלים|שח|דולר|יורו|רובל|לירה|דינר))"
+)
+
+
+def has_unit_8200_context(norm_text: str) -> bool:
+    """True only when 8200 refers to Unit 8200 in context (never a bare price/ad)."""
+    if _UNIT_8200_RE.search(norm_text):
+        return True
+    return bool(HEB_RE.search(norm_text) and _BARE_8200_RE.search(norm_text))
+
+
+def _keyword_present(kw: str, norm_text: str) -> bool:
+    """Context-aware keyword presence for the classifier (8200 needs Unit-8200 context)."""
+    if kw == "8200":
+        return has_unit_8200_context(norm_text)
+    if "8200" in kw or re.search(r"\d{3,}", kw):
+        return bool(re.search(_word_re(kw), norm_text))
+    return kw in norm_text
 
 
 CORE_GROUPS: Dict[str, List[str]] = {
@@ -455,7 +510,7 @@ CORE_GROUPS: Dict[str, List[str]] = {
         "מבצע צבאי", "רקטה", "רקטות", "טיל", "טילים", "מיירטים", "יירוט", "יירוטים", "אזעקה", "אזעקות",
         "פיקוד העורף", "העורף", "העורף הישראלי", "מקלטים", "צהל", "דובר צהל", "כוננות", "גיוס מילואים",
         "גיוס נרחב", "כיפת ברזל", "הגנה אווירית", "מבצע שאגת הארי", "פיצוץ", "פיצוצים", "תקיפה אווירית",
-        "טייס", "טייסות", "טייסת", "חירום", "מצבי חירום", "החזית האזרחית", "רשות החירום הלאומית", "רחל",
+        "טייס", "טייסות", "טייסת", "חירום", "מצבי חירום", "החזית האזרחית", "רשות החירום הלאומית",
     ],
     "resistance": [
         "ציר ההתנגדות", "ציר איראן", "הציר האיראני", "שלוחות איראן", "חיזבאללה", "חזבאללה", "לבנון",
@@ -482,7 +537,7 @@ CORE_GROUPS: Dict[str, List[str]] = {
         "ביטחון לאומי", "אמיר ירון",
     ],
     "intel": [
-        "המוסד", "שב״כ", "שב\"כ", "שירות הביטחון הכללי", "אמ״ן", "אמ\"ן", "אגף המודיעין", "יחידה 8200", "8200",
+        "המוסד", "שב״כ", "שב\"כ", "שירות הביטחון הכללי", "אמ״ן", "אמ\"ן", "אגף המודיעין", "יחידה 8200",
         "מודיעין איראני", "המודיעין האיראני", "משרד המודיעין האיראני", "ריגול", "מרגל", "מרגלים", "מרגלת",
         "סוכן איראני", "סוכנים איראנים", "גיוס סוכנים", "רשת ריגול", "פרשת ריגול", "חדירה מודיעינית",
         "חדירה ביטחונית", "חפרפרת", "סוכן כפול", "סיכול ריגול", "כשל מודיעיני", "מחדל מודיעיני", "מבצע חשאי",
@@ -500,7 +555,7 @@ CORE_GROUPS: Dict[str, List[str]] = {
     ],
     "english": [
         "iran", "iranian", "hamas", "hezbollah", "hizballah", "gaza", "lebanon", "syria", "yemen", "netanyahu",
-        "eisenkot", "knesset", "mossad", "shin bet", "8200", "cyber", "cyberattack", "hack", "hacked", "hacker",
+        "eisenkot", "knesset", "mossad", "shin bet", "unit 8200", "cyber", "cyberattack", "hack", "hacked", "hacker",
         "hackers", "ransomware", "malware", "data leak", "missile", "missiles", "airstrike", "strike", "war",
         "hostage", "hostages", "protest", "protesters", "election", "elections", "intelligence", "terror",
         "terrorist", "terrorism", "attack", "drone", "drones", "irgc", "nuclear", "idf", "rocket", "rockets",
@@ -513,6 +568,12 @@ def _core_pattern(term: str) -> str:
     if term == "מודיעין":
         # Exclude the city Modi'in Illit (מודיעין עילית) from the intelligence keyword.
         return rf"(?<!{_HEB_WCH}){_HEB_PREFIX}מודיעין(?! עילית)(?!{_HEB_WCH})"
+    if term == "העבודה":
+        # "שוק העבודה" (job market) / "כוח העבודה" (workforce) are not the Labor party.
+        return (
+            rf"(?<!{_HEB_WCH})(?<!שוק )(?<!תחום )(?<!עולם )(?<!כוח )"
+            rf"{_HEB_PREFIX}העבודה(?!{_HEB_WCH})"
+        )
     return _word_re(term)
 
 
@@ -575,7 +636,7 @@ NEG_RULES: List[Tuple[str, List[str]]] = [
         r"בורסה", r"וול סטריט", r"מניות", r"מניית", r"שווי הוגן", r"השקעה", r"השקעות", r"הזדמנות השקעה",
         r"קרן סל", r"אגח", r"מטח", r"פארמה", r"מיליארדר", r"אקזיט", r"הייטק", r"מדעי המחשב",
         _word_re("הסבה"), r"בנק אש", r"הבנקאות", r"מס עושר", r"מס העיזבון", r"הערכת שווי",
-        r"תל אביב ניו יורק", r"אנתרופיק", r"claude", r"שבבים", r"השבב", r"מלחמת השבבים", r"רובוט", r"רובוטים",
+        r"\bchatgpt\b", r"\bopenai\b", r"תל אביב ניו יורק", r"אנתרופיק", r"claude", r"שבבים", r"השבב", r"מלחמת השבבים", r"רובוט", r"רובוטים",
         r"טסלה", r"סייברקאב", r"\bstocks?\b", r"\bstock\s+market\b", r"\bwall\s+street\b", r"\bcrypto\b",
         r"\bbitcoin\b", r"\binvestment\b", r"\bipo\b", r"\btesla\b", r"\bcybercab\b",
     ]),
@@ -593,7 +654,7 @@ NEG_RULES: List[Tuple[str, List[str]]] = [
         r"במודיעין עילית", r"נהג האוטובוס שהותקף", r"תקפו באלימות את הנהג", r"נהגי האוטובוס הערבים חוששים",
         r"היכו נהג", r"חטף כדור", r"נורה כשאכל", r"קליע פגע בבית", _word_re("קורקינט"),
         r"תאונת דרכים", r"תאונת עבודה", _word_re("שוד"), _word_re("רכילות"), _word_re("סלבס"),
-        _word_re("הישרדות"), _word_re("ליגה"),
+        _word_re("הישרדות"), _word_re("ליגה"), r"משפחת פשע", r"משפחות פשע",
     ]),
     ("ads_promo", [
         r"פרסומת", r"ממומן", _word_re("קופון"), _word_re("הנחה"), r"מבצע מיוחד", r"להזמין עכשיו", r"משלוח חינם",
@@ -653,8 +714,13 @@ def off_topic_reasons(item: Dict[str, Any]) -> List[Tuple[str, str]]:
 
 def mission_relevance_hits(item: Dict[str, Any]) -> List[str]:
     """Concrete mission-topic hits in title/summary (not generic format words)."""
-    norm_text = normalize(f"{item.get('title') or ''} {item.get('summary') or ''}")
-    return sorted({m.group(0) for m in CORE_RE.finditer(norm_text)})
+    norm_text = normalize(
+        f"{item.get('title') or ''} {item.get('summary') or ''} {item.get('text') or ''}"
+    )
+    hits = {m.group(0) for m in CORE_RE.finditer(norm_text)}
+    if has_unit_8200_context(norm_text):
+        hits.add("8200")
+    return sorted(hits)
 
 
 def mission_filter_decision(item: Dict[str, Any]) -> Tuple[bool, str]:

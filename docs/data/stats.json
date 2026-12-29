@@ -6,49 +6,49 @@
  "last_successful_run_tehran": "2026-12-29T09:48:13+03:30",
  "duration_seconds": 27.39,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
- "total_items": 500,
+ "total_items": 489,
  "new_items_this_run": 13,
  "fetched_items_this_run": 474,
  "by_source_type": {
-  "youtube": 302,
-  "x": 198
+  "youtube": 298,
+  "x": 191
  },
  "by_category": {
-  "internal": 298,
+  "internal": 296,
   "resistance": 55,
-  "intel": 41,
   "expose": 38,
+  "intel": 34,
   "iran": 32,
-  "conflict": 25,
+  "conflict": 23,
   "cyber": 11
  },
  "by_priority": {
-  "high": 202,
   "critical": 195,
-  "supplemental": 103
+  "high": 195,
+  "supplemental": 99
  },
  "by_translation_source": {
-  "google_free": 500
+  "google_free": 489
  },
  "last_24h": {
-  "total": 270,
+  "total": 261,
   "by_priority": {
-   "high": 133,
+   "high": 128,
    "critical": 102,
-   "supplemental": 35
+   "supplemental": 31
   },
   "by_category": {
-   "internal": 172,
+   "internal": 170,
    "resistance": 38,
-   "intel": 24,
+   "intel": 19,
    "expose": 17,
-   "conflict": 10,
+   "conflict": 8,
    "iran": 6,
    "cyber": 3
   },
   "by_source_type": {
-   "x": 172,
-   "youtube": 98
+   "x": 167,
+   "youtube": 94
   }
  },
  "sources": {

@@ -20,22 +20,25 @@ if str(COLLECTOR_DIR) not in sys.path:
 import candidate_sources as cs  # noqa: E402
 
 
-def x_item(item_id, handle, priority="critical", category="iran", title_fa="عنوان", status_id="1"):
+def x_item(item_id, handle, priority="critical", category="iran", title_fa="عنوان", status_id="1",
+           source_name=None, title="כותרת", summary=""):
     return {
         "id": item_id,
         "source_type": "x",
-        "source_name": f"@{handle}",
+        "source_name": source_name or f"@{handle}",
         "url": f"https://x.com/{handle}/status/{status_id}",
         "priority": priority,
         "category": category,
         "title_fa": title_fa,
-        "title": "כותרת",
+        "title": title,
+        "summary": summary,
         "published_at": "2026-12-29T06:00:00+00:00",
         "first_seen_at": "2026-12-29T06:01:00+00:00",
     }
 
 
-def yt_item(item_id, channel_id, name, priority="high", category="conflict", title_fa="عنوان یوتیوب"):
+def yt_item(item_id, channel_id, name, priority="high", category="conflict", title_fa="عنوان یوتیوب",
+            title="כותרת", summary=""):
     return {
         "id": item_id,
         "source_type": "youtube",
@@ -46,7 +49,8 @@ def yt_item(item_id, channel_id, name, priority="high", category="conflict", tit
         "priority": priority,
         "category": category,
         "title_fa": title_fa,
-        "title": "כותרת",
+        "title": title,
+        "summary": summary,
         "published_at": "2026-12-29T06:00:00+00:00",
         "first_seen_at": "2026-12-29T06:01:00+00:00",
     }
@@ -191,6 +195,102 @@ class CandidateSourcesTests(unittest.TestCase):
         self.assertEqual(len(state["entries"]), cs.MAX_ENTRIES)
         self.assertEqual(state["entries"][0]["key"], "x:top_handle")
         self.assertEqual(state["entries"][0]["status"], "recommended")
+
+    # (e) Hebrew-language gate: only Hebrew-language / Israeli items qualify ----------------
+    def test_pure_english_item_is_ignored(self):
+        # FRANCE 24 English / pure English item -> must NOT be tracked
+        items = [
+            yt_item("yt_en1", "UCfrance24english00000001", "FRANCE 24 English", priority="critical",
+                    title="Iran tensions rise in Strait of Hormuz",
+                    summary="Tensions rise in the Strait of Hormuz as Iran threatens shipping."),
+            x_item("x_en1", "english_handle", priority="high", source_name="Mario Nawfal",
+                   title="Iran tensions rise in Strait of Hormuz",
+                   summary="Iran tensions rise in Strait of Hormuz after naval incidents."),
+        ]
+        state = cs.update_state({"sequence": 0, "entries": []}, items, self.known, self.now)
+        self.assertEqual(state["entries"], [])
+        self.assertEqual(state["total_tracked"], 0)
+
+    def test_hebrew_item_is_tracked(self):
+        items = [
+            x_item("x_he1", "hebrew_handle", priority="critical", source_name="ערוץ חדשות",
+                   title="דיווח: תקיפה בלבנון", summary="דיווח: תקיפה בלבנון"),
+        ]
+        state = cs.update_state({"sequence": 0, "entries": []}, items, self.known, self.now)
+        self.assertEqual(len(state["entries"]), 1)
+        self.assertEqual(state["entries"][0]["key"], "x:hebrew_handle")
+        self.assertEqual(state["entries"][0]["count"], 1)
+        self.assertEqual(state["entries"][0]["status"], "watching")
+
+    def test_hebrew_youtube_channel_with_hebrew_description_is_tracked(self):
+        items = [yt_item("yt_he1", "UChebrewchannel000000001", "ערוץ חדש", priority="critical",
+                         title="דיווח: תקיפה בלבנון",
+                         summary="דיווח ראשוני: תקיפה בלבנון, פרטים נוספים בהמשך")]
+        state = cs.update_state({"sequence": 0, "entries": []}, items, self.known, self.now)
+        self.assertEqual(len(state["entries"]), 1)
+        self.assertEqual(state["entries"][0]["key"], "yt:UChebrewchannel000000001")
+
+    def test_non_hebrew_outlet_with_localized_hebrew_title_is_ignored(self):
+        # YouTube machine-translates titles into Hebrew: the outlet blocklist and the
+        # YouTube description rule must still drop these English outlets.
+        items = [
+            yt_item("yt_f24a", "UCQfwfsi5VrQ8yKZ-UWmAEFg", "FRANCE 24 English", priority="critical",
+                    title="תקיפה ישראלית הרגה מפקד חיזבאללה",
+                    summary="Israel is vowing to continue its strikes after killing Hezbollah's chief."),
+            yt_item("yt_nyp1", "UCrvhNP_lWuPIP6QZzJmM-bw", "New York Post", priority="critical",
+                    title="כאוס בלבנון: קבוצות חיזבאללה הציתו שריפות",
+                    summary="Hezbollah supporters choked off Beirut's airport road Saturday."),
+            yt_item("yt_fox1", "UCXIJgqnII2ZOINSWNOGFThA", "Fox News", priority="high",
+                    title="צפו: הפגנות אלימות נגד הממשלה נמשכות בישראל",
+                    summary="ראש ממשלת ישראל מדבר בגלוי נגד העימותים האלימים בתל אביב"),
+            yt_item("yt_ntd1", "UC8Ioh4atNDO5a0Vy2qFmauQ", "NTD", priority="critical",
+                    title="אייזנקוט עשוי שלא להבין את טראמפ", summary="#איראן #נתניהו נשיא ארה\"ב דונלד"),
+        ]
+        state = cs.update_state({"sequence": 0, "entries": []}, items, self.known, self.now)
+        self.assertEqual(state["entries"], [])
+        self.assertEqual(state["total_tracked"], 0)
+
+    def test_youtube_hebrew_title_with_english_description_is_ignored(self):
+        items = [yt_item("yt_mix1", "UCsomeenglishchannel00001", "Some World News", priority="critical",
+                         title="דיווח: תקיפה בלבנון",
+                         summary="Israeli strikes hit targets in Lebanon overnight, officials say.")]
+        state = cs.update_state({"sequence": 0, "entries": []}, items, self.known, self.now)
+        self.assertEqual(state["entries"], [])
+
+    def test_single_hebrew_letter_and_persian_translation_do_not_qualify(self):
+        items = [
+            # one stray Hebrew letter is not Hebrew text
+            x_item("x_stray1", "stray_handle", priority="high", source_name="World Wire",
+                   title="Iran tensions rise in Strait of Hormuz א",
+                   summary="Iran tensions rise in Strait of Hormuz after naval incidents"),
+            # Persian translation fields are never consulted
+            x_item("x_fa1", "fa_handle", priority="high", source_name="World Wire",
+                   title="Iran tensions rise in Strait of Hormuz",
+                   summary="Iran tensions rise in Strait of Hormuz after naval incidents",
+                   title_fa="דיווח: תקיפה בלבנון"),
+        ]
+        state = cs.update_state({"sequence": 0, "entries": []}, items, self.known, self.now)
+        self.assertEqual(state["entries"], [])
+        self.assertTrue(cs.qualifies_hebrew_language(
+            x_item("x_ok", "h", title="דיווח: תקיפה בלבנון")))
+        self.assertFalse(cs.qualifies_hebrew_language(
+            x_item("x_no", "h", title="Iran tensions rise in Strait of Hormuz")))
+
+    def test_reseed_drops_old_non_hebrew_entries_and_bumps_sequence(self):
+        old_state = {"sequence": 1, "entries": [{
+            "source_type": "youtube", "key": "yt:UColdoutlet", "handle_or_id": "UColdoutlet",
+            "name": "FRANCE 24 English", "url": "", "item_ids": ["yt_old1", "yt_old2"],
+            "count": 2, "critical_count": 2, "high_count": 0, "categories": {},
+            "status": "watching",
+        }]}
+        items = [x_item("x_he2", "heb_handle", title="דיווח: תקיפה בלבנון", summary="דיווח: תקיפה בלבנון")]
+        # reseed: start from empty entries but keep the previous sequence -> bumps to 2
+        state = cs.update_state(
+            {"sequence": int(old_state["sequence"]), "entries": []}, items, self.known, self.now
+        )
+        self.assertEqual(state["sequence"], 2)
+        self.assertEqual([e["key"] for e in state["entries"]], ["x:heb_handle"])
+        self.assertNotIn("yt:UColdoutlet", [e["key"] for e in state["entries"]])
 
 
 if __name__ == "__main__":

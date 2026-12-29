@@ -13,6 +13,19 @@ How it works
   into `build_candidate_update()`.
 * Only items with priority in ("critical", "high") are considered; ⚪ supplemental
   (and 🟡 medium) items are ignored.
+* Hebrew-language gate (only Hebrew / Israeli items qualify):
+    - The item's ORIGINAL text — `title_orig` / `original_title` / `title` /
+      `summary_orig` / `summary` / `text` (never the Persian `*_fa` translations) —
+      must contain Hebrew letters (at least 2 letters from [\u05D0-\u05EA], i.e.
+      inside the [\u0590-\u05FF] block, so a stray symbol cannot pass).
+    - Obviously non-Hebrew English/international outlets (FRANCE 24 English,
+      New York Post, Associated Press, Reuters, USA TODAY, Fox News, NTD,
+      Times Now, ...) are excluded by an explicit outlet blocklist: YouTube
+      machine-localizes their video titles into Hebrew, so the Hebrew-script
+      requirement alone is not enough to drop them.
+    - For YouTube items YouTube also machine-translates the title, so when the
+      channel wrote a description (`summary` / `summary_orig` / `text`) it must
+      be Hebrew too; an English description marks the channel as non-Hebrew.
 * Known sources are skipped:
     - X: lowercase handles from `collector/sources_x.json` (161)
     - YouTube: channel IDs + normalized names/handles from `collector/sources_config.json` (27)
@@ -32,6 +45,8 @@ How it works
 Standalone usage (seed / manual re-scan of the current feed):
     python3 collector/candidate_sources.py            # update data files from data/feed.json
     python3 collector/candidate_sources.py --dry-run  # print summary only, write nothing
+    python3 collector/candidate_sources.py --reseed   # clean rebuild from scratch (drops old entries,
+                                                      # bumps sequence above the previous state)
 """
 
 from __future__ import annotations
@@ -77,12 +92,57 @@ X_RESERVED_HANDLES = {
     "notifications", "messages", "settings", "login", "signup", "tos", "privacy",
 }
 
+# --------------------------------------------------------------------------- #
+# Hebrew-language gate: only Hebrew-language / Israeli items qualify
+# --------------------------------------------------------------------------- #
+# Hebrew letters (א..ת) = the letter range inside the Hebrew Unicode block [\u0590-\u05FF].
+# Counting only letters (not points/punctuation such as ״ or ־) makes sure a stray symbol
+# can never satisfy the gate.
+HEBREW_LETTER_RE = re.compile(r"[\u05D0-\u05EA]")
+MIN_HEBREW_LETTERS = 2
+
+# Original-language text fields of a feed item. NEVER the Persian translations
+# (`title_fa` / `summary_fa`) and never `source_name` (a Hebrew display name does
+# not make an English-language item Hebrew). In data/feed.json the real field
+# names are `title` (original title / first line) and `summary` (original body).
+ORIGINAL_TEXT_FIELDS: Tuple[str, ...] = (
+    "title_orig", "original_title", "title", "summary_orig", "summary", "text",
+)
+# Body / description fields checked for YouTube items (title is machine-localized
+# into Hebrew by YouTube, the description stays in the channel's own language).
+DESCRIPTION_FIELDS: Tuple[str, ...] = ("summary_orig", "summary", "text")
+
+# Obviously non-Hebrew English/international outlets that must NEVER be tracked as
+# candidate Hebrew sources. Normalized `source_name` (lowercase, NFKC, @ stripped).
+# They are named explicitly because YouTube auto-translates their titles into Hebrew,
+# so the Hebrew-script requirement alone lets them through (their descriptions are
+# English — caught too by the YouTube description rule below).
+NON_HEBREW_OUTLET_NAMES = {
+    # named in the mission brief
+    "france 24 english", "france 24", "france24 english", "new york post",
+    "associated press", "ap news", "reuters", "usa today", "fox news", "ntd",
+    "times now",
+    # other English / international outlets observed in data/feed.json
+    "nbc news", "i24news english", "midday india", "mirror now", "et now world",
+    "international news wire", "ndtv world", "tbn israel", "all israel news", "fold",
+    "haaretz.com",
+    # other major English-language outlets (defensive)
+    "bbc news", "cnn", "sky news", "sky news australia", "al jazeera english",
+    "al arabiya english", "alarabiya english", "dw news", "trt world",
+    "the times of israel", "times of israel", "the jerusalem post", "jerusalem post",
+    "jpost.com", "the washington post", "washington post", "the guardian", "newsweek",
+    "bloomberg", "cnbc", "abc news", "cbs news", "israel national news",
+    "arutz sheva english",
+}
+
 NOTE_FA = (
     "منابع کاندیدای کشف‌شدهٔ خودکار: حساب‌های ایکس یا کانال‌های یوتیوب تازه‌ای که در فهرست منابع تأییدشده "
     "(sources_x.json / sources_config.json) نیستند ولی ویدئوی واجد شرایط 🔴 فوق‌العاده مهم یا 🟠 بسیار مهم "
     "تولید کرده‌اند. هر منبع با کلید یکتا (x:handle یا yt:channel_id/name) ردیابی می‌شود؛ هر item_id فقط یک بار "
     "شمرده می‌شود. با رسیدن به ۳ ویدئوی متمایز 🔴/🟠 وضعیت به «recommended» (پیشنهاد افزودن به منابع تأییدشده) "
-    "تغییر می‌کند و پیش از آن «watching» است."
+    "تغییر می‌کند و پیش از آن «watching» است. فقط مواردی راه می‌یابند که متن اصلی‌شان (عنوان/متن اصلی، نه ترجمهٔ "
+    "فارسی) حروف عبری داشته باشد؛ منابع غیرعبری‌زبان انگلیسی/بین‌المللی (France 24 English، New York Post، "
+    "Associated Press، Reuters، USA TODAY، Fox News، NTD، Times Now و ...) کنار گذاشته می‌شوند."
 )
 
 
@@ -171,6 +231,67 @@ def build_known_sets(cfg: Optional[Dict[str, Any]], sources_x: Optional[Dict[str
             if h:
                 yt_names.add(normalize_name(h))
     return {"x_handles": x_handles, "yt_channel_ids": yt_ids, "yt_names": yt_names}
+
+
+# --------------------------------------------------------------------------- #
+# Hebrew-language gate
+# --------------------------------------------------------------------------- #
+def count_hebrew_letters(value: Any) -> int:
+    """Number of Hebrew letters (א..ת) in a text value."""
+    return len(HEBREW_LETTER_RE.findall(str(value or "")))
+
+
+def item_has_hebrew_text(item: Dict[str, Any]) -> bool:
+    """True when the item's ORIGINAL title/text contains Hebrew letters (>= 2).
+
+    Checked over `title_orig` / `original_title` / `title` / `summary_orig` /
+    `summary` / `text` only (original language fields present in data/feed.json);
+    the Persian `*_fa` translations are never consulted.
+    """
+    for field in ORIGINAL_TEXT_FIELDS:
+        val = item.get(field)
+        if isinstance(val, str) and count_hebrew_letters(val) >= MIN_HEBREW_LETTERS:
+            return True
+    return False
+
+
+def is_non_hebrew_outlet(item: Dict[str, Any]) -> bool:
+    """True for obviously non-Hebrew English/international outlets (by source name)."""
+    name = normalize_name(item.get("source_name"))
+    if name and name in NON_HEBREW_OUTLET_NAMES:
+        return True
+    for field in ("x_handle", "author_handle", "screen_name"):
+        h = clean_handle(item.get(field))
+        if h and h.lower() in NON_HEBREW_OUTLET_NAMES:
+            return True
+    return False
+
+
+def youtube_description_is_non_hebrew(item: Dict[str, Any]) -> bool:
+    """YouTube localizes the title into Hebrew — a non-Hebrew description gives it away.
+
+    Only for YouTube items that carry a non-empty description (`summary_orig` /
+    `summary` / `text`): the description must contain Hebrew letters. An empty
+    description is fine (it does not contradict Hebrew).
+    """
+    if str(item.get("source_type") or "").strip().lower() != "youtube":
+        return False
+    for field in DESCRIPTION_FIELDS:
+        val = item.get(field)
+        if isinstance(val, str) and val.strip():
+            return count_hebrew_letters(val) < MIN_HEBREW_LETTERS
+    return False
+
+
+def qualifies_hebrew_language(item: Dict[str, Any]) -> bool:
+    """Hebrew-language gate: only Hebrew-language / Israeli items qualify."""
+    if not item_has_hebrew_text(item):
+        return False
+    if is_non_hebrew_outlet(item):
+        return False
+    if youtube_description_is_non_hebrew(item):
+        return False
+    return True
 
 
 # --------------------------------------------------------------------------- #
@@ -361,6 +482,8 @@ def update_state(
         item_id = str(it.get("id") or "").strip()
         if not item_id:
             continue
+        if not qualifies_hebrew_language(it):
+            continue  # non-Hebrew item / non-Hebrew outlet -> never a candidate source
         ident = source_identity(it)
         if not ident or is_known_source(ident, known):
             continue
@@ -545,6 +668,12 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
     p.add_argument("--config", default=str(CONFIG_PATH), help="sources_config.json path")
     p.add_argument("--sources-x", default=str(SOURCES_X_PATH), help="sources_x.json path")
     p.add_argument("--dry-run", action="store_true", help="print summary without writing anything")
+    p.add_argument(
+        "--reseed",
+        action="store_true",
+        help="ignore existing entries and rebuild the state from scratch over the feed, "
+        "keeping sequence strictly above the current one so the clean state wins over the old mirror",
+    )
     p.add_argument("--top", type=int, default=TOP_RECOMMENDED_LIMIT, help="how many top recommended entries to print")
     return p.parse_args(argv)
 
@@ -557,7 +686,26 @@ def main(argv: Optional[List[str]] = None) -> int:
     items = feed.get("items", []) if isinstance(feed, dict) else []
     cfg = load_json(Path(args.config), {})
     sources_x = load_json(Path(args.sources_x), {})
-    result = build_candidate_update(items, cfg=cfg, sources_x=sources_x, data_dir=data_dir)
+    if args.reseed:
+        # Clean re-seed: drop every existing entry (file + stats mirror), re-scan the
+        # current feed once, and bump the sequence above the previous state so this
+        # clean Hebrew-only state wins over the old mirror.
+        prev = load_state(data_dir=data_dir)
+        prev_seq = int(prev.get("sequence") or 0)
+        state = update_state(
+            {"sequence": prev_seq, "entries": []},
+            items,
+            build_known_sets(cfg, sources_x),
+            now_iso=iso_utc(),
+        )
+        result = {
+            "state": state,
+            "summary": summarize(state),
+            "mirror": build_mirror(state),
+            "updated_utc": state["updated_at_utc"],
+        }
+    else:
+        result = build_candidate_update(items, cfg=cfg, sources_x=sources_x, data_dir=data_dir)
     state, summary, mirror = result["state"], result["summary"], result["mirror"]
 
     if not args.dry_run:

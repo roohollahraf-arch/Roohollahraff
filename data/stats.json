@@ -1,53 +1,53 @@
 {
- "last_run_utc": "2026-12-29T21:31:16+00:00",
- "last_run_tehran": "2026-12-30T01:01:16+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۰۱:۰۱",
- "last_successful_run_utc": "2026-12-29T21:31:16+00:00",
- "last_successful_run_tehran": "2026-12-30T01:01:16+03:30",
- "duration_seconds": 47.97,
+ "last_run_utc": "2026-12-29T22:28:01+00:00",
+ "last_run_tehran": "2026-12-30T01:58:01+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۰۱:۵۸",
+ "last_successful_run_utc": "2026-12-29T22:28:01+00:00",
+ "last_successful_run_tehran": "2026-12-30T01:58:01+03:30",
+ "duration_seconds": 44.46,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
  "total_items": 500,
- "new_items_this_run": 17,
- "fetched_items_this_run": 885,
+ "new_items_this_run": 9,
+ "fetched_items_this_run": 906,
  "by_source_type": {
-  "x": 396,
-  "youtube": 104
+  "x": 398,
+  "youtube": 102
  },
  "by_category": {
-  "internal": 340,
-  "resistance": 62,
+  "internal": 343,
+  "resistance": 60,
   "conflict": 32,
   "expose": 29,
-  "intel": 24,
+  "intel": 23,
   "iran": 10,
   "cyber": 3
  },
  "by_priority": {
-  "high": 226,
-  "critical": 149,
+  "high": 227,
+  "critical": 148,
   "supplemental": 125
  },
  "by_translation_source": {
   "google_free": 500
  },
  "last_24h": {
-  "total": 480,
+  "total": 479,
   "by_priority": {
-   "high": 215,
+   "high": 213,
    "critical": 142,
-   "supplemental": 123
+   "supplemental": 124
   },
   "by_category": {
-   "internal": 329,
-   "resistance": 58,
+   "internal": 331,
+   "resistance": 54,
    "conflict": 31,
    "expose": 28,
-   "intel": 22,
+   "intel": 23,
    "iran": 10,
    "cyber": 2
   },
   "by_source_type": {
-   "x": 381,
+   "x": 380,
    "youtube": 99
   }
  },
@@ -71,20 +71,20 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 178,
+ "x_twikit_items": 198,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 2,
-  "tier2_cursor": 2,
+  "cursor": 0,
+  "tier2_cursor": 0,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 4,
-  "runs": 4,
+  "sequence": 5,
+  "runs": 5,
   "queries_per_run": 10,
   "handles_total": 161,
   "tier1_handles_total": 56,
@@ -93,9 +93,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_03",
+   "from_t2_04",
    "from_t2_05",
-   "from_t2_01",
-   "from_t2_02",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -105,9 +105,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_03",
+   "from_t2_04",
    "from_t2_05",
-   "from_t2_01",
-   "from_t2_02",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -119,14 +119,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_05",
-   "from_t2_01",
-   "from_t2_02"
+   "from_t2_03",
+   "from_t2_04",
+   "from_t2_05"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_05",
-   "from_t2_01",
-   "from_t2_02"
+   "from_t2_03",
+   "from_t2_04",
+   "from_t2_05"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -135,7 +135,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2026-12-29T21:31:16.092133+00:00",
+  "last_run_utc": "2026-12-29T22:28:01.641107+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -167,10 +167,10 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 2229,
-  "translated_this_run": 32,
+  "cache_entries": 2245,
+  "translated_this_run": 16,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 32,
+  "free_calls_this_run": 16,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 500
@@ -185,25 +185,25 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 2660,
+ "seen_ids_total": 2685,
  "dedup": {
-  "input_items": 630,
-  "output_items": 594,
-  "removed_this_run": 36,
-  "clusters_merged": 29,
+  "input_items": 620,
+  "output_items": 585,
+  "removed_this_run": 35,
+  "clusters_merged": 28,
   "cross_platform_clusters": 10,
   "removed_by_source_type": {
    "youtube": 20,
-   "x": 16
+   "x": 15
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس و یوتیوب: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
  "candidate_sources_summary": {
   "total_tracked": 200,
-  "recommended_count": 34,
-  "x_recommended_count": 34,
+  "recommended_count": 36,
+  "x_recommended_count": 36,
   "youtube_recommended_count": 0,
-  "watching_count": 166,
+  "watching_count": 164,
   "promotion_threshold": 3,
   "top_recommended": [
    {
@@ -420,8 +420,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 17,
-  "updated_at_utc": "2026-12-29T21:31:16+00:00",
+  "sequence": 18,
+  "updated_at_utc": "2026-12-29T22:28:01+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -943,6 +943,66 @@
    },
    {
     "source_type": "x",
+    "key": "x:mahapachisraeli",
+    "handle_or_id": "MahapachIsraeli",
+    "name": "מהפך ישראלי",
+    "url": "https://x.com/MahapachIsraeli",
+    "item_ids": [
+     "x_5bbff8d4c1409ec9",
+     "x_684abee8bcb5f825",
+     "x_72d98bd5dff155c1"
+    ],
+    "item_id_hashes": [
+     "399725231089174d",
+     "f78c213d8590a24e",
+     "dbb3f1618bc80e43"
+    ],
+    "count": 3,
+    "critical_count": 2,
+    "high_count": 1,
+    "categories": {
+     "intel": 2,
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T22:28:01+00:00",
+    "sample_title_fa": "حدس بزنید چه کسی دیگری درختان را روشن می کند؟ حامیان حزب الله عصر امروز در بیروت علیه دولت لبنان تظاهرات کردند.",
+    "sample_url": "https://x.com/MahapachIsraeli/status/2138029660214620431",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:ryabetz1",
+    "handle_or_id": "ryabetz1",
+    "name": "ryabetz",
+    "url": "https://x.com/ryabetz1",
+    "item_ids": [
+     "x_afc8c636a016e3db",
+     "x_7f742d0aedad0e7e",
+     "x_a70f9400e4db3257"
+    ],
+    "item_id_hashes": [
+     "c80401d691a7d6a8",
+     "2e653f1b6dbf2a08",
+     "b430f1db2de988cd"
+    ],
+    "count": 3,
+    "critical_count": 2,
+    "high_count": 1,
+    "categories": {
+     "internal": 2,
+     "expose": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T22:28:01+00:00",
+    "sample_title_fa": "بن کاسپیت را در مورد رئیس سابق موساد ددی بارنیا تماشا کنید/ گوش کنید.",
+    "sample_url": "https://x.com/ryabetz1/status/2137864111182557383",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:ziratnews",
     "handle_or_id": "ZiratNews",
     "name": "זירת החדשות",
@@ -1298,21 +1358,23 @@
     "item_ids": [
      "x_40cd90d6093e46c3",
      "x_b59015bb8a593fc8",
-     "x_6dd1989f554d73aa"
+     "x_6dd1989f554d73aa",
+     "x_b92855ff90ba6793"
     ],
     "item_id_hashes": [
      "02cac071d82e4100",
      "b3457536c970eac1",
-     "b71a22bbddf7ef3d"
+     "b71a22bbddf7ef3d",
+     "c55781d18e2580e3"
     ],
-    "count": 3,
+    "count": 4,
     "critical_count": 1,
-    "high_count": 2,
+    "high_count": 3,
     "categories": {
-     "internal": 3
+     "internal": 4
     },
     "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-29T18:40:17+00:00",
+    "last_seen_at": "2026-12-29T22:28:01+00:00",
     "sample_title_fa": "نظر: آنچه در 3 هفته گذشته در مرکز تل آویو رخ می دهد و اشاره به انتفاضه نتانیاهو سازمان یافته از بالا و بهم ریختن شین بت، پلیس اسرائیل و وزارت امنیت داخلی، امنیت شهروندان عرب و یهودی اسرائیل را به خطر می اندازد و آسیب جدی می زند، بسیار یادآو",
     "sample_url": "https://x.com/BaruchSharon1/status/2137906051840188708",
     "sample_priority": "critical",
@@ -1643,34 +1705,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:ryabetz1",
-    "handle_or_id": "ryabetz1",
-    "name": "ryabetz",
-    "url": "https://x.com/ryabetz1",
-    "item_ids": [
-     "x_afc8c636a016e3db",
-     "x_7f742d0aedad0e7e"
-    ],
-    "item_id_hashes": [
-     "c80401d691a7d6a8",
-     "2e653f1b6dbf2a08"
-    ],
-    "count": 2,
-    "critical_count": 2,
-    "high_count": 0,
-    "categories": {
-     "internal": 1,
-     "expose": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T12:45:20+00:00",
-    "sample_title_fa": "بن کاسپیت را در مورد رئیس سابق موساد ددی بارنیا تماشا کنید/ گوش کنید.",
-    "sample_url": "https://x.com/ryabetz1/status/2137864111182557383",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:shiritc",
     "handle_or_id": "Shiritc",
     "name": "שירית אביטן כהן Shirit Avitan Cohen",
@@ -1918,28 +1952,26 @@
    },
    {
     "source_type": "x",
-    "key": "x:mahapachisraeli",
-    "handle_or_id": "MahapachIsraeli",
-    "name": "מהפך ישראלי",
-    "url": "https://x.com/MahapachIsraeli",
+    "key": "x:israelmatzav",
+    "handle_or_id": "IsraelMatzav",
+    "name": "(((IsraelMatzav)))",
+    "url": "https://x.com/IsraelMatzav",
     "item_ids": [
-     "x_5bbff8d4c1409ec9",
-     "x_684abee8bcb5f825"
+     "x_ac8ef1fced0df530"
     ],
     "item_id_hashes": [
-     "399725231089174d",
-     "f78c213d8590a24e"
+     "1f12d3be7ec35ef5"
     ],
-    "count": 2,
+    "count": 1,
     "critical_count": 1,
-    "high_count": 1,
+    "high_count": 0,
     "categories": {
-     "intel": 2
+     "intel": 1
     },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "مصاحبه ددی بارنیا در «اودا» بیشتر غم انگیز بود. مایه تاسف است که ببینیم این مؤسسه در دوره بیبیسم کجا رو به وخامت گذاشت. اما آنچه بیش از همه ظالمانه است، تلاش بارنیا برای کاهش دستاوردهای اطلاعاتی قطر (با هدایت ایران) در معرفی عواملی است که ت",
-    "sample_url": "https://x.com/MahapachIsraeli/status/2137606301790199826",
+    "first_seen_at": "2026-12-29T22:28:01+00:00",
+    "last_seen_at": "2026-12-29T22:28:01+00:00",
+    "sample_title_fa": "نخست وزیر آیزنکوت از مقر شین بت بازدید کرد و گفت: من به رئیس شین بت اعتماد دارم.",
+    "sample_url": "https://x.com/IsraelMatzav/status/2138038437471228303",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -3370,6 +3402,33 @@
    },
    {
     "source_type": "x",
+    "key": "x:winnierottem",
+    "handle_or_id": "WinnieRottem",
+    "name": "🇺🇸 Winnie 🇮🇱",
+    "url": "https://x.com/WinnieRottem",
+    "item_ids": [
+     "x_355d68cc34c9948e",
+     "x_e55684861dffa96b"
+    ],
+    "item_id_hashes": [
+     "3162817cddeff6be",
+     "d4625723dcfc1a8d"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2026-12-29T16:40:22+00:00",
+    "last_seen_at": "2026-12-29T22:28:01+00:00",
+    "sample_title_fa": "مبارزات انتخاباتی نتانیاهو",
+    "sample_url": "https://x.com/WinnieRottem/status/2138035522656170220",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:rinse_639",
     "handle_or_id": "rinse_639",
     "name": "rinse_639",
@@ -3585,6 +3644,81 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "به مرز استقامت رسیده ایم. دیگر نمی توان مجروحان و مجروحان ارتش اسرائیل را که جان و جان خود را فدای ما کردند، اینگونه ذلیل، ذلیل و متلاشی شده دید. دیگر تحمل آن غیرممکن است. بله. به خیابان ها بیایید. حامیان حماس کشور ما را فتح کرده اند.",
     "sample_url": "https://x.com/mendi_eilat/status/2137607090285727757",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:bsimanovsky",
+    "handle_or_id": "BSimanovsky",
+    "name": "בן סימנובסקי Ben Simanovsky",
+    "url": "https://x.com/BSimanovsky",
+    "item_ids": [
+     "x_3350562a0c1f8072"
+    ],
+    "item_id_hashes": [
+     "a049fdf0b2a82180"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T22:28:01+00:00",
+    "last_seen_at": "2026-12-29T22:28:01+00:00",
+    "sample_title_fa": "ماجرای «آماده و لباس پوش» یایر گولان امروز به دیوان عالی کشور رسید: درخواست سارا نتانیاهو برای رد دعوای افترا علیه او رد شد و این شکایت مشخص خواهد شد.",
+    "sample_url": "https://x.com/BSimanovsky/status/2138032195784643044",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:hadarse",
+    "handle_or_id": "hadarse",
+    "name": "הדר סגל Hadar Segal 🇮🇱",
+    "url": "https://x.com/hadarse",
+    "item_ids": [
+     "x_70aea765f64216c0"
+    ],
+    "item_id_hashes": [
+     "3ae5a7ceef90a1a9"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T22:28:01+00:00",
+    "last_seen_at": "2026-12-29T22:28:01+00:00",
+    "sample_title_fa": "رفیع بن شطریت، عضو کنست،",
+    "sample_url": "https://x.com/hadarse/status/2138032130433134842",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:thevortex50",
+    "handle_or_id": "thevortex50",
+    "name": "no man's land",
+    "url": "https://x.com/thevortex50",
+    "item_ids": [
+     "x_de690e1d8bbc85e7"
+    ],
+    "item_id_hashes": [
+     "37bcc64802d15d84"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T22:28:01+00:00",
+    "last_seen_at": "2026-12-29T22:28:01+00:00",
+    "sample_title_fa": "اعضای ائتلاف، در اینجا برای شما درسی است که در مقابل تحریکات و اوباش نتانیاهو و بن گویر مرد باشید.",
+    "sample_url": "https://x.com/thevortex50/status/2138027047499043186",
     "sample_priority": "high",
     "status": "watching"
    },
@@ -4260,31 +4394,6 @@
     "last_seen_at": "2026-12-29T16:40:22+00:00",
     "sample_title_fa": "شما یک استثمار بدبینانه از افرادی انجام می دهید که در شیفت رقت بار شما در روحشان صدمه دیده است!",
     "sample_url": "https://x.com/tweet202010/status/2137948158575448572",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:winnierottem",
-    "handle_or_id": "WinnieRottem",
-    "name": "🇺🇸 Winnie 🇮🇱",
-    "url": "https://x.com/WinnieRottem",
-    "item_ids": [
-     "x_355d68cc34c9948e"
-    ],
-    "item_id_hashes": [
-     "3162817cddeff6be"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T16:40:22+00:00",
-    "last_seen_at": "2026-12-29T16:40:22+00:00",
-    "sample_title_fa": "مبارزات انتخاباتی نتانیاهو زمانی که برای او مناسب باشد",
-    "sample_url": "https://x.com/WinnieRottem/status/2137943659840671897",
     "sample_priority": "high",
     "status": "watching"
    },
@@ -5637,108 +5746,8 @@
     "sample_url": "https://x.com/izl406507/status/2137689658972578094",
     "sample_priority": "high",
     "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:jakevil7",
-    "handle_or_id": "JakeVil7",
-    "name": "Adam🌩️🇮🇱",
-    "url": "https://x.com/JakeVil7",
-    "item_ids": [
-     "x_73877a2a8d12aed2"
-    ],
-    "item_id_hashes": [
-     "bc05c2331c2c136e"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "من ویدیو را می بینم و فکر می کنم چقدر دیوانه کننده است که چنین فردی از دوست بزرگ ما قدرت و نفوذ می گیرد.",
-    "sample_url": "https://x.com/JakeVil7/status/2137679362522570863",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:knkuwari",
-    "handle_or_id": "knkuwari",
-    "name": "خالد الكواري Khalid Al kuwari",
-    "url": "https://x.com/knkuwari",
-    "item_ids": [
-     "x_677bb0777ca83a69"
-    ],
-    "item_id_hashes": [
-     "1776a6bbcf0f4337"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "نتانیاهو دلیل پایان اسرائیل خواهد بود.",
-    "sample_url": "https://x.com/knkuwari/status/2137660389051777102",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:matityayuv60128",
-    "handle_or_id": "MatityaYuv60128",
-    "name": "yuval matitya",
-    "url": "https://x.com/MatityaYuv60128",
-    "item_ids": [
-     "x_772ff2c8877751c2"
-    ],
-    "item_id_hashes": [
-     "d56709ceb261f42d"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "intel": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "او پس از افشای مشخصات یکی از اعضای شین بت بر خلاف قانون تحت پیگرد قانونی قرار می گیرد، پس از محکومیت، ننگ بر پیشانی او زده می شود و نمی تواند به عنوان وزیر در هیچ مجموعه سیاسی انتخاب شود.",
-    "sample_url": "https://x.com/MatityaYuv60128/status/2137599826258972771",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:moshefeiglin",
-    "handle_or_id": "moshefeiglin",
-    "name": "משה פייגלין Moshe Feiglin",
-    "url": "https://x.com/moshefeiglin",
-    "item_ids": [
-     "x_3b0164f74db912aa"
-    ],
-    "item_id_hashes": [
-     "729a1421f1094229"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "گادی آیزنکوت، چرا پلیس ده ها نارنجک شوکر به سمت معترضان در جاده ای که قبلا مسدود شده بود پرتاب کرد؟",
-    "sample_url": "https://x.com/moshefeiglin/status/2137639729017332219",
-    "sample_priority": "high",
-    "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-29T21:31:16+00:00"
+ "candidate_sources_updated_utc": "2026-12-29T22:28:01+00:00"
 }

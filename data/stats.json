@@ -1,54 +1,54 @@
 {
- "last_run_utc": "2026-12-29T09:44:27+00:00",
- "last_run_tehran": "2026-12-29T13:14:27+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۸ ۱۳:۱۴",
- "last_successful_run_utc": "2026-12-29T09:44:27+00:00",
- "last_successful_run_tehran": "2026-12-29T13:14:27+03:30",
- "duration_seconds": 58.32,
+ "last_run_utc": "2026-12-29T10:44:13+00:00",
+ "last_run_tehran": "2026-12-29T14:14:13+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۸ ۱۴:۱۴",
+ "last_successful_run_utc": "2026-12-29T10:44:13+00:00",
+ "last_successful_run_tehran": "2026-12-29T14:14:13+03:30",
+ "duration_seconds": 47.12,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
  "total_items": 500,
- "new_items_this_run": 55,
- "fetched_items_this_run": 878,
+ "new_items_this_run": 32,
+ "fetched_items_this_run": 879,
  "by_source_type": {
-  "x": 276,
-  "youtube": 224
+  "x": 294,
+  "youtube": 206
  },
  "by_category": {
-  "internal": 322,
+  "internal": 319,
   "resistance": 63,
-  "intel": 43,
-  "conflict": 27,
-  "expose": 26,
+  "intel": 42,
+  "expose": 29,
+  "conflict": 28,
   "iran": 13,
   "cyber": 6
  },
  "by_priority": {
-  "high": 219,
-  "critical": 182,
-  "supplemental": 99
+  "high": 226,
+  "critical": 183,
+  "supplemental": 91
  },
  "by_translation_source": {
   "google_free": 500
  },
  "last_24h": {
-  "total": 370,
+  "total": 397,
   "by_priority": {
-   "high": 183,
-   "critical": 125,
-   "supplemental": 62
+   "high": 198,
+   "critical": 134,
+   "supplemental": 65
   },
   "by_category": {
-   "internal": 248,
-   "resistance": 48,
-   "intel": 29,
-   "expose": 19,
-   "conflict": 16,
+   "internal": 269,
+   "resistance": 49,
+   "intel": 30,
+   "expose": 21,
+   "conflict": 18,
    "iran": 7,
    "cyber": 3
   },
   "by_source_type": {
-   "x": 256,
-   "youtube": 114
+   "x": 277,
+   "youtube": 120
   }
  },
  "sources": {
@@ -71,28 +71,28 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 182,
+ "x_twikit_items": 180,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. در هر اجرا ۷ کوئری موضوعی گسترده + ۳ دستهٔ from: (از ۸ دستهٔ ۴۸۰ کاراکتری که همهٔ حساب‌های تأییدشده را پوشش می‌دهند) با چرخش قطعی cursor اجرا می‌شود؛ در صورت ۴۲۹ دسته‌های اختیاری باقی‌مانده به اجرای بعد موکول می‌شوند.",
  "x_twikit_rotation": {
-  "cursor": 1,
+  "cursor": 4,
   "batch_count": 8,
   "batches_per_run": 3,
-  "sequence": 3,
-  "runs": 3,
+  "sequence": 4,
+  "runs": 4,
   "handles_total": 161,
   "last_selected_ids": [
-   "from_batch_07",
-   "from_batch_08",
-   "from_batch_01"
+   "from_batch_02",
+   "from_batch_03",
+   "from_batch_04"
   ],
   "last_completed_ids": [
-   "from_batch_07",
-   "from_batch_08",
-   "from_batch_01"
+   "from_batch_02",
+   "from_batch_03",
+   "from_batch_04"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2026-12-29T09:44:27.534149+00:00",
+  "last_run_utc": "2026-12-29T10:44:13.343726+00:00",
   "note_fa": "چرخش دسته‌های from: (پوشش همهٔ حساب‌های تأییدشده) — cursor بعد از هر اجرا به اندازهٔ دسته‌های واقعاً مصرف‌شده جلو می‌رود و با رسیدن به ۴۲۹ متوقف می‌شود تا اجرای بعد ادامه دهد."
  },
  "x_free_search": {
@@ -124,10 +124,10 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 1557,
-  "translated_this_run": 89,
+  "cache_entries": 1610,
+  "translated_this_run": 53,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 89,
+  "free_calls_this_run": 53,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 500
@@ -142,13 +142,13 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 1845,
+ "seen_ids_total": 1905,
  "candidate_sources_summary": {
-  "total_tracked": 137,
+  "total_tracked": 143,
   "recommended_count": 9,
   "x_recommended_count": 9,
   "youtube_recommended_count": 0,
-  "watching_count": 128,
+  "watching_count": 134,
   "promotion_threshold": 3,
   "top_recommended": [
    {
@@ -281,8 +281,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 5,
-  "updated_at_utc": "2026-12-29T09:44:27+00:00",
+  "sequence": 6,
+  "updated_at_utc": "2026-12-29T10:44:13+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -643,6 +643,60 @@
    },
    {
     "source_type": "x",
+    "key": "x:hamoked_il",
+    "handle_or_id": "hamoked_il",
+    "name": "חדשות המוקד",
+    "url": "https://x.com/hamoked_il",
+    "item_ids": [
+     "x_a6f01ec320b0a3f5",
+     "x_ccea75405eda56d8"
+    ],
+    "item_id_hashes": [
+     "3f06b11838e9bd4e",
+     "d09a223ba806fb8d"
+    ],
+    "count": 2,
+    "critical_count": 1,
+    "high_count": 1,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T10:44:13+00:00",
+    "sample_title_fa": "اسرائیل کوهن: نخست وزیر آیزنکوت با مشاهده شکاف در مردم در پس زمینه اعتراضات، تلاش ایران برای تحریک آنلاین را تشخیص می دهد.",
+    "sample_url": "https://x.com/hamoked_il/status/2137853648096870489",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yemin_blikud",
+    "handle_or_id": "yemin_blikud",
+    "name": "הימנים בליכוד",
+    "url": "https://x.com/yemin_blikud",
+    "item_ids": [
+     "x_423441d595789bb3",
+     "x_9c911611f25a541f"
+    ],
+    "item_id_hashes": [
+     "9f97d87e202d8334",
+     "abc7a94a3c3c4cab"
+    ],
+    "count": 2,
+    "critical_count": 1,
+    "high_count": 1,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T10:44:13+00:00",
+    "sample_title_fa": "یانون ماگال گفت‌وگو با وزیر سابقی را که با نخست‌وزیر گادی آیزنکوت در تماس است، بازگو می‌کند. وقتی ماگال از او پرسید که چرا آیزنکوت با نتانیاهو یک دولت وحدت تشکیل نمی دهد، او پاسخ داد: \"او تمام انرژی اتاق را می بلعد.\"",
+    "sample_url": "https://x.com/yemin_blikud/status/2137788605816836122",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:mahapachisraeli",
     "handle_or_id": "MahapachIsraeli",
     "name": "מהפך ישראלי",
@@ -693,6 +747,56 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "سپاه پاسداران: انفجار در دو نفتکش دیگر در غرب تنگه هرمز",
     "sample_url": "https://x.com/Saher_News_24_7/status/2136777838304923817",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:contentonow1",
+    "handle_or_id": "contentonow1",
+    "name": "קונטנטו נאו - מו\"ל נתנאל סמריק",
+    "url": "https://x.com/contentonow1",
+    "item_ids": [
+     "x_4e60b4c61859d2f5"
+    ],
+    "item_id_hashes": [
+     "46735ef4f99976ec"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "conflict": 1
+    },
+    "first_seen_at": "2026-12-29T10:44:13+00:00",
+    "last_seen_at": "2026-12-29T10:44:13+00:00",
+    "sample_title_fa": "دنی یاتوم، رئیس سابق موساد، سکوت خود را می شکند و به آغاز جنگ یوم کیپور باز می گردد: \"اطلاعات این بود که اگر جنگی در می گرفت، ساعت شش بعد از ظهر شروع می شد. جنگ به طور غیرمنتظره ای در ساعت دو شروع شد. گردان مورد حمله امواج هواپیماهای مصری ق",
+    "sample_url": "https://x.com/contentonow1/status/2137861152818479600",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yarivop",
+    "handle_or_id": "yarivop",
+    "name": "יריב אופנהיימר",
+    "url": "https://x.com/yarivop",
+    "item_ids": [
+     "x_3565b52420fdb09c"
+    ],
+    "item_id_hashes": [
+     "005c67a30bfe1ba7"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T10:44:13+00:00",
+    "last_seen_at": "2026-12-29T10:44:13+00:00",
+    "sample_title_fa": "نتانیاهو به خشونت در خیابان ها علاقه دارد. اعتراضات خاموش به درد او نمی خورد.",
+    "sample_url": "https://x.com/yarivop/status/2137857888907395488",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -1598,31 +1702,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:yemin_blikud",
-    "handle_or_id": "yemin_blikud",
-    "name": "הימנים בליכוד",
-    "url": "https://x.com/yemin_blikud",
-    "item_ids": [
-     "x_423441d595789bb3"
-    ],
-    "item_id_hashes": [
-     "9f97d87e202d8334"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "یانون ماگال گفت‌وگو با وزیر سابقی را که با نخست‌وزیر گادی آیزنکوت در تماس است، بازگو می‌کند. وقتی ماگال از او پرسید که چرا آیزنکوت با نتانیاهو یک دولت وحدت تشکیل نمی دهد، او پاسخ داد: \"او تمام انرژی اتاق را می بلعد.\"",
-    "sample_url": "https://x.com/yemin_blikud/status/2137788605816836122",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:yiftachsam",
     "handle_or_id": "yiftachsam",
     "name": "Yiftach Samuel",
@@ -1923,6 +2002,34 @@
    },
    {
     "source_type": "x",
+    "key": "x:dudiamsalem",
+    "handle_or_id": "dudiamsalem",
+    "name": "דודי אמסלם 🇮🇱",
+    "url": "https://x.com/dudiamsalem",
+    "item_ids": [
+     "x_b574c5dd8e1e890f",
+     "x_af7c6f1cc91c2c1d"
+    ],
+    "item_id_hashes": [
+     "f69d4882988f0325",
+     "b45d947a685fc750"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "internal": 1,
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T10:44:13+00:00",
+    "sample_title_fa": "ولید طه، من و شما سالها در کنست خدمت کرده ایم. هیچ وقت ندیدم بی جواب بمونی",
+    "sample_url": "https://x.com/dudiamsalem/status/2137850514683339049",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:dday200125",
     "handle_or_id": "Dday200125",
     "name": "OrKarni",
@@ -2028,6 +2135,106 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "به مرز استقامت رسیده ایم. دیگر نمی توان مجروحان و مجروحان ارتش اسرائیل را که جان و جان خود را فدای ما کردند، اینگونه ذلیل، ذلیل و متلاشی شده دید. دیگر تحمل آن غیرممکن است. بله. به خیابان ها بیایید. حامیان حماس کشور ما را فتح کرده اند.",
     "sample_url": "https://x.com/mendi_eilat/status/2137607090285727757",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:bykhn13",
+    "handle_or_id": "bykhn13",
+    "name": "מעוז",
+    "url": "https://x.com/bykhn13",
+    "item_ids": [
+     "x_85d46c2d42c79a62"
+    ],
+    "item_id_hashes": [
+     "ae953f1c45270678"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T10:44:13+00:00",
+    "last_seen_at": "2026-12-29T10:44:13+00:00",
+    "sample_title_fa": "رویداد: کنفرانس اتحادیه شرکت های شهرداری در ایلات.",
+    "sample_url": "https://x.com/bykhn13/status/2137857549164482914",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:hezkeib",
+    "handle_or_id": "HezkeiB",
+    "name": "חזקי ברוך",
+    "url": "https://x.com/HezkeiB",
+    "item_ids": [
+     "x_76e3c4664a378fa4"
+    ],
+    "item_id_hashes": [
+     "6e59807572fdfdff"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T10:44:13+00:00",
+    "last_seen_at": "2026-12-29T10:44:13+00:00",
+    "sample_title_fa": "شعارهای اعتراضی در طول سخنرانی هاچار، \"شما باید از جنگجویان نیروی 100 حمایت کنید.\"",
+    "sample_url": "https://x.com/HezkeiB/status/2137854617610514844",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:shneorweber",
+    "handle_or_id": "shneorweber",
+    "name": "שניאור ובר",
+    "url": "https://x.com/shneorweber",
+    "item_ids": [
+     "x_74b249c22fbff583"
+    ],
+    "item_id_hashes": [
+     "fe69111c49a3c1d9"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T10:44:13+00:00",
+    "last_seen_at": "2026-12-29T10:44:13+00:00",
+    "sample_title_fa": "قبلاً مجاز به آتش زدن لاستیک و شورش در خیابان ها بود. بنابراین آن را «اعتراض مؤثر» دموکراسی خواهان زیبا و ناب نامیدند. زمانه تغییر کرده است، تظاهرکنندگان تغییر کرده اند و امروز دیگر مجاز نیست. امروز به آن «انتفاضه» می گویند.",
+    "sample_url": "https://x.com/shneorweber/status/2137861763718672585",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:tovikron0013",
+    "handle_or_id": "tovikron0013",
+    "name": "Tovi",
+    "url": "https://x.com/tovikron0013",
+    "item_ids": [
+     "x_3acc4d4a9f1d71a1"
+    ],
+    "item_id_hashes": [
+     "0cbca5607d090188"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T10:44:13+00:00",
+    "last_seen_at": "2026-12-29T10:44:13+00:00",
+    "sample_title_fa": "شاید برای انتفاضه نتانیاهو؟",
+    "sample_url": "https://x.com/tovikron0013/status/2137850142375944270",
     "sample_priority": "high",
     "status": "watching"
    },
@@ -2833,31 +3040,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:dudiamsalem",
-    "handle_or_id": "dudiamsalem",
-    "name": "דודי אמסלם 🇮🇱",
-    "url": "https://x.com/dudiamsalem",
-    "item_ids": [
-     "x_b574c5dd8e1e890f"
-    ],
-    "item_id_hashes": [
-     "f69d4882988f0325"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "آقای آیزنکوت، شما مایه شرم مردم جامعه شرقی و با تاکید بر جامعه مغرور و صادق هستید.",
-    "sample_url": "https://x.com/dudiamsalem/status/2137610956792275110",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:dviramar2",
     "handle_or_id": "dviramar2",
     "name": "דביר עמר",
@@ -2953,31 +3135,6 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "اگر به رای دهندگان گفتید",
     "sample_url": "https://x.com/Haimon100/status/2137712354045419892",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:hamoked_il",
-    "handle_or_id": "hamoked_il",
-    "name": "חדשות המוקד",
-    "url": "https://x.com/hamoked_il",
-    "item_ids": [
-     "x_a6f01ec320b0a3f5"
-    ],
-    "item_id_hashes": [
-     "3f06b11838e9bd4e"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "سوری ها به سراغ دولت ایزنکوت رفته و خواستار گفتگوی مستقیم با میانجیگری آمریکایی ها هستند",
-    "sample_url": "https://x.com/hamoked_il/status/2137615103319064785",
     "sample_priority": "high",
     "status": "watching"
    },
@@ -3783,5 +3940,5 @@
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-29T09:44:27+00:00"
+ "candidate_sources_updated_utc": "2026-12-29T10:44:13+00:00"
 }

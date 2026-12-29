@@ -1,54 +1,54 @@
 {
- "last_run_utc": "2026-12-29T13:52:54+00:00",
- "last_run_tehran": "2026-12-29T17:22:54+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۸ ۱۷:۲۲",
- "last_successful_run_utc": "2026-12-29T13:52:54+00:00",
- "last_successful_run_tehran": "2026-12-29T17:22:54+03:30",
- "duration_seconds": 50.24,
+ "last_run_utc": "2026-12-29T14:41:45+00:00",
+ "last_run_tehran": "2026-12-29T18:11:45+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۸ ۱۸:۱۱",
+ "last_successful_run_utc": "2026-12-29T14:41:45+00:00",
+ "last_successful_run_tehran": "2026-12-29T18:11:45+03:30",
+ "duration_seconds": 49.93,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
  "total_items": 500,
  "new_items_this_run": 34,
- "fetched_items_this_run": 887,
+ "fetched_items_this_run": 888,
  "by_source_type": {
-  "x": 345,
-  "youtube": 155
+  "x": 362,
+  "youtube": 138
  },
  "by_category": {
-  "internal": 334,
-  "resistance": 58,
-  "intel": 37,
-  "expose": 33,
-  "conflict": 22,
-  "iran": 11,
-  "cyber": 5
+  "internal": 341,
+  "resistance": 61,
+  "intel": 36,
+  "expose": 28,
+  "conflict": 21,
+  "iran": 10,
+  "cyber": 3
  },
  "by_priority": {
-  "high": 235,
-  "critical": 172,
-  "supplemental": 93
+  "high": 233,
+  "critical": 163,
+  "supplemental": 104
  },
  "by_translation_source": {
   "google_free": 500
  },
  "last_24h": {
-  "total": 456,
+  "total": 480,
   "by_priority": {
-   "high": 220,
-   "critical": 152,
-   "supplemental": 84
+   "high": 226,
+   "critical": 156,
+   "supplemental": 98
   },
   "by_category": {
-   "internal": 309,
-   "resistance": 54,
-   "intel": 34,
+   "internal": 324,
+   "resistance": 59,
+   "intel": 36,
    "expose": 27,
-   "conflict": 19,
+   "conflict": 21,
    "iran": 10,
    "cyber": 3
   },
   "by_source_type": {
-   "x": 332,
-   "youtube": 124
+   "x": 362,
+   "youtube": 118
   }
  },
  "sources": {
@@ -71,28 +71,28 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 179,
+ "x_twikit_items": 183,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. در هر اجرا ۷ کوئری موضوعی گسترده + ۳ دستهٔ from: (از ۸ دستهٔ ۴۸۰ کاراکتری که همهٔ حساب‌های تأییدشده را پوشش می‌دهند) با چرخش قطعی cursor اجرا می‌شود؛ در صورت ۴۲۹ دسته‌های اختیاری باقی‌مانده به اجرای بعد موکول می‌شوند.",
  "x_twikit_rotation": {
-  "cursor": 5,
+  "cursor": 0,
   "batch_count": 8,
   "batches_per_run": 3,
-  "sequence": 7,
-  "runs": 7,
+  "sequence": 8,
+  "runs": 8,
   "handles_total": 161,
   "last_selected_ids": [
-   "from_batch_03",
-   "from_batch_04",
-   "from_batch_05"
+   "from_batch_06",
+   "from_batch_07",
+   "from_batch_08"
   ],
   "last_completed_ids": [
-   "from_batch_03",
-   "from_batch_04",
-   "from_batch_05"
+   "from_batch_06",
+   "from_batch_07",
+   "from_batch_08"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2026-12-29T13:52:54.769732+00:00",
+  "last_run_utc": "2026-12-29T14:41:45.582915+00:00",
   "note_fa": "چرخش دسته‌های from: (پوشش همهٔ حساب‌های تأییدشده) — cursor بعد از هر اجرا به اندازهٔ دسته‌های واقعاً مصرف‌شده جلو می‌رود و با رسیدن به ۴۲۹ متوقف می‌شود تا اجرای بعد ادامه دهد."
  },
  "x_free_search": {
@@ -124,10 +124,10 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 1750,
-  "translated_this_run": 55,
+  "cache_entries": 1809,
+  "translated_this_run": 59,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 55,
+  "free_calls_this_run": 59,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 500
@@ -142,13 +142,13 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 2065,
+ "seen_ids_total": 2140,
  "candidate_sources_summary": {
-  "total_tracked": 157,
-  "recommended_count": 11,
-  "x_recommended_count": 11,
+  "total_tracked": 163,
+  "recommended_count": 12,
+  "x_recommended_count": 12,
   "youtube_recommended_count": 0,
-  "watching_count": 146,
+  "watching_count": 151,
   "promotion_threshold": 3,
   "top_recommended": [
    {
@@ -304,13 +304,27 @@
     "sample_title_fa": "\"Daylana\" ... \"سیاهی مثل ما\"",
     "sample_url": "https://x.com/kaw7pOq3pPQtSWi/status/2137185195472142434",
     "last_seen_at": "2026-12-29T07:40:24+00:00"
+   },
+   {
+    "source_type": "x",
+    "key": "x:dday200125",
+    "handle_or_id": "Dday200125",
+    "name": "OrKarni",
+    "url": "https://x.com/Dday200125",
+    "status": "recommended",
+    "count": 3,
+    "critical_count": 0,
+    "high_count": 3,
+    "sample_title_fa": "حق با نتانیاهو است",
+    "sample_url": "https://x.com/Dday200125/status/2137920016498495919",
+    "last_seen_at": "2026-12-29T14:41:45+00:00"
    }
   ]
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 9,
-  "updated_at_utc": "2026-12-29T13:52:54+00:00",
+  "sequence": 10,
+  "updated_at_utc": "2026-12-29T14:41:45+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -647,6 +661,63 @@
     "sample_url": "https://x.com/kaw7pOq3pPQtSWi/status/2137185195472142434",
     "sample_priority": "critical",
     "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:dday200125",
+    "handle_or_id": "Dday200125",
+    "name": "OrKarni",
+    "url": "https://x.com/Dday200125",
+    "item_ids": [
+     "x_0a03373d06e8c549",
+     "x_3e0a7dd7ecc1537c",
+     "x_7235fd3b8d50fb96"
+    ],
+    "item_id_hashes": [
+     "d2d78de4e86bdeb5",
+     "072859c67fd19556",
+     "982a5f125b693e67"
+    ],
+    "count": 3,
+    "critical_count": 0,
+    "high_count": 3,
+    "categories": {
+     "internal": 3
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T14:41:45+00:00",
+    "sample_title_fa": "حق با نتانیاهو است",
+    "sample_url": "https://x.com/Dday200125/status/2137920016498495919",
+    "sample_priority": "high",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:hgbehh",
+    "handle_or_id": "hgbehh",
+    "name": "קוביס",
+    "url": "https://x.com/hgbehh",
+    "item_ids": [
+     "x_6720221dfa840d16",
+     "x_d4f131a4b8af7b22"
+    ],
+    "item_id_hashes": [
+     "abf2069267461900",
+     "c1576d852e503bf0"
+    ],
+    "count": 2,
+    "critical_count": 2,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1,
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T14:41:45+00:00",
+    "sample_title_fa": "نوام امیر: \"عناصر متخاصم ظاهراً در تظاهرات اسرائیل مانند طیبه دخالت می کنند. آیزنکوت باید درک کند که اگر به جدا کردن ما از درون ادامه دهد، این هدیه ای است که به دشمنان ما می دهد.\"",
+    "sample_url": "https://x.com/hgbehh/status/2137917517670625313",
+    "sample_priority": "critical",
+    "status": "watching"
    },
    {
     "source_type": "x",
@@ -1001,6 +1072,56 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "سپاه پاسداران: انفجار در دو نفتکش دیگر در غرب تنگه هرمز",
     "sample_url": "https://x.com/Saher_News_24_7/status/2136777838304923817",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:ayoobkara",
+    "handle_or_id": "ayoobkara",
+    "name": "איוב קרא ايوب قرا ayoob kara",
+    "url": "https://x.com/ayoobkara",
+    "item_ids": [
+     "x_15fd9a1321ae3bb4"
+    ],
+    "item_id_hashes": [
+     "df8ed43cd3e78c23"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T14:41:45+00:00",
+    "last_seen_at": "2026-12-29T14:41:45+00:00",
+    "sample_title_fa": "آنچه در جنوب لبنان در سال 2000 اتفاق افتاد را نمی توان برای همیشه در یک کشور مستقل در کنار اسرائیل تکرار کرد.",
+    "sample_url": "https://x.com/ayoobkara/status/2137916833583796548",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:swid4",
+    "handle_or_id": "swid4",
+    "name": "רויטל סויד",
+    "url": "https://x.com/swid4",
+    "item_ids": [
+     "x_fb0a43e3ab46dac7"
+    ],
+    "item_id_hashes": [
+     "4565ed778f0b8caf"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T14:41:45+00:00",
+    "last_seen_at": "2026-12-29T14:41:45+00:00",
+    "sample_title_fa": "نخست وزیر آیزنکوت دیروز نسبت به طرف های خارجی متخاصم که از شکاف عمیق داخلی در ما سوء استفاده می کنند و سعی می کنند آن را بیشتر شعله ور کنند، هشدار داد. آیزنکوت حرف های سنجیده و دقیقی می زد، اما متأسفانه هیچ گیرنده ای از طرف ما وجود ندارد که",
+    "sample_url": "https://x.com/swid4/status/2137911344481304664",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -1626,31 +1747,6 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "در این ویدئو، اسناد نادری از یک نگهبان امنیتی شین بت وجود دارد و در مقابل او شونتز قرار دارد.",
     "sample_url": "https://x.com/HaCoCoRoRoo/status/2137627076442173441",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:hgbehh",
-    "handle_or_id": "hgbehh",
-    "name": "קוביס",
-    "url": "https://x.com/hgbehh",
-    "item_ids": [
-     "x_6720221dfa840d16"
-    ],
-    "item_id_hashes": [
-     "abf2069267461900"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "غزه نیست و حماس نیست، اینجا در اسرائیل در وادی سلامه است.",
-    "sample_url": "https://x.com/hgbehh/status/2137574919697232003",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -2311,33 +2407,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:dday200125",
-    "handle_or_id": "Dday200125",
-    "name": "OrKarni",
-    "url": "https://x.com/Dday200125",
-    "item_ids": [
-     "x_0a03373d06e8c549",
-     "x_3e0a7dd7ecc1537c"
-    ],
-    "item_id_hashes": [
-     "d2d78de4e86bdeb5",
-     "072859c67fd19556"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "internal": 2
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:48:22+00:00",
-    "sample_title_fa": "چپ راست است، ژنرال آیزنکوت و جولان فاشیست در حال تکمیل دیکتاتوری در اینجا هستند.",
-    "sample_url": "https://x.com/Dday200125/status/2137803674281779628",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:beebeepm",
     "handle_or_id": "BeeBeePm",
     "name": "𝓐𝓵𝓮𝔁𝓪 🐝🐝👑🇮🇱 🇺🇸",
@@ -2416,6 +2485,106 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "به مرز استقامت رسیده ایم. دیگر نمی توان مجروحان و مجروحان ارتش اسرائیل را که جان و جان خود را فدای ما کردند، اینگونه ذلیل، ذلیل و متلاشی شده دید. دیگر تحمل آن غیرممکن است. بله. به خیابان ها بیایید. حامیان حماس کشور ما را فتح کرده اند.",
     "sample_url": "https://x.com/mendi_eilat/status/2137607090285727757",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:beytenu",
+    "handle_or_id": "Beytenu",
+    "name": "ישראל ביתנו",
+    "url": "https://x.com/Beytenu",
+    "item_ids": [
+     "x_cb56372e4b7245d7"
+    ],
+    "item_id_hashes": [
+     "b9f6bb907a05eed0"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T14:41:45+00:00",
+    "last_seen_at": "2026-12-29T14:41:45+00:00",
+    "sample_title_fa": "از یک طرف، دولتی را می بینیم که روی کار آمده است، با وزیر دفاعی که خط حمله را رهبری می کند و در برابر حماس و دشمنان اسرائیل سازش نمی کند.",
+    "sample_url": "https://x.com/Beytenu/status/2137917396627415277",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:elisulam",
+    "handle_or_id": "elisulam",
+    "name": "Eli Sullam",
+    "url": "https://x.com/elisulam",
+    "item_ids": [
+     "x_2c65f11b40d8e2e7"
+    ],
+    "item_id_hashes": [
+     "e9f2f485ea6b402e"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T14:41:45+00:00",
+    "last_seen_at": "2026-12-29T14:41:45+00:00",
+    "sample_title_fa": "در کدام جیوه:",
+    "sample_url": "https://x.com/elisulam/status/2137910824257609737",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:oryazdimizrachi",
+    "handle_or_id": "oryazdimizrachi",
+    "name": "Yazdi 🐐🐐",
+    "url": "https://x.com/oryazdimizrachi",
+    "item_ids": [
+     "x_2fcb50b2febdbdcf"
+    ],
+    "item_id_hashes": [
+     "c9ce6debf15014d6"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T14:41:45+00:00",
+    "last_seen_at": "2026-12-29T14:41:45+00:00",
+    "sample_title_fa": "لطفاً به فصل 4 مجموعه Assenheim در مورد یک گشت عمومی بروید.",
+    "sample_url": "https://x.com/oryazdimizrachi/status/2137915087574970644",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yzakai",
+    "handle_or_id": "yzakai",
+    "name": "Yaron Zakai-Or",
+    "url": "https://x.com/yzakai",
+    "item_ids": [
+     "x_7cb23cfb496bdc5a"
+    ],
+    "item_id_hashes": [
+     "d2f79a5e2884d663"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T14:41:45+00:00",
+    "last_seen_at": "2026-12-29T14:41:45+00:00",
+    "sample_title_fa": "من مطمئن هستم که سارا نتانیاهو از دیدن آنها در حال آتش زدن کشور و سرزنش یایر جولان به شدت هیجان زده است. انتفاضه نتانیاهو از بین خواهد رفت!",
+    "sample_url": "https://x.com/yzakai/status/2137915537124634652",
     "sample_priority": "high",
     "status": "watching"
    },
@@ -4346,5 +4515,5 @@
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-29T13:52:54+00:00"
+ "candidate_sources_updated_utc": "2026-12-29T14:41:45+00:00"
 }

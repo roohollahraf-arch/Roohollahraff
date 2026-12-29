@@ -1880,6 +1880,24 @@ def run(args: argparse.Namespace) -> int:
     x_rotation = x_rotation_raw if isinstance(x_rotation_raw, dict) else {}
     x_accounts_count = len(sources_x.get("accounts", [])) if isinstance(sources_x, dict) else 0
 
+    # ---- candidate source discovery tracker (new X handles / YouTube channels) ---- #
+    try:
+        from candidate_sources import build_candidate_update, dump_candidate_state
+    except ImportError:
+        from .candidate_sources import build_candidate_update, dump_candidate_state
+    cand_update = build_candidate_update(
+        out_items, cfg=cfg, sources_x=sources_x, data_dir=DATA_DIR, now=now
+    )
+    candidate_summary = cand_update["summary"]
+    candidate_mirror = cand_update["mirror"]
+    candidate_updated_utc = cand_update["updated_utc"]
+    print(
+        f"[candidates] tracked={candidate_summary['total_tracked']} "
+        f"recommended={candidate_summary['recommended_count']} "
+        f"(x={candidate_summary['x_recommended_count']}, youtube={candidate_summary['youtube_recommended_count']}) "
+        f"watching={candidate_summary['watching_count']}"
+    )
+
     stats = {
         "last_run_utc": iso_utc(now),
         "last_run_tehran": to_tehran_str(now),
@@ -1972,6 +1990,9 @@ def run(args: argparse.Namespace) -> int:
             "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود.",
         ],
         "seen_ids_total": len(seen_ids),
+        "candidate_sources_summary": candidate_summary,
+        "candidate_sources_mirror": candidate_mirror,
+        "candidate_sources_updated_utc": candidate_updated_utc,
     }
 
     feed = {
@@ -1997,6 +2018,7 @@ def run(args: argparse.Namespace) -> int:
 
     dump_json(DATA_DIR / "feed.json", feed)
     dump_json(DATA_DIR / "stats.json", stats)
+    dump_candidate_state(cand_update["state"], DATA_DIR / "candidate_sources.json")
     dump_json(DATA_DIR / "seen_ids.json", {"updated_at": iso_utc(now), "ids": seen_ids})
     if tr.dirty:
         cache["schema"] = 1

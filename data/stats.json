@@ -242,5 +242,3453 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 1605
+ "seen_ids_total": 1605,
+ "candidate_sources_summary": {
+  "total_tracked": 131,
+  "recommended_count": 7,
+  "x_recommended_count": 7,
+  "youtube_recommended_count": 0,
+  "watching_count": 124,
+  "promotion_threshold": 3,
+  "top_recommended": [
+   {
+    "source_type": "x",
+    "key": "x:meirlevy_22",
+    "handle_or_id": "MeirLevy_22",
+    "name": "מאיר לוי",
+    "url": "https://x.com/MeirLevy_22",
+    "status": "recommended",
+    "count": 4,
+    "critical_count": 3,
+    "high_count": 1,
+    "sample_title_fa": "\"هر چقدر به من فشار بیاوری، من فقط قوی تر می شوم",
+    "sample_url": "https://x.com/MeirLevy_22/status/2137641049115775424",
+    "last_seen_at": "2026-12-29T07:32:28+00:00"
+   },
+   {
+    "source_type": "x",
+    "key": "x:meluchadim",
+    "handle_or_id": "Meluchadim",
+    "name": "מלוכדים News",
+    "url": "https://x.com/Meluchadim",
+    "status": "recommended",
+    "count": 3,
+    "critical_count": 2,
+    "high_count": 1,
+    "sample_title_fa": "«این به دست نتانیاهو می‌شود» • رسانه‌های آلمانی اینگونه به نقض وعده‌های آیزنکوت و پیوستن به حامیان تروریست می‌پردازند.",
+    "sample_url": "https://x.com/Meluchadim/status/2137624796695273757",
+    "last_seen_at": "2026-12-29T07:32:28+00:00"
+   },
+   {
+    "source_type": "x",
+    "key": "x:tarelatv",
+    "handle_or_id": "TarelaTV",
+    "name": "תעמולה ותרעלה 12",
+    "url": "https://x.com/TarelaTV",
+    "status": "recommended",
+    "count": 3,
+    "critical_count": 2,
+    "high_count": 1,
+    "sample_title_fa": "⚠️ مسمومیت 12 ⚠️",
+    "sample_url": "https://x.com/TarelaTV/status/2137624816723136821",
+    "last_seen_at": "2026-12-29T07:32:28+00:00"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yakiadamker",
+    "handle_or_id": "YakiAdamker",
+    "name": "יקי אדמקר",
+    "url": "https://x.com/YakiAdamker",
+    "status": "recommended",
+    "count": 3,
+    "critical_count": 2,
+    "high_count": 1,
+    "sample_title_fa": "پیندروس درباره دولت نتانیاهو: ما خودمان را به مدت 4 سال فروختیم، حتی برای یک شاید. فقط به صورت رایگان\"",
+    "sample_url": "https://x.com/YakiAdamker/status/2137661937013981291",
+    "last_seen_at": "2026-12-29T07:32:28+00:00"
+   },
+   {
+    "source_type": "x",
+    "key": "x:hamtzuda_likud",
+    "handle_or_id": "hamtzuda_likud",
+    "name": "המצודה",
+    "url": "https://x.com/hamtzuda_likud",
+    "status": "recommended",
+    "count": 4,
+    "critical_count": 1,
+    "high_count": 3,
+    "sample_title_fa": "یانون ماگال فاش می کند که چرا آیزنکوت احمد تیبی را به جای اتحاد با لیکود انتخاب کرد: \"او می دانست که اگر کنار نتانیاهو بنشیند هیچ کس با او رفتار نمی کند.\"",
+    "sample_url": "https://x.com/hamtzuda_likud/status/2137776414472511971",
+    "last_seen_at": "2026-12-29T07:32:28+00:00"
+   },
+   {
+    "source_type": "x",
+    "key": "x:kaw7poq3ppqtswi",
+    "handle_or_id": "kaw7pOq3pPQtSWi",
+    "name": "אריק שגיא",
+    "url": "https://x.com/kaw7pOq3pPQtSWi",
+    "status": "recommended",
+    "count": 3,
+    "critical_count": 1,
+    "high_count": 2,
+    "sample_title_fa": "\"Daylana\" ... \"سیاهی مثل ما\"",
+    "sample_url": "https://x.com/kaw7pOq3pPQtSWi/status/2137185195472142434",
+    "last_seen_at": "2026-12-29T07:32:28+00:00"
+   },
+   {
+    "source_type": "x",
+    "key": "x:liorharari100",
+    "handle_or_id": "liorharari100",
+    "name": "ליאור הררי - Lior harari 🐼",
+    "url": "https://x.com/liorharari100",
+    "status": "recommended",
+    "count": 3,
+    "critical_count": 1,
+    "high_count": 2,
+    "sample_title_fa": "لیکود در واکنش به انتشار گفتگوی مستقیم بین سوریه و اسرائیل:",
+    "sample_url": "https://x.com/liorharari100/status/2137611339023425688",
+    "last_seen_at": "2026-12-29T07:32:28+00:00"
+   }
+  ]
+ },
+ "candidate_sources_mirror": {
+  "version": 1,
+  "sequence": 1,
+  "updated_at_utc": "2026-12-29T07:32:28+00:00",
+  "entries": [
+   {
+    "source_type": "x",
+    "key": "x:meirlevy_22",
+    "handle_or_id": "MeirLevy_22",
+    "name": "מאיר לוי",
+    "url": "https://x.com/MeirLevy_22",
+    "item_ids": [
+     "x_ee203c6be8ddd045",
+     "x_11e9376d52392614",
+     "x_76b986599ba117a5",
+     "x_5f23ecca00cab1ae"
+    ],
+    "item_id_hashes": [
+     "98ce35769b314d1a",
+     "83d440e6f10ee61d",
+     "9f69aeda1c1b34ca",
+     "1909d5a4d08ac6da"
+    ],
+    "count": 4,
+    "critical_count": 3,
+    "high_count": 1,
+    "categories": {
+     "internal": 4
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "\"هر چقدر به من فشار بیاوری، من فقط قوی تر می شوم",
+    "sample_url": "https://x.com/MeirLevy_22/status/2137641049115775424",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:meluchadim",
+    "handle_or_id": "Meluchadim",
+    "name": "מלוכדים News",
+    "url": "https://x.com/Meluchadim",
+    "item_ids": [
+     "x_e7a700a1723256c2",
+     "x_43600ad207a49af3",
+     "x_9bf703e08b356406"
+    ],
+    "item_id_hashes": [
+     "e7b975d06ef44957",
+     "17c1c6c2e7592b7e",
+     "18e51d95f66afcd8"
+    ],
+    "count": 3,
+    "critical_count": 2,
+    "high_count": 1,
+    "categories": {
+     "intel": 1,
+     "internal": 2
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "«این به دست نتانیاهو می‌شود» • رسانه‌های آلمانی اینگونه به نقض وعده‌های آیزنکوت و پیوستن به حامیان تروریست می‌پردازند.",
+    "sample_url": "https://x.com/Meluchadim/status/2137624796695273757",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:tarelatv",
+    "handle_or_id": "TarelaTV",
+    "name": "תעמולה ותרעלה 12",
+    "url": "https://x.com/TarelaTV",
+    "item_ids": [
+     "x_f8557e6fd23b0b36",
+     "x_3116aaa498a2e101",
+     "x_d04ae0f5c8c7beee"
+    ],
+    "item_id_hashes": [
+     "f9c6c5178ed2b9f7",
+     "feaeffd126a64144",
+     "c5ebc6ad0d092d2b"
+    ],
+    "count": 3,
+    "critical_count": 2,
+    "high_count": 1,
+    "categories": {
+     "internal": 3
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "⚠️ مسمومیت 12 ⚠️",
+    "sample_url": "https://x.com/TarelaTV/status/2137624816723136821",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yakiadamker",
+    "handle_or_id": "YakiAdamker",
+    "name": "יקי אדמקר",
+    "url": "https://x.com/YakiAdamker",
+    "item_ids": [
+     "x_dba5bf41e77dad02",
+     "x_cbfcea864a6ead3b",
+     "x_cbd1c8d3e8efcdb2"
+    ],
+    "item_id_hashes": [
+     "85bd016d55f1177d",
+     "6cc70ca7241d9405",
+     "b5c566038c2a2959"
+    ],
+    "count": 3,
+    "critical_count": 2,
+    "high_count": 1,
+    "categories": {
+     "intel": 2,
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "پیندروس درباره دولت نتانیاهو: ما خودمان را به مدت 4 سال فروختیم، حتی برای یک شاید. فقط به صورت رایگان\"",
+    "sample_url": "https://x.com/YakiAdamker/status/2137661937013981291",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:hamtzuda_likud",
+    "handle_or_id": "hamtzuda_likud",
+    "name": "המצודה",
+    "url": "https://x.com/hamtzuda_likud",
+    "item_ids": [
+     "x_ad68a9c2c1364609",
+     "x_f3bd0ac5a68233d6",
+     "x_9cd58ad425af8aec",
+     "x_95fe44b430a425c4"
+    ],
+    "item_id_hashes": [
+     "2a64879ec643bb89",
+     "0b70f4c7c8bfcceb",
+     "7a03f1de26d4eff4",
+     "13cf7fec82ccccfe"
+    ],
+    "count": 4,
+    "critical_count": 1,
+    "high_count": 3,
+    "categories": {
+     "internal": 4
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "یانون ماگال فاش می کند که چرا آیزنکوت احمد تیبی را به جای اتحاد با لیکود انتخاب کرد: \"او می دانست که اگر کنار نتانیاهو بنشیند هیچ کس با او رفتار نمی کند.\"",
+    "sample_url": "https://x.com/hamtzuda_likud/status/2137776414472511971",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:kaw7poq3ppqtswi",
+    "handle_or_id": "kaw7pOq3pPQtSWi",
+    "name": "אריק שגיא",
+    "url": "https://x.com/kaw7pOq3pPQtSWi",
+    "item_ids": [
+     "x_c5ea3315bc8ad034",
+     "x_e6c1278e80216e5f",
+     "x_fc2cd73300626d27"
+    ],
+    "item_id_hashes": [
+     "26b962753a9d5ea7",
+     "16e327840f592949",
+     "a6eb53c571fb4eef"
+    ],
+    "count": 3,
+    "critical_count": 1,
+    "high_count": 2,
+    "categories": {
+     "iran": 1,
+     "intel": 1,
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "\"Daylana\" ... \"سیاهی مثل ما\"",
+    "sample_url": "https://x.com/kaw7pOq3pPQtSWi/status/2137185195472142434",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:liorharari100",
+    "handle_or_id": "liorharari100",
+    "name": "ליאור הררי - Lior harari 🐼",
+    "url": "https://x.com/liorharari100",
+    "item_ids": [
+     "x_a8a111afb256d44c",
+     "x_f7a6222aded05ad3",
+     "x_9d1899af5722e1ae"
+    ],
+    "item_id_hashes": [
+     "be9bf3a11e47a8f4",
+     "b50f1993845a2126",
+     "7db70974027cd78d"
+    ],
+    "count": 3,
+    "critical_count": 1,
+    "high_count": 2,
+    "categories": {
+     "internal": 3
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "لیکود در واکنش به انتشار گفتگوی مستقیم بین سوریه و اسرائیل:",
+    "sample_url": "https://x.com/liorharari100/status/2137611339023425688",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:h3976a",
+    "handle_or_id": "h3976a",
+    "name": "חננאל אביב ◇ حننئيل أبيب",
+    "url": "https://x.com/h3976a",
+    "item_ids": [
+     "x_c991cb2ded0f8538",
+     "x_6c2915e04b796a09"
+    ],
+    "item_id_hashes": [
+     "26bb2e1f535299f2",
+     "3158b3504d6a12e6"
+    ],
+    "count": 2,
+    "critical_count": 2,
+    "high_count": 0,
+    "categories": {
+     "resistance": 2
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "سوریه: کانال های وابسته به ارتش سوریه تصاویری از جاده در منطقه ال تمانه و سقیح در ادلب منتشر می کنند که در آن کاروانی از ناوهای حامل نفربرهای زرهی BMC آمازون 4x4 ساخت ترکیه وجود دارد.",
+    "sample_url": "https://x.com/h3976a/status/2137564503248117985",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:presstvhebrew",
+    "handle_or_id": "presstvhebrew",
+    "name": "Press TV בעברית",
+    "url": "https://x.com/presstvhebrew",
+    "item_ids": [
+     "x_ac1fec6d55b2fbf8",
+     "x_469487af3d69a085"
+    ],
+    "item_id_hashes": [
+     "7df37650ecc3ffcc",
+     "2c5450217c411265"
+    ],
+    "count": 2,
+    "critical_count": 2,
+    "high_count": 0,
+    "categories": {
+     "iran": 2
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "🔴 حضور فرمانده نیروی قدس سپاه پاسداران انقلاب اسلامی در راهپیمایی شبانه در تهران",
+    "sample_url": "https://x.com/presstvhebrew/status/2136540061415932238",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCQfwfsi5VrQ8yKZ-UWmAEFg",
+    "handle_or_id": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
+    "name": "FRANCE 24 English",
+    "url": "https://www.youtube.com/channel/UCQfwfsi5VrQ8yKZ-UWmAEFg",
+    "item_ids": [
+     "yt_5ddc6b753afe54af",
+     "yt_0ac51c5394a54739"
+    ],
+    "item_id_hashes": [
+     "891d55938e4cfff0",
+     "a02ff47f6e8fb3c2"
+    ],
+    "count": 2,
+    "critical_count": 2,
+    "high_count": 0,
+    "categories": {
+     "resistance": 2
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "حمله اسرائیل به کشته شدن فرمانده حزب الله، رئیس جمهور لبنان \"تشدید خطرناک تنش\" را محکوم کرد",
+    "sample_url": "https://www.youtube.com/watch?v=ZRfTcbOYcdE",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCrvhNP_lWuPIP6QZzJmM-bw",
+    "handle_or_id": "UCrvhNP_lWuPIP6QZzJmM-bw",
+    "name": "New York Post",
+    "url": "https://www.youtube.com/channel/UCrvhNP_lWuPIP6QZzJmM-bw",
+    "item_ids": [
+     "yt_9590034ac7ab3b7d",
+     "yt_c68608b7eb2af11b"
+    ],
+    "item_id_hashes": [
+     "82ad0868eab80770",
+     "896301e3e477462f"
+    ],
+    "count": 2,
+    "critical_count": 2,
+    "high_count": 0,
+    "categories": {
+     "resistance": 2
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "هرج و مرج در لبنان: گروه های حزب الله به آتش کشیدند و جاده فرودگاه را مسدود کردند",
+    "sample_url": "https://www.youtube.com/watch?v=-d3Bnh-geOU",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:mahapachisraeli",
+    "handle_or_id": "MahapachIsraeli",
+    "name": "מהפך ישראלי",
+    "url": "https://x.com/MahapachIsraeli",
+    "item_ids": [
+     "x_5bbff8d4c1409ec9",
+     "x_684abee8bcb5f825"
+    ],
+    "item_id_hashes": [
+     "399725231089174d",
+     "f78c213d8590a24e"
+    ],
+    "count": 2,
+    "critical_count": 1,
+    "high_count": 1,
+    "categories": {
+     "intel": 2
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "مصاحبه ددی بارنیا در «اودا» بیشتر غم انگیز بود. مایه تاسف است که ببینیم این مؤسسه در دوره بیبیسم کجا رو به وخامت گذاشت. اما آنچه بیش از همه ظالمانه است، تلاش بارنیا برای کاهش دستاوردهای اطلاعاتی قطر (با هدایت ایران) در معرفی عواملی است که ت",
+    "sample_url": "https://x.com/MahapachIsraeli/status/2137606301790199826",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:saher_news_24_7",
+    "handle_or_id": "Saher_News_24_7",
+    "name": "כל החדשות בזמן אמת",
+    "url": "https://x.com/Saher_News_24_7",
+    "item_ids": [
+     "x_70819dbce9a7c51b",
+     "x_d6ab64430abae661"
+    ],
+    "item_id_hashes": [
+     "f2d25931a4500aea",
+     "b48a707ef5445014"
+    ],
+    "count": 2,
+    "critical_count": 1,
+    "high_count": 1,
+    "categories": {
+     "iran": 1,
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "سپاه پاسداران: انفجار در دو نفتکش دیگر در غرب تنگه هرمز",
+    "sample_url": "https://x.com/Saher_News_24_7/status/2136777838304923817",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:aronkalman1",
+    "handle_or_id": "aronkalman1",
+    "name": "ארי קלמן | Ari Kalman",
+    "url": "https://x.com/aronkalman1",
+    "item_ids": [
+     "x_f899e9c7c5768413"
+    ],
+    "item_id_hashes": [
+     "2a2fbac4e8d44294"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "expose": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "مستندات انحصاری | از طفره زن گرفته تا لباس فرم",
+    "sample_url": "https://x.com/aronkalman1/status/2137509319453147224",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:avi_malki",
+    "handle_or_id": "Avi_Malki",
+    "name": "אבי מלכי",
+    "url": "https://x.com/Avi_Malki",
+    "item_ids": [
+     "x_9828cdea6709b4ba"
+    ],
+    "item_id_hashes": [
+     "f58b2e76fc6101cc"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "فلش خبری:",
+    "sample_url": "https://x.com/Avi_Malki/status/2137764925036527725",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:bandi74",
+    "handle_or_id": "Bandi74",
+    "name": "Bandi",
+    "url": "https://x.com/Bandi74",
+    "item_ids": [
+     "x_464681b34f779595"
+    ],
+    "item_id_hashes": [
+     "fcb009818d9a81b8"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "20 سال است که مردم بنیامین نتانیاهو خودشیفته را می شناسند.",
+    "sample_url": "https://x.com/Bandi74/status/2137650053389172849",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:barak_a_m",
+    "handle_or_id": "barak_a_m",
+    "name": "Barak",
+    "url": "https://x.com/barak_a_m",
+    "item_ids": [
+     "x_a0e661084257f5c4"
+    ],
+    "item_id_hashes": [
+     "b8dc7f1c49b38bae"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "تا زمانی که من جزو افراد مورد علاقه نتانیاهو نیستم، مرا هر چه می خواهی صدا کن. در دنیای من، امالک، صفری است که سرمایه گذار حماس را می پرستد، اما این در دنیای من است. نامت را پس بگیر ای خائن متعفن",
+    "sample_url": "https://x.com/barak_a_m/status/2137644104951718237",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:centcomhebrew",
+    "handle_or_id": "CENTCOMHebrew",
+    "name": "U.S. Central Command - Hebrew",
+    "url": "https://x.com/CENTCOMHebrew",
+    "item_ids": [
+     "x_3351720d151f28e3"
+    ],
+    "item_id_hashes": [
+     "b366b4c207419a9c"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "iran": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "در 28 دسامبر، نیروهای فرماندهی مرکزی آمریکا یک کشتی بدون سرنشین ایرانی را که مظنون به مین گذاری نیروی دریایی در تنگه هرمز بود، منهدم کردند. پس از آن که سپاه پاسداران انقلاب اسلامی اقدام به پرتاب یک شناور بدون سرنشین کرد، یک هواپیمای نظامی آ",
+    "sample_url": "https://x.com/CENTCOMHebrew/status/2137703655914528886",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:charedim10",
+    "handle_or_id": "charedim10",
+    "name": "חרדים10",
+    "url": "https://x.com/charedim10",
+    "item_ids": [
+     "x_2b2342b1b6ad1a5f"
+    ],
+    "item_id_hashes": [
+     "cb833b8ba7bcaa2a"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "حق با شماست، نه؟",
+    "sample_url": "https://x.com/charedim10/status/2137610998777532418",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:drunkninjaaa",
+    "handle_or_id": "DrunkNinjaaa",
+    "name": "Drunk Ninja",
+    "url": "https://x.com/DrunkNinjaaa",
+    "item_ids": [
+     "x_c4a988b3c1825835"
+    ],
+    "item_id_hashes": [
+     "ad50b8c19daa5f2f"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "ما به نوعی به این واقعیت عادت کردیم که آنها حاضر نیستند حماس را یک سازمان تروریستی بنامند",
+    "sample_url": "https://x.com/DrunkNinjaaa/status/2137763920056393846",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:eladhumi",
+    "handle_or_id": "EladHumi",
+    "name": "אלעד הוּמינר 🇮🇱 العاد هومينر",
+    "url": "https://x.com/EladHumi",
+    "item_ids": [
+     "x_867ca955f59b398b"
+    ],
+    "item_id_hashes": [
+     "76ec86c490f6ecaf"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "کمی بیشتر از تظاهرات حمایت از تروریسم در طیبه هفته گذشته. اسنادی که تا کنون ندیده ام: حامیان عرب تریر با پرچم ساف، شاید در راه رسیدن به مشاور عرفات - احمد تیبی یماش.",
+    "sample_url": "https://x.com/EladHumi/status/2137574629912813692",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:embargo1news",
+    "handle_or_id": "embargo1news",
+    "name": "אמברגו",
+    "url": "https://x.com/embargo1news",
+    "item_ids": [
+     "x_373230209e231c67"
+    ],
+    "item_id_hashes": [
+     "3a1b817e6182e3bf"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "تحریم: طیبی و نتانیاهو در زمان‌های دیگر: اسناد آرشیوی نشان می‌دهد احمد طیبی، مشاور یاسر عرفات، تلفن را به بنیامین نتانیاهو، نخست‌وزیر وقت، برای گفتگو با رئیس تشکیلات خودگردان فلسطین تحویل می‌دهد. شنیده می شود که نتانیاهو با مهربانی با عرفات",
+    "sample_url": "https://x.com/embargo1news/status/2137662229201781023",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:gilad__shaked",
+    "handle_or_id": "Gilad__Shaked",
+    "name": "גלעד שקד",
+    "url": "https://x.com/Gilad__Shaked",
+    "item_ids": [
+     "x_506a18eca8df0ed4"
+    ],
+    "item_id_hashes": [
+     "bdba121428e1cae4"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "آیزنکوت متوجه می شود که اکنون می تواند حملاتی را در غزه و لبنان انجام دهد",
+    "sample_url": "https://x.com/Gilad__Shaked/status/2137699305116811565",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:hacocororoo",
+    "handle_or_id": "HaCoCoRoRoo",
+    "name": "Daniro",
+    "url": "https://x.com/HaCoCoRoRoo",
+    "item_ids": [
+     "x_b026d47143f82dc9"
+    ],
+    "item_id_hashes": [
+     "c9dcec2353d7bbcc"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "در این ویدئو، اسناد نادری از یک نگهبان امنیتی شین بت وجود دارد و در مقابل او شونتز قرار دارد.",
+    "sample_url": "https://x.com/HaCoCoRoRoo/status/2137627076442173441",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:hgbehh",
+    "handle_or_id": "hgbehh",
+    "name": "קוביס",
+    "url": "https://x.com/hgbehh",
+    "item_ids": [
+     "x_6720221dfa840d16"
+    ],
+    "item_id_hashes": [
+     "abf2069267461900"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "غزه نیست و حماس نیست، اینجا در اسرائیل در وادی سلامه است.",
+    "sample_url": "https://x.com/hgbehh/status/2137574919697232003",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:kobisrael1",
+    "handle_or_id": "kobisrael1",
+    "name": "קובי ישראל",
+    "url": "https://x.com/kobisrael1",
+    "item_ids": [
+     "x_764d2ac37e355abe"
+    ],
+    "item_id_hashes": [
+     "e26dfe3c3f4d2ddc"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "عجب! بنت با عصبانیت به آیزنکوت، لیبرمن و لاپید در پلنوم به خاطر وعده‌هایشان مبنی بر استخدام اعضای افراطی ارتدوکس قبل از انتخابات حمله می‌کند: \"شما دولتی هستید که بر اساس بزرگترین تقلب در انتخابات تاریخ اسرائیل ساخته شده است. گلدکنف و تیبی ب",
+    "sample_url": "https://x.com/kobisrael1/status/2137620465065816573",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:leon__007",
+    "handle_or_id": "leon__007",
+    "name": "Leon mimran - ליאון מימרן",
+    "url": "https://x.com/leon__007",
+    "item_ids": [
+     "x_f80db86b69102c8e"
+    ],
+    "item_id_hashes": [
+     "514ad468f495a375"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "آیزنکوت دوباره دروغ می گوید که در دیدار با ترامپ فرار از سوریه در دستور کار نبوده است. دروغگو بالاخره این رویای اوست! او می خواهد از هر عرصه ای فرار کند.",
+    "sample_url": "https://x.com/leon__007/status/2137785440396591408",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:lizhurra",
+    "handle_or_id": "LizHurra",
+    "name": "Elizabeth Tsurkov",
+    "url": "https://x.com/LizHurra",
+    "item_ids": [
+     "x_68edc86cb14ff995"
+    ],
+    "item_id_hashes": [
+     "9e64327899088f9c"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "این همان چیزی است که عوامل حزب الله با آن سروکار دارند. کاهش نیروها در مناطق اشغالی جنوب لبنان امکان پذیر است.",
+    "sample_url": "https://x.com/LizHurra/status/2137598736905740713",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:moshepargod",
+    "handle_or_id": "moshepargod",
+    "name": "הפרגוד",
+    "url": "https://x.com/moshepargod",
+    "item_ids": [
+     "x_7292648a6dbcb6b0"
+    ],
+    "item_id_hashes": [
+     "6e34e2089cd55df6"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "با نتانیاهو در کانال 14 مصاحبه می شود. یانون ماگال از او می پرسد که چرا در یک استودیو استریل سخنرانی می کند و به طور فیزیکی به تظاهرات نمی آید؟",
+    "sample_url": "https://x.com/moshepargod/status/2136921321644732900",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:netanelfr",
+    "handle_or_id": "Netanelfr",
+    "name": "נתנאל פרנקל",
+    "url": "https://x.com/Netanelfr",
+    "item_ids": [
+     "x_b9e766ce8dfd4bd3"
+    ],
+    "item_id_hashes": [
+     "3a3d25104e39b37e"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "\"با چه کسی می خواهید با این چالش های امنیتی روبرو شوید؟ با تیبی؟ با عباس؟\"",
+    "sample_url": "https://x.com/Netanelfr/status/2137645214600749084",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:nimrodsheffer",
+    "handle_or_id": "NimrodSheffer",
+    "name": "Nimrod Sheffer - נמרוד שפר",
+    "url": "https://x.com/NimrodSheffer",
+    "item_ids": [
+     "x_ec8643487de0b379"
+    ],
+    "item_id_hashes": [
+     "64340d445afe92a9"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "از مصاحبه من با عود بن امی در کانال 12:",
+    "sample_url": "https://x.com/NimrodSheffer/status/2137633199018688815",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:orlyperezhpsn5",
+    "handle_or_id": "orlyperezhpsn5",
+    "name": "orly perezh",
+    "url": "https://x.com/orlyperezhpsn5",
+    "item_ids": [
+     "x_d72b579189a8e589"
+    ],
+    "item_id_hashes": [
+     "640c0b59f7e9300c"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "\"چپ ها دیکتاتور هستند، دهان خود را ببندید\": شورش در کمیته امنیت ملی که برای بحث در مورد خشونت در تظاهرات تشکیل شد، بحثی که توسط MK Merav Cohen Mish Atid آغاز شد.",
+    "sample_url": "https://x.com/orlyperezhpsn5/status/2137453646367293860",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:ryabetz1",
+    "handle_or_id": "ryabetz1",
+    "name": "ryabetz",
+    "url": "https://x.com/ryabetz1",
+    "item_ids": [
+     "x_afc8c636a016e3db"
+    ],
+    "item_id_hashes": [
+     "c80401d691a7d6a8"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "احمد تیبی نتانیاهو و باند منافقان نژادپرستش را افشا می کند...",
+    "sample_url": "https://x.com/ryabetz1/status/2137755570371281269",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:shiritc",
+    "handle_or_id": "Shiritc",
+    "name": "שירית אביטן כהן Shirit Avitan Cohen",
+    "url": "https://x.com/Shiritc",
+    "item_ids": [
+     "x_b1d0f53a89aca668"
+    ],
+    "item_id_hashes": [
+     "0b20477ccafe1adb"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "خروج از سوریه در ازای کاغذ با رژیمی غیرقابل اعتماد یک خطر امنیتی است. ترامپ برای مذاکره فشار می آورد، اما اینکه آیا امتیازاتی وجود خواهد داشت یا خیر - این در دست آیزنکوت است.",
+    "sample_url": "https://x.com/Shiritc/status/2137620973360710104",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:sofiakrakorn",
+    "handle_or_id": "sofiakrakorn",
+    "name": "סופיה קרקובסקי",
+    "url": "https://x.com/sofiakrakorn",
+    "item_ids": [
+     "x_9ab2f6699ecf435e"
+    ],
+    "item_id_hashes": [
+     "083461233a98e6be"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "iran": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "شهروندان تل آویو،",
+    "sample_url": "https://x.com/sofiakrakorn/status/2137068155461616116",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:suleimanmas1",
+    "handle_or_id": "SuleimanMas1",
+    "name": "Suleiman Maswadeh",
+    "url": "https://x.com/SuleimanMas1",
+    "item_ids": [
+     "x_6e40e01a85ea5a79"
+    ],
+    "item_id_hashes": [
+     "0a2551da830f63ba"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "در خبر 13 منتشر کردیم: سوری ها دست به دامن دولت ایزنکوت شده و خواستار گفتگوی مستقیم با میانجیگری آمریکایی ها هستند.",
+    "sample_url": "https://x.com/SuleimanMas1/status/2137612811048190443",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:talisimak2841",
+    "handle_or_id": "TaliSimak2841",
+    "name": "Tali 🇮🇱🎗️",
+    "url": "https://x.com/TaliSimak2841",
+    "item_ids": [
+     "x_e0826af78d68d6ac"
+    ],
+    "item_id_hashes": [
+     "edeecfd383fda3b0"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "در ژوئیه 2023، مشاور حقوقی دولت، گالی بهاروف-میارا، در یک جلسه طوفانی کابینه گفت که \"هیچ اعتراض موثری بدون آزار و اذیت و اخلال در نظم عمومی وجود ندارد\"، به عنوان بخشی از بحث در مورد نحوه اجرای اعتراضات توسط پلیس. تظاهرات، سد معبر و اخلال در",
+    "sample_url": "https://x.com/TaliSimak2841/status/2137694405595218166",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:twwygr",
+    "handle_or_id": "twwygr",
+    "name": "פפה טוויגר",
+    "url": "https://x.com/twwygr",
+    "item_ids": [
+     "x_e708e7e4f59a9c43"
+    ],
+    "item_id_hashes": [
+     "59ceda09b62c19dd"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "این زن فلسطینی",
+    "sample_url": "https://x.com/twwygr/status/2137636016953401707",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:wachteldan",
+    "handle_or_id": "WachtelDan",
+    "name": "Daniel Wachtel",
+    "url": "https://x.com/WachtelDan",
+    "item_ids": [
+     "x_0cabb1c0ec0680b3"
+    ],
+    "item_id_hashes": [
+     "459c822e5d11efbd"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "غسان الدهینی، فرمانده شبه نظامیان \"نیروهای مردمی\" در رفح در کنار تونل حماس که آنها را خنثی کردند:",
+    "sample_url": "https://x.com/WachtelDan/status/2137602517101937143",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yael5545",
+    "handle_or_id": "yael5545",
+    "name": "🐝🐝🦋💙Yael",
+    "url": "https://x.com/yael5545",
+    "item_ids": [
+     "x_10f8f16668d318df"
+    ],
+    "item_id_hashes": [
+     "62f5f7a454c8beb4"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "اخوان المسلمین یک سازمان تروریستی اعلام شده و در این کشورها غیرقانونی است:",
+    "sample_url": "https://x.com/yael5545/status/2137684300799598639",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yankicoen",
+    "handle_or_id": "yankicoen",
+    "name": "יענקי ניוז | Yanki News",
+    "url": "https://x.com/yankicoen",
+    "item_ids": [
+     "x_fe92e7e629ac4a84"
+    ],
+    "item_id_hashes": [
+     "d0526d51b08f8763"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "iran": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "فرماندهی مرکزی ارتش آمریکا: شناور بدون سرنشین ایرانی مظنون به مین گذاری در تنگه هرمز منهدم شد.",
+    "sample_url": "https://x.com/yankicoen/status/2137700976757031197",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yaronavraham",
+    "handle_or_id": "yaronavraham",
+    "name": "Yaron Avraham ירון אברהם",
+    "url": "https://x.com/yaronavraham",
+    "item_ids": [
+     "x_41595aa8770bc6ef"
+    ],
+    "item_id_hashes": [
+     "ae72d6f372759c61"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "expose": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "اولین انتشار دیشب در نسخه | \"آنها با ما نه به عنوان دشمنان سیاسی بلکه به عنوان دشمنان واقعی رفتار می کنند\" - ارزش شنیدن نظر وزرا در مورد دست نامرئی که از تظاهرات و خشونت در خیابان ها جلوگیری می کند. گزارش اینجاست:",
+    "sample_url": "https://x.com/yaronavraham/status/2137448807449108805",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yemin_blikud",
+    "handle_or_id": "yemin_blikud",
+    "name": "הימנים בליכוד",
+    "url": "https://x.com/yemin_blikud",
+    "item_ids": [
+     "x_423441d595789bb3"
+    ],
+    "item_id_hashes": [
+     "9f97d87e202d8334"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "یانون ماگال گفت‌وگو با وزیر سابقی را که با نخست‌وزیر گادی آیزنکوت در تماس است، بازگو می‌کند. وقتی ماگال از او پرسید که چرا آیزنکوت با نتانیاهو یک دولت وحدت تشکیل نمی دهد، او پاسخ داد: \"او تمام انرژی اتاق را می بلعد.\"",
+    "sample_url": "https://x.com/yemin_blikud/status/2137788605816836122",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yiftachsam",
+    "handle_or_id": "yiftachsam",
+    "name": "Yiftach Samuel",
+    "url": "https://x.com/yiftachsam",
+    "item_ids": [
+     "x_ed463a6c97c80895"
+    ],
+    "item_id_hashes": [
+     "c8cb1c4e617a2dc3"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "هانا آیزنکوت آمد تا نتانیاهو را از بالفور بیرون کند",
+    "sample_url": "https://x.com/yiftachsam/status/2137643805264285962",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UC52X5wxOL_s5yw0dQk7NtgA",
+    "handle_or_id": "UC52X5wxOL_s5yw0dQk7NtgA",
+    "name": "Associated Press",
+    "url": "https://www.youtube.com/channel/UC52X5wxOL_s5yw0dQk7NtgA",
+    "item_ids": [
+     "yt_a581c6069dbbb1ae"
+    ],
+    "item_id_hashes": [
+     "0eeb614c61b5d9ab"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "اسرائیل مدعی است که به یک مقام ارشد حزب الله در منطقه جبل لبنان در نزدیکی بیروت حمله کرده است.",
+    "sample_url": "https://www.youtube.com/watch?v=xPdUCxU-Pn4",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UC5UAME1br_y0esQ6QPR928A",
+    "handle_or_id": "UC5UAME1br_y0esQ6QPR928A",
+    "name": "Einat Meyron Cyber Resilience",
+    "url": "https://www.youtube.com/channel/UC5UAME1br_y0esQ6QPR928A",
+    "item_ids": [
+     "yt_95fb832b1eee1cd9"
+    ],
+    "item_id_hashes": [
+     "c9cc4eeac84ef093"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "cyber": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "اسرائیل و سراسر جهان تنها در این هفته با ده ها حمله سایبری روبرو هستند.",
+    "sample_url": "https://www.youtube.com/watch?v=BpuPVW5VVqY",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UC6RJ7-PaXg6TIH2BzZfTV7w",
+    "handle_or_id": "UC6RJ7-PaXg6TIH2BzZfTV7w",
+    "name": "Times Now",
+    "url": "https://www.youtube.com/channel/UC6RJ7-PaXg6TIH2BzZfTV7w",
+    "item_ids": [
+     "yt_c5f684790ca42c63"
+    ],
+    "item_id_hashes": [
+     "02da852d7c7c9695"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "اعتراض در اسرائیل به خشونت تبدیل شد: جمعیتی در حیفا به آیزنکوت حمله کردند و خواستار تشکیل دولت وحدت با نتانیاهو شدند.",
+    "sample_url": "https://www.youtube.com/watch?v=FxtW0wlbdaY",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UC73H5p3GP8b5N1f3hozIXyQ",
+    "handle_or_id": "UC73H5p3GP8b5N1f3hozIXyQ",
+    "name": "TBN Israel",
+    "url": "https://www.youtube.com/channel/UC73H5p3GP8b5N1f3hozIXyQ",
+    "item_ids": [
+     "yt_401035a8a50a4644"
+    ],
+    "item_id_hashes": [
+     "b3c6e8f978319257"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "iran": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "اخبار تکان دهنده: ایران تهدید به حمله به کشتی های جنگی آمریکایی - چرا این موضوع برای یایر پینتو شخصی است | TBN اسرائیل",
+    "sample_url": "https://www.youtube.com/watch?v=pOnLZSBfuAo",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UC8Ioh4atNDO5a0Vy2qFmauQ",
+    "handle_or_id": "UC8Ioh4atNDO5a0Vy2qFmauQ",
+    "name": "NTD",
+    "url": "https://www.youtube.com/channel/UC8Ioh4atNDO5a0Vy2qFmauQ",
+    "item_ids": [
+     "yt_918ab42a565ef9ff"
+    ],
+    "item_id_hashes": [
+     "814a7a490a555f24"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "تحلیلگر امور خاورمیانه: آیزنکوت ممکن است ترامپ را در همان سطحی که نتانیاهو او را درک می کند، درک نکند.",
+    "sample_url": "https://www.youtube.com/watch?v=kWAgHRdEQkU",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCJ04m06GHw3DUDQG6chCAUA",
+    "handle_or_id": "UCJ04m06GHw3DUDQG6chCAUA",
+    "name": "ET Now World",
+    "url": "https://www.youtube.com/channel/UCJ04m06GHw3DUDQG6chCAUA",
+    "item_ids": [
+     "yt_8993813effe85f26"
+    ],
+    "item_id_hashes": [
+     "e303bb67909982c1"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "اسرائیل به سایت های تسلیحاتی حماس در غزه حمله کرد، ارتش اسرائیل مدعی شد که سه تأسیسات نظامی ویران شده است.",
+    "sample_url": "https://www.youtube.com/watch?v=yxVOvE0G5v8",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCKdw0M24kMBgROg0O4tx5nA",
+    "handle_or_id": "UCKdw0M24kMBgROg0O4tx5nA",
+    "name": "עידית בר Idit Bar",
+    "url": "https://www.youtube.com/channel/UCKdw0M24kMBgROg0O4tx5nA",
+    "item_ids": [
+     "yt_983e57ed32c83a68"
+    ],
+    "item_id_hashes": [
+     "81517d434489c1b1"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "کلیدها در تهران: واکنش حزب الله به ترور ابوعیسی رئیس ستاد کل ارتش",
+    "sample_url": "https://www.youtube.com/watch?v=j1Q2Sbmon94",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCLIMdoS-InL1-GIBUKSvydg",
+    "handle_or_id": "UCLIMdoS-InL1-GIBUKSvydg",
+    "name": "midday india",
+    "url": "https://www.youtube.com/channel/UCLIMdoS-InL1-GIBUKSvydg",
+    "item_ids": [
+     "yt_ed6e9cd1c0e6acee"
+    ],
+    "item_id_hashes": [
+     "4532ef9bf808e01b"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "خشم آتشین اسرائیل از حماس: ارتش اسرائیل رئیس مقر حماس در کرانه باختری را در مقابل دوربین بمباران کرد. آویوی در غزه حذف شد",
+    "sample_url": "https://www.youtube.com/watch?v=6dj9A2ywv7Y",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCMWy2YQ0br3rmNcfIFmtQhw",
+    "handle_or_id": "UCMWy2YQ0br3rmNcfIFmtQhw",
+    "name": "Elirandahan1",
+    "url": "https://www.youtube.com/channel/UCMWy2YQ0br3rmNcfIFmtQhw",
+    "item_ids": [
+     "yt_3f307cff2cd9b96d"
+    ],
+    "item_id_hashes": [
+     "b6ff75ca1e188630"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "expose": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "خشونت پلیس؟ افشای اختصاصی: جراحات فعال 19 ساله دست راستی که در پشت صحنه دستگیر شد",
+    "sample_url": "https://www.youtube.com/watch?v=QvFOoeBqPWY",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCUc1SFhl5CD25j_sBX0rY7w",
+    "handle_or_id": "UCUc1SFhl5CD25j_sBX0rY7w",
+    "name": "פרויקט 001",
+    "url": "https://www.youtube.com/channel/UCUc1SFhl5CD25j_sBX0rY7w",
+    "item_ids": [
+     "yt_f26f65b0da8694f0"
+    ],
+    "item_id_hashes": [
+     "8949ff8ad731da06"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "گره | سلاح مخفی دنیای جاسوسی: چگونه زنان به مکان هایی می رسند که هیچ مردی نمی تواند؟ - کاشته شده",
+    "sample_url": "https://www.youtube.com/watch?v=SoEqCElJfts",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCWCEYVwSqr7Epo6sSCfUgiw",
+    "handle_or_id": "UCWCEYVwSqr7Epo6sSCfUgiw",
+    "name": "MIRROR NOW",
+    "url": "https://www.youtube.com/channel/UCWCEYVwSqr7Epo6sSCfUgiw",
+    "item_ids": [
+     "yt_f7591ac6f9a4fdea"
+    ],
+    "item_id_hashes": [
+     "e4f56e01537613d6"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "تنش بین اسرائیل و لبنان: ارتش اسرائیل قبل از حمله حزب الله در لبنان دستور تخلیه را صادر کرد | تماشا کنید",
+    "sample_url": "https://www.youtube.com/watch?v=AYy_H3g9Whw",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCXhkKZZx9tcw4QgQgncvllA",
+    "handle_or_id": "UCXhkKZZx9tcw4QgQgncvllA",
+    "name": "Vital Cyber News",
+    "url": "https://www.youtube.com/channel/UCXhkKZZx9tcw4QgQgncvllA",
+    "item_ids": [
+     "yt_17367c5bd82cad63"
+    ],
+    "item_id_hashes": [
+     "28ec0ea7fd8b0be0"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "cyber": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "جدید به Vital Cyber ​​News - Weekly Cyber ​​Roundup Video Edition | سایبری که برای همه مناسب است",
+    "sample_url": "https://www.youtube.com/watch?v=7rUUCfYNgag",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCYCSo8fmQrcqBVRTpO4KNJQ",
+    "handle_or_id": "UCYCSo8fmQrcqBVRTpO4KNJQ",
+    "name": "WEB-A | נגישות דיגיטלית והגנת הפרטיות",
+    "url": "https://www.youtube.com/channel/UCYCSo8fmQrcqBVRTpO4KNJQ",
+    "item_ids": [
+     "yt_9298a6fd62c30751"
+    ],
+    "item_id_hashes": [
+     "e6796f56c029d4c0"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "cyber": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "5 گام ساده که از نفوذ سایبری بعدی در تجارت شما جلوگیری می کند (قبل از اینکه خیلی دیر شود!)",
+    "sample_url": "https://www.youtube.com/watch?v=it-Ia4tPIPo",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCdaSzHHdW1Wkdp0vxQX_0mg",
+    "handle_or_id": "UCdaSzHHdW1Wkdp0vxQX_0mg",
+    "name": "היה ונברא",
+    "url": "https://www.youtube.com/channel/UCdaSzHHdW1Wkdp0vxQX_0mg",
+    "item_ids": [
+     "yt_7140d47c48418c2e"
+    ],
+    "item_id_hashes": [
+     "d75303fc4af0e0c6"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "iran": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "تروری که ایران را تکان داد: پدر برنامه هسته ای اینگونه حذف شد",
+    "sample_url": "https://www.youtube.com/watch?v=d9lCrUsRbPQ",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCffh2aFa57g72HoAnPNdmcA",
+    "handle_or_id": "UCffh2aFa57g72HoAnPNdmcA",
+    "name": "Theater Brief Daily",
+    "url": "https://www.youtube.com/channel/UCffh2aFa57g72HoAnPNdmcA",
+    "item_ids": [
+     "yt_8c859f3e7e1d9ef0"
+    ],
+    "item_id_hashes": [
+     "52842fdf7ebb7d5b"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "موشک های زمین به زمین حوثی ها بر غزه: آنچه می دانیم",
+    "sample_url": "https://www.youtube.com/watch?v=Lb0BfdAcqkc",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCls_moQRw3PjwqqwYxkp94Q",
+    "handle_or_id": "UCls_moQRw3PjwqqwYxkp94Q",
+    "name": "ינון מגל Yinon Magal",
+    "url": "https://www.youtube.com/channel/UCls_moQRw3PjwqqwYxkp94Q",
+    "item_ids": [
+     "yt_bbbeb6d88f6bb19c"
+    ],
+    "item_id_hashes": [
+     "40820ed9eef01675"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "داستان شگفت انگیز بن کاسپیت در مورد رئیس موساد گادی بارنیا که تقریبا گریه کرد",
+    "sample_url": "https://www.youtube.com/watch?v=RSEZJzGFI-g",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCpL0PuXnZuv4VfTvHAhVYNQ",
+    "handle_or_id": "UCpL0PuXnZuv4VfTvHAhVYNQ",
+    "name": "International News Wire",
+    "url": "https://www.youtube.com/channel/UCpL0PuXnZuv4VfTvHAhVYNQ",
+    "item_ids": [
+     "yt_39b3323d2d26c631"
+    ],
+    "item_id_hashes": [
+     "5ef960e5aa61ba0f"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "هشدار آیزنکوت به حامیان نتانیاهو: 31 پلیس در تظاهرات خشونت آمیز زخمی شدند",
+    "sample_url": "https://www.youtube.com/watch?v=4FH4QjKFM6U",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCrrXvYmau-9oMA6XJKZS2fQ",
+    "handle_or_id": "UCrrXvYmau-9oMA6XJKZS2fQ",
+    "name": "DWS News",
+    "url": "https://www.youtube.com/channel/UCrrXvYmau-9oMA6XJKZS2fQ",
+    "item_ids": [
+     "yt_450b94f59dc5421d"
+    ],
+    "item_id_hashes": [
+     "1e7fa1ab7a70f5a8"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "فلش خبری: حزب الله در حال برگزاری مراسم تشییع جنازه فرمانده کشته شده در حمله اسرائیل در لبنان AH24",
+    "sample_url": "https://www.youtube.com/watch?v=bPRGmgUoQnI",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCu6O9MhKi6m7pgJcchrkxjA",
+    "handle_or_id": "UCu6O9MhKi6m7pgJcchrkxjA",
+    "name": "All Israel News",
+    "url": "https://www.youtube.com/channel/UCu6O9MhKi6m7pgJcchrkxjA",
+    "item_ids": [
+     "yt_690eff9e59d79244"
+    ],
+    "item_id_hashes": [
+     "c59fc6ad9d7bf7f9"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "حملات ارتش اسرائیل به غزه پس از هشدار مقامات مبنی بر اینکه حماس بیش از گذشته جنگنده دارد، 7 اکتبر | KAN 11",
+    "sample_url": "https://www.youtube.com/watch?v=OSjdyOcJAF8",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCvHDpsWKADrDia0c99X37vg",
+    "handle_or_id": "UCvHDpsWKADrDia0c99X37vg",
+    "name": "i24NEWS English",
+    "url": "https://www.youtube.com/channel/UCvHDpsWKADrDia0c99X37vg",
+    "item_ids": [
+     "yt_aa1d290019abf2e9"
+    ],
+    "item_id_hashes": [
+     "74d93b5e221e5fa1"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "iran": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "سرپرست وزارت اتمی ایران: برنامه هسته‌ای ایران قوی‌تر از گذشته ادامه خواهد داشت.",
+    "sample_url": "https://www.youtube.com/watch?v=g_4MPGA48Sc",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCxJbmbgAozco82Tm56vINfQ",
+    "handle_or_id": "UCxJbmbgAozco82Tm56vINfQ",
+    "name": "Think Media | Adam Atias",
+    "url": "https://www.youtube.com/channel/UCxJbmbgAozco82Tm56vINfQ",
+    "item_ids": [
+     "yt_e5386966dd764233"
+    ],
+    "item_id_hashes": [
+     "5cf50a8e90e8f934"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "cyber": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "همه گیری سایبری | حمله سایبری که همه برای آن آماده می شوند: در سال 2027 چه چیزی در انتظار ما است؟",
+    "sample_url": "https://www.youtube.com/watch?v=IQHihb62eNc",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCxdx4syf5dVW5lC4pDFMeqg",
+    "handle_or_id": "UCxdx4syf5dVW5lC4pDFMeqg",
+    "name": "FOLD",
+    "url": "https://www.youtube.com/channel/UCxdx4syf5dVW5lC4pDFMeqg",
+    "item_ids": [
+     "yt_288d50b706e7ae65"
+    ],
+    "item_id_hashes": [
+     "c374589ddace5ae6"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "سیا در مقابل اف بی آی در مقابل موساد در مقابل شین بت: چه کسی چه کاری انجام می دهد؟",
+    "sample_url": "https://www.youtube.com/watch?v=gP8NT8fcpqo",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:beebeepm",
+    "handle_or_id": "BeeBeePm",
+    "name": "𝓐𝓵𝓮𝔁𝓪 🐝🐝👑🇮🇱 🇺🇸",
+    "url": "https://x.com/BeeBeePm",
+    "item_ids": [
+     "x_4315abf35ca12873",
+     "x_0c2ddf317ccb1ff5"
+    ],
+    "item_id_hashes": [
+     "e0de5c32eee4bbaa",
+     "b2d8a8b8f269162c"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "intel": 1,
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "عادی سازی روابط با سوریه؟ سوریه باید روابط خود را با ما عادی کند",
+    "sample_url": "https://x.com/BeeBeePm/status/2137589117571727632",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:ell_bat",
+    "handle_or_id": "ell_bat",
+    "name": "𝕭𝖆𝖙-𝖊𝖑𝖑 𓂆 𝕸",
+    "url": "https://x.com/ell_bat",
+    "item_ids": [
+     "x_a7dbef7a54e852ae",
+     "x_7098c8b7aea59f92"
+    ],
+    "item_id_hashes": [
+     "0f824265cebdc98e",
+     "0ae5dbf5c2e48b11"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "internal": 1,
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "نفر بعدی کیست؟ حزب الله 1982-2026",
+    "sample_url": "https://x.com/ell_bat/status/2137769044824543314",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:mendi_eilat",
+    "handle_or_id": "mendi_eilat",
+    "name": "מנדי אילת",
+    "url": "https://x.com/mendi_eilat",
+    "item_ids": [
+     "x_d21434a5dc52fffc",
+     "x_2e3b616878704bba"
+    ],
+    "item_id_hashes": [
+     "b06ab82cff23d633",
+     "5f715ac2eab32544"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "resistance": 2
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "به مرز استقامت رسیده ایم. دیگر نمی توان مجروحان و مجروحان ارتش اسرائیل را که جان و جان خود را فدای ما کردند، اینگونه ذلیل، ذلیل و متلاشی شده دید. دیگر تحمل آن غیرممکن است. بله. به خیابان ها بیایید. حامیان حماس کشور ما را فتح کرده اند.",
+    "sample_url": "https://x.com/mendi_eilat/status/2137607090285727757",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:8bg94uaybqvyfdn",
+    "handle_or_id": "8bg94uayBqvYfDN",
+    "name": "תמיר שלום",
+    "url": "https://x.com/8bg94uayBqvYfDN",
+    "item_ids": [
+     "x_76268c7b95a1800e"
+    ],
+    "item_id_hashes": [
+     "5edb9a9fbef56661"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "پلیس ساعت پنج و نیم بعدازظهر خود ایالون را مسدود کرد. پس چرا جاده ساعت یک بامداد با خشونت باز می شود؟ ده‌ها نارنجک بی‌حس کننده وارد یک جمعیت شلوغ شد، حتی اگر رویه آن را ممنوع کند. مردخای حلیمی 19 ساله تظاهرات کرد، ایستاد، جاده ای را نبست و ",
+    "sample_url": "https://x.com/8bg94uayBqvYfDN/status/2137748152136384849",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:_mibr_",
+    "handle_or_id": "_MIBR_",
+    "name": "MISS",
+    "url": "https://x.com/_MIBR_",
+    "item_ids": [
+     "x_43f75e527dc35a1a"
+    ],
+    "item_id_hashes": [
+     "36197170426d4613"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "iran": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "ما در یک فیلم بد زندگی می کنیم.",
+    "sample_url": "https://x.com/_MIBR_/status/2137222813430042959",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:adin_dan",
+    "handle_or_id": "adin_dan",
+    "name": "Dan Adin דן עדין",
+    "url": "https://x.com/adin_dan",
+    "item_ids": [
+     "x_726e38661649cb6e"
+    ],
+    "item_id_hashes": [
+     "a5f88bcd6a3eebf0"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "اما متان کاهنا می گوید عادلانه نیست که آن را انتفاضه نتانیاهو بنامیم. او هم وقتی قتل فرا می رسد چشمانش را می چرخاند. و او خواهد آمد - مطمئنا",
+    "sample_url": "https://x.com/adin_dan/status/2137787029572231567",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:algeriagateplus",
+    "handle_or_id": "AlgeriaGatePlus",
+    "name": "Algeria Gate Plus",
+    "url": "https://x.com/AlgeriaGatePlus",
+    "item_ids": [
+     "x_f6a70cf5f064839a"
+    ],
+    "item_id_hashes": [
+     "db25fbe36910f63f"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "🔴 جزئیات اختصاصی «دروازه الجزایر» درباره اتاق عملیات در ..! 🇩🇿",
+    "sample_url": "https://x.com/AlgeriaGatePlus/status/2137291682450391445",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:allin_podcasts",
+    "handle_or_id": "Allin_Podcasts",
+    "name": "All•in הבית של הפודקסטים",
+    "url": "https://x.com/Allin_Podcasts",
+    "item_ids": [
+     "x_26a794b5ed7867c8"
+    ],
+    "item_id_hashes": [
+     "93276fb72807f40f"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "\"ساختن سازه ای در بیابان چندان پیچیده به نظر نمی رسد\" | Nadav Perry میزبان یا Horowitz، دستیار سابق رئیس AMN | \"پادکست نداو پری\" | قسمت کامل هم اکنون در تمامی پلتفرم ها و All In YouTube در دسترس است",
+    "sample_url": "https://x.com/Allin_Podcasts/status/2137532125171560658",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:amalzeen736861",
+    "handle_or_id": "Amalzeen736861",
+    "name": "Amal zeen",
+    "url": "https://x.com/Amalzeen736861",
+    "item_ids": [
+     "x_ae04d85a4474fc4d"
+    ],
+    "item_id_hashes": [
+     "6faceb6fa3662de9"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "قربانیان پس از تروما در طول سال‌های حکومت نتانیاهو از تحقیر رنج بردند و شنیدیم که هیچ‌کس از آنها دفاع نکرده است.",
+    "sample_url": "https://x.com/Amalzeen736861/status/2137617347514917249",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:amiel_y",
+    "handle_or_id": "amiel_y",
+    "name": "עמיאל ירחי",
+    "url": "https://x.com/amiel_y",
+    "item_ids": [
+     "x_daf95f05907799d9"
+    ],
+    "item_id_hashes": [
+     "3d5b2183b99a5ed7"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "ما در i24 گزارش دادیم",
+    "sample_url": "https://x.com/amiel_y/status/2137621008815456614",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:ansbacheryair",
+    "handle_or_id": "AnsbacherYair",
+    "name": "🧡יאיר אנסבכר",
+    "url": "https://x.com/AnsbacherYair",
+    "item_ids": [
+     "x_5b388d49eba18923"
+    ],
+    "item_id_hashes": [
+     "c7a6cbd0bef2d647"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "● روش کار قطر چیست و چگونه ایجاد شد؟",
+    "sample_url": "https://x.com/AnsbacherYair/status/2137635710178050498",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:batyaartist",
+    "handle_or_id": "BatyaArtist",
+    "name": "Batya",
+    "url": "https://x.com/BatyaArtist",
+    "item_ids": [
+     "x_650df33b06c9676c"
+    ],
+    "item_id_hashes": [
+     "798298550ed94596"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "جنگ روانی و دستور کار آیزنکوت و ایهود باراک به نظر من: متهم کردن یهودیان به سوء استفاده از اعراب و نادیده گرفتن غربی هایی که یهودیان را کتک می زنند. هدف: نشان دادن جناح راست در جهان به عنوان نژادپرست، به طوری که این دولت افراد راست را جرم ا",
+    "sample_url": "https://x.com/BatyaArtist/status/2137649070755741961",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:bitonnews999",
+    "handle_or_id": "BitonNews999",
+    "name": "ביטון News (צייד הביביסטים)",
+    "url": "https://x.com/BitonNews999",
+    "item_ids": [
+     "x_0ee1c265ab34bbba"
+    ],
+    "item_id_hashes": [
+     "21eda4cdd49f27f8"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "*روش Bitton News چگونه در برابر دستگاه زهرآگین نتانیاهو سرکش عمل می کند / Bitton News*",
+    "sample_url": "https://x.com/BitonNews999/status/2137639162396262841",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:danielamram3",
+    "handle_or_id": "danielamram3",
+    "name": "daniel amram - דניאל עמרם",
+    "url": "https://x.com/danielamram3",
+    "item_ids": [
+     "x_6c74ef1e4fe43d83"
+    ],
+    "item_id_hashes": [
+     "b1e674258127e104"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "مشکل خداحافظی: بعد از اینکه معلم عکس نتانیاهو را از کلاس پایین آورد، تقریباً یک دانش آموز به گریه بیفتد: این حادثه صبح امروز در مدرسه رانانیم در زیکرون یااکوف رخ داد، معلم به صراحت گفت که نتانیاهو دیگر نخست وزیر نیست و باید عکس او حذف شود، ",
+    "sample_url": "https://x.com/danielamram3/status/2137618046391066994",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:dday200125",
+    "handle_or_id": "Dday200125",
+    "name": "OrKarni",
+    "url": "https://x.com/Dday200125",
+    "item_ids": [
+     "x_0a03373d06e8c549"
+    ],
+    "item_id_hashes": [
+     "d2d78de4e86bdeb5"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "بزی که ایزنکوت پوشیده😂",
+    "sample_url": "https://x.com/Dday200125/status/2137760057689358400",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:derechadiariois",
+    "handle_or_id": "DerechaDiarioIS",
+    "name": "La Derecha Diario Israel",
+    "url": "https://x.com/DerechaDiarioIS",
+    "item_ids": [
+     "x_830b56ae919c2298"
+    ],
+    "item_id_hashes": [
+     "ea59bd218927cc2c"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "🚨🇮🇱🇸🇾 | حنان گفن: فرمانده سابق واحد 8200 هشدار داد که سازش اسرائیل با دروزی‌ها در مذاکرات با سوریه کلیدی است و از استقرار ارتش سوریه در جنوب دمشق جلوگیری می‌کند.",
+    "sample_url": "https://x.com/DerechaDiarioIS/status/2137586876034982199",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:digitalit2026",
+    "handle_or_id": "DigitalIt2026",
+    "name": "דיגיטאלית",
+    "url": "https://x.com/DigitalIt2026",
+    "item_ids": [
+     "x_4c11558632a8ca39"
+    ],
+    "item_id_hashes": [
+     "7962612235ff2efb"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "5 درصد به سختی!",
+    "sample_url": "https://x.com/DigitalIt2026/status/2137791798428815395",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:doraharond",
+    "handle_or_id": "Doraharond",
+    "name": "Dor aharon",
+    "url": "https://x.com/Doraharond",
+    "item_ids": [
+     "x_0cf9bb98fa8fddd6"
+    ],
+    "item_id_hashes": [
+     "3ec2d971e21c84ff"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "سومالیلند اولین روز استقلال خود را جشن می گیرد",
+    "sample_url": "https://x.com/Doraharond/status/2137789941476167826",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:droreydar",
+    "handle_or_id": "droreydar",
+    "name": "Dror Eydar דרור אֵידָר",
+    "url": "https://x.com/droreydar",
+    "item_ids": [
+     "x_0b6aaf1f5c419daf"
+    ],
+    "item_id_hashes": [
+     "7dec29bc2619b23c"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "نکته اصلی را فراموش نکنید: یک کشور یهودی",
+    "sample_url": "https://x.com/droreydar/status/2137760526654730559",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:drronkf",
+    "handle_or_id": "DrRonkf",
+    "name": "Dr Ron",
+    "url": "https://x.com/DrRonkf",
+    "item_ids": [
+     "x_25ba626b3efffe8a"
+    ],
+    "item_id_hashes": [
+     "a9f62ab9d6872141"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "آیا قضات دادگاه بدوی شنیده اید؟ اگر یاماش چیز دیگری به شهروندان اسرائیل بخواهد، شما با مشکل بسیار بزرگی مواجه خواهید شد، این پسر است که از اسرائیل اخراج می شود، بنابراین با تمام اعضای کنست که از تروریسم حمایت می کنند باید مانند حماس رفتار ش",
+    "sample_url": "https://x.com/DrRonkf/status/2137659280773755002",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:dudiamsalem",
+    "handle_or_id": "dudiamsalem",
+    "name": "דודי אמסלם 🇮🇱",
+    "url": "https://x.com/dudiamsalem",
+    "item_ids": [
+     "x_b574c5dd8e1e890f"
+    ],
+    "item_id_hashes": [
+     "f69d4882988f0325"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "آقای آیزنکوت، شما مایه شرم مردم جامعه شرقی و با تاکید بر جامعه مغرور و صادق هستید.",
+    "sample_url": "https://x.com/dudiamsalem/status/2137610956792275110",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:dviramar2",
+    "handle_or_id": "dviramar2",
+    "name": "דביר עמר",
+    "url": "https://x.com/dviramar2",
+    "item_ids": [
+     "x_ad00e4e68b3712c6"
+    ],
+    "item_id_hashes": [
+     "0c541eb299464bb2"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "لحظه ای احساسی در کفار تاپوه در ساماریا: آدی مارسیانو، مادر ناظر چهاردهم نوآ مارسیانو، که در اسارت حماس به قتل رسید، در حین برداشتن قرعه در میکوه ناب «ابتکار بهار نوآ» که توسط سازمان «بهار همیشه به خاطر بسپار» امروز افتتاح شد، کلماتی را که ",
+    "sample_url": "https://x.com/dviramar2/status/2137652249148956707",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:elimela54",
+    "handle_or_id": "elimela54",
+    "name": "eli melamed",
+    "url": "https://x.com/elimela54",
+    "item_ids": [
+     "x_0289c95b72ee8afc"
+    ],
+    "item_id_hashes": [
+     "bf64e462e1d2c550"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "دانشجویان اولافنا وقتی عکس بنیامین نتانیاهو، عضو کنست را از روی دیوار پایین می آورند، گریه می کنند.",
+    "sample_url": "https://x.com/elimela54/status/2137621888390099349",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:ezec842",
+    "handle_or_id": "ezec842",
+    "name": "איזי כהן נבארו—אֶרֶץ אֹכֶלֶת יוֹשְׁבֶיהָ🇮🇱🇮🇱",
+    "url": "https://x.com/ezec842",
+    "item_ids": [
+     "x_bf9df468f6a60705"
+    ],
+    "item_id_hashes": [
+     "4922ca0461eb67bf"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "اگر شما مراقب اخراج زینی و دنی لوی نباشید، آنها به اخراج دولت منتخب رسیدگی خواهند کرد. نتانیاهو در یک زمین شکسته بدون دروازه‌بان دریبل می‌زند و در صورت عدم دستگیری و جریمه - جنگ بین برادران بیشتر می‌شود. به عنوان اولین گام، کاهش نشانه های ق",
+    "sample_url": "https://x.com/ezec842/status/2137681492658840061",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:haimon100",
+    "handle_or_id": "Haimon100",
+    "name": "Haimon",
+    "url": "https://x.com/Haimon100",
+    "item_ids": [
+     "x_34a149644760ee39"
+    ],
+    "item_id_hashes": [
+     "4d40fe65369e59b0"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "اگر به رای دهندگان گفتید",
+    "sample_url": "https://x.com/Haimon100/status/2137712354045419892",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:hamoked_il",
+    "handle_or_id": "hamoked_il",
+    "name": "חדשות המוקד",
+    "url": "https://x.com/hamoked_il",
+    "item_ids": [
+     "x_a6f01ec320b0a3f5"
+    ],
+    "item_id_hashes": [
+     "3f06b11838e9bd4e"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "سوری ها به سراغ دولت ایزنکوت رفته و خواستار گفتگوی مستقیم با میانجیگری آمریکایی ها هستند",
+    "sample_url": "https://x.com/hamoked_il/status/2137615103319064785",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:herzlil",
+    "handle_or_id": "HerzlIL",
+    "name": "Herzl | הרצל 🇮🇱",
+    "url": "https://x.com/HerzlIL",
+    "item_ids": [
+     "x_be0da603e286a858"
+    ],
+    "item_id_hashes": [
+     "20edc1ff0ec7f585"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "بن کاسپیت عقب افتاده است.",
+    "sample_url": "https://x.com/HerzlIL/status/2137621732798132712",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:izl406507",
+    "handle_or_id": "izl406507",
+    "name": "ישראל זאב לוונטהל",
+    "url": "https://x.com/izl406507",
+    "item_ids": [
+     "x_83aa500c52076f80"
+    ],
+    "item_id_hashes": [
+     "cc36e805c6522541"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "نخست وزیر ژاپن در گفتگو با نخست وزیر گادی آیزنکوت",
+    "sample_url": "https://x.com/izl406507/status/2137689658972578094",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:jakevil7",
+    "handle_or_id": "JakeVil7",
+    "name": "Adam🌩️🇮🇱",
+    "url": "https://x.com/JakeVil7",
+    "item_ids": [
+     "x_73877a2a8d12aed2"
+    ],
+    "item_id_hashes": [
+     "bc05c2331c2c136e"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "من ویدیو را می بینم و فکر می کنم چقدر دیوانه کننده است که چنین فردی از دوست بزرگ ما قدرت و نفوذ می گیرد.",
+    "sample_url": "https://x.com/JakeVil7/status/2137679362522570863",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:knkuwari",
+    "handle_or_id": "knkuwari",
+    "name": "خالد الكواري Khalid Al kuwari",
+    "url": "https://x.com/knkuwari",
+    "item_ids": [
+     "x_677bb0777ca83a69"
+    ],
+    "item_id_hashes": [
+     "1776a6bbcf0f4337"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "نتانیاهو دلیل پایان اسرائیل خواهد بود.",
+    "sample_url": "https://x.com/knkuwari/status/2137660389051777102",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:marionawfal",
+    "handle_or_id": "MarioNawfal",
+    "name": "Mario Nawfal",
+    "url": "https://x.com/MarioNawfal",
+    "item_ids": [
+     "x_106f6eda5103fa34"
+    ],
+    "item_id_hashes": [
+     "9343a54ce588296f"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "🇮🇱 توطئه ترور نخست وزیر جدید اسرائیل با گذشت 2 هفته از مسئولیت وی خنثی شد. دوباره شبیه سال 1995 شده است.",
+    "sample_url": "https://x.com/MarioNawfal/status/2137304257112236520",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:matityayuv60128",
+    "handle_or_id": "MatityaYuv60128",
+    "name": "yuval matitya",
+    "url": "https://x.com/MatityaYuv60128",
+    "item_ids": [
+     "x_772ff2c8877751c2"
+    ],
+    "item_id_hashes": [
+     "d56709ceb261f42d"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "او پس از افشای مشخصات یکی از اعضای شین بت بر خلاف قانون تحت پیگرد قانونی قرار می گیرد، پس از محکومیت، ننگ بر پیشانی او زده می شود و نمی تواند به عنوان وزیر در هیچ مجموعه سیاسی انتخاب شود.",
+    "sample_url": "https://x.com/MatityaYuv60128/status/2137599826258972771",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:moshefeiglin",
+    "handle_or_id": "moshefeiglin",
+    "name": "משה פייגלין Moshe Feiglin",
+    "url": "https://x.com/moshefeiglin",
+    "item_ids": [
+     "x_3b0164f74db912aa"
+    ],
+    "item_id_hashes": [
+     "729a1421f1094229"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "گادی آیزنکوت، چرا پلیس ده ها نارنجک شوکر به سمت معترضان در جاده ای که قبلا مسدود شده بود پرتاب کرد؟",
+    "sample_url": "https://x.com/moshefeiglin/status/2137639729017332219",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:motiohana1",
+    "handle_or_id": "motiohana1",
+    "name": "מוטי אוחנה",
+    "url": "https://x.com/motiohana1",
+    "item_ids": [
+     "x_744426d5fcc83714"
+    ],
+    "item_id_hashes": [
+     "e6330ca15bf71f80"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "پیندروس درباره دولت نتانیاهو: ما خودمان را به مدت 4 سال فروختیم، حتی برای یک شاید. فقط به صورت رایگان\"",
+    "sample_url": "https://x.com/motiohana1/status/2137729124420489583",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:navot_yair",
+    "handle_or_id": "Navot_Yair",
+    "name": "Yair Navot - יאיר נבות",
+    "url": "https://x.com/Navot_Yair",
+    "item_ids": [
+     "x_13fa2246d37fb4f2"
+    ],
+    "item_id_hashes": [
+     "6ee20a88f50f6e8e"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "conflict": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "🔴🔴 در پنجاه دقیقه گذشته بیش از 25 موشک از انواع مختلف شلیک شده توسط روس ها به کیف و منطقه کیف اصابت کرد. گزارش ها از انفجارهای شدید و قطعی گسترده برق در سراسر شهر. گزارش‌هایی از آسیب به زیرساخت‌های غیرنظامی و همچنین مناطق مسکونی با استفاده ",
+    "sample_url": "https://x.com/Navot_Yair/status/2135495906585948374",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:nisanzeevi",
+    "handle_or_id": "nisanzeevi",
+    "name": "ניסן זאבי",
+    "url": "https://x.com/nisanzeevi",
+    "item_ids": [
+     "x_6ff5f2319a911476"
+    ],
+    "item_id_hashes": [
+     "c8f0a5713d59e0ab"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "اکنون در پلنوم کنست، در یک دقیقه و نیم: در هفته های اخیر در دولت و در کنست برای شمال چه کرده ایم.",
+    "sample_url": "https://x.com/nisanzeevi/status/2137603431942803504",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:nissimham",
+    "handle_or_id": "nissimham",
+    "name": "נסים, אבא של אלה",
+    "url": "https://x.com/nissimham",
+    "item_ids": [
+     "x_15c365e4f99111a0"
+    ],
+    "item_id_hashes": [
+     "17f416b00830630e"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "دولت مالیات و کلاهبرداری آیزنکوت:",
+    "sample_url": "https://x.com/nissimham/status/2137685364756091287",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:om4za58on4lex7e",
+    "handle_or_id": "Om4Za58On4Lex7e",
+    "name": "קובי גרינברגר",
+    "url": "https://x.com/Om4Za58On4Lex7e",
+    "item_ids": [
+     "x_a304956578429a66"
+    ],
+    "item_id_hashes": [
+     "356d58f155d969e8"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "تال اوهانا دروغگو و احمق است!",
+    "sample_url": "https://x.com/Om4Za58On4Lex7e/status/2137670851202019418",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:omerbabai",
+    "handle_or_id": "omerbabai",
+    "name": "עומר בבאי omer babai",
+    "url": "https://x.com/omerbabai",
+    "item_ids": [
+     "x_afaf185750a462e7"
+    ],
+    "item_id_hashes": [
+     "9fca36fad56f96d4"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "سارا نتانیاهو در سال 2021 وقتی می‌آیند او را از اقامتگاه نخست‌وزیر در وسط شانتز بیرون ببرند.",
+    "sample_url": "https://x.com/omerbabai/status/2137623232815776202",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:ori21901",
+    "handle_or_id": "Ori21901",
+    "name": "אורי",
+    "url": "https://x.com/Ori21901",
+    "item_ids": [
+     "x_233a0a4bbba04b87"
+    ],
+    "item_id_hashes": [
+     "4f5281d52dbb47b4"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "دولت متقلب تحت رهبری گادی آیزنکوت و بر اساس اصول اتحاد طفره رفتن یاکوف آشر، اسحاق گلدکنوف و احمد تیبی تأسیس شد.",
+    "sample_url": "https://x.com/Ori21901/status/2137628951388586424",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:p5f__",
+    "handle_or_id": "p5f__",
+    "name": "N",
+    "url": "https://x.com/p5f__",
+    "item_ids": [
+     "x_59ed2387e787728f"
+    ],
+    "item_id_hashes": [
+     "4bd12502a3395796"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "سینگات نیتاش 2024 در مورد واحد صهیونیستی 8200 برای شما توضیح می دهد که همه چیز از قبل برنامه ریزی شده و برنامه ریزی شده می شود.",
+    "sample_url": "https://x.com/p5f__/status/2137309235478458537",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:rahavran",
+    "handle_or_id": "RahavRan",
+    "name": "ran rahav",
+    "url": "https://x.com/RahavRan",
+    "item_ids": [
+     "x_118296758ddaebb9"
+    ],
+    "item_id_hashes": [
+     "07d7df1f75e2afe2"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "بنیامین نتانیاهو چطور جرات کردی به سرویس امنیت عمومی حمله کنی؟؟؟؟ چطور؟؟؟ خجالت بکش! شما کشور را می سوزانید، اما من برای شما خبری دارم - کشور قوی است، دولت و نخست وزیر آیزنکوت قوی ترین هستند. پس بس است، برو، برو، برو!",
+    "sample_url": "https://x.com/RahavRan/status/2137626741141016959",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:ribonistim",
+    "handle_or_id": "Ribonistim",
+    "name": "הריבוניסטים",
+    "url": "https://x.com/Ribonistim",
+    "item_ids": [
+     "x_6945f3b938cba24c"
+    ],
+    "item_id_hashes": [
+     "5fb372ab5a361c01"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "دیوید امسالم (لیکود): \"گادی آیزنکوت یکی از بزرگترین کلاهبردارانی است که تا به حال به کشور اسرائیل آمده است.\"",
+    "sample_url": "https://x.com/Ribonistim/status/2137638941381829006",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:roi_",
+    "handle_or_id": "Roi_",
+    "name": "Roi",
+    "url": "https://x.com/Roi_",
+    "item_ids": [
+     "x_0ed526cbbb561d67"
+    ],
+    "item_id_hashes": [
+     "8e186cd117f59b51"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "سپس در کانال 14 بیانیه نتانیاهو را قطع کردند و این یک دکتر است، این چیزی است که من به یاد دارم.",
+    "sample_url": "https://x.com/Roi_/status/2137610935003152545",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:rotemcohen1985",
+    "handle_or_id": "RotemCohen1985",
+    "name": "Rotem Cohen",
+    "url": "https://x.com/RotemCohen1985",
+    "item_ids": [
+     "x_ca8953b9bd777b7c"
+    ],
+    "item_id_hashes": [
+     "85a41af13dee539a"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "شورش کاپلان و نتانیاهو در 3 دقیقه",
+    "sample_url": "https://x.com/RotemCohen1985/status/2137663085963771954",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:rut19867",
+    "handle_or_id": "rut19867",
+    "name": "שבאה לנקות 2 , סומכים אך ורק על 🐝🐝🐝🐝ביבי",
+    "url": "https://x.com/rut19867",
+    "item_ids": [
+     "x_1e3f121a17dd69a4"
+    ],
+    "item_id_hashes": [
+     "fac10097f2326c1e"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "به این نگاه کن:",
+    "sample_url": "https://x.com/rut19867/status/2137666372494868655",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:ryh_msh52045",
+    "handle_or_id": "ryh_msh52045",
+    "name": "משה אריה",
+    "url": "https://x.com/ryh_msh52045",
+    "item_ids": [
+     "x_5032371d557affa8"
+    ],
+    "item_id_hashes": [
+     "996598196f303a50"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "از عازی حامد از مقامات ارشد حماس در مورد اظهارات هتل های خارج از کشور سوال شد و به مصاحبه کننده حمله کرد: \"شما به زبان عبری صحبت می کنید.\"",
+    "sample_url": "https://x.com/ryh_msh52045/status/2137675563477426395",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:shabigatenio",
+    "handle_or_id": "ShabiGatenio",
+    "name": "שבי גטניו",
+    "url": "https://x.com/ShabiGatenio",
+    "item_ids": [
+     "x_68387f15f9cc0d6e"
+    ],
+    "item_id_hashes": [
+     "3fe95fe3b1d60b93"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "expose": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "وزیر امروز مختصری کوتاه به من داد که در آن به MK حمله کرد: \"این مرد با خون بازی می کند.\"",
+    "sample_url": "https://x.com/ShabiGatenio/status/2137591366851211480",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:simon55095569",
+    "handle_or_id": "Simon55095569",
+    "name": "Simon",
+    "url": "https://x.com/Simon55095569",
+    "item_ids": [
+     "x_2a3dd8322d456d20"
+    ],
+    "item_id_hashes": [
+     "671390f6ecdc5165"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "دو هفته برای دولت کاپلان حماس",
+    "sample_url": "https://x.com/Simon55095569/status/2137564289258913845",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:stammvvv",
+    "handle_or_id": "StammVvv",
+    "name": "Khan Krum",
+    "url": "https://x.com/StammVvv",
+    "item_ids": [
+     "x_beb8247e7a2bcc20"
+    ],
+    "item_id_hashes": [
+     "d51d0a091de47789"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "iran": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "قبل از هرچیز باید جلوی دیکتاتوری فاشیستی که بر سر دروغ پدید آمد گرفته شود!",
+    "sample_url": "https://x.com/StammVvv/status/2136011864714674375",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:talilevi96",
+    "handle_or_id": "Talilevi96",
+    "name": "Tali Levi",
+    "url": "https://x.com/Talilevi96",
+    "item_ids": [
+     "x_11ac9ca203c4aea4"
+    ],
+    "item_id_hashes": [
+     "1ef763e1418e39bb"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "ما وقت خود را با این همه بحث در مورد جمع آوری سلاح تلف می کنیم. تصادفی نبود که این سلاح به دست آنها رسید. نتانیاهو و بن گویر فقط منتظر لحظه مناسب هستند تا سیگنال بدهند و کل این سیستم کاملاً نابود شده است!",
+    "sample_url": "https://x.com/Talilevi96/status/2137665030690652479",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:talking_slogans",
+    "handle_or_id": "talking_Slogans",
+    "name": "Talking in slogans",
+    "url": "https://x.com/talking_Slogans",
+    "item_ids": [
+     "x_f62cc32fb8b94a40"
+    ],
+    "item_id_hashes": [
+     "3208f5e575866d9e"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "هشدار نفاق جان ‼️",
+    "sample_url": "https://x.com/talking_Slogans/status/2137572619939684570",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:tsadokronit",
+    "handle_or_id": "TsadokRonit",
+    "name": "🇮🇱Ronit Tsadok רונית צדוק",
+    "url": "https://x.com/TsadokRonit",
+    "item_ids": [
+     "x_b21783b3029a966e"
+    ],
+    "item_id_hashes": [
+     "519c66ac1b4e3d7f"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "چه آهنگ تکان دهنده و زیبایی تقدیم با عشق و قدردانی به نخست وزیر عزیز و محبوب بنیامین نتانیاهو ❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️",
+    "sample_url": "https://x.com/TsadokRonit/status/2137661503423554045",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:user80482",
+    "handle_or_id": "user80482",
+    "name": "Friends",
+    "url": "https://x.com/user80482",
+    "item_ids": [
+     "x_5e8e9e958435e3b8"
+    ],
+    "item_id_hashes": [
+     "8c615cde3e43b718"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "حماس را با هزینه مردم تامین می کند",
+    "sample_url": "https://x.com/user80482/status/2137637288054284766",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:wq0oqjmusfzunt5",
+    "handle_or_id": "Wq0oQJmUSfZunt5",
+    "name": "🟢or keren",
+    "url": "https://x.com/Wq0oQJmUSfZunt5",
+    "item_ids": [
+     "x_155817872a9f09e8"
+    ],
+    "item_id_hashes": [
+     "2aebbf208af0e122"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "برای ولید سخت بود که به سوال کاتز پاسخ دهد که آیا به دولت اسرائیل وفادار است یا خیر، اما او هر ماه حقوق خود را در سال دریافت می کند.",
+    "sample_url": "https://x.com/Wq0oQJmUSfZunt5/status/2137793428872130752",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yaelyaf",
+    "handle_or_id": "yaelyaf",
+    "name": "yael yaffe",
+    "url": "https://x.com/yaelyaf",
+    "item_ids": [
+     "x_89e4a0d4220429e9"
+    ],
+    "item_id_hashes": [
+     "563e10e2dd6d21e9"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "توضیح مختصری درباره تصمیم امروز که الوویتز را از دو اتهام وارده در دادگاه منطقه تل آویو تبرئه کرد و آیا این موضوع بر محاکمه نتانیاهو تاثیر خواهد گذاشت؟",
+    "sample_url": "https://x.com/yaelyaf/status/2137627337650745528",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yayafink",
+    "handle_or_id": "yayafink",
+    "name": "yayafink (יאיא פינק)",
+    "url": "https://x.com/yayafink",
+    "item_ids": [
+     "x_e49b617e2927b520"
+    ],
+    "item_id_hashes": [
+     "4d3fb0ae3f68eb7d"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "روزهای حکومت شینیو زندگی کنید، در مقایسه با 18 روز حکومت حماس، این یک دارایی است.",
+    "sample_url": "https://x.com/yayafink/status/2137580236447564062",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yoramcohen123",
+    "handle_or_id": "yoramcohen123",
+    "name": "יוֹרָם כהן 🎗️",
+    "url": "https://x.com/yoramcohen123",
+    "item_ids": [
+     "x_c0eaf89531231775"
+    ],
+    "item_id_hashes": [
+     "5925c0bead2b9207"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "چگونه نتانیاهو انقلابی مگالومان است",
+    "sample_url": "https://x.com/yoramcohen123/status/2137643030467223899",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yossihaoved",
+    "handle_or_id": "Yossihaoved",
+    "name": "יוסף קצנלנבוגן - جوزيف كاتزينيلنبوجن",
+    "url": "https://x.com/Yossihaoved",
+    "item_ids": [
+     "x_14a9af0778f72a79"
+    ],
+    "item_id_hashes": [
+     "29986b7e0459d6c8"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "من دیگر نمی توانم!",
+    "sample_url": "https://x.com/Yossihaoved/status/2137623775193485316",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCI-uswAxxdIZY0pDFhb8aoA",
+    "handle_or_id": "UCI-uswAxxdIZY0pDFhb8aoA",
+    "name": "ערוץ שובר חומות",
+    "url": "https://www.youtube.com/channel/UCI-uswAxxdIZY0pDFhb8aoA",
+    "item_ids": [
+     "yt_741b4c6f61257dca"
+    ],
+    "item_id_hashes": [
+     "a95f99dc5dcdbdd2"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "\"حرکت اول\" | 27.12.26 | دست دراز اسرائیل به لبنان می رسد، کاپلان را می زند و در طیبه ناپدید می شود؟",
+    "sample_url": "https://www.youtube.com/watch?v=V9aJvq9ORtI",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCP6HGa63sBC7-KHtkme-p-g",
+    "handle_or_id": "UCP6HGa63sBC7-KHtkme-p-g",
+    "name": "USA TODAY",
+    "url": "https://www.youtube.com/channel/UCP6HGa63sBC7-KHtkme-p-g",
+    "item_ids": [
+     "yt_12949118794b8f2a"
+    ],
+    "item_id_hashes": [
+     "cca45f3842e4e273"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "معترضان طرفدار نتانیاهو با پلیس اسرائیل درگیر می شوند و ادعا می کنند که تا زمان سقوط دولت خشونت متوقف نخواهد شد",
+    "sample_url": "https://www.youtube.com/watch?v=AwU85cWo2mo",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCXBD5iG5cr4ZYZ99K-fmDHg",
+    "handle_or_id": "UCXBD5iG5cr4ZYZ99K-fmDHg",
+    "name": "NDTV World",
+    "url": "https://www.youtube.com/channel/UCXBD5iG5cr4ZYZ99K-fmDHg",
+    "item_ids": [
+     "yt_0dec38575d2cc1eb"
+    ],
+    "item_id_hashes": [
+     "f5bcbeebbf04b8b5"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "به روز رسانی زنده از تظاهرات در اسرائیل: پلیس پس از گسترش خشم در سراسر کشور، معترضان را متهم کرد",
+    "sample_url": "https://www.youtube.com/watch?v=SJGrzwkCr5o",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCXIJgqnII2ZOINSWNOGFThA",
+    "handle_or_id": "UCXIJgqnII2ZOINSWNOGFThA",
+    "name": "Fox News",
+    "url": "https://www.youtube.com/channel/UCXIJgqnII2ZOINSWNOGFThA",
+    "item_ids": [
+     "yt_e3a5b4533243dd86"
+    ],
+    "item_id_hashes": [
+     "698e2ae04b4504ea"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "تماشا کنید: تظاهرات خشونت آمیز علیه دولت در اسرائیل ادامه دارد",
+    "sample_url": "https://www.youtube.com/watch?v=x1ba8YWQFyY",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCeY0bbntWzzVIaj2z3QigXg",
+    "handle_or_id": "UCeY0bbntWzzVIaj2z3QigXg",
+    "name": "NBC News",
+    "url": "https://www.youtube.com/channel/UCeY0bbntWzzVIaj2z3QigXg",
+    "item_ids": [
+     "yt_215e72d79d291a7f"
+    ],
+    "item_id_hashes": [
+     "76487539de976bf6"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "اعتراض علیه دولت در اسرائیل به خشونت تبدیل می شود",
+    "sample_url": "https://www.youtube.com/watch?v=N9ueU9svBHI",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UChqUTb7kYRX8-EiaN3XFrSQ",
+    "handle_or_id": "UChqUTb7kYRX8-EiaN3XFrSQ",
+    "name": "Reuters",
+    "url": "https://www.youtube.com/channel/UChqUTb7kYRX8-EiaN3XFrSQ",
+    "item_ids": [
+     "yt_df372955e0c30b58"
+    ],
+    "item_id_hashes": [
+     "7ef27bea2c71b1e9"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:32:28+00:00",
+    "last_seen_at": "2026-12-29T07:32:28+00:00",
+    "sample_title_fa": "پلیس اسرائیل تظاهرات ضد دولتی در اورشلیم را متفرق کرد",
+    "sample_url": "https://www.youtube.com/watch?v=t5w7fp8YTCc",
+    "sample_priority": "high",
+    "status": "watching"
+   }
+  ]
+ },
+ "candidate_sources_updated_utc": "2026-12-29T07:32:28+00:00"
 }

@@ -33,11 +33,13 @@ from __future__ import annotations
 import asyncio
 import base64
 import json
+import math
 import re
 import threading
 import time
 import types
 from datetime import datetime, timezone
+from pathlib import Path
 from typing import Any, Callable, Dict, List, Optional, Tuple
 
 
@@ -51,7 +53,7 @@ DEFAULT_QUERIES: List[Dict[str, Any]] = [
     {"id": "internal", "category_hint": "internal",
      "query": "(נתניהו OR איזנקוט OR הקבינט OR מחאה OR חטופים) filter:videos -is:retweet"},
     {"id": "intel", "category_hint": "intel",
-     "query": "(המוסד OR שב״כ OR ריגול OR 8200 OR אמ״ן) filter:videos -is:retweet"},
+     "query": "(המוסד OR שב״כ OR ריגול OR \"יחידה 8200\" OR \"Unit 8200\" OR אמ״ן) filter:videos -is:retweet"},
     {"id": "cyber", "category_hint": "cyber",
      "query": "(מתקפת סייבר OR האקרים OR דליפת מידע OR פריצה) filter:videos -is:retweet"},
     {"id": "expose", "category_hint": "expose",
@@ -100,6 +102,204 @@ def parse_cookies(raw: str) -> Optional[Dict[str, str]]:
     if not out:
         return None
     return out
+
+
+# --------------------------------------------------------------------------- #
+# Batched `from:` queries (161 real accounts) + rate-limit-safe rotation
+# --------------------------------------------------------------------------- #
+# Every real account in collector/sources_x.json is packed into compact
+# `(from:h1 OR from:h2 OR ...) filter:videos -is:retweet` batches, each strictly
+# <= 480 chars (safe under X's ~512-char search limit).  The 7 broad mission
+# queries run every time; on each run only `from_batches_per_run` (default 3)
+# `from:` batches are selected with a deterministic cursor, so (with 8 batches)
+# all 161 accounts are swept in 3 consecutive runs with minimal API load.
+# A 429 on one query stops the remaining optional `from:` batches for that run;
+# the cursor only advances past batches that were actually consumed.
+
+_COLLECTOR_DIR = Path(__file__).resolve().parent
+_REPO_ROOT = _COLLECTOR_DIR.parent
+SOURCES_X_PATH = _COLLECTOR_DIR / "sources_x.json"
+ROTATION_STATE_PATH = _REPO_ROOT / "data" / "x_rotation_state.json"
+STATS_PATH = _REPO_ROOT / "data" / "stats.json"
+FROM_QUERY_SUFFIX = " filter:videos -is:retweet"
+FROM_QUERY_DEFAULT_MAX_CHARS = 480
+
+
+class _RateLimitHit(Exception):
+    """Raised when X answers HTTP 429 / rate-limit."""
+
+
+def _is_rate_limit_error(exc: BaseException) -> bool:
+    name = type(exc).__name__.lower()
+    if "toomany" in name or "ratelimit" in name or "429" in name:
+        return True
+    s = str(exc).lower()
+    return ("429" in s) or ("rate limit" in s) or ("too many requests" in s)
+
+
+def build_from_batches(handles: List[str], max_chars: int = FROM_QUERY_DEFAULT_MAX_CHARS) -> List[Dict[str, Any]]:
+    """Deterministically pack unique handles into balanced `from:` batches.
+
+    Each batch is `(from:h1 OR from:h2 OR ...) filter:videos -is:retweet` and
+    must stay <= max_chars.  Targets 20-21 handles per batch (161 handles -> 8
+    balanced batches of 20-21, longest 435 chars), splitting further only if a
+    batch would exceed max_chars.
+    """
+    uniq: List[str] = []
+    seen = set()
+    for raw in handles:
+        h = str(raw or "").strip().lstrip("@")
+        if h and h.lower() not in seen:
+            seen.add(h.lower())
+            uniq.append(h)
+    if not uniq:
+        return []
+
+    def _query(hs: List[str]) -> str:
+        return "(" + " OR ".join(f"from:{h}" for h in hs) + ")" + FROM_QUERY_SUFFIX
+
+    n = max(1, math.ceil(len(uniq) / 21))
+    while True:
+        base, rem = divmod(len(uniq), n)
+        sizes = [base + (1 if i < rem else 0) for i in range(n)]
+        chunks: List[List[str]] = []
+        i = 0
+        for s in sizes:
+            chunks.append(uniq[i:i + s])
+            i += s
+        if n >= len(uniq) or all(len(_query(c)) <= max_chars for c in chunks):
+            break
+        n += 1
+    return [
+        {
+            "id": f"from_batch_{k:02d}",
+            "handles": hs,
+            "chars": len(_query(hs)),
+            "query": _query(hs),
+        }
+        for k, hs in enumerate(chunks, 1)
+    ]
+
+
+def _load_json(path: Path, default: Any) -> Any:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return default
+
+
+def _batches_from_sources_x(max_chars: int) -> List[Dict[str, Any]]:
+    doc = _load_json(SOURCES_X_PATH, {})
+    accounts = doc.get("accounts") if isinstance(doc, dict) else None
+    handles = [a.get("handle", "") for a in accounts if isinstance(a, dict)] if isinstance(accounts, list) else []
+    return build_from_batches(handles, max_chars=max_chars)
+
+
+def load_from_batches(cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """Read `x_twikit.from_batches` from config, validating every batch.
+
+    Falls back to building batches from collector/sources_x.json when the config
+    block is missing or invalid (e.g. handles changed).
+    """
+    tw_cfg = cfg.get("x_twikit", {}) if isinstance(cfg.get("x_twikit"), dict) else {}
+    max_chars = int(tw_cfg.get("from_query_max_chars", FROM_QUERY_DEFAULT_MAX_CHARS))
+    raw = tw_cfg.get("from_batches")
+    out: List[Dict[str, Any]] = []
+    if isinstance(raw, list) and raw:
+        seen = set()
+        ok = True
+        for i, b in enumerate(raw):
+            if not isinstance(b, dict) or not isinstance(b.get("query"), str):
+                ok = False
+                break
+            q = b["query"]
+            hs = b.get("handles") if isinstance(b.get("handles"), list) else []
+            if not hs or len(q) > max_chars or "filter:videos" not in q:
+                ok = False
+                break
+            for h in hs:
+                hl = str(h).lower()
+                if hl in seen:
+                    ok = False
+                    break
+                seen.add(hl)
+            if not ok:
+                break
+            out.append({
+                "id": str(b.get("id") or f"from_batch_{i + 1:02d}"),
+                "handles": [str(h) for h in hs],
+                "chars": len(q),
+                "query": q,
+            })
+        if ok and out:
+            return out
+    return _batches_from_sources_x(max_chars)
+
+
+def _coerce_rotation_state(obj: Any, batch_count: int) -> Optional[Dict[str, Any]]:
+    if not isinstance(obj, dict) or batch_count <= 0:
+        return None
+    try:
+        if int(obj.get("batch_count", batch_count)) != batch_count:
+            return None
+        seq = int(obj.get("sequence", 0))
+        cursor = int(obj.get("cursor", 0)) % batch_count
+        runs = int(obj.get("runs", 0))
+    except Exception:  # noqa: BLE001
+        return None
+    return {
+        "version": 1,
+        "sequence": seq,
+        "cursor": cursor,
+        "batch_count": batch_count,
+        "batches_per_run": int(obj.get("batches_per_run", 0) or 0),
+        "runs": runs,
+        "handles_total": int(obj.get("handles_total", 0) or 0),
+        "last_run_utc": obj.get("last_run_utc"),
+        "last_selected_ids": obj.get("last_selected_ids") if isinstance(obj.get("last_selected_ids"), list) else [],
+        "last_completed_ids": obj.get("last_completed_ids") if isinstance(obj.get("last_completed_ids"), list) else [],
+        "last_rate_limited": bool(obj.get("last_rate_limited", False)),
+    }
+
+
+def load_rotation_state(batch_count: int, batches_per_run: int) -> Dict[str, Any]:
+    """Load the furthest-along rotation state.
+
+    State is written both to data/x_rotation_state.json and (as
+    stats.json -> x_twikit_rotation) inside an already-committed file, because
+    the workflow only commits data/stats.json and never adds new files.
+    """
+    candidates: List[Dict[str, Any]] = []
+    fresh = {
+        "version": 1, "sequence": 0, "cursor": 0, "batch_count": batch_count,
+        "batches_per_run": batches_per_run, "runs": 0, "handles_total": 0,
+        "last_run_utc": None, "last_selected_ids": [], "last_completed_ids": [],
+        "last_rate_limited": False,
+    }
+    if batch_count <= 0:
+        return fresh
+    for obj in (
+        _load_json(ROTATION_STATE_PATH, None),
+        (_load_json(STATS_PATH, {}) or {}).get("x_twikit_rotation") if isinstance(_load_json(STATS_PATH, {}), dict) else None,
+    ):
+        st = _coerce_rotation_state(obj, batch_count)
+        if st is not None:
+            candidates.append(st)
+    if not candidates:
+        return fresh
+    best = max(candidates, key=lambda s: (s["sequence"], s["runs"]))
+    # Sanity: a cursor beyond batch_count is impossible after coercion; keep.
+    return best
+
+
+def save_rotation_state(state: Dict[str, Any]) -> None:
+    try:
+        ROTATION_STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
+        ROTATION_STATE_PATH.write_text(
+            json.dumps(state, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"
+        )
+    except Exception:  # noqa: BLE001
+        pass
 
 
 def _queries_from_cfg(cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
@@ -648,6 +848,29 @@ def _schema_lines(obj: Any, prefix: str = "", depth: int = 0, out: Optional[List
     return out
 
 
+async def _twikit_query(client: Any, query: str, count: int) -> Tuple[List[Any], Optional[str]]:
+    """Run one search query with twikit, retrying via SearchByRawQuery on 404."""
+    try:
+        res = await client.search_tweet(query, "Latest", count=count)
+        return (list(res) if res is not None else []), None
+    except Exception as exc:  # noqa: BLE001
+        if _is_rate_limit_error(exc):
+            raise _RateLimitHit(f"{type(exc).__name__}: {_short(exc, 160)}") from exc
+        if type(exc).__name__ != "NotFound":
+            raise
+        # twikit 2.3.3 uses the stale 2025 SearchTimeline operation id.
+        # Retry with x.com's current SearchByRawQuery operation.
+        try:
+            tweets, rq_diag = await _search_by_raw_query(client, query, count)
+            return tweets, rq_diag
+        except Exception as exc2:  # noqa: BLE001
+            if _is_rate_limit_error(exc2):
+                raise _RateLimitHit(f"{type(exc2).__name__}: {_short(exc2, 160)}") from exc2
+            raise RuntimeError(
+                f"legacy={type(exc).__name__} 404; raw_query={type(exc2).__name__}: {_short(exc2, 180)}"
+            ) from exc2
+
+
 async def _search_all(
     cookies: Dict[str, str],
     queries: List[Dict[str, Any]],
@@ -655,7 +878,9 @@ async def _search_all(
     sleep_s: float,
     make_item: Callable[..., Optional[Dict[str, Any]]],
     parse_date: Callable[[Any], Optional[datetime]],
-) -> Tuple[List[Dict[str, Any]], List[str], int, List[str]]:
+    from_queries: Optional[List[Dict[str, Any]]] = None,
+    sleep_from_s: Optional[float] = None,
+) -> Tuple[List[Dict[str, Any]], List[str], int, List[str], Dict[str, Any]]:
     from twikit import Client  # imported only here so the module is optional
 
     _install_twikit_compat()
@@ -664,39 +889,50 @@ async def _search_all(
     errors: List[str] = []
     succeeded = 0
     seen_ids = set()
+    from_queries = list(from_queries or [])
+    if sleep_from_s is None:
+        sleep_from_s = sleep_s
+
+    # Broad mission queries first (always run), then optional `from:` batches.
+    plan: List[Tuple[Dict[str, Any], bool]] = [(q, False) for q in queries] + [(q, True) for q in from_queries]
+    optional_consumed = 0
+    optional_completed: List[str] = []
+    rate_limited = False
 
     client = Client("en-US")
     client.set_cookies(cookies)
 
-    for qcfg in queries:
+    for qcfg, optional in plan:
+        qid = qcfg.get("id", "query")
         query = qcfg["query"]
         if "filter:videos" not in query and "has:videos" not in query:
             query = query + " filter:videos"
         try:
-            res = await client.search_tweet(query, "Latest", count=count)
-            tweets = list(res) if res is not None else []
+            tweets, rq_diag = await _twikit_query(client, query, count)
             succeeded += 1
+            if rq_diag:
+                errors.append(f"{qid}: note: {rq_diag}")
+        except _RateLimitHit as exc:
+            rate_limited = True
+            errors.append(f"{qid}: rate-limited (429): {_short(exc, 160)}")
+            if optional:
+                skipped = [str(q.get("id", "?")) for q, opt in plan if opt and q is not qcfg
+                           and str(q.get("id", "?")) not in optional_completed]
+                errors.append(
+                    "from rotation: 429 hit; remaining optional from: batches deferred to next run"
+                    + (f" (skipped: {', '.join(skipped)})" if skipped else "")
+                )
+            else:
+                errors.append("rate-limited: stopping remaining queries for this run instead of hammering X")
+            break
         except Exception as exc:  # noqa: BLE001
-            tweets = None
-            if type(exc).__name__ == "NotFound":
-                # twikit 2.3.3 uses the stale 2025 SearchTimeline operation id.
-                # Retry with x.com's current SearchByRawQuery operation.
-                try:
-                    tweets, rq_diag = await _search_by_raw_query(client, query, count)
-                    succeeded += 1
-                    if rq_diag:
-                        errors.append(f"{qcfg.get('id', 'query')}: note: {rq_diag}")
-                except Exception as exc2:  # noqa: BLE001
-                    errors.append(
-                        f"{qcfg.get('id', 'query')}: legacy={type(exc).__name__} 404; "
-                        f"raw_query={type(exc2).__name__}: {_short(exc2, 180)}"
-                    )
-                    await asyncio.sleep(min(sleep_s, 1.0))
-                    continue
-            if tweets is None:
-                errors.append(f"{qcfg.get('id', 'query')}: {type(exc).__name__}: {_short(exc, 200)}")
-                await asyncio.sleep(min(sleep_s, 1.0))
-                continue
+            errors.append(f"{qid}: {type(exc).__name__}: {_short(exc, 200)}")
+            if optional:
+                # A non-429 failure still consumes the batch so no account starves forever.
+                optional_consumed += 1
+                optional_completed.append(str(qid))
+            await asyncio.sleep(min(sleep_s, 1.0))
+            continue
 
         for tw in tweets[: count * 2]:
             try:
@@ -735,9 +971,19 @@ async def _search_all(
                     seen_ids.add(tw_id)
             except Exception:  # noqa: BLE001
                 continue
-        if sleep_s > 0:
-            await asyncio.sleep(sleep_s)
-    return items, errors, succeeded, [q.get("id", "?") for q in queries]
+        if optional:
+            optional_consumed += 1
+            optional_completed.append(str(qid))
+        delay = sleep_from_s if optional else sleep_s
+        if delay > 0:
+            await asyncio.sleep(delay)
+    rotation_info = {
+        "optional_consumed": optional_consumed,
+        "completed_ids": optional_completed,
+        "rate_limited": rate_limited,
+        "selected_ids": [str(q.get("id", "?")) for q in from_queries],
+    }
+    return items, errors, succeeded, [q.get("id", "?") for q in queries], rotation_info
 
 
 def _run_coro(coro: Any) -> Any:
@@ -790,13 +1036,57 @@ def fetch_x_twikit(
 
     tw_cfg = cfg.get("x_twikit", {}) if isinstance(cfg.get("x_twikit"), dict) else {}
     count = max(5, min(50, int(tw_cfg.get("max_results_per_query", 20))))
-    sleep_s = float(tw_cfg.get("sleep_between_queries_seconds", 1.5))
+    sleep_s = float(tw_cfg.get("sleep_between_queries_seconds", 2.0))
+    sleep_from_s = float(tw_cfg.get("sleep_between_from_queries_seconds", sleep_s))
     queries = _queries_from_cfg(cfg)
 
+    # Batched from: queries covering all verified accounts (rate-limit-safe rotation)
+    batches = load_from_batches(cfg)
+    n_batches = len(batches)
+    per_run = int(tw_cfg.get("from_batches_per_run", 3))
+    per_run = max(0, min(n_batches, per_run))
+    rotation_state = load_rotation_state(n_batches, per_run)
+    cursor = int(rotation_state.get("cursor", 0)) if n_batches else 0
+    selected = [batches[(cursor + i) % n_batches] for i in range(per_run)] if n_batches and per_run else []
+    from_queries = [
+        {
+            "id": b["id"],
+            "category_hint": None,
+            "query": b["query"],
+            "_handles": b.get("handles", []),
+        }
+        for b in selected
+    ]
+
     try:
-        items, errors, succeeded, _ = _run_coro(_search_all(cookies, queries, count, sleep_s, make_item, parse_date))
+        items, errors, succeeded, _, rotation_info = _run_coro(
+            _search_all(
+                cookies, queries, count, sleep_s, make_item, parse_date,
+                from_queries=from_queries, sleep_from_s=sleep_from_s,
+            )
+        )
     except Exception as exc:  # noqa: BLE001
         return [], f"error: {type(exc).__name__}: {_short(exc, 140)}", []
+
+    # Advance the deterministic cursor only past batches actually consumed.
+    if n_batches:
+        consumed = int(rotation_info.get("optional_consumed", 0))
+        new_cursor = (cursor + consumed) % n_batches
+        handles_total = len({h for b in batches for h in b.get("handles", [])})
+        new_state = {
+            "version": 1,
+            "sequence": int(rotation_state.get("sequence", 0)) + 1,
+            "cursor": new_cursor,
+            "batch_count": n_batches,
+            "batches_per_run": per_run,
+            "runs": int(rotation_state.get("runs", 0)) + 1,
+            "handles_total": handles_total,
+            "last_run_utc": datetime.now(timezone.utc).isoformat(),
+            "last_selected_ids": rotation_info.get("selected_ids", []),
+            "last_completed_ids": rotation_info.get("completed_ids", []),
+            "last_rate_limited": bool(rotation_info.get("rate_limited", False)),
+        }
+        save_rotation_state(new_state)
 
     if succeeded == 0:
         reason = errors[0] if errors else "all queries failed"

@@ -1876,6 +1876,10 @@ def run(args: argparse.Namespace) -> int:
     def count_ok(kind: str) -> int:
         return sum(1 for s in ok_sources if s.startswith(kind + ":"))
 
+    x_rotation_raw = load_json(DATA_DIR / "x_rotation_state.json", {})
+    x_rotation = x_rotation_raw if isinstance(x_rotation_raw, dict) else {}
+    x_accounts_count = len(sources_x.get("accounts", [])) if isinstance(sources_x, dict) else 0
+
     stats = {
         "last_run_utc": iso_utc(now),
         "last_run_tehran": to_tehran_str(now),
@@ -1922,8 +1926,26 @@ def run(args: argparse.Namespace) -> int:
         "x_twikit_note_fa": (
             "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود "
             "(کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: "
-            "not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند."
+            "not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. "
+            "در هر اجرا ۷ کوئری موضوعی گسترده + ۳ دستهٔ from: (از ۸ دستهٔ ۴۸۰ کاراکتری که همهٔ حساب‌های تأییدشده را پوشش می‌دهند) "
+            "با چرخش قطعی cursor اجرا می‌شود؛ در صورت ۴۲۹ دسته‌های اختیاری باقی‌مانده به اجرای بعد موکول می‌شوند."
         ),
+        "x_twikit_rotation": {
+            "cursor": x_rotation.get("cursor", 0),
+            "batch_count": x_rotation.get("batch_count", 0),
+            "batches_per_run": x_rotation.get("batches_per_run", 0),
+            "sequence": x_rotation.get("sequence", 0),
+            "runs": x_rotation.get("runs", 0),
+            "handles_total": x_rotation.get("handles_total", x_accounts_count),
+            "last_selected_ids": x_rotation.get("last_selected_ids", []),
+            "last_completed_ids": x_rotation.get("last_completed_ids", []),
+            "last_rate_limited": bool(x_rotation.get("last_rate_limited", False)),
+            "last_run_utc": x_rotation.get("last_run_utc"),
+            "note_fa": (
+                "چرخش دسته‌های from: (پوشش همهٔ حساب‌های تأییدشده) — cursor بعد از هر اجرا به اندازهٔ دسته‌های "
+                "واقعاً مصرف‌شده جلو می‌رود و با رسیدن به ۴۲۹ متوقف می‌شود تا اجرای بعد ادامه دهد."
+            ),
+        },
         "x_free_search": x_free_status,
         "x_free_search_note_fa": (
             "لایهٔ رایگان کشف ایکس بدون توکن: تلاش صادقانه با DuckDuckGo HTML و Bing RSS. "
@@ -1943,7 +1965,7 @@ def run(args: argparse.Namespace) -> int:
         },
         "honesty_notes_fa": [
             "این پروژه فقط ایکس و یوتیوب را رصد می‌کند؛ هیچ RSS خبری، Google News یا تلگرامی وجود ندارد.",
-            "بدون X_BEARER_TOKEN، جمع‌آوری مستقیم از X API انجام نمی‌شود و لایهٔ رایگان موتور جست‌وجو تأخیر/پوشش ناقص دارد و ممکن است مسدود شود؛ همهٔ ۸۷ حساب واقعی ایکس برای باز کردن دستی و جست‌وجوی ویدئو در اپ موجودند.",
+            f"بدون X_BEARER_TOKEN، جمع‌آوری مستقیم از X API انجام نمی‌شود و لایهٔ رایگان موتور جست‌وجو تأخیر/پوشش ناقص دارد و ممکن است مسدود شود؛ همهٔ {x_accounts_count} حساب واقعی ایکس برای باز کردن دستی و جست‌وجوی ویدئو در اپ موجودند.",
             "بررسی محتوای داخل ویدئو انجام نمی‌شود؛ خلاصه و ترجمه بر اساس عنوان و توضیحات است (وضعیت بررسی: «بررسی براساس توضیحات و عنوان ویدئو»).",
             "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، GEMINI_API_KEY یا GROQ_API_KEY رایگان را در GitHub Secrets بگذارید.",
             "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",

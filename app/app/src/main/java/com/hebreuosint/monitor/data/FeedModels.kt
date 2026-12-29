@@ -102,7 +102,7 @@ fun FeedEntity.toModel(): FeedItem = FeedItem(
     savedAt = savedAt,
 )
 
-/** One real X account from the 87-account source bank (assets/sources_x.json). */
+/** One real X account from the 161-account source bank (assets/sources_x.json). */
 data class XAccount(
     val handle: String,
     val name: String,

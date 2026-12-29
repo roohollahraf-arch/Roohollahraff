@@ -822,17 +822,20 @@
    "(תקיפה באיראן OR \"מלחמה עם איראן\" OR טילים בליסטיים OR יירוטים) has:videos -is:retweet",
    "(חיזבאללה OR חזבאללה OR החותים OR חמאס OR לבנון OR סוריה) has:videos -is:retweet",
    "(נתניהו OR איזנקוט OR הקבינט OR מחאה OR חטופים) has:videos -is:retweet",
-   "(המוסד OR שב״כ OR ריגול OR 8200 OR אמ״ן) has:videos -is:retweet",
+   "(המוסד OR שב״כ OR ריגול OR \"יחידה 8200\" OR \"Unit 8200\" OR אמ״ן) has:videos -is:retweet",
    "(מתקפת סייבר OR האקרים OR דליפת מידע OR פריצה) has:videos -is:retweet",
    "(חשיפה OR תחקיר OR \"פרסום ראשון\" OR בלעדי OR \"הותר לפרסום\") has:videos -is:retweet",
-   "(from:kann_news OR from:newsisrael13 OR from:C14_news OR from:i24NEWS_HE OR from:idfonline OR from:netanyahu OR from:amitsegal) has:videos -is:retweet"
+   "(from:kann_news OR from:newsisrael13 OR from:C14_news OR from:i24NEWS_HE OR from:idfonline OR from:netanyahu OR from:amit_segal) has:videos -is:retweet"
   ],
   "note_fa": "رایگان نیست و فقط اگر Secret با نام X_BEARER_TOKEN در GitHub Actions تنظیم شود اجرا می‌شود؛ بدون توکن کامل نادیده گرفته می‌شود. با پلن رایگان X API v2 سقف خواندن ماهانه محدود است."
  },
  "x_twikit": {
   "enabled_if_env": "X_COOKIES_JSON",
   "max_results_per_query": 20,
-  "sleep_between_queries_seconds": 1.5,
+  "sleep_between_queries_seconds": 2.0,
+  "sleep_between_from_queries_seconds": 2.5,
+  "from_batches_per_run": 3,
+  "from_query_max_chars": 480,
   "queries": [
    {
     "id": "tw_iran",
@@ -857,7 +860,7 @@
    {
     "id": "tw_intel",
     "category_hint": "intel",
-    "query": "(המוסד OR שב״כ OR ריגול OR 8200 OR אמ״ן) filter:videos -is:retweet"
+    "query": "(המוסד OR שב״כ OR ריגול OR \"יחידה 8200\" OR \"Unit 8200\" OR אמ״ן) filter:videos -is:retweet"
    },
    {
     "id": "tw_cyber",
@@ -870,7 +873,226 @@
     "query": "(חשיפה OR תחקיר OR \"פרסום ראשון\" OR בלעדי OR \"הותר לפרסום\") filter:videos -is:retweet"
    }
   ],
-  "note_fa": "لایهٔ اختیاری و رایگان twikit: فقط اگر Secret با نام X_COOKIES_JSON (کوکی‌های یک حساب فرعی و غیرشخصی ایکس) تنظیم شود اجرا می‌شود؛ بدون آن هیچ نصبی انجام نمی‌شود و وضعیت x_twikit_status برابر not_configured می‌ماند. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند."
+  "from_batches":   [
+   {
+    "id": "from_batch_01",
+    "handles": [
+     "kann_news",
+     "newsisrael13",
+     "C14_news",
+     "N12News",
+     "i24NEWS_HE",
+     "tv10israel",
+     "kann",
+     "NTDHEBREW",
+     "Knesset99",
+     "mashavtv",
+     "channel13il",
+     "Reshettv",
+     "arutz20",
+     "Now14Israel",
+     "HaredimNewsIL",
+     "Mishpacha_M",
+     "Haaretz",
+     "ynet",
+     "ynetalerts",
+     "IsraelHayomHeb",
+     "MaarivOnline"
+    ],
+    "chars": 407,
+    "query": "(from:kann_news OR from:newsisrael13 OR from:C14_news OR from:N12News OR from:i24NEWS_HE OR from:tv10israel OR from:kann OR from:NTDHEBREW OR from:Knesset99 OR from:mashavtv OR from:channel13il OR from:Reshettv OR from:arutz20 OR from:Now14Israel OR from:HaredimNewsIL OR from:Mishpacha_M OR from:Haaretz OR from:ynet OR from:ynetalerts OR from:IsraelHayomHeb OR from:MaarivOnline) filter:videos -is:retweet"
+   },
+   {
+    "id": "from_batch_02",
+    "handles": [
+     "YediotAhronot",
+     "WallaNews",
+     "mako_feed",
+     "calcalist",
+     "globesnews",
+     "MakorRishon",
+     "davarnews",
+     "SrugimNews",
+     "kikarhashabat",
+     "arutz7heb",
+     "newskolhai",
+     "radio103fm",
+     "KolBarama",
+     "GLZRadio",
+     "ReshetBet",
+     "TLV102FM",
+     "IsraelGaley",
+     "Israel_katz",
+     "IsraeliPM_heb",
+     "IDFSpokesperson"
+    ],
+    "chars": 410,
+    "query": "(from:YediotAhronot OR from:WallaNews OR from:mako_feed OR from:calcalist OR from:globesnews OR from:MakorRishon OR from:davarnews OR from:SrugimNews OR from:kikarhashabat OR from:arutz7heb OR from:newskolhai OR from:radio103fm OR from:KolBarama OR from:GLZRadio OR from:ReshetBet OR from:TLV102FM OR from:IsraelGaley OR from:Israel_katz OR from:IsraeliPM_heb OR from:IDFSpokesperson) filter:videos -is:retweet"
+   },
+   {
+    "id": "from_batch_03",
+    "handles": [
+     "idfonline",
+     "IDF",
+     "IAFsite",
+     "Israel_MOD",
+     "IsraelHebrew",
+     "IsraelMFA",
+     "Israelgov",
+     "KnessetIL",
+     "PikudHaoref1",
+     "IL_police",
+     "mossad_career",
+     "AvichayAdraee",
+     "mdais",
+     "ItayBlumental",
+     "Liorbenari1",
+     "Yoav__Zehavi",
+     "orenfu",
+     "yoeli_brim",
+     "SharonaMazalian",
+     "Refael__Hayun"
+    ],
+    "chars": 404,
+    "query": "(from:idfonline OR from:IDF OR from:IAFsite OR from:Israel_MOD OR from:IsraelHebrew OR from:IsraelMFA OR from:Israelgov OR from:KnessetIL OR from:PikudHaoref1 OR from:IL_police OR from:mossad_career OR from:AvichayAdraee OR from:mdais OR from:ItayBlumental OR from:Liorbenari1 OR from:Yoav__Zehavi OR from:orenfu OR from:yoeli_brim OR from:SharonaMazalian OR from:Refael__Hayun) filter:videos -is:retweet"
+   },
+   {
+    "id": "from_batch_04",
+    "handles": [
+     "PelegPriel",
+     "EranEBistritzer",
+     "TomerFederman",
+     "sapirlipkin",
+     "kaisos1987",
+     "the7i",
+     "bokeralmog",
+     "shaulari",
+     "bar_peleg",
+     "shakuf1",
+     "ronkavv",
+     "OmriBarak",
+     "thmr",
+     "yosefyisrael25",
+     "bencaspit",
+     "Nadav_Eyal",
+     "RavivDrucker",
+     "danawt",
+     "alonbd",
+     "LimorYoav"
+    ],
+    "chars": 388,
+    "query": "(from:PelegPriel OR from:EranEBistritzer OR from:TomerFederman OR from:sapirlipkin OR from:kaisos1987 OR from:the7i OR from:bokeralmog OR from:shaulari OR from:bar_peleg OR from:shakuf1 OR from:ronkavv OR from:OmriBarak OR from:thmr OR from:yosefyisrael25 OR from:bencaspit OR from:Nadav_Eyal OR from:RavivDrucker OR from:danawt OR from:alonbd OR from:LimorYoav) filter:videos -is:retweet"
+   },
+   {
+    "id": "from_batch_05",
+    "handles": [
+     "yossi_melman",
+     "ronenbergman",
+     "BarakRavid",
+     "YinonMagal",
+     "Riklin10",
+     "ndvori",
+     "amit_segal",
+     "AmitSegal",
+     "tuchfeld",
+     "yoavzitun",
+     "citrinowicz",
+     "BeniSabti",
+     "bardugojacob",
+     "netanyahu",
+     "yairlapid",
+     "itamarbengvir",
+     "Isaac_Herzog",
+     "AvigdorLiberman",
+     "bezalelsm",
+     "yoavgallant"
+    ],
+    "chars": 408,
+    "query": "(from:yossi_melman OR from:ronenbergman OR from:BarakRavid OR from:YinonMagal OR from:Riklin10 OR from:ndvori OR from:amit_segal OR from:AmitSegal OR from:tuchfeld OR from:yoavzitun OR from:citrinowicz OR from:BeniSabti OR from:bardugojacob OR from:netanyahu OR from:yairlapid OR from:itamarbengvir OR from:Isaac_Herzog OR from:AvigdorLiberman OR from:bezalelsm OR from:yoavgallant) filter:videos -is:retweet"
+   },
+   {
+    "id": "from_batch_06",
+    "handles": [
+     "gidonsaar",
+     "gantzbe",
+     "gadi_eisenkot",
+     "naftalibennett",
+     "YairGolan1",
+     "DemocratsIL",
+     "ariyederi",
+     "shas_party",
+     "regev_miri",
+     "AmirOhana",
+     "shetachafor1",
+     "iran_news9",
+     "IsraelMatzav",
+     "Terminal24IL",
+     "News_Secrets_of",
+     "Baron28Baron286",
+     "Haskupim",
+     "yankihebrew",
+     "Gloz111",
+     "ZiratNews"
+    ],
+    "chars": 417,
+    "query": "(from:gidonsaar OR from:gantzbe OR from:gadi_eisenkot OR from:naftalibennett OR from:YairGolan1 OR from:DemocratsIL OR from:ariyederi OR from:shas_party OR from:regev_miri OR from:AmirOhana OR from:shetachafor1 OR from:iran_news9 OR from:IsraelMatzav OR from:Terminal24IL OR from:News_Secrets_of OR from:Baron28Baron286 OR from:Haskupim OR from:yankihebrew OR from:Gloz111 OR from:ZiratNews) filter:videos -is:retweet"
+   },
+   {
+    "id": "from_batch_07",
+    "handles": [
+     "Hashtiblach",
+     "ARTIN2602",
+     "ArchNeumann",
+     "Spz_news",
+     "haredimex",
+     "yosishahbar",
+     "hamishmar2026",
+     "nws_report",
+     "Biss07497577768",
+     "castorpinho",
+     "RealNewsIL",
+     "Litalsun",
+     "DoriSaysItAll",
+     "OhayonRafi7",
+     "Ha_Zub",
+     "BiggRNoni",
+     "BaruchSharon1",
+     "yuval_ganor",
+     "markolamberto2",
+     "shanie330031"
+    ],
+    "chars": 419,
+    "query": "(from:Hashtiblach OR from:ARTIN2602 OR from:ArchNeumann OR from:Spz_news OR from:haredimex OR from:yosishahbar OR from:hamishmar2026 OR from:nws_report OR from:Biss07497577768 OR from:castorpinho OR from:RealNewsIL OR from:Litalsun OR from:DoriSaysItAll OR from:OhayonRafi7 OR from:Ha_Zub OR from:BiggRNoni OR from:BaruchSharon1 OR from:yuval_ganor OR from:markolamberto2 OR from:shanie330031) filter:videos -is:retweet"
+   },
+   {
+    "id": "from_batch_08",
+    "handles": [
+     "presamiga",
+     "IsraelReceipt",
+     "yomtov1948",
+     "YonatanKoeln",
+     "Lihistein",
+     "RomanoHoring",
+     "RedRevDanny",
+     "Dornewsil",
+     "Bibi_the_Liar",
+     "kitzz_rotter",
+     "New_Dichotomy",
+     "Timeline_news1",
+     "AmiadCohen",
+     "orfialkov",
+     "mosheyifraim",
+     "OriElmakayes",
+     "RamEliBrandts",
+     "Abualiexpress",
+     "MeirLayosh",
+     "BenTzionMacales"
+    ],
+    "chars": 435,
+    "query": "(from:presamiga OR from:IsraelReceipt OR from:yomtov1948 OR from:YonatanKoeln OR from:Lihistein OR from:RomanoHoring OR from:RedRevDanny OR from:Dornewsil OR from:Bibi_the_Liar OR from:kitzz_rotter OR from:New_Dichotomy OR from:Timeline_news1 OR from:AmiadCohen OR from:orfialkov OR from:mosheyifraim OR from:OriElmakayes OR from:RamEliBrandts OR from:Abualiexpress OR from:MeirLayosh OR from:BenTzionMacales) filter:videos -is:retweet"
+   }
+  ],
+    "note_fa": "لایهٔ اختیاری و رایگان twikit: فقط اگر Secret با نام X_COOKIES_JSON (کوکی‌های یک حساب فرعی و غیرشخصی ایکس) تنظیم شود اجرا می‌شود؛ بدون آن هیچ نصبی انجام نمی‌شود و وضعیت x_twikit_status برابر not_configured می‌ماند. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند."
  },
  "noise_keywords": [
   "כדורגל",

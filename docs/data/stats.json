@@ -1,53 +1,53 @@
 {
- "last_run_utc": "2026-12-29T23:01:22+00:00",
- "last_run_tehran": "2026-12-30T02:31:22+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۰۲:۳۱",
- "last_successful_run_utc": "2026-12-29T23:01:22+00:00",
- "last_successful_run_tehran": "2026-12-30T02:31:22+03:30",
- "duration_seconds": 46.28,
+ "last_run_utc": "2026-12-29T23:59:47+00:00",
+ "last_run_tehran": "2026-12-30T03:29:47+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۰۳:۲۹",
+ "last_successful_run_utc": "2026-12-29T23:59:47+00:00",
+ "last_successful_run_tehran": "2026-12-30T03:29:47+03:30",
+ "duration_seconds": 42.46,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
  "total_items": 500,
  "new_items_this_run": 2,
- "fetched_items_this_run": 894,
+ "fetched_items_this_run": 904,
  "by_source_type": {
-  "x": 398,
-  "youtube": 102
+  "x": 397,
+  "youtube": 103
  },
  "by_category": {
   "internal": 344,
-  "resistance": 60,
-  "conflict": 31,
+  "resistance": 59,
+  "conflict": 32,
   "expose": 29,
   "intel": 23,
   "iran": 10,
   "cyber": 3
  },
  "by_priority": {
-  "high": 228,
-  "critical": 148,
-  "supplemental": 124
+  "high": 226,
+  "critical": 149,
+  "supplemental": 125
  },
  "by_translation_source": {
   "google_free": 500
  },
  "last_24h": {
-  "total": 474,
+  "total": 472,
   "by_priority": {
-   "high": 210,
-   "critical": 141,
+   "high": 209,
+   "critical": 140,
    "supplemental": 123
   },
   "by_category": {
-   "internal": 329,
-   "resistance": 53,
-   "conflict": 31,
+   "internal": 327,
+   "resistance": 52,
+   "conflict": 32,
    "expose": 28,
    "intel": 22,
    "iran": 10,
    "cyber": 1
   },
   "by_source_type": {
-   "x": 377,
+   "x": 375,
    "youtube": 97
   }
  },
@@ -76,15 +76,15 @@
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 3,
-  "tier2_cursor": 3,
+  "cursor": 1,
+  "tier2_cursor": 1,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 6,
-  "runs": 6,
+  "sequence": 7,
+  "runs": 7,
   "queries_per_run": 10,
   "handles_total": 161,
   "tier1_handles_total": 56,
@@ -93,9 +93,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_04",
+   "from_t2_05",
    "from_t2_01",
-   "from_t2_02",
-   "from_t2_03",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -105,9 +105,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_04",
+   "from_t2_05",
    "from_t2_01",
-   "from_t2_02",
-   "from_t2_03",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -119,14 +119,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_01",
-   "from_t2_02",
-   "from_t2_03"
+   "from_t2_04",
+   "from_t2_05",
+   "from_t2_01"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_01",
-   "from_t2_02",
-   "from_t2_03"
+   "from_t2_04",
+   "from_t2_05",
+   "from_t2_01"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -135,7 +135,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2026-12-29T23:01:22.545060+00:00",
+  "last_run_utc": "2026-12-29T23:59:47.598377+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -167,7 +167,7 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 2247,
+  "cache_entries": 2249,
   "translated_this_run": 2,
   "ai_items_this_run": 0,
   "free_calls_this_run": 2,
@@ -185,16 +185,16 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 2693,
+ "seen_ids_total": 2698,
  "dedup": {
-  "input_items": 616,
+  "input_items": 617,
   "output_items": 580,
-  "removed_this_run": 36,
-  "clusters_merged": 28,
+  "removed_this_run": 37,
+  "clusters_merged": 29,
   "cross_platform_clusters": 10,
   "removed_by_source_type": {
    "youtube": 21,
-   "x": 15
+   "x": 16
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس و یوتیوب: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
@@ -420,8 +420,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 19,
-  "updated_at_utc": "2026-12-29T23:01:22+00:00",
+  "sequence": 20,
+  "updated_at_utc": "2026-12-29T23:59:47+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -1814,6 +1814,34 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "🔴 حضور فرمانده نیروی قدس سپاه پاسداران انقلاب اسلامی در راهپیمایی شبانه در تهران",
     "sample_url": "https://x.com/presstvhebrew/status/2136540061415932238",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:batyaartist",
+    "handle_or_id": "BatyaArtist",
+    "name": "Batya",
+    "url": "https://x.com/BatyaArtist",
+    "item_ids": [
+     "x_650df33b06c9676c",
+     "x_a1b26f5a158e6925"
+    ],
+    "item_id_hashes": [
+     "798298550ed94596",
+     "3af25142ad85601a"
+    ],
+    "count": 2,
+    "critical_count": 1,
+    "high_count": 1,
+    "categories": {
+     "internal": 1,
+     "conflict": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T23:59:47+00:00",
+    "sample_title_fa": "این پول قطری بود، نه نتانیاهو، و کمک قطر حتی در دوره بنت ادامه داشت. حماس این کشتار را انجام داد، اما مسئول آن نیز رونان بار است که اعتراف کرد که اگر شین بت طور دیگری عمل می کرد، ارتش که نیروی هوایی را به موقع راه اندازی نکرد و جنبش نافرمان",
+    "sample_url": "https://x.com/BatyaArtist/status/2138058753216065640",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -5453,31 +5481,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:batyaartist",
-    "handle_or_id": "BatyaArtist",
-    "name": "Batya",
-    "url": "https://x.com/BatyaArtist",
-    "item_ids": [
-     "x_650df33b06c9676c"
-    ],
-    "item_id_hashes": [
-     "798298550ed94596"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "جنگ روانی و دستور کار آیزنکوت و ایهود باراک به نظر من: متهم کردن یهودیان به سوء استفاده از اعراب و نادیده گرفتن غربی هایی که یهودیان را کتک می زنند. هدف: نشان دادن جناح راست در جهان به عنوان نژادپرست، به طوری که این دولت افراد راست را جرم ا",
-    "sample_url": "https://x.com/BatyaArtist/status/2137649070755741961",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:danielamram3",
     "handle_or_id": "danielamram3",
     "name": "daniel amram - דניאל עמרם",
@@ -5753,5 +5756,5 @@
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-29T23:01:22+00:00"
+ "candidate_sources_updated_utc": "2026-12-29T23:59:47+00:00"
 }

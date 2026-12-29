@@ -1,54 +1,54 @@
 {
- "last_run_utc": "2026-12-29T06:18:13+00:00",
- "last_run_tehran": "2026-12-29T09:48:13+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۸ ۰۹:۴۸",
- "last_successful_run_utc": "2026-12-29T06:18:13+00:00",
- "last_successful_run_tehran": "2026-12-29T09:48:13+03:30",
- "duration_seconds": 27.39,
+ "last_run_utc": "2026-12-29T07:48:22+00:00",
+ "last_run_tehran": "2026-12-29T11:18:22+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۸ ۱۱:۱۸",
+ "last_successful_run_utc": "2026-12-29T07:48:22+00:00",
+ "last_successful_run_tehran": "2026-12-29T11:18:22+03:30",
+ "duration_seconds": 55.9,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
- "total_items": 489,
- "new_items_this_run": 13,
- "fetched_items_this_run": 474,
+ "total_items": 500,
+ "new_items_this_run": 55,
+ "fetched_items_this_run": 518,
  "by_source_type": {
-  "youtube": 298,
-  "x": 191
+  "youtube": 258,
+  "x": 242
  },
  "by_category": {
-  "internal": 296,
-  "resistance": 55,
-  "expose": 38,
-  "intel": 34,
-  "iran": 32,
+  "internal": 303,
+  "resistance": 63,
+  "intel": 43,
+  "expose": 29,
+  "iran": 28,
   "conflict": 23,
   "cyber": 11
  },
  "by_priority": {
-  "critical": 195,
-  "high": 195,
-  "supplemental": 99
+  "high": 212,
+  "critical": 199,
+  "supplemental": 89
  },
  "by_translation_source": {
-  "google_free": 489
+  "google_free": 500
  },
  "last_24h": {
-  "total": 261,
+  "total": 302,
   "by_priority": {
-   "high": 128,
-   "critical": 102,
-   "supplemental": 31
+   "high": 153,
+   "critical": 109,
+   "supplemental": 40
   },
   "by_category": {
-   "internal": 170,
-   "resistance": 38,
-   "intel": 19,
-   "expose": 17,
-   "conflict": 8,
+   "internal": 197,
+   "resistance": 45,
+   "intel": 27,
+   "expose": 15,
+   "conflict": 9,
    "iran": 6,
    "cyber": 3
   },
   "by_source_type": {
-   "x": 167,
-   "youtube": 94
+   "x": 209,
+   "youtube": 93
   }
  },
  "sources": {
@@ -73,7 +73,7 @@
    },
    {
     "kind": "youtube",
-    "source": "חדשות 13",
+    "source": "C14",
     "error": "HTTPError: HTTP Error 503: Service Unavailable"
    },
    {
@@ -89,6 +89,11 @@
    {
     "kind": "youtube",
     "source": "GLZ Radio גלצ",
+    "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   },
+   {
+    "kind": "youtube",
+    "source": "ערוץ כנסת 99",
     "error": "HTTPError: HTTP Error 503: Service Unavailable"
    },
    {
@@ -109,16 +114,6 @@
    {
     "kind": "youtube",
     "source": "מעריב אונליין Maariv Online",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "Calcalist | כלכליסט",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "גלובס Globes",
     "error": "HTTPError: HTTP Error 503: Service Unavailable"
    },
    {
@@ -144,6 +139,11 @@
    {
     "kind": "youtube",
     "source": "103fm",
+    "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   },
+   {
+    "kind": "youtube",
+    "source": "עדכוני צה״ל",
     "error": "HTTPError: HTTP Error 503: Service Unavailable"
    },
    {
@@ -188,13 +188,34 @@
    }
   ]
  },
- "x_accounts_total": 87,
+ "x_accounts_total": 161,
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 127,
+ "x_twikit_items": 188,
  "x_twikit_errors": [],
- "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند.",
+ "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. در هر اجرا ۷ کوئری موضوعی گسترده + ۳ دستهٔ from: (از ۸ دستهٔ ۴۸۰ کاراکتری که همهٔ حساب‌های تأییدشده را پوشش می‌دهند) با چرخش قطعی cursor اجرا می‌شود؛ در صورت ۴۲۹ دسته‌های اختیاری باقی‌مانده به اجرای بعد موکول می‌شوند.",
+ "x_twikit_rotation": {
+  "cursor": 3,
+  "batch_count": 8,
+  "batches_per_run": 3,
+  "sequence": 1,
+  "runs": 1,
+  "handles_total": 161,
+  "last_selected_ids": [
+   "from_batch_01",
+   "from_batch_02",
+   "from_batch_03"
+  ],
+  "last_completed_ids": [
+   "from_batch_01",
+   "from_batch_02",
+   "from_batch_03"
+  ],
+  "last_rate_limited": false,
+  "last_run_utc": "2026-12-29T07:48:22.242042+00:00",
+  "note_fa": "چرخش دسته‌های from: (پوشش همهٔ حساب‌های تأییدشده) — cursor بعد از هر اجرا به اندازهٔ دسته‌های واقعاً مصرف‌شده جلو می‌رود و با رسیدن به ۴۲۹ متوقف می‌شود تا اجرای بعد ادامه دهد."
+ },
  "x_free_search": {
   "attempted": true,
   "engines": {
@@ -224,10 +245,10 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 1353,
-  "translated_this_run": 24,
+  "cache_entries": 1435,
+  "translated_this_run": 82,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 24,
+  "free_calls_this_run": 82,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 500
@@ -236,21 +257,35 @@
  },
  "honesty_notes_fa": [
   "این پروژه فقط ایکس و یوتیوب را رصد می‌کند؛ هیچ RSS خبری، Google News یا تلگرامی وجود ندارد.",
-  "بدون X_BEARER_TOKEN، جمع‌آوری مستقیم از X API انجام نمی‌شود و لایهٔ رایگان موتور جست‌وجو تأخیر/پوشش ناقص دارد و ممکن است مسدود شود؛ همهٔ ۸۷ حساب واقعی ایکس برای باز کردن دستی و جست‌وجوی ویدئو در اپ موجودند.",
+  "بدون X_BEARER_TOKEN، جمع‌آوری مستقیم از X API انجام نمی‌شود و لایهٔ رایگان موتور جست‌وجو تأخیر/پوشش ناقص دارد و ممکن است مسدود شود؛ همهٔ 161 حساب واقعی ایکس برای باز کردن دستی و جست‌وجوی ویدئو در اپ موجودند.",
   "بررسی محتوای داخل ویدئو انجام نمی‌شود؛ خلاصه و ترجمه بر اساس عنوان و توضیحات است (وضعیت بررسی: «بررسی براساس توضیحات و عنوان ویدئو»).",
   "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، GEMINI_API_KEY یا GROQ_API_KEY رایگان را در GitHub Secrets بگذارید.",
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 1605,
+ "seen_ids_total": 1698,
  "candidate_sources_summary": {
-  "total_tracked": 109,
-  "recommended_count": 7,
-  "x_recommended_count": 7,
+  "total_tracked": 123,
+  "recommended_count": 8,
+  "x_recommended_count": 8,
   "youtube_recommended_count": 0,
-  "watching_count": 102,
+  "watching_count": 115,
   "promotion_threshold": 3,
   "top_recommended": [
+   {
+    "source_type": "x",
+    "key": "x:h3976a",
+    "handle_or_id": "h3976a",
+    "name": "חננאל אביב ◇ حننئيل أبيب",
+    "url": "https://x.com/h3976a",
+    "status": "recommended",
+    "count": 4,
+    "critical_count": 4,
+    "high_count": 0,
+    "sample_title_fa": "«راه اورشلیم به خرج برادرت نمی رود»",
+    "sample_url": "https://x.com/h3976a/status/2137800521259909332",
+    "last_seen_at": "2026-12-29T07:48:22+00:00"
+   },
    {
     "source_type": "x",
     "key": "x:meirlevy_22",
@@ -314,12 +349,12 @@
     "name": "המצודה",
     "url": "https://x.com/hamtzuda_likud",
     "status": "recommended",
-    "count": 4,
+    "count": 5,
     "critical_count": 1,
-    "high_count": 3,
+    "high_count": 4,
     "sample_title_fa": "یانون ماگال فاش می کند که چرا آیزنکوت احمد تیبی را به جای اتحاد با لیکود انتخاب کرد: \"او می دانست که اگر کنار نتانیاهو بنشیند هیچ کس با او رفتار نمی کند.\"",
     "sample_url": "https://x.com/hamtzuda_likud/status/2137776414472511971",
-    "last_seen_at": "2026-12-29T07:40:24+00:00"
+    "last_seen_at": "2026-12-29T07:48:22+00:00"
    },
    {
     "source_type": "x",
@@ -353,9 +388,40 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 2,
-  "updated_at_utc": "2026-12-29T07:40:24+00:00",
+  "sequence": 3,
+  "updated_at_utc": "2026-12-29T07:48:22+00:00",
   "entries": [
+   {
+    "source_type": "x",
+    "key": "x:h3976a",
+    "handle_or_id": "h3976a",
+    "name": "חננאל אביב ◇ حننئيل أبيب",
+    "url": "https://x.com/h3976a",
+    "item_ids": [
+     "x_c991cb2ded0f8538",
+     "x_6c2915e04b796a09",
+     "x_ef98d0f5eb144b02",
+     "x_af8c8cf94aa53dfb"
+    ],
+    "item_id_hashes": [
+     "26bb2e1f535299f2",
+     "3158b3504d6a12e6",
+     "4875d0dd8a5ad54c",
+     "9db483259f597308"
+    ],
+    "count": 4,
+    "critical_count": 4,
+    "high_count": 0,
+    "categories": {
+     "resistance": 4
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "«راه اورشلیم به خرج برادرت نمی رود»",
+    "sample_url": "https://x.com/h3976a/status/2137800521259909332",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
    {
     "source_type": "x",
     "key": "x:meirlevy_22",
@@ -486,22 +552,24 @@
      "x_ad68a9c2c1364609",
      "x_f3bd0ac5a68233d6",
      "x_9cd58ad425af8aec",
-     "x_95fe44b430a425c4"
+     "x_95fe44b430a425c4",
+     "x_e53c442fd8d61028"
     ],
     "item_id_hashes": [
      "2a64879ec643bb89",
      "0b70f4c7c8bfcceb",
      "7a03f1de26d4eff4",
-     "13cf7fec82ccccfe"
+     "13cf7fec82ccccfe",
+     "eeb7bbf6b92676ea"
     ],
-    "count": 4,
+    "count": 5,
     "critical_count": 1,
-    "high_count": 3,
+    "high_count": 4,
     "categories": {
-     "internal": 4
+     "internal": 5
     },
     "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
     "sample_title_fa": "یانون ماگال فاش می کند که چرا آیزنکوت احمد تیبی را به جای اتحاد با لیکود انتخاب کرد: \"او می دانست که اگر کنار نتانیاهو بنشیند هیچ کس با او رفتار نمی کند.\"",
     "sample_url": "https://x.com/hamtzuda_likud/status/2137776414472511971",
     "sample_priority": "critical",
@@ -569,28 +637,57 @@
    },
    {
     "source_type": "x",
-    "key": "x:h3976a",
-    "handle_or_id": "h3976a",
-    "name": "חננאל אביב ◇ حننئيل أبيب",
-    "url": "https://x.com/h3976a",
+    "key": "x:eladhumi",
+    "handle_or_id": "EladHumi",
+    "name": "אלעד הוּמינר 🇮🇱 العاد هومينر",
+    "url": "https://x.com/EladHumi",
     "item_ids": [
-     "x_c991cb2ded0f8538",
-     "x_6c2915e04b796a09"
+     "x_867ca955f59b398b",
+     "x_058e621fd5faa8be"
     ],
     "item_id_hashes": [
-     "26bb2e1f535299f2",
-     "3158b3504d6a12e6"
+     "76ec86c490f6ecaf",
+     "d447ab8aae987fbc"
     ],
     "count": 2,
     "critical_count": 2,
     "high_count": 0,
     "categories": {
-     "resistance": 2
+     "resistance": 1,
+     "intel": 1
     },
     "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "سوریه: کانال های وابسته به ارتش سوریه تصاویری از جاده در منطقه ال تمانه و سقیح در ادلب منتشر می کنند که در آن کاروانی از ناوهای حامل نفربرهای زرهی BMC آمازون 4x4 ساخت ترکیه وجود دارد.",
-    "sample_url": "https://x.com/h3976a/status/2137564503248117985",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "ولید طه یماش یکی از حامیان معروف تروریسم و ​​حماس است و واضح است که به دولت اسرائیل وفادار نیست.",
+    "sample_url": "https://x.com/EladHumi/status/2137803832042070486",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:moshepargod",
+    "handle_or_id": "moshepargod",
+    "name": "הפרגוד",
+    "url": "https://x.com/moshepargod",
+    "item_ids": [
+     "x_7292648a6dbcb6b0",
+     "x_fcba63db4857f01e"
+    ],
+    "item_id_hashes": [
+     "6e34e2089cd55df6",
+     "be89a22a86b263a7"
+    ],
+    "count": 2,
+    "critical_count": 2,
+    "high_count": 0,
+    "categories": {
+     "internal": 1,
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "انتصاب دانیال حقاری. در گزیده آرشیوی معروف دوران ریاست ستاد آیزنکوت، تنها کسی که به سخنان سرتیپ رومن گافمن در آن زمان و اکنون رئیس موساد (\"ما می خواهیم بجنگیم، اما مشکلی وجود دارد...\") خنده نشان نداد - به غیر از دیوید زینی - دانیل هاگاری بو",
+    "sample_url": "https://x.com/moshepargod/status/2137237848109543693",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -673,6 +770,156 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "سپاه پاسداران: انفجار در دو نفتکش دیگر در غرب تنگه هرمز",
     "sample_url": "https://x.com/Saher_News_24_7/status/2136777838304923817",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:73584dkl",
+    "handle_or_id": "73584DKL",
+    "name": "Arik Dekel",
+    "url": "https://x.com/73584DKL",
+    "item_ids": [
+     "x_2375c8a6922d6aa0"
+    ],
+    "item_id_hashes": [
+     "b8581e7a823098aa"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:48:22+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "از ولید، رئیس کنست پرسیده شد: \"آیا شما اینجا روی یک صندلی مهم نشسته اید و کنست را اداره می کنید؟\"",
+    "sample_url": "https://x.com/73584DKL/status/2137814515873923513",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:avnerhofstein",
+    "handle_or_id": "AvnerHofstein",
+    "name": "אבנר הופשטיין",
+    "url": "https://x.com/AvnerHofstein",
+    "item_ids": [
+     "x_6a3de24ec89cb73a"
+    ],
+    "item_id_hashes": [
+     "219b5d3d4bb8a03f"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:48:22+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "شاهار گلیک گزارشگر سیاسی این شرکت برای «اختلال توجه»: نتانیاهو رقابت با رسانه ها را پرورش داد و این در تمام بازدیدهای من از دفتر منعکس شد. با آیزنکوت دقیقا برعکس است. ما رسانه را چیزی می بینیم که روزانه با آن کار می کنیم. و این موضوع بر پوش",
+    "sample_url": "https://x.com/AvnerHofstein/status/2137808414319227370",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:bdm8lm",
+    "handle_or_id": "bdm8lm",
+    "name": "סבא אורי",
+    "url": "https://x.com/bdm8lm",
+    "item_ids": [
+     "x_a9e0185c68eb23f8"
+    ],
+    "item_id_hashes": [
+     "7926834abc54e091"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:48:22+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "شرط شین در شرط شین",
+    "sample_url": "https://x.com/bdm8lm/status/2137815906097189144",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:landesberg360",
+    "handle_or_id": "landesberg360",
+    "name": "אברהם לנדסברג",
+    "url": "https://x.com/landesberg360",
+    "item_ids": [
+     "x_79ecf646d4c03c26"
+    ],
+    "item_id_hashes": [
+     "075f4aff92c4b08e"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:48:22+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "شریک ارشد گادی آیزنکوت نمی تواند بگوید که او به دولت اسرائیل وفادار است",
+    "sample_url": "https://x.com/landesberg360/status/2137796943921201403",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:unxeptabled",
+    "handle_or_id": "UnxeptableD",
+    "name": "UnXeptable",
+    "url": "https://x.com/UnxeptableD",
+    "item_ids": [
+     "x_8967d5ac74dba89a"
+    ],
+    "item_id_hashes": [
+     "3b63cebdab15ceee"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:48:22+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "دستیابی به پدیده هایی مانند جنگ داخلی امکان پذیر است.",
+    "sample_url": "https://x.com/UnxeptableD/status/2137132265796931851",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UCSkVNIwAb84SlKI0rdT022g",
+    "handle_or_id": "UCSkVNIwAb84SlKI0rdT022g",
+    "name": "שם קוד",
+    "url": "https://www.youtube.com/channel/UCSkVNIwAb84SlKI0rdT022g",
+    "item_ids": [
+     "yt_39a7020232b3c3ce"
+    ],
+    "item_id_hashes": [
+     "6047d1cf22bc7c3b"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:48:22+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "عملیات الماس: چگونه موساد یک جت جنگنده را از عراق دزدید",
+    "sample_url": "https://www.youtube.com/watch?v=PyLjotnvI5I",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -853,31 +1100,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:eladhumi",
-    "handle_or_id": "EladHumi",
-    "name": "אלעד הוּמינר 🇮🇱 العاد هومينر",
-    "url": "https://x.com/EladHumi",
-    "item_ids": [
-     "x_867ca955f59b398b"
-    ],
-    "item_id_hashes": [
-     "76ec86c490f6ecaf"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "کمی بیشتر از تظاهرات حمایت از تروریسم در طیبه هفته گذشته. اسنادی که تا کنون ندیده ام: حامیان عرب تریر با پرچم ساف، شاید در راه رسیدن به مشاور عرفات - احمد تیبی یماش.",
-    "sample_url": "https://x.com/EladHumi/status/2137574629912813692",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:embargo1news",
     "handle_or_id": "embargo1news",
     "name": "אמברגו",
@@ -1048,31 +1270,6 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "این همان چیزی است که عوامل حزب الله با آن سروکار دارند. کاهش نیروها در مناطق اشغالی جنوب لبنان امکان پذیر است.",
     "sample_url": "https://x.com/LizHurra/status/2137598736905740713",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:moshepargod",
-    "handle_or_id": "moshepargod",
-    "name": "הפרגוד",
-    "url": "https://x.com/moshepargod",
-    "item_ids": [
-     "x_7292648a6dbcb6b0"
-    ],
-    "item_id_hashes": [
-     "6e34e2089cd55df6"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "با نتانیاهو در کانال 14 مصاحبه می شود. یانون ماگال از او می پرسد که چرا در یک استودیو استریل سخنرانی می کند و به طور فیزیکی به تظاهرات نمی آید؟",
-    "sample_url": "https://x.com/moshepargod/status/2136921321644732900",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -1728,6 +1925,33 @@
    },
    {
     "source_type": "x",
+    "key": "x:dday200125",
+    "handle_or_id": "Dday200125",
+    "name": "OrKarni",
+    "url": "https://x.com/Dday200125",
+    "item_ids": [
+     "x_0a03373d06e8c549",
+     "x_3e0a7dd7ecc1537c"
+    ],
+    "item_id_hashes": [
+     "d2d78de4e86bdeb5",
+     "072859c67fd19556"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "چپ راست است، ژنرال آیزنکوت و جولان فاشیست در حال تکمیل دیکتاتوری در اینجا هستند.",
+    "sample_url": "https://x.com/Dday200125/status/2137803674281779628",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:beebeepm",
     "handle_or_id": "BeeBeePm",
     "name": "𝓐𝓵𝓮𝔁𝓪 🐝🐝👑🇮🇱 🇺🇸",
@@ -1806,6 +2030,206 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "به مرز استقامت رسیده ایم. دیگر نمی توان مجروحان و مجروحان ارتش اسرائیل را که جان و جان خود را فدای ما کردند، اینگونه ذلیل، ذلیل و متلاشی شده دید. دیگر تحمل آن غیرممکن است. بله. به خیابان ها بیایید. حامیان حماس کشور ما را فتح کرده اند.",
     "sample_url": "https://x.com/mendi_eilat/status/2137607090285727757",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:amichaichikli",
+    "handle_or_id": "AmichaiChikli",
+    "name": "עמיחי שיקלי - Amichai Chikli",
+    "url": "https://x.com/AmichaiChikli",
+    "item_ids": [
+     "x_e163f5fb8be57fb7"
+    ],
+    "item_id_hashes": [
+     "8d4291537ba074fa"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:48:22+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "آیزنکوت که با فریبکاری یک حکومت اقلیت پسا صهیونیستی و افراطی ضد صهیونیستی را در اینجا ایجاد کرد، آخرین کسی است که می تواند از شکاف در مردم صحبت کند.",
+    "sample_url": "https://x.com/AmichaiChikli/status/2137806409840378041",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:ednabanet",
+    "handle_or_id": "EdnaBanet",
+    "name": "EB@net",
+    "url": "https://x.com/EdnaBanet",
+    "item_ids": [
+     "x_9fac77f58587b0d5"
+    ],
+    "item_id_hashes": [
+     "4a8a458d11f3e062"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:48:22+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "گفت: آقای حماس یک دارایی است.",
+    "sample_url": "https://x.com/EdnaBanet/status/2137808671031611738",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:galileolavi",
+    "handle_or_id": "galileolavi",
+    "name": "מתושלח בן חתואל מוכר החלומות.",
+    "url": "https://x.com/galileolavi",
+    "item_ids": [
+     "x_5859494d8780b727"
+    ],
+    "item_id_hashes": [
+     "da6c98be39fcdade"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:48:22+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "مردی فقیر، حسود، کینه توز، تنگ نظر و بدبخت مثل شما",
+    "sample_url": "https://x.com/galileolavi/status/2137808773477441743",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:littlemoiz",
+    "handle_or_id": "LittleMoiz",
+    "name": "מואיז הקטן ®",
+    "url": "https://x.com/LittleMoiz",
+    "item_ids": [
+     "x_24de5d43c2d4c64f"
+    ],
+    "item_id_hashes": [
+     "bcdfe1dc2b9ac669"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:48:22+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "یک آزمایش فکری کوچک",
+    "sample_url": "https://x.com/LittleMoiz/status/2137814416565391732",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:reemaminoach",
+    "handle_or_id": "Reemaminoach",
+    "name": "ראם עמינח",
+    "url": "https://x.com/Reemaminoach",
+    "item_ids": [
+     "x_0b080f74436a54d6"
+    ],
+    "item_id_hashes": [
+     "d6efe5331a79a5a4"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:48:22+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "چرا آیزنکوت مجبور نیست به قول خود به اولترا ارتدوکس ها عمل کند؟",
+    "sample_url": "https://x.com/Reemaminoach/status/2137813692003602777",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:shmuelguigui",
+    "handle_or_id": "ShmuelGuigui",
+    "name": "שמואל גיגי | shmuel guigui",
+    "url": "https://x.com/ShmuelGuigui",
+    "item_ids": [
+     "x_b8481d27eada4a87"
+    ],
+    "item_id_hashes": [
+     "881fee871100c496"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:48:22+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "فهرست احکام اقتصادی دولت ایزنکوت:",
+    "sample_url": "https://x.com/ShmuelGuigui/status/2137805888354419117",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:vitof76",
+    "handle_or_id": "vitof76",
+    "name": "vital",
+    "url": "https://x.com/vitof76",
+    "item_ids": [
+     "x_5c234313251c49ed"
+    ],
+    "item_id_hashes": [
+     "bb8823ab4f257e4e"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:48:22+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "آلک نفروخت... تو را در قفسه نتانیاهو گذاشت",
+    "sample_url": "https://x.com/vitof76/status/2137807196989608444",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yehielfarber",
+    "handle_or_id": "Yehielfarber",
+    "name": "יחיאל פרבר",
+    "url": "https://x.com/Yehielfarber",
+    "item_ids": [
+     "x_23372a0ee5db3500"
+    ],
+    "item_id_hashes": [
+     "c1529e99b46bc546"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:48:22+00:00",
+    "last_seen_at": "2026-12-29T07:48:22+00:00",
+    "sample_title_fa": "من سخنرانی بنت را در جلسه عمومی دیروز دیدم و آن را دوست داشتم. خیلی شیوا، خیلی درست، خیلی درست و همچنین خیلی احمقانه.",
+    "sample_url": "https://x.com/Yehielfarber/status/2137796510561579378",
     "sample_priority": "high",
     "status": "watching"
    },
@@ -2056,31 +2480,6 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "مشکل خداحافظی: بعد از اینکه معلم عکس نتانیاهو را از کلاس پایین آورد، تقریباً یک دانش آموز به گریه بیفتد: این حادثه صبح امروز در مدرسه رانانیم در زیکرون یااکوف رخ داد، معلم به صراحت گفت که نتانیاهو دیگر نخست وزیر نیست و باید عکس او حذف شود، ",
     "sample_url": "https://x.com/danielamram3/status/2137618046391066994",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:dday200125",
-    "handle_or_id": "Dday200125",
-    "name": "OrKarni",
-    "url": "https://x.com/Dday200125",
-    "item_ids": [
-     "x_0a03373d06e8c549"
-    ],
-    "item_id_hashes": [
-     "d2d78de4e86bdeb5"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "بزی که ایزنکوت پوشیده😂",
-    "sample_url": "https://x.com/Dday200125/status/2137760057689358400",
     "sample_priority": "high",
     "status": "watching"
    },
@@ -3136,5 +3535,5 @@
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-29T07:40:24+00:00"
+ "candidate_sources_updated_utc": "2026-12-29T07:48:22+00:00"
 }

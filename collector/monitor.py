@@ -1726,6 +1726,21 @@ def run(args: argparse.Namespace) -> int:
                 it["published_at"] = iso_utc(pub_dt)
             kept.append(it)
 
+    # ---- duplicate / near-duplicate collapsing (X + YouTube, cross-platform) ---- #
+    # Runs before truncation & translation so reposted clips/quotes do not eat
+    # top-500 slots or translation budget; the best representative is kept and
+    # its dup_count/note_fa record how many other sources carried the story.
+    try:
+        from dedup import dedupe_items, apply_dup_note
+    except ImportError:
+        from .dedup import dedupe_items, apply_dup_note
+    kept, dedup_report = dedupe_items(kept)
+    print(
+        f"[dedup] input={dedup_report['input']} kept={dedup_report['output']} "
+        f"removed={dedup_report['removed']} clusters={dedup_report['clusters_merged']} "
+        f"cross_platform={dedup_report['cross_platform_clusters']}"
+    )
+
     kept.sort(key=lambda it: (it.get("published_at") or it.get("first_seen_at") or "", it.get("priority_score", 0)), reverse=True)
     kept = kept[:max_items]
     new_count = sum(1 for it in kept if it.pop("_is_new", False))
@@ -1826,6 +1841,7 @@ def run(args: argparse.Namespace) -> int:
         note_ai = (te or {}).get("note_fa") or (se or {}).get("note_fa")
         claim_ai = (te or {}).get("claim_status_fa") or (se or {}).get("claim_status_fa")
         it["note_fa"] = note_ai.strip() if note_ai else rule_based_note(it)
+        apply_dup_note(it)
         it["claim_status_fa"] = claim_ai.strip() if claim_ai else rule_based_claim_status(it, claim_rules)
         it["review_status_fa"] = review_default
         # source_name_fa
@@ -1990,6 +2006,20 @@ def run(args: argparse.Namespace) -> int:
             "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود.",
         ],
         "seen_ids_total": len(seen_ids),
+        "dedup": {
+            "input_items": dedup_report["input"],
+            "output_items": dedup_report["output"],
+            "removed_this_run": dedup_report["removed"],
+            "clusters_merged": dedup_report["clusters_merged"],
+            "cross_platform_clusters": dedup_report["cross_platform_clusters"],
+            "removed_by_source_type": dedup_report["removed_by_source_type"],
+            "note_fa": (
+                "حذف تکراری‌ها و هم‌پوشان‌های ایکس و یوتیوب: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی "
+                "بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، "
+                "محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. "
+                "شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
+            ),
+        },
         "candidate_sources_summary": candidate_summary,
         "candidate_sources_mirror": candidate_mirror,
         "candidate_sources_updated_utc": candidate_updated_utc,

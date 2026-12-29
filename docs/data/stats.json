@@ -6,49 +6,49 @@
  "last_successful_run_tehran": "2026-12-29T21:07:58+03:30",
  "duration_seconds": 52.09,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
- "total_items": 500,
+ "total_items": 434,
  "new_items_this_run": 45,
  "fetched_items_this_run": 859,
  "by_source_type": {
-  "x": 399,
-  "youtube": 101
+  "x": 349,
+  "youtube": 85
  },
  "by_category": {
-  "internal": 357,
-  "resistance": 46,
-  "intel": 31,
-  "conflict": 29,
-  "expose": 24,
-  "iran": 10,
+  "internal": 308,
+  "resistance": 42,
+  "conflict": 27,
+  "intel": 26,
+  "expose": 22,
+  "iran": 6,
   "cyber": 3
  },
  "by_priority": {
-  "high": 234,
-  "critical": 148,
-  "supplemental": 118
+  "high": 208,
+  "critical": 126,
+  "supplemental": 100
  },
  "by_translation_source": {
-  "google_free": 500
+  "google_free": 434
  },
  "last_24h": {
-  "total": 500,
+  "total": 434,
   "by_priority": {
-   "high": 234,
-   "critical": 148,
-   "supplemental": 118
+   "high": 208,
+   "critical": 126,
+   "supplemental": 100
   },
   "by_category": {
-   "internal": 357,
-   "resistance": 46,
-   "intel": 31,
-   "conflict": 29,
-   "expose": 24,
-   "iran": 10,
+   "internal": 308,
+   "resistance": 42,
+   "conflict": 27,
+   "intel": 26,
+   "expose": 22,
+   "iran": 6,
    "cyber": 3
   },
   "by_source_type": {
-   "x": 399,
-   "youtube": 101
+   "x": 349,
+   "youtube": 85
   }
  },
  "sources": {
@@ -5098,5 +5098,17 @@
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-29T17:37:58+00:00"
+ "candidate_sources_updated_utc": "2026-12-29T17:37:58+00:00",
+ "dedup": {
+  "input_items": 500,
+  "output_items": 434,
+  "removed_this_run": 66,
+  "clusters_merged": 47,
+  "cross_platform_clusters": 22,
+  "removed_by_source_type": {
+   "x": 50,
+   "youtube": 16
+  },
+  "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس و یوتیوب: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
+ }
 }

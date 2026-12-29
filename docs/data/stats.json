@@ -1,54 +1,54 @@
 {
- "last_run_utc": "2026-12-29T12:45:20+00:00",
- "last_run_tehran": "2026-12-29T16:15:20+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۸ ۱۶:۱۵",
- "last_successful_run_utc": "2026-12-29T12:45:20+00:00",
- "last_successful_run_tehran": "2026-12-29T16:15:20+03:30",
- "duration_seconds": 56.2,
+ "last_run_utc": "2026-12-29T13:52:54+00:00",
+ "last_run_tehran": "2026-12-29T17:22:54+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۸ ۱۷:۲۲",
+ "last_successful_run_utc": "2026-12-29T13:52:54+00:00",
+ "last_successful_run_tehran": "2026-12-29T17:22:54+03:30",
+ "duration_seconds": 50.24,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
  "total_items": 500,
- "new_items_this_run": 46,
- "fetched_items_this_run": 872,
+ "new_items_this_run": 34,
+ "fetched_items_this_run": 887,
  "by_source_type": {
-  "x": 330,
-  "youtube": 170
+  "x": 345,
+  "youtube": 155
  },
  "by_category": {
-  "internal": 321,
-  "resistance": 63,
-  "intel": 39,
-  "expose": 35,
-  "conflict": 24,
-  "iran": 13,
+  "internal": 334,
+  "resistance": 58,
+  "intel": 37,
+  "expose": 33,
+  "conflict": 22,
+  "iran": 11,
   "cyber": 5
  },
  "by_priority": {
   "high": 235,
-  "critical": 175,
-  "supplemental": 90
+  "critical": 172,
+  "supplemental": 93
  },
  "by_translation_source": {
   "google_free": 500
  },
  "last_24h": {
-  "total": 437,
+  "total": 456,
   "by_priority": {
-   "high": 209,
-   "critical": 147,
-   "supplemental": 81
+   "high": 220,
+   "critical": 152,
+   "supplemental": 84
   },
   "by_category": {
-   "internal": 292,
-   "resistance": 53,
+   "internal": 309,
+   "resistance": 54,
    "intel": 34,
    "expose": 27,
-   "conflict": 18,
+   "conflict": 19,
    "iran": 10,
    "cyber": 3
   },
   "by_source_type": {
-   "x": 312,
-   "youtube": 125
+   "x": 332,
+   "youtube": 124
   }
  },
  "sources": {
@@ -71,28 +71,28 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 182,
+ "x_twikit_items": 179,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. در هر اجرا ۷ کوئری موضوعی گسترده + ۳ دستهٔ from: (از ۸ دستهٔ ۴۸۰ کاراکتری که همهٔ حساب‌های تأییدشده را پوشش می‌دهند) با چرخش قطعی cursor اجرا می‌شود؛ در صورت ۴۲۹ دسته‌های اختیاری باقی‌مانده به اجرای بعد موکول می‌شوند.",
  "x_twikit_rotation": {
-  "cursor": 2,
+  "cursor": 5,
   "batch_count": 8,
   "batches_per_run": 3,
-  "sequence": 6,
-  "runs": 6,
+  "sequence": 7,
+  "runs": 7,
   "handles_total": 161,
   "last_selected_ids": [
-   "from_batch_08",
-   "from_batch_01",
-   "from_batch_02"
+   "from_batch_03",
+   "from_batch_04",
+   "from_batch_05"
   ],
   "last_completed_ids": [
-   "from_batch_08",
-   "from_batch_01",
-   "from_batch_02"
+   "from_batch_03",
+   "from_batch_04",
+   "from_batch_05"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2026-12-29T12:45:20.794454+00:00",
+  "last_run_utc": "2026-12-29T13:52:54.769732+00:00",
   "note_fa": "چرخش دسته‌های from: (پوشش همهٔ حساب‌های تأییدشده) — cursor بعد از هر اجرا به اندازهٔ دسته‌های واقعاً مصرف‌شده جلو می‌رود و با رسیدن به ۴۲۹ متوقف می‌شود تا اجرای بعد ادامه دهد."
  },
  "x_free_search": {
@@ -124,10 +124,10 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 1695,
-  "translated_this_run": 71,
+  "cache_entries": 1750,
+  "translated_this_run": 55,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 71,
+  "free_calls_this_run": 55,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 500
@@ -142,13 +142,13 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 1988,
+ "seen_ids_total": 2065,
  "candidate_sources_summary": {
-  "total_tracked": 151,
+  "total_tracked": 157,
   "recommended_count": 11,
   "x_recommended_count": 11,
   "youtube_recommended_count": 0,
-  "watching_count": 140,
+  "watching_count": 146,
   "promotion_threshold": 3,
   "top_recommended": [
    {
@@ -309,8 +309,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 8,
-  "updated_at_utc": "2026-12-29T12:45:20+00:00",
+  "sequence": 9,
+  "updated_at_utc": "2026-12-29T13:52:54+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -650,6 +650,33 @@
    },
    {
     "source_type": "x",
+    "key": "x:leon__007",
+    "handle_or_id": "leon__007",
+    "name": "Leon mimran - ליאון מימרן",
+    "url": "https://x.com/leon__007",
+    "item_ids": [
+     "x_f80db86b69102c8e",
+     "x_0b72e560b3848421"
+    ],
+    "item_id_hashes": [
+     "514ad468f495a375",
+     "3c47112fa310abbb"
+    ],
+    "count": 2,
+    "critical_count": 2,
+    "high_count": 0,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T13:52:54+00:00",
+    "sample_title_fa": "در جریان تظاهرات، نتانیاهو برای مصاحبه با میهن پرستان حاضر شد، زمانی که شینون با او در مورد مسائل امنیتی صحبت کرد و بخشی از مصاحبه رئیس موساد نشان داده شد که برای نتانیاهو بسیار تملق آمیز است. یک چیز فهمیده نمی شود: چگونه 12 این بخش را قفسه",
+    "sample_url": "https://x.com/leon__007/status/2137907273897025537",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:bibistpowes",
     "handle_or_id": "BiBistPowes",
     "name": "BiBiST ✡︎ ביביסט 🇮🇱",
@@ -815,6 +842,33 @@
    },
    {
     "source_type": "x",
+    "key": "x:embargo1news",
+    "handle_or_id": "embargo1news",
+    "name": "אמברגו",
+    "url": "https://x.com/embargo1news",
+    "item_ids": [
+     "x_373230209e231c67",
+     "x_d419067f0586d40a"
+    ],
+    "item_id_hashes": [
+     "3a1b817e6182e3bf",
+     "d60292fe428a54a6"
+    ],
+    "count": 2,
+    "critical_count": 1,
+    "high_count": 1,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-29T13:52:54+00:00",
+    "sample_title_fa": "تحریم: طیبی و نتانیاهو در زمان‌های دیگر: اسناد آرشیوی نشان می‌دهد احمد طیبی، مشاور یاسر عرفات، تلفن را به بنیامین نتانیاهو، نخست‌وزیر وقت، برای گفتگو با رئیس تشکیلات خودگردان فلسطین تحویل می‌دهد. شنیده می شود که نتانیاهو با مهربانی با عرفات",
+    "sample_url": "https://x.com/embargo1news/status/2137662229201781023",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:8bg94uaybqvyfdn",
     "handle_or_id": "8bg94uayBqvYfDN",
     "name": "תמיר שלום",
@@ -947,6 +1001,31 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "سپاه پاسداران: انفجار در دو نفتکش دیگر در غرب تنگه هرمز",
     "sample_url": "https://x.com/Saher_News_24_7/status/2136777838304923817",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:levi_fornachim",
+    "handle_or_id": "levi_fornachim",
+    "name": "ירון לוי,יור מטה קולם בדרך אור החיים.לתת זה לחיות",
+    "url": "https://x.com/levi_fornachim",
+    "item_ids": [
+     "x_eedfa1c75a15bfe1"
+    ],
+    "item_id_hashes": [
+     "9f58af57ea45b719"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T13:52:54+00:00",
+    "last_seen_at": "2026-12-29T13:52:54+00:00",
+    "sample_title_fa": "به کی 19 توات تشفاز",
+    "sample_url": "https://x.com/levi_fornachim/status/2137908499531088236",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -1502,31 +1581,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:embargo1news",
-    "handle_or_id": "embargo1news",
-    "name": "אמברגו",
-    "url": "https://x.com/embargo1news",
-    "item_ids": [
-     "x_373230209e231c67"
-    ],
-    "item_id_hashes": [
-     "3a1b817e6182e3bf"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "تحریم: طیبی و نتانیاهو در زمان‌های دیگر: اسناد آرشیوی نشان می‌دهد احمد طیبی، مشاور یاسر عرفات، تلفن را به بنیامین نتانیاهو، نخست‌وزیر وقت، برای گفتگو با رئیس تشکیلات خودگردان فلسطین تحویل می‌دهد. شنیده می شود که نتانیاهو با مهربانی با عرفات",
-    "sample_url": "https://x.com/embargo1news/status/2137662229201781023",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:gilad__shaked",
     "handle_or_id": "Gilad__Shaked",
     "name": "גלעד שקד",
@@ -1622,31 +1676,6 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "عجب! بنت با عصبانیت به آیزنکوت، لیبرمن و لاپید در پلنوم به خاطر وعده‌هایشان مبنی بر استخدام اعضای افراطی ارتدوکس قبل از انتخابات حمله می‌کند: \"شما دولتی هستید که بر اساس بزرگترین تقلب در انتخابات تاریخ اسرائیل ساخته شده است. گلدکنف و تیبی ب",
     "sample_url": "https://x.com/kobisrael1/status/2137620465065816573",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:leon__007",
-    "handle_or_id": "leon__007",
-    "name": "Leon mimran - ליאון מימרן",
-    "url": "https://x.com/leon__007",
-    "item_ids": [
-     "x_f80db86b69102c8e"
-    ],
-    "item_id_hashes": [
-     "514ad468f495a375"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "آیزنکوت دوباره دروغ می گوید که در دیدار با ترامپ فرار از سوریه در دستور کار نبوده است. دروغگو بالاخره این رویای اوست! او می خواهد از هر عرصه ای فرار کند.",
-    "sample_url": "https://x.com/leon__007/status/2137785440396591408",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -2227,6 +2256,33 @@
    },
    {
     "source_type": "x",
+    "key": "x:hezkeib",
+    "handle_or_id": "HezkeiB",
+    "name": "חזקי ברוך",
+    "url": "https://x.com/HezkeiB",
+    "item_ids": [
+     "x_76e3c4664a378fa4",
+     "x_00fd9f0a671164ec"
+    ],
+    "item_id_hashes": [
+     "6e59807572fdfdff",
+     "2ea34a1d1b4e0f4f"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2026-12-29T10:44:13+00:00",
+    "last_seen_at": "2026-12-29T13:52:54+00:00",
+    "sample_title_fa": "رویارویی طوفانی بین رافی بن شتریت و آلموگ کوهن، که اعضای کنست، شلومو کارای، ارز تدمر و پدر داغدیده، تامیر باتیتو نیز به وی پیوستند: \"شما را نفرت از نتانیاهو سوق داده و با حامیان ترور بنشینید. به خانه برگرد.\"",
+    "sample_url": "https://x.com/HezkeiB/status/2137904744966603070",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:dudiamsalem",
     "handle_or_id": "dudiamsalem",
     "name": "דודי אמסלם 🇮🇱",
@@ -2365,6 +2421,131 @@
    },
    {
     "source_type": "x",
+    "key": "x:dagimyam",
+    "handle_or_id": "Dagimyam",
+    "name": "אליהו לוי",
+    "url": "https://x.com/Dagimyam",
+    "item_ids": [
+     "x_19481de530443706"
+    ],
+    "item_id_hashes": [
+     "998a5908706fd405"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T13:52:54+00:00",
+    "last_seen_at": "2026-12-29T13:52:54+00:00",
+    "sample_title_fa": "مردم اسرائیل همیشه و در صورت امکان زندگی دیوانه‌واری دارند و زندگی می‌کنند... مردمی که زندگی را دوست دارند که ما هستیم... نتانیاهو حداقل تا سال 2031 برای سهم خود در 1 مه 2027 به کار خود ادامه خواهد داد و گروهش از تبلیغات به دفاتر باز می‌گرد",
+    "sample_url": "https://x.com/Dagimyam/status/2137896973164322892",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:gryhwd",
+    "handle_or_id": "GryHwd",
+    "name": "אהוד גרי",
+    "url": "https://x.com/GryHwd",
+    "item_ids": [
+     "x_a0f28e79dabec999"
+    ],
+    "item_id_hashes": [
+     "7ac74ab086b8f481"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T13:52:54+00:00",
+    "last_seen_at": "2026-12-29T13:52:54+00:00",
+    "sample_title_fa": "دولت ایزنکوت شروع به پر کردن حفره بودجه به جا مانده از دولت قتل عام نتانیا می کند",
+    "sample_url": "https://x.com/GryHwd/status/2137899387670135265",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:newspr1newspr",
+    "handle_or_id": "Newspr1Newspr",
+    "name": "רחל לרנר 💙 RACHEL LERNER",
+    "url": "https://x.com/Newspr1Newspr",
+    "item_ids": [
+     "x_39d616a90ae43b24"
+    ],
+    "item_id_hashes": [
+     "72f0218002100201"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T13:52:54+00:00",
+    "last_seen_at": "2026-12-29T13:52:54+00:00",
+    "sample_title_fa": "شرکای آیزنکوت با سربازان دست نمی دهند.",
+    "sample_url": "https://x.com/Newspr1Newspr/status/2137902289100865944",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:roneladani",
+    "handle_or_id": "RonelAdani",
+    "name": "Ronel Adani",
+    "url": "https://x.com/RonelAdani",
+    "item_ids": [
+     "x_06a3951125537044"
+    ],
+    "item_id_hashes": [
+     "38bc8f86693d1f0d"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T13:52:54+00:00",
+    "last_seen_at": "2026-12-29T13:52:54+00:00",
+    "sample_title_fa": "هر کسی که توضیح دهد که آیزنکوت گزینه دیگری دارد، خوش آمدید تماشا کند. بی بی هنوز به طور کامل از احزاب اولترا ارتدوکس حمایت می کند.",
+    "sample_url": "https://x.com/RonelAdani/status/2137895510681800923",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:tomer_balan",
+    "handle_or_id": "tomer_balan",
+    "name": "Tomer Balan",
+    "url": "https://x.com/tomer_balan",
+    "item_ids": [
+     "x_1bb7cd0fc539e752"
+    ],
+    "item_id_hashes": [
+     "36907cb6371d22ca"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T13:52:54+00:00",
+    "last_seen_at": "2026-12-29T13:52:54+00:00",
+    "sample_title_fa": "شما می گویید بعد از 10 سال حماس تبدیل به یک موسسه خیریه می شود.",
+    "sample_url": "https://x.com/tomer_balan/status/2137908865110884681",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:erez_berman",
     "handle_or_id": "Erez_Berman",
     "name": "Erez Berman",
@@ -2460,31 +2641,6 @@
     "last_seen_at": "2026-12-29T10:44:13+00:00",
     "sample_title_fa": "رویداد: کنفرانس اتحادیه شرکت های شهرداری در ایلات.",
     "sample_url": "https://x.com/bykhn13/status/2137857549164482914",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:hezkeib",
-    "handle_or_id": "HezkeiB",
-    "name": "חזקי ברוך",
-    "url": "https://x.com/HezkeiB",
-    "item_ids": [
-     "x_76e3c4664a378fa4"
-    ],
-    "item_id_hashes": [
-     "6e59807572fdfdff"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T10:44:13+00:00",
-    "last_seen_at": "2026-12-29T10:44:13+00:00",
-    "sample_title_fa": "شعارهای اعتراضی در طول سخنرانی هاچار، \"شما باید از جنگجویان نیروی 100 حمایت کنید.\"",
-    "sample_url": "https://x.com/HezkeiB/status/2137854617610514844",
     "sample_priority": "high",
     "status": "watching"
    },
@@ -4190,5 +4346,5 @@
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-29T12:45:20+00:00"
+ "candidate_sources_updated_utc": "2026-12-29T13:52:54+00:00"
 }

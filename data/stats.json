@@ -1,62 +1,62 @@
 {
- "last_run_utc": "2026-12-29T07:48:22+00:00",
- "last_run_tehran": "2026-12-29T11:18:22+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۸ ۱۱:۱۸",
- "last_successful_run_utc": "2026-12-29T07:48:22+00:00",
- "last_successful_run_tehran": "2026-12-29T11:18:22+03:30",
- "duration_seconds": 55.9,
+ "last_run_utc": "2026-12-29T08:46:24+00:00",
+ "last_run_tehran": "2026-12-29T12:16:24+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۸ ۱۲:۱۶",
+ "last_successful_run_utc": "2026-12-29T08:46:24+00:00",
+ "last_successful_run_tehran": "2026-12-29T12:16:24+03:30",
+ "duration_seconds": 46.39,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
  "total_items": 500,
- "new_items_this_run": 55,
- "fetched_items_this_run": 518,
+ "new_items_this_run": 15,
+ "fetched_items_this_run": 694,
  "by_source_type": {
-  "youtube": 258,
-  "x": 242
+  "youtube": 259,
+  "x": 241
  },
  "by_category": {
-  "internal": 303,
-  "resistance": 63,
+  "internal": 305,
+  "resistance": 64,
   "intel": 43,
   "expose": 29,
-  "iran": 28,
-  "conflict": 23,
-  "cyber": 11
+  "iran": 26,
+  "conflict": 24,
+  "cyber": 9
  },
  "by_priority": {
-  "high": 212,
-  "critical": 199,
-  "supplemental": 89
+  "high": 211,
+  "critical": 197,
+  "supplemental": 92
  },
  "by_translation_source": {
   "google_free": 500
  },
  "last_24h": {
-  "total": 302,
+  "total": 315,
   "by_priority": {
-   "high": 153,
-   "critical": 109,
-   "supplemental": 40
+   "high": 155,
+   "critical": 114,
+   "supplemental": 46
   },
   "by_category": {
-   "internal": 197,
-   "resistance": 45,
+   "internal": 206,
+   "resistance": 46,
    "intel": 27,
-   "expose": 15,
-   "conflict": 9,
+   "expose": 16,
+   "conflict": 11,
    "iran": 6,
    "cyber": 3
   },
   "by_source_type": {
-   "x": 209,
-   "youtube": 93
+   "x": 208,
+   "youtube": 107
   }
  },
  "sources": {
   "total_configured": 43,
-  "ok": 20,
-  "failed": 24,
+  "ok": 44,
+  "failed": 0,
   "by_kind_ok": {
-   "youtube": 3,
+   "youtube": 27,
    "youtube_search": 16,
    "x_api": 0,
    "x_twikit": 1
@@ -65,155 +65,34 @@
    "youtube": 27,
    "youtube_search": 16
   },
-  "errors": [
-   {
-    "kind": "youtube",
-    "source": "כאן | חדשות - תאגיד השידור הישראלי",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "C14",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "ישראל היום - Israel Hayom",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "ynet",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "GLZ Radio גלצ",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "ערוץ כנסת 99",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "רשת 13",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "i24NEWS עברית",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "ערוץ 10",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "מעריב אונליין Maariv Online",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "כאן | דיגיטל - תאגיד השידור הישראלי",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "ערוץ 7",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "כיכר השבת",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "סרוגים",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "103fm",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "עדכוני צה״ל",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "שירות הביטחון הכללי - Israeli Security Agency",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "Haaretz.com",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "קשת 12",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "החדשות",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "TheMarker Online",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "INSS ISRAEL",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "The Knesset",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "כאן 11 - תאגיד השידור הישראלי",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   }
-  ]
+  "errors": []
  },
  "x_accounts_total": 161,
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 188,
+ "x_twikit_items": 0,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. در هر اجرا ۷ کوئری موضوعی گسترده + ۳ دستهٔ from: (از ۸ دستهٔ ۴۸۰ کاراکتری که همهٔ حساب‌های تأییدشده را پوشش می‌دهند) با چرخش قطعی cursor اجرا می‌شود؛ در صورت ۴۲۹ دسته‌های اختیاری باقی‌مانده به اجرای بعد موکول می‌شوند.",
  "x_twikit_rotation": {
-  "cursor": 3,
+  "cursor": 6,
   "batch_count": 8,
   "batches_per_run": 3,
-  "sequence": 1,
-  "runs": 1,
+  "sequence": 2,
+  "runs": 2,
   "handles_total": 161,
   "last_selected_ids": [
-   "from_batch_01",
-   "from_batch_02",
-   "from_batch_03"
+   "from_batch_04",
+   "from_batch_05",
+   "from_batch_06"
   ],
   "last_completed_ids": [
-   "from_batch_01",
-   "from_batch_02",
-   "from_batch_03"
+   "from_batch_04",
+   "from_batch_05",
+   "from_batch_06"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2026-12-29T07:48:22.242042+00:00",
+  "last_run_utc": "2026-12-29T08:46:24.828093+00:00",
   "note_fa": "چرخش دسته‌های from: (پوشش همهٔ حساب‌های تأییدشده) — cursor بعد از هر اجرا به اندازهٔ دسته‌های واقعاً مصرف‌شده جلو می‌رود و با رسیدن به ۴۲۹ متوقف می‌شود تا اجرای بعد ادامه دهد."
  },
  "x_free_search": {
@@ -245,10 +124,10 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 1435,
-  "translated_this_run": 82,
+  "cache_entries": 1468,
+  "translated_this_run": 33,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 82,
+  "free_calls_this_run": 33,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 500
@@ -263,13 +142,13 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 1698,
+ "seen_ids_total": 1737,
  "candidate_sources_summary": {
-  "total_tracked": 123,
+  "total_tracked": 124,
   "recommended_count": 8,
   "x_recommended_count": 8,
   "youtube_recommended_count": 0,
-  "watching_count": 115,
+  "watching_count": 116,
   "promotion_threshold": 3,
   "top_recommended": [
    {
@@ -388,8 +267,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 3,
-  "updated_at_utc": "2026-12-29T07:48:22+00:00",
+  "sequence": 4,
+  "updated_at_utc": "2026-12-29T08:46:24+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -770,6 +649,31 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "سپاه پاسداران: انفجار در دو نفتکش دیگر در غرب تنگه هرمز",
     "sample_url": "https://x.com/Saher_News_24_7/status/2136777838304923817",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "youtube",
+    "key": "yt:UC1yBKRuGpC1tSM73A0ZjYjQ",
+    "handle_or_id": "UC1yBKRuGpC1tSM73A0ZjYjQ",
+    "name": "The Young Turks",
+    "url": "https://www.youtube.com/channel/UC1yBKRuGpC1tSM73A0ZjYjQ",
+    "item_ids": [
+     "yt_ed8e4a844cf067ad"
+    ],
+    "item_id_hashes": [
+     "2feb36e022eb42c8"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T08:46:24+00:00",
+    "last_seen_at": "2026-12-29T08:46:24+00:00",
+    "sample_title_fa": "اسرائیل دور دیگری از حملات خود را در لبنان آغاز کرد",
+    "sample_url": "https://www.youtube.com/watch?v=ke1MnPTG84c",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -3535,5 +3439,5 @@
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-29T07:48:22+00:00"
+ "candidate_sources_updated_utc": "2026-12-29T08:46:24+00:00"
 }

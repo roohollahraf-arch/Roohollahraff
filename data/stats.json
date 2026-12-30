@@ -1,62 +1,62 @@
 {
- "last_run_utc": "2026-12-30T04:47:38+00:00",
- "last_run_tehran": "2026-12-30T08:17:38+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۰۸:۱۷",
- "last_successful_run_utc": "2026-12-30T04:47:38+00:00",
- "last_successful_run_tehran": "2026-12-30T08:17:38+03:30",
- "duration_seconds": 41.97,
+ "last_run_utc": "2026-12-30T05:45:04+00:00",
+ "last_run_tehran": "2026-12-30T09:15:04+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۰۹:۱۵",
+ "last_successful_run_utc": "2026-12-30T05:45:04+00:00",
+ "last_successful_run_tehran": "2026-12-30T09:15:04+03:30",
+ "duration_seconds": 43.69,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
  "total_items": 500,
- "new_items_this_run": 3,
- "fetched_items_this_run": 540,
+ "new_items_this_run": 7,
+ "fetched_items_this_run": 493,
  "by_source_type": {
   "x": 399,
   "youtube": 101
  },
  "by_category": {
   "internal": 343,
-  "resistance": 59,
+  "resistance": 58,
   "conflict": 32,
-  "expose": 29,
+  "expose": 30,
   "intel": 23,
   "iran": 10,
   "cyber": 4
  },
  "by_priority": {
   "high": 229,
-  "critical": 148,
-  "supplemental": 123
+  "critical": 147,
+  "supplemental": 124
  },
  "by_translation_source": {
   "google_free": 500
  },
  "last_24h": {
-  "total": 460,
+  "total": 461,
   "by_priority": {
-   "high": 208,
-   "critical": 133,
-   "supplemental": 119
+   "high": 213,
+   "critical": 130,
+   "supplemental": 118
   },
   "by_category": {
-   "internal": 318,
+   "internal": 319,
    "resistance": 50,
    "conflict": 32,
-   "expose": 28,
+   "expose": 29,
    "intel": 22,
-   "iran": 9,
+   "iran": 8,
    "cyber": 1
   },
   "by_source_type": {
-   "x": 369,
-   "youtube": 91
+   "x": 371,
+   "youtube": 90
   }
  },
  "sources": {
   "total_configured": 43,
-  "ok": 20,
-  "failed": 24,
+  "ok": 17,
+  "failed": 27,
   "by_kind_ok": {
-   "youtube": 3,
+   "youtube": 0,
    "youtube_search": 16,
    "x_api": 0,
    "x_twikit": 1
@@ -73,6 +73,11 @@
    },
    {
     "kind": "youtube",
+    "source": "חדשות 13",
+    "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   },
+   {
+    "kind": "youtube",
     "source": "C14",
     "error": "HTTPError: HTTP Error 503: Service Unavailable"
    },
@@ -84,6 +89,11 @@
    {
     "kind": "youtube",
     "source": "ynet",
+    "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   },
+   {
+    "kind": "youtube",
+    "source": "GLZ Radio גלצ",
     "error": "HTTPError: HTTP Error 503: Service Unavailable"
    },
    {
@@ -143,6 +153,11 @@
    },
    {
     "kind": "youtube",
+    "source": "103fm",
+    "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   },
+   {
+    "kind": "youtube",
     "source": "עדכוני צה״ל",
     "error": "HTTPError: HTTP Error 503: Service Unavailable"
    },
@@ -197,15 +212,15 @@
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 1,
-  "tier2_cursor": 1,
+  "cursor": 4,
+  "tier2_cursor": 4,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 12,
-  "runs": 12,
+  "sequence": 13,
+  "runs": 13,
   "queries_per_run": 10,
   "handles_total": 161,
   "tier1_handles_total": 56,
@@ -214,9 +229,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_02",
+   "from_t2_03",
    "from_t2_04",
-   "from_t2_05",
-   "from_t2_01",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -226,9 +241,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_02",
+   "from_t2_03",
    "from_t2_04",
-   "from_t2_05",
-   "from_t2_01",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -240,14 +255,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_04",
-   "from_t2_05",
-   "from_t2_01"
+   "from_t2_02",
+   "from_t2_03",
+   "from_t2_04"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_04",
-   "from_t2_05",
-   "from_t2_01"
+   "from_t2_02",
+   "from_t2_03",
+   "from_t2_04"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -256,7 +271,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2026-12-30T04:47:38.049691+00:00",
+  "last_run_utc": "2026-12-30T05:45:04.664468+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -288,10 +303,10 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 2263,
-  "translated_this_run": 6,
+  "cache_entries": 2277,
+  "translated_this_run": 14,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 6,
+  "free_calls_this_run": 14,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 500
@@ -306,16 +321,16 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 2756,
+ "seen_ids_total": 2767,
  "dedup": {
-  "input_items": 558,
-  "output_items": 541,
-  "removed_this_run": 17,
-  "clusters_merged": 14,
+  "input_items": 557,
+  "output_items": 543,
+  "removed_this_run": 14,
+  "clusters_merged": 12,
   "cross_platform_clusters": 4,
   "removed_by_source_type": {
-   "youtube": 2,
-   "x": 15
+   "x": 13,
+   "youtube": 1
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس و یوتیوب: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
@@ -348,12 +363,12 @@
     "name": "מה חדש. What's new❓",
     "url": "https://x.com/Gloz111",
     "status": "recommended",
-    "count": 9,
+    "count": 10,
     "critical_count": 6,
-    "high_count": 3,
+    "high_count": 4,
     "sample_title_fa": "آیزنکوت در دیدار با رئیس شین بت: «من به رئیس شین بت و به شین بت به عنوان یک سازمان حرفه ای دولتی اعتماد دارم که به ماموریت خود در مقابله با تروریسم و ​​حفظ نظم دولت دموکراتیک عمل خواهد کرد.",
     "sample_url": "https://x.com/Gloz111/status/2137980217436352890",
-    "last_seen_at": "2026-12-29T21:31:16+00:00"
+    "last_seen_at": "2026-12-30T05:45:04+00:00"
    },
    {
     "source_type": "x",
@@ -541,8 +556,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 25,
-  "updated_at_utc": "2026-12-30T04:47:38+00:00",
+  "sequence": 26,
+  "updated_at_utc": "2026-12-30T05:45:04+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -596,7 +611,8 @@
      "x_4cd3aefebf21665f",
      "x_43613c48170e12b6",
      "x_3bfcced0f0f425a4",
-     "x_8d620152d3377231"
+     "x_8d620152d3377231",
+     "x_3fbd1cc6c9acb3df"
     ],
     "item_id_hashes": [
      "faead4f33391d41a",
@@ -607,20 +623,21 @@
      "78ab15e33f62f588",
      "58400f9fcefd376c",
      "1459fd1cc1ff56bd",
-     "f0116954dd83ead1"
+     "f0116954dd83ead1",
+     "e2a08d6d4e8f16b2"
     ],
-    "count": 9,
+    "count": 10,
     "critical_count": 6,
-    "high_count": 3,
+    "high_count": 4,
     "categories": {
      "internal": 1,
      "iran": 2,
-     "resistance": 4,
+     "resistance": 5,
      "conflict": 1,
      "intel": 1
     },
     "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-29T21:31:16+00:00",
+    "last_seen_at": "2026-12-30T05:45:04+00:00",
     "sample_title_fa": "آیزنکوت در دیدار با رئیس شین بت: «من به رئیس شین بت و به شین بت به عنوان یک سازمان حرفه ای دولتی اعتماد دارم که به ماموریت خود در مقابله با تروریسم و ​​حفظ نظم دولت دموکراتیک عمل خواهد کرد.",
     "sample_url": "https://x.com/Gloz111/status/2137980217436352890",
     "sample_priority": "critical",
@@ -1273,6 +1290,41 @@
    },
    {
     "source_type": "x",
+    "key": "x:redrevdanny",
+    "handle_or_id": "RedRevDanny",
+    "name": "Danny Gallant דני גלנט",
+    "url": "https://x.com/RedRevDanny",
+    "item_ids": [
+     "x_6cccb463994e8aba",
+     "x_1a3a8812b29f9b0c",
+     "x_312d2d9c50bba911",
+     "x_9284726663fc4c7b",
+     "x_e78f9bb57c7c694b",
+     "x_8d0b814b9650f4c5"
+    ],
+    "item_id_hashes": [
+     "485c3839084e0a00",
+     "22cf816504fc11ab",
+     "375c9f0bd9412cb5",
+     "d04a7011502ac5fb",
+     "d589e43b0d50556e",
+     "77a3e9ff99612a42"
+    ],
+    "count": 6,
+    "critical_count": 1,
+    "high_count": 5,
+    "categories": {
+     "internal": 6
+    },
+    "first_seen_at": "2026-12-29T18:40:17+00:00",
+    "last_seen_at": "2026-12-30T05:45:04+00:00",
+    "sample_title_fa": "نتانیاهو عضو کنست اسرائیل از تخلیه اقامتگاه نخست وزیر در اورشلیم امتناع کرد. تکرار می‌کنم، نتانیاهو، نخست‌وزیر سابق، که با آیزنکوت به توافق رسید که در 10 ژانویه 2027 مهدکودک را تخلیه کند، جایی که از آنچه به آیزنکوت متعهد شده بود سرپیچی کرد،",
+    "sample_url": "https://x.com/RedRevDanny/status/2137628167976157566",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:liorharari100",
     "handle_or_id": "liorharari100",
     "name": "ליאור הררי - Lior harari 🐼",
@@ -1337,39 +1389,6 @@
     "last_seen_at": "2026-12-29T21:31:16+00:00",
     "sample_title_fa": "ما خودمان را به مدت 4 سال فروختیم، حتی برای اولی.",
     "sample_url": "https://x.com/Haskupim/status/2137666527335727571",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:redrevdanny",
-    "handle_or_id": "RedRevDanny",
-    "name": "Danny Gallant דני גלנט",
-    "url": "https://x.com/RedRevDanny",
-    "item_ids": [
-     "x_6cccb463994e8aba",
-     "x_1a3a8812b29f9b0c",
-     "x_312d2d9c50bba911",
-     "x_9284726663fc4c7b",
-     "x_e78f9bb57c7c694b"
-    ],
-    "item_id_hashes": [
-     "485c3839084e0a00",
-     "22cf816504fc11ab",
-     "375c9f0bd9412cb5",
-     "d04a7011502ac5fb",
-     "d589e43b0d50556e"
-    ],
-    "count": 5,
-    "critical_count": 1,
-    "high_count": 4,
-    "categories": {
-     "internal": 5
-    },
-    "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-29T18:40:17+00:00",
-    "sample_title_fa": "نتانیاهو عضو کنست اسرائیل از تخلیه اقامتگاه نخست وزیر در اورشلیم امتناع کرد. تکرار می‌کنم، نتانیاهو، نخست‌وزیر سابق، که با آیزنکوت به توافق رسید که در 10 ژانویه 2027 مهدکودک را تخلیه کند، جایی که از آنچه به آیزنکوت متعهد شده بود سرپیچی کرد،",
-    "sample_url": "https://x.com/RedRevDanny/status/2137628167976157566",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -2100,6 +2119,31 @@
     "last_seen_at": "2026-12-29T12:45:20+00:00",
     "sample_title_fa": "در ژوئیه 2023، مشاور حقوقی دولت، گالی بهاروف-میارا، در یک جلسه طوفانی کابینه گفت که \"هیچ اعتراض موثری بدون آزار و اذیت و اخلال در نظم عمومی وجود ندارد\"، به عنوان بخشی از بحث در مورد نحوه اجرای اعتراضات توسط پلیس. تظاهرات، سد معبر و اخلال در",
     "sample_url": "https://x.com/TaliSimak2841/status/2137694405595218166",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:tuviae",
+    "handle_or_id": "Tuviae",
+    "name": "Tuvia Elbaum",
+    "url": "https://x.com/Tuviae",
+    "item_ids": [
+     "x_5c9df45516b10a86"
+    ],
+    "item_id_hashes": [
+     "baa669e413584979"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "expose": 1
+    },
+    "first_seen_at": "2026-12-30T05:45:04+00:00",
+    "last_seen_at": "2026-12-30T05:45:04+00:00",
+    "sample_title_fa": "اولین انتشار از نشست آیزنکوت نلیس و جولان در مورد افزایش قیمت مورد انتظار در سال 2027، افزایش هزینه های زندگی و کاهش مزایای سربازان",
+    "sample_url": "https://x.com/Tuviae/status/2138143582456340827",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -3555,6 +3599,33 @@
    },
    {
     "source_type": "x",
+    "key": "x:elisulam",
+    "handle_or_id": "elisulam",
+    "name": "Eli Sullam",
+    "url": "https://x.com/elisulam",
+    "item_ids": [
+     "x_2c65f11b40d8e2e7",
+     "x_23d588f2429692f3"
+    ],
+    "item_id_hashes": [
+     "e9f2f485ea6b402e",
+     "eb2204b30594edfe"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2026-12-29T14:41:45+00:00",
+    "last_seen_at": "2026-12-30T05:45:04+00:00",
+    "sample_title_fa": "حمله به دکتر عرب امروز در ایچیلوف با تحریک نگران کننده در کانال 14 آغاز می شود، \"کانال خانگی بنیامین نتانیاهو\" که توسط گیدئون اوکو عالی تعریف شده است.",
+    "sample_url": "https://x.com/elisulam/status/2138146599356240210",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:winnierottem",
     "handle_or_id": "WinnieRottem",
     "name": "🇺🇸 Winnie 🇮🇱",
@@ -3797,6 +3868,56 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "به مرز استقامت رسیده ایم. دیگر نمی توان مجروحان و مجروحان ارتش اسرائیل را که جان و جان خود را فدای ما کردند، اینگونه ذلیل، ذلیل و متلاشی شده دید. دیگر تحمل آن غیرممکن است. بله. به خیابان ها بیایید. حامیان حماس کشور ما را فتح کرده اند.",
     "sample_url": "https://x.com/mendi_eilat/status/2137607090285727757",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:c14_new",
+    "handle_or_id": "C14_new",
+    "name": "כוח קפלן",
+    "url": "https://x.com/C14_new",
+    "item_ids": [
+     "x_916f4165dc164a9e"
+    ],
+    "item_id_hashes": [
+     "53164119f256bbff"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-30T05:45:04+00:00",
+    "last_seen_at": "2026-12-30T05:45:04+00:00",
+    "sample_title_fa": "یایر نتانیاهو: پرچم های سازمان تروریستی ساف با افتخار برافراشته است",
+    "sample_url": "https://x.com/C14_new/status/2138139043380564337",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:revivogadi",
+    "handle_or_id": "RevivoGadi",
+    "name": "Gadi",
+    "url": "https://x.com/RevivoGadi",
+    "item_ids": [
+     "x_f0839f9c307ae737"
+    ],
+    "item_id_hashes": [
+     "de197531e3b4f768"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-30T05:45:04+00:00",
+    "last_seen_at": "2026-12-30T05:45:04+00:00",
+    "sample_title_fa": "@gadi_eisenkot",
+    "sample_url": "https://x.com/RevivoGadi/status/2138136242755608702",
     "sample_priority": "high",
     "status": "watching"
    },
@@ -4852,31 +4973,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:elisulam",
-    "handle_or_id": "elisulam",
-    "name": "Eli Sullam",
-    "url": "https://x.com/elisulam",
-    "item_ids": [
-     "x_2c65f11b40d8e2e7"
-    ],
-    "item_id_hashes": [
-     "e9f2f485ea6b402e"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T14:41:45+00:00",
-    "last_seen_at": "2026-12-29T14:41:45+00:00",
-    "sample_title_fa": "در کدام جیوه:",
-    "sample_url": "https://x.com/elisulam/status/2137910824257609737",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:oryazdimizrachi",
     "handle_or_id": "oryazdimizrachi",
     "name": "Yazdi 🐐🐐",
@@ -5799,83 +5895,8 @@
     "sample_url": "https://x.com/DigitalIt2026/status/2137791798428815395",
     "sample_priority": "high",
     "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:doraharond",
-    "handle_or_id": "Doraharond",
-    "name": "Dor aharon",
-    "url": "https://x.com/Doraharond",
-    "item_ids": [
-     "x_0cf9bb98fa8fddd6"
-    ],
-    "item_id_hashes": [
-     "3ec2d971e21c84ff"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "سومالیلند اولین روز استقلال خود را جشن می گیرد",
-    "sample_url": "https://x.com/Doraharond/status/2137789941476167826",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:droreydar",
-    "handle_or_id": "droreydar",
-    "name": "Dror Eydar דרור אֵידָר",
-    "url": "https://x.com/droreydar",
-    "item_ids": [
-     "x_0b6aaf1f5c419daf"
-    ],
-    "item_id_hashes": [
-     "7dec29bc2619b23c"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "نکته اصلی را فراموش نکنید: یک کشور یهودی",
-    "sample_url": "https://x.com/droreydar/status/2137760526654730559",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:drronkf",
-    "handle_or_id": "DrRonkf",
-    "name": "Dr Ron",
-    "url": "https://x.com/DrRonkf",
-    "item_ids": [
-     "x_25ba626b3efffe8a"
-    ],
-    "item_id_hashes": [
-     "a9f62ab9d6872141"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "آیا قضات دادگاه بدوی شنیده اید؟ اگر یاماش چیز دیگری به شهروندان اسرائیل بخواهد، شما با مشکل بسیار بزرگی مواجه خواهید شد، این پسر است که از اسرائیل اخراج می شود، بنابراین با تمام اعضای کنست که از تروریسم حمایت می کنند باید مانند حماس رفتار ش",
-    "sample_url": "https://x.com/DrRonkf/status/2137659280773755002",
-    "sample_priority": "high",
-    "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-30T04:47:38+00:00"
+ "candidate_sources_updated_utc": "2026-12-30T05:45:04+00:00"
 }

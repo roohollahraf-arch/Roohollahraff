@@ -1,54 +1,54 @@
 {
- "last_run_utc": "2026-12-30T05:45:04+00:00",
- "last_run_tehran": "2026-12-30T09:15:04+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۰۹:۱۵",
- "last_successful_run_utc": "2026-12-30T05:45:04+00:00",
- "last_successful_run_tehran": "2026-12-30T09:15:04+03:30",
- "duration_seconds": 43.69,
+ "last_run_utc": "2026-12-30T06:51:29+00:00",
+ "last_run_tehran": "2026-12-30T10:21:29+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۱۰:۲۱",
+ "last_successful_run_utc": "2026-12-30T06:51:29+00:00",
+ "last_successful_run_tehran": "2026-12-30T10:21:29+03:30",
+ "duration_seconds": 42.28,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
  "total_items": 500,
- "new_items_this_run": 7,
- "fetched_items_this_run": 493,
+ "new_items_this_run": 13,
+ "fetched_items_this_run": 481,
  "by_source_type": {
-  "x": 399,
-  "youtube": 101
+  "x": 397,
+  "youtube": 103
  },
  "by_category": {
   "internal": 343,
-  "resistance": 58,
+  "resistance": 59,
   "conflict": 32,
-  "expose": 30,
-  "intel": 23,
+  "expose": 31,
+  "intel": 22,
   "iran": 10,
-  "cyber": 4
+  "cyber": 3
  },
  "by_priority": {
-  "high": 229,
+  "high": 227,
   "critical": 147,
-  "supplemental": 124
+  "supplemental": 126
  },
  "by_translation_source": {
   "google_free": 500
  },
  "last_24h": {
-  "total": 461,
+  "total": 450,
   "by_priority": {
-   "high": 213,
-   "critical": 130,
+   "high": 206,
+   "critical": 126,
    "supplemental": 118
   },
   "by_category": {
-   "internal": 319,
-   "resistance": 50,
+   "internal": 310,
+   "resistance": 49,
    "conflict": 32,
    "expose": 29,
    "intel": 22,
-   "iran": 8,
+   "iran": 7,
    "cyber": 1
   },
   "by_source_type": {
-   "x": 371,
-   "youtube": 90
+   "x": 361,
+   "youtube": 89
   }
  },
  "sources": {
@@ -212,15 +212,15 @@
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 4,
-  "tier2_cursor": 4,
+  "cursor": 2,
+  "tier2_cursor": 2,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 13,
-  "runs": 13,
+  "sequence": 14,
+  "runs": 14,
   "queries_per_run": 10,
   "handles_total": 161,
   "tier1_handles_total": 56,
@@ -229,9 +229,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_05",
+   "from_t2_01",
    "from_t2_02",
-   "from_t2_03",
-   "from_t2_04",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -241,9 +241,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_05",
+   "from_t2_01",
    "from_t2_02",
-   "from_t2_03",
-   "from_t2_04",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -255,14 +255,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_02",
-   "from_t2_03",
-   "from_t2_04"
+   "from_t2_05",
+   "from_t2_01",
+   "from_t2_02"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_02",
-   "from_t2_03",
-   "from_t2_04"
+   "from_t2_05",
+   "from_t2_01",
+   "from_t2_02"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -271,7 +271,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2026-12-30T05:45:04.664468+00:00",
+  "last_run_utc": "2026-12-30T06:51:29.490061+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -303,10 +303,10 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 2277,
-  "translated_this_run": 14,
+  "cache_entries": 2292,
+  "translated_this_run": 15,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 14,
+  "free_calls_this_run": 15,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 500
@@ -321,16 +321,15 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 2767,
+ "seen_ids_total": 2793,
  "dedup": {
-  "input_items": 557,
-  "output_items": 543,
-  "removed_this_run": 14,
+  "input_items": 562,
+  "output_items": 549,
+  "removed_this_run": 13,
   "clusters_merged": 12,
-  "cross_platform_clusters": 4,
+  "cross_platform_clusters": 3,
   "removed_by_source_type": {
-   "x": 13,
-   "youtube": 1
+   "x": 13
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس و یوتیوب: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
@@ -419,12 +418,12 @@
     "name": "מלוכדים News",
     "url": "https://x.com/Meluchadim",
     "status": "recommended",
-    "count": 5,
+    "count": 6,
     "critical_count": 3,
-    "high_count": 2,
+    "high_count": 3,
     "sample_title_fa": "بنیامین نتانیاهو، نخست وزیر سابق: لیبرمن و آیزنکوت از قهرمانان ما که با تروریسم مبارزه می کنند، می گیرند و به کسانی می دهند که از تروریسم حمایت می کنند. خجالت بکش!",
     "sample_url": "https://x.com/Meluchadim/status/2137949243293704417",
-    "last_seen_at": "2026-12-29T16:40:22+00:00"
+    "last_seen_at": "2026-12-30T06:51:29+00:00"
    },
    {
     "source_type": "x",
@@ -556,8 +555,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 26,
-  "updated_at_utc": "2026-12-30T05:45:04+00:00",
+  "sequence": 27,
+  "updated_at_utc": "2026-12-30T06:51:29+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -767,24 +766,26 @@
      "x_43600ad207a49af3",
      "x_9bf703e08b356406",
      "x_f4e09e0fb8ad993f",
-     "x_1d52fb6a57041077"
+     "x_1d52fb6a57041077",
+     "x_25a0d1e4294b1f20"
     ],
     "item_id_hashes": [
      "e7b975d06ef44957",
      "17c1c6c2e7592b7e",
      "18e51d95f66afcd8",
      "1137da051fbe6396",
-     "7985345eeb293868"
+     "7985345eeb293868",
+     "a7b52b7b93107da1"
     ],
-    "count": 5,
+    "count": 6,
     "critical_count": 3,
-    "high_count": 2,
+    "high_count": 3,
     "categories": {
      "intel": 1,
-     "internal": 4
+     "internal": 5
     },
     "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T16:40:22+00:00",
+    "last_seen_at": "2026-12-30T06:51:29+00:00",
     "sample_title_fa": "بنیامین نتانیاهو، نخست وزیر سابق: لیبرمن و آیزنکوت از قهرمانان ما که با تروریسم مبارزه می کنند، می گیرند و به کسانی می دهند که از تروریسم حمایت می کنند. خجالت بکش!",
     "sample_url": "https://x.com/Meluchadim/status/2137949243293704417",
     "sample_priority": "critical",
@@ -1300,7 +1301,8 @@
      "x_312d2d9c50bba911",
      "x_9284726663fc4c7b",
      "x_e78f9bb57c7c694b",
-     "x_8d0b814b9650f4c5"
+     "x_8d0b814b9650f4c5",
+     "x_332a6b8833dead8c"
     ],
     "item_id_hashes": [
      "485c3839084e0a00",
@@ -1308,16 +1310,17 @@
      "375c9f0bd9412cb5",
      "d04a7011502ac5fb",
      "d589e43b0d50556e",
-     "77a3e9ff99612a42"
+     "77a3e9ff99612a42",
+     "da12086e832b2116"
     ],
-    "count": 6,
+    "count": 7,
     "critical_count": 1,
-    "high_count": 5,
+    "high_count": 6,
     "categories": {
-     "internal": 6
+     "internal": 7
     },
     "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-30T05:45:04+00:00",
+    "last_seen_at": "2026-12-30T06:51:29+00:00",
     "sample_title_fa": "نتانیاهو عضو کنست اسرائیل از تخلیه اقامتگاه نخست وزیر در اورشلیم امتناع کرد. تکرار می‌کنم، نتانیاهو، نخست‌وزیر سابق، که با آیزنکوت به توافق رسید که در 10 ژانویه 2027 مهدکودک را تخلیه کند، جایی که از آنچه به آیزنکوت متعهد شده بود سرپیچی کرد،",
     "sample_url": "https://x.com/RedRevDanny/status/2137628167976157566",
     "sample_priority": "critical",
@@ -1959,6 +1962,34 @@
    },
    {
     "source_type": "x",
+    "key": "x:barak_a_m",
+    "handle_or_id": "barak_a_m",
+    "name": "Barak",
+    "url": "https://x.com/barak_a_m",
+    "item_ids": [
+     "x_a0e661084257f5c4",
+     "x_4906229a29db67b0"
+    ],
+    "item_id_hashes": [
+     "b8dc7f1c49b38bae",
+     "32c1942d8f4ce757"
+    ],
+    "count": 2,
+    "critical_count": 1,
+    "high_count": 1,
+    "categories": {
+     "internal": 1,
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-30T06:51:29+00:00",
+    "sample_title_fa": "تا زمانی که من جزو افراد مورد علاقه نتانیاهو نیستم، مرا هر چه می خواهی صدا کن. در دنیای من، امالک، صفری است که سرمایه گذار حماس را می پرستد، اما این در دنیای من است. نامت را پس بگیر ای خائن متعفن",
+    "sample_url": "https://x.com/barak_a_m/status/2137644104951718237",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:batyaartist",
     "handle_or_id": "BatyaArtist",
     "name": "Batya",
@@ -2119,6 +2150,31 @@
     "last_seen_at": "2026-12-29T12:45:20+00:00",
     "sample_title_fa": "در ژوئیه 2023، مشاور حقوقی دولت، گالی بهاروف-میارا، در یک جلسه طوفانی کابینه گفت که \"هیچ اعتراض موثری بدون آزار و اذیت و اخلال در نظم عمومی وجود ندارد\"، به عنوان بخشی از بحث در مورد نحوه اجرای اعتراضات توسط پلیس. تظاهرات، سد معبر و اخلال در",
     "sample_url": "https://x.com/TaliSimak2841/status/2137694405595218166",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:abuuyair",
+    "handle_or_id": "abuuyair",
+    "name": "אבו יאיר",
+    "url": "https://x.com/abuuyair",
+    "item_ids": [
+     "x_da665dc41c094c4a"
+    ],
+    "item_id_hashes": [
+     "e975076e5a3a6c2f"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-30T06:51:29+00:00",
+    "last_seen_at": "2026-12-30T06:51:29+00:00",
+    "sample_title_fa": "نتانیاهو: همه ما از این واقعیت استقبال می کنیم که جامعه عرب در اسرائیل با مبارزه ما علیه حماس همبستگی نشان می دهد.",
+    "sample_url": "https://x.com/abuuyair/status/2138164206516023632",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -2869,31 +2925,6 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "20 سال است که مردم بنیامین نتانیاهو خودشیفته را می شناسند.",
     "sample_url": "https://x.com/Bandi74/status/2137650053389172849",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:barak_a_m",
-    "handle_or_id": "barak_a_m",
-    "name": "Barak",
-    "url": "https://x.com/barak_a_m",
-    "item_ids": [
-     "x_a0e661084257f5c4"
-    ],
-    "item_id_hashes": [
-     "b8dc7f1c49b38bae"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "تا زمانی که من جزو افراد مورد علاقه نتانیاهو نیستم، مرا هر چه می خواهی صدا کن. در دنیای من، امالک، صفری است که سرمایه گذار حماس را می پرستد، اما این در دنیای من است. نامت را پس بگیر ای خائن متعفن",
-    "sample_url": "https://x.com/barak_a_m/status/2137644104951718237",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -3868,6 +3899,56 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "به مرز استقامت رسیده ایم. دیگر نمی توان مجروحان و مجروحان ارتش اسرائیل را که جان و جان خود را فدای ما کردند، اینگونه ذلیل، ذلیل و متلاشی شده دید. دیگر تحمل آن غیرممکن است. بله. به خیابان ها بیایید. حامیان حماس کشور ما را فتح کرده اند.",
     "sample_url": "https://x.com/mendi_eilat/status/2137607090285727757",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:nezamiishahab",
+    "handle_or_id": "Nezamiishahab",
+    "name": "Shahab Nezami",
+    "url": "https://x.com/Nezamiishahab",
+    "item_ids": [
+     "x_4f58fa6fe1043e82"
+    ],
+    "item_id_hashes": [
+     "df12c20263b56342"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-30T06:51:29+00:00",
+    "last_seen_at": "2026-12-30T06:51:29+00:00",
+    "sample_title_fa": "گم شو نتانیاهو! مردم اسرائیل از شما متنفرند.",
+    "sample_url": "https://x.com/Nezamiishahab/status/2138163421153575378",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:shaic23",
+    "handle_or_id": "ShaiC23",
+    "name": "ShaiC23 🇮🇱🇺🇸",
+    "url": "https://x.com/ShaiC23",
+    "item_ids": [
+     "x_67540cd288cabd55"
+    ],
+    "item_id_hashes": [
+     "771fae180d96776d"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-30T06:51:29+00:00",
+    "last_seen_at": "2026-12-30T06:51:29+00:00",
+    "sample_title_fa": "کسانی هستند که از بالا او را زیر نظر دارند، فراموش نکنید که نخست وزیر شما نیز از کمک به حماس حمایت کرد و امروز حماس را وارد کنست و دولت کرد. ماموریت او انجام شده است.",
+    "sample_url": "https://x.com/ShaiC23/status/2138163775232729593",
     "sample_priority": "high",
     "status": "watching"
    },
@@ -5820,83 +5901,8 @@
     "sample_url": "https://x.com/amiel_y/status/2137621008815456614",
     "sample_priority": "high",
     "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:ansbacheryair",
-    "handle_or_id": "AnsbacherYair",
-    "name": "🧡יאיר אנסבכר",
-    "url": "https://x.com/AnsbacherYair",
-    "item_ids": [
-     "x_5b388d49eba18923"
-    ],
-    "item_id_hashes": [
-     "c7a6cbd0bef2d647"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "● روش کار قطر چیست و چگونه ایجاد شد؟",
-    "sample_url": "https://x.com/AnsbacherYair/status/2137635710178050498",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:danielamram3",
-    "handle_or_id": "danielamram3",
-    "name": "daniel amram - דניאל עמרם",
-    "url": "https://x.com/danielamram3",
-    "item_ids": [
-     "x_6c74ef1e4fe43d83"
-    ],
-    "item_id_hashes": [
-     "b1e674258127e104"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "مشکل خداحافظی: بعد از اینکه معلم عکس نتانیاهو را از کلاس پایین آورد، تقریباً یک دانش آموز به گریه بیفتد: این حادثه صبح امروز در مدرسه رانانیم در زیکرون یااکوف رخ داد، معلم به صراحت گفت که نتانیاهو دیگر نخست وزیر نیست و باید عکس او حذف شود، ",
-    "sample_url": "https://x.com/danielamram3/status/2137618046391066994",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:digitalit2026",
-    "handle_or_id": "DigitalIt2026",
-    "name": "דיגיטאלית",
-    "url": "https://x.com/DigitalIt2026",
-    "item_ids": [
-     "x_4c11558632a8ca39"
-    ],
-    "item_id_hashes": [
-     "7962612235ff2efb"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "5 درصد به سختی!",
-    "sample_url": "https://x.com/DigitalIt2026/status/2137791798428815395",
-    "sample_priority": "high",
-    "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-30T05:45:04+00:00"
+ "candidate_sources_updated_utc": "2026-12-30T06:51:29+00:00"
 }

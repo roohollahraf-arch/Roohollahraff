@@ -1,14 +1,14 @@
 {
- "last_run_utc": "2026-12-30T03:44:39+00:00",
- "last_run_tehran": "2026-12-30T07:14:39+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۰۷:۱۴",
- "last_successful_run_utc": "2026-12-30T03:44:39+00:00",
- "last_successful_run_tehran": "2026-12-30T07:14:39+03:30",
- "duration_seconds": 42.26,
+ "last_run_utc": "2026-12-30T04:47:38+00:00",
+ "last_run_tehran": "2026-12-30T08:17:38+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۰۸:۱۷",
+ "last_successful_run_utc": "2026-12-30T04:47:38+00:00",
+ "last_successful_run_tehran": "2026-12-30T08:17:38+03:30",
+ "duration_seconds": 41.97,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
  "total_items": 500,
- "new_items_this_run": 2,
- "fetched_items_this_run": 510,
+ "new_items_this_run": 3,
+ "fetched_items_this_run": 540,
  "by_source_type": {
   "x": 399,
   "youtube": 101
@@ -23,23 +23,23 @@
   "cyber": 4
  },
  "by_priority": {
-  "high": 228,
-  "critical": 149,
+  "high": 229,
+  "critical": 148,
   "supplemental": 123
  },
  "by_translation_source": {
   "google_free": 500
  },
  "last_24h": {
-  "total": 465,
+  "total": 460,
   "by_priority": {
    "high": 208,
-   "critical": 137,
-   "supplemental": 120
+   "critical": 133,
+   "supplemental": 119
   },
   "by_category": {
-   "internal": 321,
-   "resistance": 52,
+   "internal": 318,
+   "resistance": 50,
    "conflict": 32,
    "expose": 28,
    "intel": 22,
@@ -47,16 +47,16 @@
    "cyber": 1
   },
   "by_source_type": {
-   "x": 373,
-   "youtube": 92
+   "x": 369,
+   "youtube": 91
   }
  },
  "sources": {
   "total_configured": 43,
-  "ok": 17,
-  "failed": 27,
+  "ok": 20,
+  "failed": 24,
   "by_kind_ok": {
-   "youtube": 0,
+   "youtube": 3,
    "youtube_search": 16,
    "x_api": 0,
    "x_twikit": 1
@@ -73,11 +73,6 @@
    },
    {
     "kind": "youtube",
-    "source": "חדשות 13",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
     "source": "C14",
     "error": "HTTPError: HTTP Error 503: Service Unavailable"
    },
@@ -89,11 +84,6 @@
    {
     "kind": "youtube",
     "source": "ynet",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "GLZ Radio גלצ",
     "error": "HTTPError: HTTP Error 503: Service Unavailable"
    },
    {
@@ -153,11 +143,6 @@
    },
    {
     "kind": "youtube",
-    "source": "103fm",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
     "source": "עדכוני צה״ל",
     "error": "HTTPError: HTTP Error 503: Service Unavailable"
    },
@@ -212,15 +197,15 @@
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 3,
-  "tier2_cursor": 3,
+  "cursor": 1,
+  "tier2_cursor": 1,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 11,
-  "runs": 11,
+  "sequence": 12,
+  "runs": 12,
   "queries_per_run": 10,
   "handles_total": 161,
   "tier1_handles_total": 56,
@@ -229,9 +214,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_04",
+   "from_t2_05",
    "from_t2_01",
-   "from_t2_02",
-   "from_t2_03",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -241,9 +226,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_04",
+   "from_t2_05",
    "from_t2_01",
-   "from_t2_02",
-   "from_t2_03",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -255,14 +240,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_01",
-   "from_t2_02",
-   "from_t2_03"
+   "from_t2_04",
+   "from_t2_05",
+   "from_t2_01"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_01",
-   "from_t2_02",
-   "from_t2_03"
+   "from_t2_04",
+   "from_t2_05",
+   "from_t2_01"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -271,7 +256,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2026-12-30T03:44:39.487888+00:00",
+  "last_run_utc": "2026-12-30T04:47:38.049691+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -303,10 +288,10 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 2257,
-  "translated_this_run": 3,
+  "cache_entries": 2263,
+  "translated_this_run": 6,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 3,
+  "free_calls_this_run": 6,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 500
@@ -321,16 +306,16 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 2750,
+ "seen_ids_total": 2756,
  "dedup": {
-  "input_items": 559,
+  "input_items": 558,
   "output_items": 541,
-  "removed_this_run": 18,
+  "removed_this_run": 17,
   "clusters_merged": 14,
   "cross_platform_clusters": 4,
   "removed_by_source_type": {
-   "x": 15,
-   "youtube": 3
+   "youtube": 2,
+   "x": 15
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس و یوتیوب: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
@@ -556,8 +541,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 24,
-  "updated_at_utc": "2026-12-30T03:44:39+00:00",
+  "sequence": 25,
+  "updated_at_utc": "2026-12-30T04:47:38+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -3817,6 +3802,81 @@
    },
    {
     "source_type": "x",
+    "key": "x:arthorarthors",
+    "handle_or_id": "ArthorArthors",
+    "name": "Arthor",
+    "url": "https://x.com/ArthorArthors",
+    "item_ids": [
+     "x_7b86105b672bb969"
+    ],
+    "item_id_hashes": [
+     "4d6623736abfa547"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-30T04:47:38+00:00",
+    "last_seen_at": "2026-12-30T04:47:38+00:00",
+    "sample_title_fa": "بله، نتانیاهو تامین مالی کرد، این در بهترین حالت تامین مالی است.",
+    "sample_url": "https://x.com/ArthorArthors/status/2138128596329701836",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:levantinterest",
+    "handle_or_id": "levantinterest",
+    "name": "LevantComments",
+    "url": "https://x.com/levantinterest",
+    "item_ids": [
+     "x_940a0d4c7efe6ca2"
+    ],
+    "item_id_hashes": [
+     "c9c2bea377483f8c"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-30T04:47:38+00:00",
+    "last_seen_at": "2026-12-30T04:47:38+00:00",
+    "sample_title_fa": "فراخوان های «مرگ بر اعراب» در فضایی که نتانیاهو ایجاد کرده است، در محدوده «آزادی بیان» عادی نیست.",
+    "sample_url": "https://x.com/levantinterest/status/2138119833996890330",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:ysocialai",
+    "handle_or_id": "YSocialAi",
+    "name": "Y Social Network",
+    "url": "https://x.com/YSocialAi",
+    "item_ids": [
+     "x_b6effd3a3599cf0d"
+    ],
+    "item_id_hashes": [
+     "6453dd6d2ea495a6"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-30T04:47:38+00:00",
+    "last_seen_at": "2026-12-30T04:47:38+00:00",
+    "sample_title_fa": "10000 سرباز دیگر افراطی ارتدوکس ظرف دو سال.",
+    "sample_url": "https://x.com/YSocialAi/status/2138125044224250129",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:alex_knight_fit",
     "handle_or_id": "Alex_knight_fit",
     "name": "alex_night_fit",
@@ -5814,83 +5874,8 @@
     "sample_url": "https://x.com/DrRonkf/status/2137659280773755002",
     "sample_priority": "high",
     "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:dviramar2",
-    "handle_or_id": "dviramar2",
-    "name": "דביר עמר",
-    "url": "https://x.com/dviramar2",
-    "item_ids": [
-     "x_ad00e4e68b3712c6"
-    ],
-    "item_id_hashes": [
-     "0c541eb299464bb2"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "لحظه ای احساسی در کفار تاپوه در ساماریا: آدی مارسیانو، مادر ناظر چهاردهم نوآ مارسیانو، که در اسارت حماس به قتل رسید، در حین برداشتن قرعه در میکوه ناب «ابتکار بهار نوآ» که توسط سازمان «بهار همیشه به خاطر بسپار» امروز افتتاح شد، کلماتی را که ",
-    "sample_url": "https://x.com/dviramar2/status/2137652249148956707",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:elimela54",
-    "handle_or_id": "elimela54",
-    "name": "eli melamed",
-    "url": "https://x.com/elimela54",
-    "item_ids": [
-     "x_0289c95b72ee8afc"
-    ],
-    "item_id_hashes": [
-     "bf64e462e1d2c550"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "دانشجویان اولافنا وقتی عکس بنیامین نتانیاهو، عضو کنست را از روی دیوار پایین می آورند، گریه می کنند.",
-    "sample_url": "https://x.com/elimela54/status/2137621888390099349",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:ezec842",
-    "handle_or_id": "ezec842",
-    "name": "איזי כהן נבארו—אֶרֶץ אֹכֶלֶת יוֹשְׁבֶיהָ🇮🇱🇮🇱",
-    "url": "https://x.com/ezec842",
-    "item_ids": [
-     "x_bf9df468f6a60705"
-    ],
-    "item_id_hashes": [
-     "4922ca0461eb67bf"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "اگر شما مراقب اخراج زینی و دنی لوی نباشید، آنها به اخراج دولت منتخب رسیدگی خواهند کرد. نتانیاهو در یک زمین شکسته بدون دروازه‌بان دریبل می‌زند و در صورت عدم دستگیری و جریمه - جنگ بین برادران بیشتر می‌شود. به عنوان اولین گام، کاهش نشانه های ق",
-    "sample_url": "https://x.com/ezec842/status/2137681492658840061",
-    "sample_priority": "high",
-    "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-30T03:44:39+00:00"
+ "candidate_sources_updated_utc": "2026-12-30T04:47:38+00:00"
 }

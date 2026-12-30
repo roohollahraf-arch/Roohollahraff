@@ -1,54 +1,54 @@
 {
- "last_run_utc": "2026-12-30T08:50:56+00:00",
- "last_run_tehran": "2026-12-30T12:20:56+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۱۲:۲۰",
- "last_successful_run_utc": "2026-12-30T08:50:56+00:00",
- "last_successful_run_tehran": "2026-12-30T12:20:56+03:30",
- "duration_seconds": 48.69,
+ "last_run_utc": "2026-12-30T09:42:18+00:00",
+ "last_run_tehran": "2026-12-30T13:12:18+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۱۳:۱۲",
+ "last_successful_run_utc": "2026-12-30T09:42:18+00:00",
+ "last_successful_run_tehran": "2026-12-30T13:12:18+03:30",
+ "duration_seconds": 51.86,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
  "total_items": 500,
- "new_items_this_run": 19,
- "fetched_items_this_run": 874,
+ "new_items_this_run": 13,
+ "fetched_items_this_run": 895,
  "by_source_type": {
-  "x": 394,
-  "youtube": 106
+  "x": 393,
+  "youtube": 107
  },
  "by_category": {
-  "internal": 340,
-  "resistance": 58,
-  "expose": 35,
-  "conflict": 34,
-  "intel": 22,
+  "internal": 337,
+  "resistance": 60,
+  "conflict": 35,
+  "expose": 34,
+  "intel": 23,
   "iran": 9,
   "cyber": 2
  },
  "by_priority": {
-  "high": 227,
+  "high": 226,
   "critical": 143,
-  "supplemental": 130
+  "supplemental": 131
  },
  "by_translation_source": {
   "google_free": 500
  },
  "last_24h": {
-  "total": 434,
+  "total": 424,
   "by_priority": {
-   "high": 191,
-   "critical": 126,
-   "supplemental": 117
+   "high": 187,
+   "critical": 121,
+   "supplemental": 116
   },
   "by_category": {
-   "internal": 295,
-   "resistance": 50,
-   "conflict": 31,
-   "expose": 29,
-   "intel": 19,
+   "internal": 286,
+   "resistance": 52,
+   "conflict": 28,
+   "expose": 28,
+   "intel": 20,
    "iran": 8,
    "cyber": 2
   },
   "by_source_type": {
-   "x": 345,
-   "youtube": 89
+   "x": 336,
+   "youtube": 88
   }
  },
  "sources": {
@@ -71,20 +71,20 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 196,
+ "x_twikit_items": 194,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 3,
-  "tier2_cursor": 3,
+  "cursor": 1,
+  "tier2_cursor": 1,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 16,
-  "runs": 16,
+  "sequence": 17,
+  "runs": 17,
   "queries_per_run": 10,
   "handles_total": 161,
   "tier1_handles_total": 56,
@@ -93,9 +93,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_04",
+   "from_t2_05",
    "from_t2_01",
-   "from_t2_02",
-   "from_t2_03",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -105,9 +105,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_04",
+   "from_t2_05",
    "from_t2_01",
-   "from_t2_02",
-   "from_t2_03",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -119,14 +119,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_01",
-   "from_t2_02",
-   "from_t2_03"
+   "from_t2_04",
+   "from_t2_05",
+   "from_t2_01"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_01",
-   "from_t2_02",
-   "from_t2_03"
+   "from_t2_04",
+   "from_t2_05",
+   "from_t2_01"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -135,7 +135,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2026-12-30T08:50:56.979555+00:00",
+  "last_run_utc": "2026-12-30T09:42:18.242173+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -167,10 +167,10 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 2334,
-  "translated_this_run": 27,
+  "cache_entries": 2357,
+  "translated_this_run": 23,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 27,
+  "free_calls_this_run": 23,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 500
@@ -185,15 +185,15 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 2859,
+ "seen_ids_total": 2883,
  "dedup": {
-  "input_items": 621,
-  "output_items": 587,
-  "removed_this_run": 34,
-  "clusters_merged": 25,
-  "cross_platform_clusters": 13,
+  "input_items": 617,
+  "output_items": 582,
+  "removed_this_run": 35,
+  "clusters_merged": 26,
+  "cross_platform_clusters": 14,
   "removed_by_source_type": {
-   "youtube": 20,
+   "youtube": 21,
    "x": 14
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس و یوتیوب: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
@@ -420,8 +420,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 29,
-  "updated_at_utc": "2026-12-30T08:50:56+00:00",
+  "sequence": 30,
+  "updated_at_utc": "2026-12-30T09:42:18+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -1830,6 +1830,33 @@
    },
    {
     "source_type": "x",
+    "key": "x:newspot_il",
+    "handle_or_id": "newspot_il",
+    "name": "newspotil",
+    "url": "https://x.com/newspot_il",
+    "item_ids": [
+     "x_0ff0eaa3883849a2",
+     "x_616a2cc1167fc1f6"
+    ],
+    "item_id_hashes": [
+     "2d07bd596bf5254a",
+     "42b94fa003569af0"
+    ],
+    "count": 2,
+    "critical_count": 1,
+    "high_count": 1,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2026-12-30T09:42:18+00:00",
+    "last_seen_at": "2026-12-30T09:42:18+00:00",
+    "sample_title_fa": "🏛 سیاسی | هاآرتص: نخست وزیر گادی آیزنکوت نبردهای خود را با دقت انتخاب می کند، اما موضوع دیوید زینی، رئیس شین بت می تواند شکاف هایی را در داخل ائتلاف و همچنین خارج از آن، در شبکه حمایتی عرب ایجاد کند.",
+    "sample_url": "https://x.com/newspot_il/status/2138198865954099465",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:moshefeiglin",
     "handle_or_id": "moshefeiglin",
     "name": "משה פייגלין Moshe Feiglin",
@@ -2046,6 +2073,31 @@
     "last_seen_at": "2026-12-29T12:45:20+00:00",
     "sample_title_fa": "در ژوئیه 2023، مشاور حقوقی دولت، گالی بهاروف-میارا، در یک جلسه طوفانی کابینه گفت که \"هیچ اعتراض موثری بدون آزار و اذیت و اخلال در نظم عمومی وجود ندارد\"، به عنوان بخشی از بحث در مورد نحوه اجرای اعتراضات توسط پلیس. تظاهرات، سد معبر و اخلال در",
     "sample_url": "https://x.com/TaliSimak2841/status/2137694405595218166",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:koala23012021",
+    "handle_or_id": "koala23012021",
+    "name": "yon",
+    "url": "https://x.com/koala23012021",
+    "item_ids": [
+     "x_0be7fd45c787edfe"
+    ],
+    "item_id_hashes": [
+     "1fe5c4ef50025a9c"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-30T09:42:18+00:00",
+    "last_seen_at": "2026-12-30T09:42:18+00:00",
+    "sample_title_fa": "بنیامین دقیقا کجای بنت 100 بار گفته که نتانیاهو رو رد نمیکنه؟ به من نشان بده",
+    "sample_url": "https://x.com/koala23012021/status/2138206954199671263",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -3576,6 +3628,33 @@
    },
    {
     "source_type": "x",
+    "key": "x:spz_news",
+    "handle_or_id": "Spz_news",
+    "name": "חדשות שפיץ",
+    "url": "https://x.com/Spz_news",
+    "item_ids": [
+     "x_770af5a59bfbe924",
+     "x_1fd70d3ae2f01cbc"
+    ],
+    "item_id_hashes": [
+     "28da7908023c059d",
+     "c42a9f8a2b3fdb9f"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "resistance": 2
+    },
+    "first_seen_at": "2026-12-29T18:40:17+00:00",
+    "last_seen_at": "2026-12-30T09:42:18+00:00",
+    "sample_title_fa": "نیک متئو توضیح می دهد که چرا اسرائیل مرتکب نسل کشی نمی شود بلکه فقط از خود دفاع می کند و چرا حماس از غیرنظامیان به عنوان سپر انسانی استفاده می کند.",
+    "sample_url": "https://x.com/Spz_news/status/2138207001708536096",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:strprg87049",
     "handle_or_id": "StrPrg87049",
     "name": "אסתי",
@@ -3899,6 +3978,106 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "به مرز استقامت رسیده ایم. دیگر نمی توان مجروحان و مجروحان ارتش اسرائیل را که جان و جان خود را فدای ما کردند، اینگونه ذلیل، ذلیل و متلاشی شده دید. دیگر تحمل آن غیرممکن است. بله. به خیابان ها بیایید. حامیان حماس کشور ما را فتح کرده اند.",
     "sample_url": "https://x.com/mendi_eilat/status/2137607090285727757",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:civil_support1",
+    "handle_or_id": "civil_support1",
+    "name": "הסיוע האזרחי",
+    "url": "https://x.com/civil_support1",
+    "item_ids": [
+     "x_2994737908dfe409"
+    ],
+    "item_id_hashes": [
+     "ff5021a59b45d649"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-30T09:42:18+00:00",
+    "last_seen_at": "2026-12-30T09:42:18+00:00",
+    "sample_title_fa": "داده‌های پلیس، MDA و جلسه کمیته امنیت ملی که در ابتدای هفته با سختی فراوان برگزار شد، نشان می‌دهد که شورش‌هایی که در هفته‌های اخیر عمدتاً در آیالون و خیابان‌های اطراف شاهد آن هستیم اعتراضی نیست و ما به خوبی می‌دانیم که اعتراض چیست.",
+    "sample_url": "https://x.com/civil_support1/status/2138201148196598051",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:shmuelguigui",
+    "handle_or_id": "ShmuelGuigui",
+    "name": "שמואל גיגי | shmuel guigui",
+    "url": "https://x.com/ShmuelGuigui",
+    "item_ids": [
+     "x_b8481d27eada4a87"
+    ],
+    "item_id_hashes": [
+     "881fee871100c496"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-30T09:42:18+00:00",
+    "last_seen_at": "2026-12-30T09:42:18+00:00",
+    "sample_title_fa": "فهرست احکام اقتصادی دولت ایزنکوت:",
+    "sample_url": "https://x.com/ShmuelGuigui/status/2137805888354419117",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:vitof76",
+    "handle_or_id": "vitof76",
+    "name": "vital",
+    "url": "https://x.com/vitof76",
+    "item_ids": [
+     "x_5c234313251c49ed"
+    ],
+    "item_id_hashes": [
+     "bb8823ab4f257e4e"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-30T09:42:18+00:00",
+    "last_seen_at": "2026-12-30T09:42:18+00:00",
+    "sample_title_fa": "آلک نفروخت... تو را در قفسه نتانیاهو گذاشت",
+    "sample_url": "https://x.com/vitof76/status/2137807196989608444",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yashvan53",
+    "handle_or_id": "yashvan53",
+    "name": "מייסד בית השחי",
+    "url": "https://x.com/yashvan53",
+    "item_ids": [
+     "x_82d19bfb2a767577"
+    ],
+    "item_id_hashes": [
+     "42994871f7112a6b"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-30T09:42:18+00:00",
+    "last_seen_at": "2026-12-30T09:42:18+00:00",
+    "sample_title_fa": "تنها راه حل مشکل سیاسی حذف نتانیاهو از صحنه سیاسی است و 120 نماینده کنست در ائتلاف خواهیم داشت.",
+    "sample_url": "https://x.com/yashvan53/status/2138203947860979908",
     "sample_priority": "high",
     "status": "watching"
    },
@@ -4724,31 +4903,6 @@
     "last_seen_at": "2026-12-29T18:40:17+00:00",
     "sample_title_fa": "بنیامین نتانیاهو نخست وزیر سابق:",
     "sample_url": "https://x.com/nws_report/status/2137973565668356582",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:spz_news",
-    "handle_or_id": "Spz_news",
-    "name": "חדשות שפיץ",
-    "url": "https://x.com/Spz_news",
-    "item_ids": [
-     "x_770af5a59bfbe924"
-    ],
-    "item_id_hashes": [
-     "28da7908023c059d"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-29T18:40:17+00:00",
-    "sample_title_fa": "حامیان حماس در لندن همچنان به آزار و اذیت مغازه های یهودیان ادامه می دهند، البته پلیس هیچ کاری انجام نمی دهد",
-    "sample_url": "https://x.com/Spz_news/status/2137799316529946738",
     "sample_priority": "high",
     "status": "watching"
    },
@@ -5626,158 +5780,8 @@
     "sample_url": "https://x.com/Michalnegri/status/2137824111019905341",
     "sample_priority": "high",
     "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:orhen8",
-    "handle_or_id": "Orhen8",
-    "name": "Or hen",
-    "url": "https://x.com/Orhen8",
-    "item_ids": [
-     "x_c5f3de4caf364b18"
-    ],
-    "item_id_hashes": [
-     "923d0f49e3e28f6d"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T09:44:27+00:00",
-    "last_seen_at": "2026-12-29T09:44:27+00:00",
-    "sample_title_fa": "ابی، چه لحظه شگفت انگیزی از حساسیت انتخابی.",
-    "sample_url": "https://x.com/Orhen8/status/2137832244773265823",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:whoisomeranafi",
-    "handle_or_id": "whoisomeranafi",
-    "name": "עומר ענקי בטיול הגדול",
-    "url": "https://x.com/whoisomeranafi",
-    "item_ids": [
-     "x_8083704d0c2b88af"
-    ],
-    "item_id_hashes": [
-     "61317d0bb5404042"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T09:44:27+00:00",
-    "last_seen_at": "2026-12-29T09:44:27+00:00",
-    "sample_title_fa": "دیروز من به طور تصادفی به پس از یک اعتراض تصادفی در شیلی برخورد کردم و بگذارید بگوییم که گاز اشک آور جالب نیست.",
-    "sample_url": "https://x.com/whoisomeranafi/status/2137845817729745166",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:amichaichikli",
-    "handle_or_id": "AmichaiChikli",
-    "name": "עמיחי שיקלי - Amichai Chikli",
-    "url": "https://x.com/AmichaiChikli",
-    "item_ids": [
-     "x_e163f5fb8be57fb7"
-    ],
-    "item_id_hashes": [
-     "8d4291537ba074fa"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:48:22+00:00",
-    "last_seen_at": "2026-12-29T07:48:22+00:00",
-    "sample_title_fa": "آیزنکوت که با فریبکاری یک حکومت اقلیت پسا صهیونیستی و افراطی ضد صهیونیستی را در اینجا ایجاد کرد، آخرین کسی است که می تواند از شکاف در مردم صحبت کند.",
-    "sample_url": "https://x.com/AmichaiChikli/status/2137806409840378041",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:galileolavi",
-    "handle_or_id": "galileolavi",
-    "name": "מתושלח בן חתואל מוכר החלומות.",
-    "url": "https://x.com/galileolavi",
-    "item_ids": [
-     "x_5859494d8780b727"
-    ],
-    "item_id_hashes": [
-     "da6c98be39fcdade"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:48:22+00:00",
-    "last_seen_at": "2026-12-29T07:48:22+00:00",
-    "sample_title_fa": "مردی فقیر، حسود، کینه توز، تنگ نظر و بدبخت مثل شما",
-    "sample_url": "https://x.com/galileolavi/status/2137808773477441743",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:littlemoiz",
-    "handle_or_id": "LittleMoiz",
-    "name": "מואיז הקטן ®",
-    "url": "https://x.com/LittleMoiz",
-    "item_ids": [
-     "x_24de5d43c2d4c64f"
-    ],
-    "item_id_hashes": [
-     "bcdfe1dc2b9ac669"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:48:22+00:00",
-    "last_seen_at": "2026-12-29T07:48:22+00:00",
-    "sample_title_fa": "یک آزمایش فکری کوچک",
-    "sample_url": "https://x.com/LittleMoiz/status/2137814416565391732",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:reemaminoach",
-    "handle_or_id": "Reemaminoach",
-    "name": "ראם עמינח",
-    "url": "https://x.com/Reemaminoach",
-    "item_ids": [
-     "x_0b080f74436a54d6"
-    ],
-    "item_id_hashes": [
-     "d6efe5331a79a5a4"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:48:22+00:00",
-    "last_seen_at": "2026-12-29T07:48:22+00:00",
-    "sample_title_fa": "چرا آیزنکوت مجبور نیست به قول خود به اولترا ارتدوکس ها عمل کند؟",
-    "sample_url": "https://x.com/Reemaminoach/status/2137813692003602777",
-    "sample_priority": "high",
-    "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-30T08:50:56+00:00"
+ "candidate_sources_updated_utc": "2026-12-30T09:42:18+00:00"
 }

@@ -1,62 +1,62 @@
 {
- "last_run_utc": "2026-12-30T07:58:43+00:00",
- "last_run_tehran": "2026-12-30T11:28:43+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۱۱:۲۸",
- "last_successful_run_utc": "2026-12-30T07:58:43+00:00",
- "last_successful_run_tehran": "2026-12-30T11:28:43+03:30",
- "duration_seconds": 44.57,
+ "last_run_utc": "2026-12-30T08:50:56+00:00",
+ "last_run_tehran": "2026-12-30T12:20:56+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۰۹ ۱۲:۲۰",
+ "last_successful_run_utc": "2026-12-30T08:50:56+00:00",
+ "last_successful_run_tehran": "2026-12-30T12:20:56+03:30",
+ "duration_seconds": 48.69,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
  "total_items": 500,
- "new_items_this_run": 9,
- "fetched_items_this_run": 453,
+ "new_items_this_run": 19,
+ "fetched_items_this_run": 874,
  "by_source_type": {
-  "x": 400,
-  "youtube": 100
+  "x": 394,
+  "youtube": 106
  },
  "by_category": {
-  "internal": 342,
-  "resistance": 60,
-  "conflict": 33,
-  "expose": 32,
+  "internal": 340,
+  "resistance": 58,
+  "expose": 35,
+  "conflict": 34,
   "intel": 22,
-  "iran": 8,
-  "cyber": 3
+  "iran": 9,
+  "cyber": 2
  },
  "by_priority": {
-  "high": 229,
-  "critical": 144,
-  "supplemental": 127
+  "high": 227,
+  "critical": 143,
+  "supplemental": 130
  },
  "by_translation_source": {
   "google_free": 500
  },
  "last_24h": {
-  "total": 436,
+  "total": 434,
   "by_priority": {
-   "high": 200,
-   "critical": 118,
-   "supplemental": 118
+   "high": 191,
+   "critical": 126,
+   "supplemental": 117
   },
   "by_category": {
-   "internal": 300,
+   "internal": 295,
    "resistance": 50,
    "conflict": 31,
-   "expose": 28,
+   "expose": 29,
    "intel": 19,
-   "iran": 6,
+   "iran": 8,
    "cyber": 2
   },
   "by_source_type": {
-   "x": 352,
-   "youtube": 84
+   "x": 345,
+   "youtube": 89
   }
  },
  "sources": {
   "total_configured": 43,
-  "ok": 17,
-  "failed": 27,
+  "ok": 44,
+  "failed": 0,
   "by_kind_ok": {
-   "youtube": 0,
+   "youtube": 27,
    "youtube_search": 16,
    "x_api": 0,
    "x_twikit": 1
@@ -65,162 +65,26 @@
    "youtube": 27,
    "youtube_search": 16
   },
-  "errors": [
-   {
-    "kind": "youtube",
-    "source": "כאן | חדשות - תאגיד השידור הישראלי",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "חדשות 13",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "C14",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "ישראל היום - Israel Hayom",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "ynet",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "GLZ Radio גלצ",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "ערוץ כנסת 99",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "רשת 13",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "i24NEWS עברית",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "ערוץ 10",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "מעריב אונליין Maariv Online",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "Calcalist | כלכליסט",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "גלובס Globes",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "כאן | דיגיטל - תאגיד השידור הישראלי",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "ערוץ 7",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "כיכר השבת",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "סרוגים",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "103fm",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "עדכוני צה״ל",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "שירות הביטחון הכללי - Israeli Security Agency",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "Haaretz.com",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "קשת 12",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "החדשות",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "TheMarker Online",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "INSS ISRAEL",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "The Knesset",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   },
-   {
-    "kind": "youtube",
-    "source": "כאן 11 - תאגיד השידור הישראלי",
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
-   }
-  ]
+  "errors": []
  },
  "x_accounts_total": 163,
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 197,
+ "x_twikit_items": 196,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 0,
-  "tier2_cursor": 0,
+  "cursor": 3,
+  "tier2_cursor": 3,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 15,
-  "runs": 15,
+  "sequence": 16,
+  "runs": 16,
   "queries_per_run": 10,
   "handles_total": 161,
   "tier1_handles_total": 56,
@@ -229,9 +93,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_01",
+   "from_t2_02",
    "from_t2_03",
-   "from_t2_04",
-   "from_t2_05",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -241,9 +105,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_01",
+   "from_t2_02",
    "from_t2_03",
-   "from_t2_04",
-   "from_t2_05",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -255,14 +119,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_03",
-   "from_t2_04",
-   "from_t2_05"
+   "from_t2_01",
+   "from_t2_02",
+   "from_t2_03"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_03",
-   "from_t2_04",
-   "from_t2_05"
+   "from_t2_01",
+   "from_t2_02",
+   "from_t2_03"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -271,7 +135,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2026-12-30T07:58:43.150977+00:00",
+  "last_run_utc": "2026-12-30T08:50:56.979555+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -303,10 +167,10 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 2307,
-  "translated_this_run": 15,
+  "cache_entries": 2334,
+  "translated_this_run": 27,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 15,
+  "free_calls_this_run": 27,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 500
@@ -321,14 +185,15 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 2816,
+ "seen_ids_total": 2859,
  "dedup": {
-  "input_items": 547,
-  "output_items": 533,
-  "removed_this_run": 14,
-  "clusters_merged": 12,
-  "cross_platform_clusters": 3,
+  "input_items": 621,
+  "output_items": 587,
+  "removed_this_run": 34,
+  "clusters_merged": 25,
+  "cross_platform_clusters": 13,
   "removed_by_source_type": {
+   "youtube": 20,
    "x": 14
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس و یوتیوب: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
@@ -427,6 +292,20 @@
    },
    {
     "source_type": "x",
+    "key": "x:embargo1news",
+    "handle_or_id": "embargo1news",
+    "name": "אמברגו",
+    "url": "https://x.com/embargo1news",
+    "status": "recommended",
+    "count": 5,
+    "critical_count": 3,
+    "high_count": 2,
+    "sample_title_fa": "تحریم: اسکات بسانت، وزیر خزانه داری آمریکا فاش کرد که واشنگتن با مقامات تایلندی برای تعطیلی پروازهای شرکت هواپیمایی ماهان ایر ایران کار کرده و صدها نفر را بدون امکان بازگشت به تهران سرگردان کرده است. در ویدئویی که وی منتشر کرده، مسافران در ",
+    "sample_url": "https://x.com/embargo1news/status/2138183643520524336",
+    "last_seen_at": "2026-12-30T08:50:56+00:00"
+   },
+   {
+    "source_type": "x",
     "key": "x:saher_news_24_7",
     "handle_or_id": "Saher_News_24_7",
     "name": "כל החדשות בזמן אמת",
@@ -511,20 +390,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:embargo1news",
-    "handle_or_id": "embargo1news",
-    "name": "אמברגו",
-    "url": "https://x.com/embargo1news",
-    "status": "recommended",
-    "count": 4,
-    "critical_count": 2,
-    "high_count": 2,
-    "sample_title_fa": "تحریم: وقتی از کما بیدار شد به او قول داد و امروز توانست به آن عمل کند: بوعز که در جنگ با حزب الله لبنان به شدت مجروح شده بود به همسرش قول داد روزی که از بیمارستان مرخص شود، خودش و در حالی که او بر دوشش است راه برود. پس از یک دوره طولانی تو",
-    "sample_url": "https://x.com/embargo1news/status/2138017004334264375",
-    "last_seen_at": "2026-12-29T21:31:16+00:00"
-   },
-   {
-    "source_type": "x",
     "key": "x:eladhumi",
     "handle_or_id": "EladHumi",
     "name": "אלעד הוּמינר 🇮🇱 العاد هومينر",
@@ -555,8 +420,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 28,
-  "updated_at_utc": "2026-12-30T07:58:43+00:00",
+  "sequence": 29,
+  "updated_at_utc": "2026-12-30T08:50:56+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -793,6 +658,41 @@
    },
    {
     "source_type": "x",
+    "key": "x:embargo1news",
+    "handle_or_id": "embargo1news",
+    "name": "אמברגו",
+    "url": "https://x.com/embargo1news",
+    "item_ids": [
+     "x_373230209e231c67",
+     "x_d419067f0586d40a",
+     "x_3678f7f849f81b2c",
+     "x_8c3e39fd78b86d83",
+     "x_5b083b3e2399aa5e"
+    ],
+    "item_id_hashes": [
+     "3a1b817e6182e3bf",
+     "d60292fe428a54a6",
+     "4301e382f7ec29f9",
+     "38b4e82db6da5451",
+     "58bb162db33eb22e"
+    ],
+    "count": 5,
+    "critical_count": 3,
+    "high_count": 2,
+    "categories": {
+     "internal": 2,
+     "resistance": 2,
+     "iran": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-30T08:50:56+00:00",
+    "sample_title_fa": "تحریم: اسکات بسانت، وزیر خزانه داری آمریکا فاش کرد که واشنگتن با مقامات تایلندی برای تعطیلی پروازهای شرکت هواپیمایی ماهان ایر ایران کار کرده و صدها نفر را بدون امکان بازگشت به تهران سرگردان کرده است. در ویدئویی که وی منتشر کرده، مسافران در ",
+    "sample_url": "https://x.com/embargo1news/status/2138183643520524336",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:saher_news_24_7",
     "handle_or_id": "Saher_News_24_7",
     "name": "כל החדשות בזמן אמת",
@@ -981,38 +881,6 @@
     "last_seen_at": "2026-12-29T18:40:17+00:00",
     "sample_title_fa": "تعجب می کنم",
     "sample_url": "https://x.com/yosishahbar/status/2137926030413217922",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:embargo1news",
-    "handle_or_id": "embargo1news",
-    "name": "אמברגו",
-    "url": "https://x.com/embargo1news",
-    "item_ids": [
-     "x_373230209e231c67",
-     "x_d419067f0586d40a",
-     "x_3678f7f849f81b2c",
-     "x_8c3e39fd78b86d83"
-    ],
-    "item_id_hashes": [
-     "3a1b817e6182e3bf",
-     "d60292fe428a54a6",
-     "4301e382f7ec29f9",
-     "38b4e82db6da5451"
-    ],
-    "count": 4,
-    "critical_count": 2,
-    "high_count": 2,
-    "categories": {
-     "internal": 2,
-     "resistance": 2
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T21:31:16+00:00",
-    "sample_title_fa": "تحریم: وقتی از کما بیدار شد به او قول داد و امروز توانست به آن عمل کند: بوعز که در جنگ با حزب الله لبنان به شدت مجروح شده بود به همسرش قول داد روزی که از بیمارستان مرخص شود، خودش و در حالی که او بر دوشش است راه برود. پس از یک دوره طولانی تو",
-    "sample_url": "https://x.com/embargo1news/status/2138017004334264375",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -1962,6 +1830,34 @@
    },
    {
     "source_type": "x",
+    "key": "x:moshefeiglin",
+    "handle_or_id": "moshefeiglin",
+    "name": "משה פייגלין Moshe Feiglin",
+    "url": "https://x.com/moshefeiglin",
+    "item_ids": [
+     "x_3b0164f74db912aa",
+     "x_9e3fd29bc0735cd8"
+    ],
+    "item_id_hashes": [
+     "729a1421f1094229",
+     "3ce7ee90bb6a5a16"
+    ],
+    "count": 2,
+    "critical_count": 1,
+    "high_count": 1,
+    "categories": {
+     "internal": 1,
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-30T08:50:56+00:00",
+    "sample_title_fa": "من با دولت ایزنکوت نمی جنگم تا ما را به نقطه ای که از آن بدتر شده ایم برگرداند.",
+    "sample_url": "https://x.com/moshefeiglin/status/2138191581396308307",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:barak_a_m",
     "handle_or_id": "barak_a_m",
     "name": "Barak",
@@ -2150,6 +2046,56 @@
     "last_seen_at": "2026-12-29T12:45:20+00:00",
     "sample_title_fa": "در ژوئیه 2023، مشاور حقوقی دولت، گالی بهاروف-میارا، در یک جلسه طوفانی کابینه گفت که \"هیچ اعتراض موثری بدون آزار و اذیت و اخلال در نظم عمومی وجود ندارد\"، به عنوان بخشی از بحث در مورد نحوه اجرای اعتراضات توسط پلیس. تظاهرات، سد معبر و اخلال در",
     "sample_url": "https://x.com/TaliSimak2841/status/2137694405595218166",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:cd22cd22",
+    "handle_or_id": "cd22cd22",
+    "name": "Cd",
+    "url": "https://x.com/cd22cd22",
+    "item_ids": [
+     "x_ad5b634f092f48b7"
+    ],
+    "item_id_hashes": [
+     "0e1a14223e72fbb8"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-30T08:50:56+00:00",
+    "last_seen_at": "2026-12-30T08:50:56+00:00",
+    "sample_title_fa": "کسی که سالها محاصره آیاالون و روزهای اخلال علیه نتانیاهو را تدارک دید، که اکنون برای تظاهرکنندگان دست راستی درباره قداست نظم عمومی موعظه نخواهد کرد. جاده ها همان جاده ها ماندند، روش های اعتراض ثابت ماند، فقط هویت تظاهرکنندگان تغییر کرد. آنچ",
+    "sample_url": "https://x.com/cd22cd22/status/2138195745282859235",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yarivtt",
+    "handle_or_id": "Yarivtt",
+    "name": "yariv tikolsker",
+    "url": "https://x.com/Yarivtt",
+    "item_ids": [
+     "x_8f074b84ded09c3a"
+    ],
+    "item_id_hashes": [
+     "d7b0a3065d473dbb"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-30T08:50:56+00:00",
+    "last_seen_at": "2026-12-30T08:50:56+00:00",
+    "sample_title_fa": "حامیان حزب الله و نتانیاهو",
+    "sample_url": "https://x.com/Yarivtt/status/2138184895608316335",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -3630,6 +3576,33 @@
    },
    {
     "source_type": "x",
+    "key": "x:strprg87049",
+    "handle_or_id": "StrPrg87049",
+    "name": "אסתי",
+    "url": "https://x.com/StrPrg87049",
+    "item_ids": [
+     "x_da66aa733fa090ba",
+     "x_721b44c4b7bd9e13"
+    ],
+    "item_id_hashes": [
+     "225832691da8995a",
+     "b19d23734c756b3c"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2026-12-29T17:37:58+00:00",
+    "last_seen_at": "2026-12-30T08:50:56+00:00",
+    "sample_title_fa": "احمد تیبی، رئیس کمیته بهداشت دولت اسرائیل.",
+    "sample_url": "https://x.com/StrPrg87049/status/2138183803227062506",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:ednabanet",
     "handle_or_id": "EdnaBanet",
     "name": "EB@net",
@@ -3926,6 +3899,31 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "به مرز استقامت رسیده ایم. دیگر نمی توان مجروحان و مجروحان ارتش اسرائیل را که جان و جان خود را فدای ما کردند، اینگونه ذلیل، ذلیل و متلاشی شده دید. دیگر تحمل آن غیرممکن است. بله. به خیابان ها بیایید. حامیان حماس کشور ما را فتح کرده اند.",
     "sample_url": "https://x.com/mendi_eilat/status/2137607090285727757",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:shiamumnora",
+    "handle_or_id": "shiamumnora",
+    "name": "RaMuuu",
+    "url": "https://x.com/shiamumnora",
+    "item_ids": [
+     "x_5a2e97b1fe5df16c"
+    ],
+    "item_id_hashes": [
+     "7f495abfe590a881"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-30T08:50:56+00:00",
+    "last_seen_at": "2026-12-30T08:50:56+00:00",
+    "sample_title_fa": "ضمناً: نتانیاهو برنمی گردد... او را وارد کنید!",
+    "sample_url": "https://x.com/shiamumnora/status/2138186516513820751",
     "sample_priority": "high",
     "status": "watching"
    },
@@ -4856,31 +4854,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:strprg87049",
-    "handle_or_id": "StrPrg87049",
-    "name": "אסתי",
-    "url": "https://x.com/StrPrg87049",
-    "item_ids": [
-     "x_da66aa733fa090ba"
-    ],
-    "item_id_hashes": [
-     "225832691da8995a"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T17:37:58+00:00",
-    "last_seen_at": "2026-12-29T17:37:58+00:00",
-    "sample_title_fa": "دولت ایزنکوت کمک های بلاعوض را که برای پرسنل دائمی ارتش اسرائیل در نظر گرفته شده است، می گیرد و آنها را لغو می کند.",
-    "sample_url": "https://x.com/StrPrg87049/status/2137964878656839805",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:homgtbmlvyjvpc8",
     "handle_or_id": "HomGtbmLVYJvPC8",
     "name": "🇮🇱kobi🇮🇱",
@@ -5803,108 +5776,8 @@
     "sample_url": "https://x.com/Reemaminoach/status/2137813692003602777",
     "sample_priority": "high",
     "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:shmuelguigui",
-    "handle_or_id": "ShmuelGuigui",
-    "name": "שמואל גיגי | shmuel guigui",
-    "url": "https://x.com/ShmuelGuigui",
-    "item_ids": [
-     "x_b8481d27eada4a87"
-    ],
-    "item_id_hashes": [
-     "881fee871100c496"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:48:22+00:00",
-    "last_seen_at": "2026-12-29T07:48:22+00:00",
-    "sample_title_fa": "فهرست احکام اقتصادی دولت ایزنکوت:",
-    "sample_url": "https://x.com/ShmuelGuigui/status/2137805888354419117",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:vitof76",
-    "handle_or_id": "vitof76",
-    "name": "vital",
-    "url": "https://x.com/vitof76",
-    "item_ids": [
-     "x_5c234313251c49ed"
-    ],
-    "item_id_hashes": [
-     "bb8823ab4f257e4e"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:48:22+00:00",
-    "last_seen_at": "2026-12-29T07:48:22+00:00",
-    "sample_title_fa": "آلک نفروخت... تو را در قفسه نتانیاهو گذاشت",
-    "sample_url": "https://x.com/vitof76/status/2137807196989608444",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:yehielfarber",
-    "handle_or_id": "Yehielfarber",
-    "name": "יחיאל פרבר",
-    "url": "https://x.com/Yehielfarber",
-    "item_ids": [
-     "x_23372a0ee5db3500"
-    ],
-    "item_id_hashes": [
-     "c1529e99b46bc546"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:48:22+00:00",
-    "last_seen_at": "2026-12-29T07:48:22+00:00",
-    "sample_title_fa": "من سخنرانی بنت را در جلسه عمومی دیروز دیدم و آن را دوست داشتم. خیلی شیوا، خیلی درست، خیلی درست و همچنین خیلی احمقانه.",
-    "sample_url": "https://x.com/Yehielfarber/status/2137796510561579378",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:adin_dan",
-    "handle_or_id": "adin_dan",
-    "name": "Dan Adin דן עדין",
-    "url": "https://x.com/adin_dan",
-    "item_ids": [
-     "x_726e38661649cb6e"
-    ],
-    "item_id_hashes": [
-     "a5f88bcd6a3eebf0"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "اما متان کاهنا می گوید عادلانه نیست که آن را انتفاضه نتانیاهو بنامیم. او هم وقتی قتل فرا می رسد چشمانش را می چرخاند. و او خواهد آمد - مطمئنا",
-    "sample_url": "https://x.com/adin_dan/status/2137787029572231567",
-    "sample_priority": "high",
-    "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-30T07:58:43+00:00"
+ "candidate_sources_updated_utc": "2026-12-30T08:50:56+00:00"
 }

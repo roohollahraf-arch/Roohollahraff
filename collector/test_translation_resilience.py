@@ -428,5 +428,151 @@ class BackfillOnlyModeTests(unittest.TestCase):
             self.assertTrue((tmp / "translations_cache.json").exists())
 
 
+class GeminiTierTests(unittest.TestCase):
+    """Tier-1 Gemini tests: active model name, safe error snippets, 404 fallback."""
+
+    KEY = "AIzaTESTKEY_0123456789abcdef"
+
+    def _tr(self):
+        cfg = _base_cfg()
+        with mock.patch.dict(os.environ, {"GEMINI_API_KEY": self.KEY, "GROQ_API_KEY": ""}, clear=False):
+            tr = monitor.Translator(cfg, {"schema": 1, "entries": {}})
+            # __init__ already captured the env key; restore after patch exits
+            tr.gemini_key = self.KEY
+        return tr
+
+    @staticmethod
+    def _http_error(url, code, body):
+        return urllib.error.HTTPError(url, code, "Not Found", {}, io.BytesIO(body.encode("utf-8")))
+
+    @staticmethod
+    def _ok_response(items):
+        return {
+            "candidates": [{
+                "finishReason": "STOP",
+                "content": {"parts": [{"text": json.dumps({"items": items}, ensure_ascii=False)}]},
+            }],
+        }
+
+    def test_config_uses_active_stable_flash_model(self):
+        cfg = json.loads((COLLECTOR_DIR / "sources_config.json").read_text(encoding="utf-8"))
+        t1 = cfg["translation"]["tier1"]
+        self.assertEqual(t1["gemini_model"], "gemini-3.8-flash")
+        self.assertEqual(t1.get("gemini_fallback_model"), "gemini-3.6-flash")
+
+    def test_success_uses_configured_model_with_key_in_header_only(self):
+        tr = self._tr()
+        seen = {}
+
+        def fake_post(url, payload, timeout, headers=None):
+            seen["url"] = url
+            seen["headers"] = headers or {}
+            seen["timeout"] = timeout
+            return self._ok_response([{"id": 0, "title_fa": "ترجمه", "summary_fa": "خلاصه", "note_fa": "یادداشت", "claim_status_fa": "گزارش رسانه‌ای"}])
+
+        with mock.patch.object(monitor, "http_post_json", side_effect=fake_post):
+            res = tr._ai_batch([{"id": 0, "title": "כותרת", "summary": "תיאור", "category": "ایران", "source": "کان"}])
+
+        self.assertIsInstance(res, list)
+        self.assertEqual(res[0]["title_fa"], "ترجمه")
+        self.assertIn("/models/gemini-3.8-flash:generateContent", seen["url"])
+        self.assertNotIn("key=", seen["url"])
+        self.assertNotIn(self.KEY, seen["url"])
+        self.assertEqual(seen["headers"].get("x-goog-api-key"), self.KEY)
+        self.assertEqual(tr.ai_model_used, "gemini-3.8-flash")
+        self.assertEqual(tr.last_errors, [])
+
+    def test_404_body_is_logged_sanitized_and_fallback_model_is_used(self):
+        tr = self._tr()
+        called = []
+
+        def fake_post(url, payload, timeout, headers=None):
+            called.append(url)
+            if "gemini-3.8-flash" in url:
+                body = json.dumps({"error": {"code": 404, "message": "models/gemini-3.8-flash is not found; ?key=" + self.KEY, "status": "NOT_FOUND"}})
+                raise self._http_error(url, 404, body)
+            return self._ok_response([{"id": 0, "title_fa": "ترجمه جایگزین", "summary_fa": "خلاصه", "note_fa": "", "claim_status_fa": "گزارش رسانه‌ای"}])
+
+        with mock.patch.object(monitor, "http_post_json", side_effect=fake_post):
+            res = tr._ai_batch([{"id": 0, "title": "כותרת", "summary": "", "category": "", "source": ""}])
+
+        self.assertEqual(len(called), 2)
+        self.assertIn("gemini-3.8-flash", called[0])
+        self.assertIn("gemini-3.6-flash", called[1])
+        self.assertIsInstance(res, list)
+        self.assertEqual(res[0]["title_fa"], "ترجمه جایگزین")
+        self.assertEqual(tr.ai_model_used, "gemini-3.6-flash")
+        errs = " | ".join(tr.last_errors)
+        self.assertIn("AI tier (gemini/gemini-3.8-flash) failed", errs)
+        self.assertIn("NOT_FOUND", errs)
+        self.assertIn("HTTP 404", errs)
+        self.assertNotIn(self.KEY, errs)
+        self.assertNotIn("key=" + self.KEY, errs)
+
+    def test_persistent_404_without_fallback_is_reported_once(self):
+        tr = self._tr()
+        tr.tcfg["tier1"]["gemini_fallback_model"] = ""
+
+        def fake_post(url, payload, timeout, headers=None):
+            raise self._http_error(url, 404, '{"error":{"message":"Model not found"}}')
+
+        with mock.patch.object(monitor, "http_post_json", side_effect=fake_post):
+            self.assertIsNone(tr._ai_batch([{"id": 0, "title": "כותרת", "summary": "", "category": "", "source": ""}]))
+
+        self.assertEqual(len(tr.last_errors), 1)
+        self.assertIn("HTTP 404", tr.last_errors[0])
+        self.assertIn("Model not found", tr.last_errors[0])
+
+    def test_thought_parts_are_skipped_and_answer_text_is_parsed(self):
+        tr = self._tr()
+        answer = json.dumps({"items": [{"id": 0, "title_fa": "ترجمه", "summary_fa": "خلاصه", "note_fa": "", "claim_status_fa": "مصاحبه"}]}, ensure_ascii=False)
+        resp = {
+            "candidates": [{
+                "finishReason": "STOP",
+                "content": {"parts": [
+                    {"text": "reasoning that should be ignored", "thought": True},
+                    {"text": answer},
+                ]},
+            }],
+        }
+        with mock.patch.object(monitor, "http_post_json", return_value=resp):
+            res = tr._ai_batch([{"id": 0, "title": "כותרת", "summary": "", "category": "", "source": ""}])
+        self.assertIsInstance(res, list)
+        self.assertEqual(res[0]["title_fa"], "ترجمه")
+        self.assertEqual(tr.last_errors, [])
+
+    def test_empty_text_response_logs_finish_reason(self):
+        tr = self._tr()
+        resp = {"candidates": [{"finishReason": "MAX_TOKENS", "content": {"parts": [{"text": "thinking...", "thought": True}]}}]}
+        with mock.patch.object(monitor, "http_post_json", return_value=resp):
+            self.assertIsNone(tr._ai_batch([{"id": 0, "title": "כותרת", "summary": "", "category": "", "source": ""}]))
+        self.assertTrue(any("returned empty text" in e and "MAX_TOKENS" in e for e in tr.last_errors), tr.last_errors)
+
+    def test_error_sanitizer_redacts_keys_and_caps_length(self):
+        raw = "  401    key=SECRET123&x=1  AIzaABCDEFGH12345  gsk_abcdefgh12345678  " + ("x" * 500)
+        out = monitor.Translator._sanitize_error_text(raw, "SECRET123", limit=100)
+        self.assertLessEqual(len(out), 100)
+        self.assertNotIn("SECRET123", out)
+        self.assertNotIn("AIzaABCDEFGH12345", out)
+        self.assertNotIn("gsk_abcdefgh12345678", out)
+        self.assertIn("key=***", out)
+
+    def test_groq_http_error_includes_body_snippet(self):
+        cfg = _base_cfg()
+        with mock.patch.dict(os.environ, {"GEMINI_API_KEY": "", "GROQ_API_KEY": "gsk_abcdefgh12345678"}, clear=False):
+            tr = monitor.Translator(cfg, {"schema": 1, "entries": {}})
+            tr.groq_key = "gsk_abcdefgh12345678"
+
+        def fake_post(url, payload, timeout, headers=None):
+            raise self._http_error(url, 400, '{"error":{"message":"model_decommissioned gsk_abcdefgh12345678"}}')
+
+        with mock.patch.object(monitor, "http_post_json", side_effect=fake_post):
+            self.assertIsNone(tr._ai_batch([{"id": 0, "title": "כותרת", "summary": "", "category": "", "source": ""}]))
+        errs = " | ".join(tr.last_errors)
+        self.assertIn("AI tier (groq/llama-3.3-70b-versatile) failed", errs)
+        self.assertIn("model_decommissioned", errs)
+        self.assertNotIn("gsk_abcdefgh12345678", errs)
+
+
 if __name__ == "__main__":
     unittest.main()

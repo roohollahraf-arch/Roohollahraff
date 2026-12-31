@@ -1128,6 +1128,7 @@ class Translator:
         self.last_errors: List[str] = []
         self._last_free_call = 0.0
         self.ai_used_this_run = 0
+        self.ai_model_used = ""
         self.free_used_this_run = 0
         self._ai_failed = False
         # ---- Tier 2 resilience (backoff/jitter, rotation, cooldown) ---- #
@@ -1188,10 +1189,63 @@ class Translator:
         self.new_count += 1
 
     # ---- Tier 1: AI ------------------------------------------------------ #
+    @staticmethod
+    def _sanitize_error_text(text: Any, secret: str = "", limit: int = 300) -> str:
+        """Collapse whitespace, redact anything that looks like a key, and cap length."""
+        s = re.sub(r"\s+", " ", str(text or "")).strip()
+        if secret:
+            s = s.replace(secret, "***")
+        s = re.sub(r"(?i)\b(key|api_key|apikey|access_token|token)=([^&\s\"'<>]+)", r"\1=***", s)
+        s = re.sub(r"AIza[0-9A-Za-z_\-]{8,}", "***", s)
+        s = re.sub(r"gsk_[0-9A-Za-z]{8,}", "***", s)
+        return s[:limit]
+
+    @classmethod
+    def _http_error_detail(cls, exc: BaseException, secret: str = "", limit: int = 300) -> str:
+        """Best-effort HTTP status + sanitized response-body snippet for an API error."""
+        code = cls._http_status(exc)
+        body = ""
+        fp = getattr(exc, "fp", None)
+        if fp is not None:
+            try:
+                raw = fp.read()
+                if isinstance(raw, bytes):
+                    raw = raw.decode("utf-8", "ignore")
+                body = str(raw or "")
+            except Exception:  # noqa: BLE001
+                body = ""
+        snippet = cls._sanitize_error_text(body, secret, limit)
+        if not snippet:
+            reason = getattr(exc, "reason", None) or str(exc)
+            snippet = cls._sanitize_error_text(reason, secret, limit)
+        if code is not None:
+            return f"HTTP {code}: {snippet}" if snippet else f"HTTP {code}"
+        return snippet or type(exc).__name__
+
+    @staticmethod
+    def _gemini_extract_text(resp: Any) -> Tuple[str, str]:
+        """Return (text, finishReason) from a generateContent response, skipping thought parts."""
+        if not isinstance(resp, dict):
+            return "", ""
+        cands = resp.get("candidates") or []
+        if not cands or not isinstance(cands[0], dict):
+            return "", ""
+        c0 = cands[0]
+        finish = str(c0.get("finishReason") or "")
+        parts = (c0.get("content") or {}).get("parts") or []
+        chunks = [
+            p.get("text")
+            for p in parts
+            if isinstance(p, dict) and not p.get("thought") and isinstance(p.get("text"), str)
+        ]
+        return "".join(chunks), finish
+
     def _ai_batch(self, rows: List[Dict[str, Any]]) -> Optional[List[Dict[str, Any]]]:
         if not self.ai_source:
             return None
         t1 = self.tcfg.get("tier1", {})
+        if not isinstance(t1, dict):
+            t1 = {}
         prompt = (
             "You are a professional Hebrew-to-Persian news translator and OSINT editor. "
             "Translate each item's Hebrew title and description into fluent, accurate, news-grade Persian (فارسی روان و خبری). "
@@ -1204,31 +1258,63 @@ class Translator:
         )
         user_payload = {"items": rows}
         raw_text = ""
-        try:
-            if self.ai_source == "gemini":
-                model = t1.get("gemini_model", "gemini-2.0-flash")
-                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={self.gemini_key}"
-                payload = {
-                    "contents": [{"role": "user", "parts": [{"text": prompt + "\n\nINPUT JSON:\n" + json.dumps(user_payload, ensure_ascii=False)}]}],
-                    "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
-                }
-                resp = http_post_json(url, payload, self.timeout * 3)
-                raw_text = (((resp.get("candidates") or [{}])[0].get("content") or {}).get("parts") or [{}])[0].get("text", "")
-            else:
-                model = t1.get("groq_model", "llama-3.3-70b-versatile")
-                url = "https://api.groq.com/openai/v1/chat/completions"
-                payload = {
-                    "model": model,
-                    "temperature": 0.2,
-                    "response_format": {"type": "json_object"},
-                    "messages": [
-                        {"role": "system", "content": prompt},
-                        {"role": "user", "content": json.dumps(user_payload, ensure_ascii=False)},
-                    ],
-                }
+        model = ""
+        if self.ai_source == "gemini":
+            primary = str(t1.get("gemini_model") or "gemini-3.8-flash").strip()
+            fallback = str(t1.get("gemini_fallback_model") or "").strip()
+            models = [primary] + ([fallback] if fallback and fallback != primary else [])
+            payload = {
+                "contents": [{"role": "user", "parts": [{"text": prompt + "\n\nINPUT JSON:\n" + json.dumps(user_payload, ensure_ascii=False)}]}],
+                "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
+            }
+            resp: Any = None
+            for idx, candidate_model in enumerate(models):
+                model = candidate_model
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+                try:
+                    # header auth keeps the key out of the URL (and out of any error text)
+                    resp = http_post_json(url, payload, max(self.timeout * 3, 120), headers={"x-goog-api-key": self.gemini_key})
+                    break
+                except Exception as exc:  # noqa: BLE001
+                    detail = self._http_error_detail(exc, self.gemini_key)
+                    self._err(f"AI tier (gemini/{model}) failed: {type(exc).__name__}: {detail}")
+                    resp = None
+                    if self._http_status(exc) == 404 and idx < len(models) - 1:
+                        continue
+                    return None
+            self.ai_model_used = model
+            raw_text, finish = self._gemini_extract_text(resp)
+            if not raw_text.strip():
+                block = ""
+                if isinstance(resp, dict):
+                    block = str((resp.get("promptFeedback") or {}).get("blockReason") or "")
+                self._err(
+                    f"AI tier (gemini/{model}) returned empty text "
+                    f"(finishReason={finish or 'n/a'}, blockReason={block or 'n/a'})"
+                )
+                return None
+        else:
+            model = str(t1.get("groq_model") or "llama-3.3-70b-versatile")
+            url = "https://api.groq.com/openai/v1/chat/completions"
+            payload = {
+                "model": model,
+                "temperature": 0.2,
+                "response_format": {"type": "json_object"},
+                "messages": [
+                    {"role": "system", "content": prompt},
+                    {"role": "user", "content": json.dumps(user_payload, ensure_ascii=False)},
+                ],
+            }
+            try:
                 resp = http_post_json(url, payload, self.timeout * 3, headers={"Authorization": f"Bearer {self.groq_key}"})
-                raw_text = (((resp.get("choices") or [{}])[0].get("message") or {}).get("content") or "")
-            raw_text = raw_text.strip()
+            except Exception as exc:  # noqa: BLE001
+                detail = self._http_error_detail(exc, self.groq_key)
+                self._err(f"AI tier (groq/{model}) failed: {type(exc).__name__}: {detail}")
+                return None
+            self.ai_model_used = model
+            raw_text = (((resp.get("choices") or [{}])[0].get("message") or {}).get("content") or "")
+        try:
+            raw_text = (raw_text or "").strip()
             if raw_text.startswith("```"):
                 raw_text = re.sub(r"^```[a-zA-Z]*\s*", "", raw_text)
                 raw_text = re.sub(r"```\s*$", "", raw_text).strip()
@@ -1236,8 +1322,21 @@ class Translator:
             items = parsed.get("items") if isinstance(parsed, dict) else parsed
             if isinstance(items, list):
                 return items
+            self._err(
+                f"AI tier ({self.ai_source}/{model}) returned unexpected JSON shape: "
+                f"{self._sanitize_error_text(raw_text, limit=200)}"
+            )
+        except json.JSONDecodeError as exc:
+            self._err(
+                f"AI tier ({self.ai_source}/{model}) returned non-JSON: {type(exc).__name__}: "
+                f"{self._sanitize_error_text(raw_text, limit=200)}"
+            )
         except Exception as exc:  # noqa: BLE001
-            self.last_errors.append(f"AI tier ({self.ai_source}) failed: {type(exc).__name__}: {str(exc)[:160]}")
+            secret = self.gemini_key if self.ai_source == "gemini" else self.groq_key
+            self._err(
+                f"AI tier ({self.ai_source}/{model}) failed: {type(exc).__name__}: "
+                f"{self._sanitize_error_text(str(exc), secret, 200)}"
+            )
         return None
 
     # ---- Tier 2: free endpoints ----------------------------------------- #
@@ -2083,6 +2182,7 @@ def run(args: argparse.Namespace) -> int:
         "translation": {
             "tier1_configured": bool(tr.ai_source),
             "tier1_provider": tr.ai_source,
+            "tier1_model_used": tr.ai_model_used,
             "tier2_free_fallback": "translate.googleapis.com gtx (batch) + clients5.google.com + translate.google.com dict-chrome-ex + MyMemory (exponential backoff + jitter, provider rotation, cooldown)",
             "tier2_endpoints": list(tr._providers),
             "providers_used_this_run": dict(tr.provider_used_this_run),
@@ -2269,6 +2369,7 @@ def run_backfill_only(args: argparse.Namespace) -> int:
     tstat.update({
         "tier1_configured": bool(tr.ai_source),
         "tier1_provider": tr.ai_source,
+        "tier1_model_used": tr.ai_model_used,
         "tier2_free_fallback": "translate.googleapis.com gtx (batch) + clients5.google.com + translate.google.com dict-chrome-ex + MyMemory (exponential backoff + jitter, provider rotation, cooldown)",
         "tier2_endpoints": list(tr._providers),
         "providers_used_this_run": dict(tr.provider_used_this_run),

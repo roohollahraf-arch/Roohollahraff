@@ -1,50 +1,50 @@
 {
  "editorial_version": "1.2.0",
- "generated_at_utc": "2026-12-31T19:15:49+00:00",
- "total_items": 463,
+ "generated_at_utc": "2026-12-31T20:20:21+00:00",
+ "total_items": 500,
  "editorial_group_counts": {
-  "CORE": 440,
-  "EXPLORE": 23
+  "CORE": 475,
+  "EXPLORE": 25
  },
  "editorial_status_counts": {
   "ACTIVE": 71,
-  "REVIEW": 250,
-  "ARCHIVE": 142
+  "REVIEW": 279,
+  "ARCHIVE": 150
  },
  "active_count": 71,
- "review_count": 250,
- "archive_count": 142,
+ "review_count": 279,
+ "archive_count": 150,
  "by_angle": {
-  "contrast": 242,
-  "qa": 105,
-  "expose": 35,
-  "testimony": 28,
+  "contrast": 272,
+  "qa": 106,
+  "expose": 39,
+  "testimony": 29,
   "conditional_forecast": 25,
-  "critique": 13,
+  "critique": 14,
   "identity": 9,
   "mechanism": 6
  },
  "by_core_family": {
-  "D": 211,
-  "E": 95,
-  "C": 60,
-  "A": 58,
-  "B": 9,
+  "D": 228,
+  "E": 101,
+  "C": 66,
+  "A": 61,
+  "B": 12,
   "F": 7
  },
  "by_urgency": {
-  "low": 402,
-  "medium": 61
+  "low": 438,
+  "medium": 62
  },
  "coverage_counts": {
-  "TEXT_ONLY": 463,
+  "TEXT_ONLY": 500,
   "MEDIA_UNAVAILABLE": 0,
   "THREAD_PARTIAL": 0,
   "INCONCLUSIVE": 0
  },
  "core_explore_100": {
-  "total": 58,
-  "core": 58,
+  "total": 57,
+  "core": 57,
   "explore": 0,
   "core_pct": 100.0,
   "explore_pct": 0.0,
@@ -55,8 +55,8 @@
   "status_fa": "همهٔ موارد منتخب فعلی اصلی (CORE) هستند؛ سهم اکتشافی (EXPLORE) صفر است."
  },
  "core_explore_24h": {
-  "total": 33,
-  "core": 33,
+  "total": 32,
+  "core": 32,
   "explore": 0,
   "core_pct": 100.0,
   "explore_pct": 0.0,

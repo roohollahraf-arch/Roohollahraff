@@ -459,6 +459,8 @@ class GeminiTierTests(unittest.TestCase):
         t1 = cfg["translation"]["tier1"]
         self.assertEqual(t1["gemini_model"], "gemini-3.8-flash")
         self.assertEqual(t1.get("gemini_fallback_model"), "gemini-3.6-flash")
+        self.assertEqual(t1.get("gemini_thinking_level"), "LOW")
+        self.assertNotIn("2.0-flash", json.dumps(t1))
 
     def test_success_uses_configured_model_with_key_in_header_only(self):
         tr = self._tr()
@@ -468,6 +470,7 @@ class GeminiTierTests(unittest.TestCase):
             seen["url"] = url
             seen["headers"] = headers or {}
             seen["timeout"] = timeout
+            seen["payload"] = payload
             return self._ok_response([{"id": 0, "title_fa": "ترجمه", "summary_fa": "خلاصه", "note_fa": "یادداشت", "claim_status_fa": "گزارش رسانه‌ای"}])
 
         with mock.patch.object(monitor, "http_post_json", side_effect=fake_post):
@@ -479,8 +482,35 @@ class GeminiTierTests(unittest.TestCase):
         self.assertNotIn("key=", seen["url"])
         self.assertNotIn(self.KEY, seen["url"])
         self.assertEqual(seen["headers"].get("x-goog-api-key"), self.KEY)
+        gen_cfg = seen["payload"]["generationConfig"]
+        self.assertEqual(gen_cfg.get("thinkingConfig"), {"thinkingLevel": "LOW"})
+        self.assertEqual(gen_cfg.get("responseMimeType"), "application/json")
+        self.assertNotIn("temperature", gen_cfg)
+        self.assertEqual(seen["timeout"], 90)
         self.assertEqual(tr.ai_model_used, "gemini-3.8-flash")
         self.assertEqual(tr.last_errors, [])
+
+    def test_timeout_on_primary_falls_back_to_secondary_model(self):
+        tr = self._tr()
+        called = []
+
+        def fake_post(url, payload, timeout, headers=None):
+            called.append(url)
+            if "gemini-3.8-flash" in url:
+                raise TimeoutError("The read operation timed out")
+            return self._ok_response([{"id": 0, "title_fa": "ترجمه", "summary_fa": "خلاصه", "note_fa": "", "claim_status_fa": "مصاحبه"}])
+
+        with mock.patch.object(monitor, "http_post_json", side_effect=fake_post):
+            res = tr._ai_batch([{"id": 0, "title": "כותרת", "summary": "", "category": "", "source": ""}])
+
+        self.assertEqual(len(called), 2)
+        self.assertIn("gemini-3.6-flash", called[1])
+        self.assertIsInstance(res, list)
+        self.assertEqual(tr.ai_model_used, "gemini-3.6-flash")
+        errs = " | ".join(tr.last_errors)
+        self.assertIn("AI tier (gemini/gemini-3.8-flash) failed after", errs)
+        self.assertIn("TimeoutError", errs)
+        self.assertIn("The read operation timed out", errs)
 
     def test_404_body_is_logged_sanitized_and_fallback_model_is_used(self):
         tr = self._tr()

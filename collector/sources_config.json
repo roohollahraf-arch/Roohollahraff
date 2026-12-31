@@ -940,6 +940,8 @@
    "note_fa": "در صورت تنظیم GEMINI_API_KEY یا GROQ_API_KEY (هر دو رایگان) ترجمه و خلاصهٔ خبری با هوش مصنوعی انجام می‌شود.",
    "gemini_model": "gemini-3.8-flash",
    "gemini_fallback_model": "gemini-3.6-flash",
+   "gemini_thinking_level": "LOW",
+   "gemini_timeout_seconds": 90,
    "groq_model": "llama-3.3-70b-versatile",
    "batch_size": 15
   },

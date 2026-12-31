@@ -1263,23 +1263,37 @@ class Translator:
             primary = str(t1.get("gemini_model") or "gemini-3.8-flash").strip()
             fallback = str(t1.get("gemini_fallback_model") or "").strip()
             models = [primary] + ([fallback] if fallback and fallback != primary else [])
+            thinking_level = str(t1.get("gemini_thinking_level") or "").strip().upper()
+            timeout_s = max(30, int(t1.get("gemini_timeout_seconds", 90) or 90))
+            gen_cfg: Dict[str, Any] = {"responseMimeType": "application/json"}
+            if thinking_level:
+                # Gemini 3+ rejects deprecated sampling params and defaults to medium thinking,
+                # which is too slow for a batch translation turn; LOW keeps latency bounded.
+                gen_cfg["thinkingConfig"] = {"thinkingLevel": thinking_level}
             payload = {
                 "contents": [{"role": "user", "parts": [{"text": prompt + "\n\nINPUT JSON:\n" + json.dumps(user_payload, ensure_ascii=False)}]}],
-                "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
+                "generationConfig": gen_cfg,
             }
             resp: Any = None
             for idx, candidate_model in enumerate(models):
                 model = candidate_model
                 url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+                t0 = time.time()
                 try:
                     # header auth keeps the key out of the URL (and out of any error text)
-                    resp = http_post_json(url, payload, max(self.timeout * 3, 120), headers={"x-goog-api-key": self.gemini_key})
+                    resp = http_post_json(url, payload, timeout_s, headers={"x-goog-api-key": self.gemini_key})
                     break
                 except Exception as exc:  # noqa: BLE001
+                    elapsed = time.time() - t0
                     detail = self._http_error_detail(exc, self.gemini_key)
-                    self._err(f"AI tier (gemini/{model}) failed: {type(exc).__name__}: {detail}")
+                    self._err(
+                        f"AI tier (gemini/{model}) failed after {elapsed:.1f}s: "
+                        f"{type(exc).__name__}: {detail}"
+                    )
                     resp = None
-                    if self._http_status(exc) == 404 and idx < len(models) - 1:
+                    # 404 (retired model) or a network/timeout error: try the fallback model if one is configured
+                    code = self._http_status(exc)
+                    if (code == 404 or code is None) and idx < len(models) - 1:
                         continue
                     return None
             self.ai_model_used = model

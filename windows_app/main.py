@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-رصد عبری · ایکس و یوتیوب — نسخهٔ دسکتاپ ویندوز (HebrewOsintMonitor)
+رصد عبری · ایکس — نسخهٔ دسکتاپ ویندوز (HebrewOsintMonitor)
 
 پوستهٔ بومی ویندوز با pywebview (موتور Edge WebView2) روی همان رابط کاربری
 تک‌فایلی hebrew-osint-desktop.html. برنامه رایگان و مستقل است و همهٔ داده‌ها را
@@ -22,8 +22,8 @@ import webbrowser
 from pathlib import Path
 
 APP_NAME = "HebrewOsintMonitor"
-APP_TITLE = "رصد عبری · ایکس و یوتیوب"
-APP_VERSION = "1.0.0"
+APP_TITLE = "رصد عبری · ایکس"
+APP_VERSION = "1.1.0"
 WIN_W, WIN_H = 1280, 820
 MIN_W, MIN_H = 900, 600
 BG_COLOR = "#0b1020"
@@ -232,7 +232,7 @@ def _missing_webview2_fallback(detail: str = "") -> int:
         "https://developer.microsoft.com/microsoft-edge/webview2/\n\n"
         "راه‌حل ۲: همین حالا نسخهٔ مرورگری برنامه (فایل ui/hebrew-osint-desktop.html) در مرورگر پیش‌فرض شما باز می‌شود؛ "
         "با Chrome یا Microsoft Edge کار می‌کند و همهٔ امکانات را دارد.\n\n"
-        "رصد عبری · ایکس و یوتیوب — رایگان و مستقل"
+        "رصد عبری · ایکس — رایگان و مستقل"
     )
     if detail:
         msg += f"\n\nجزئیات فنی: {detail}"

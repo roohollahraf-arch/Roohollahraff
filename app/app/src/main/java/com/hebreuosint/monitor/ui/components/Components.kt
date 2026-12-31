@@ -425,7 +425,7 @@ fun FeedItemCard(
     }
 }
 
-/** Dedicated video card with large thumbnail and one-tap play (YouTube or X). */
+/** Dedicated video card with large thumbnail and one-tap open (X). */
 @Composable
 fun VideoCard(
     item: FeedItem,
@@ -433,7 +433,6 @@ fun VideoCard(
     modifier: Modifier = Modifier,
 ) {
     val context = LocalContext.current
-    val isYouTube = item.sourceType == SourceTypes.YOUTUBE
     Column(
         modifier = modifier
             .fillMaxWidth()
@@ -544,17 +543,17 @@ fun VideoCard(
             Row(
                 modifier = Modifier
                     .clip(RoundedCornerShape(8.dp))
-                    .background(if (isYouTube) Primary.copy(alpha = 0.18f) else Secondary.copy(alpha = 0.16f))
+                    .background(Secondary.copy(alpha = 0.16f))
                     .clickable { Intents.openUrl(context, item.url) }
                     .padding(horizontal = 12.dp, vertical = 6.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.Center,
             ) {
-                Icon(Icons.Filled.PlayArrow, contentDescription = null, tint = if (isYouTube) Primary else Secondary, modifier = Modifier.size(16.dp))
+                Icon(Icons.Filled.PlayArrow, contentDescription = null, tint = Secondary, modifier = Modifier.size(16.dp))
                 Spacer(Modifier.width(4.dp))
                 Text(
-                    text = if (isYouTube) "پخش در یوتیوب" else "مشاهده در ایکس",
-                    color = if (isYouTube) Primary else Secondary,
+                    text = "مشاهده در ایکس",
+                    color = Secondary,
                     fontSize = 12.sp,
                     fontWeight = FontWeight.Bold,
                 )

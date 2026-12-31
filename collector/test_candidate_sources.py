@@ -37,25 +37,6 @@ def x_item(item_id, handle, priority="critical", category="iran", title_fa="عن
     }
 
 
-def yt_item(item_id, channel_id, name, priority="high", category="conflict", title_fa="عنوان یوتیوب",
-            title="כותרת", summary=""):
-    return {
-        "id": item_id,
-        "source_type": "youtube",
-        "source_name": name,
-        "channel_id": channel_id,
-        "source_url": f"https://www.youtube.com/channel/{channel_id}",
-        "url": f"https://www.youtube.com/watch?v={item_id}",
-        "priority": priority,
-        "category": category,
-        "title_fa": title_fa,
-        "title": title,
-        "summary": summary,
-        "published_at": "2026-12-29T06:00:00+00:00",
-        "first_seen_at": "2026-12-29T06:01:00+00:00",
-    }
-
-
 class CandidateSourcesTests(unittest.TestCase):
     def setUp(self):
         self.cfg = json.loads((COLLECTOR_DIR / "sources_config.json").read_text(encoding="utf-8"))
@@ -71,19 +52,6 @@ class CandidateSourcesTests(unittest.TestCase):
         state = cs.update_state({"sequence": 0, "entries": []}, items, self.known, self.now)
         self.assertEqual(state["entries"], [])
         self.assertEqual(state["total_tracked"], 0)
-
-    def test_known_youtube_channel_and_name_are_skipped(self):
-        ch = self.cfg["youtube_channels"][0]
-        # by channel_id
-        items = [yt_item("yt_known1", ch["channel_id"], ch.get("name", ""))]
-        # by normalized name only (no channel_id / source_url)
-        no_id_item = yt_item("yt_known2", "", "  " + ch.get("name", "").upper() + "  ")
-        no_id_item.pop("channel_id")
-        no_id_item.pop("source_url")
-        no_id_item["channel_id"] = ""
-        items.append(no_id_item)
-        state = cs.update_state({"sequence": 0, "entries": []}, items, self.known, self.now)
-        self.assertEqual(state["entries"], [])
 
     # (b) same item_id is NOT double-counted across 2 runs -----------------------------
     def test_same_item_not_double_counted_across_runs(self):
@@ -131,20 +99,18 @@ class CandidateSourcesTests(unittest.TestCase):
         summary = cs.summarize(state)
         self.assertEqual(summary["recommended_count"], 1)
         self.assertEqual(summary["x_recommended_count"], 1)
-        self.assertEqual(summary["youtube_recommended_count"], 0)
         self.assertEqual(summary["top_recommended"][0]["handle_or_id"], "promo_handle")
         self.assertEqual(summary["top_recommended"][0]["sample_url"], "https://x.com/promo_handle/status/1")
 
-    def test_youtube_candidate_recommended(self):
-        items = [yt_item(f"yt_new{i}", "UCnewcandidate0000000001", "ערוץ חדש", priority="high") for i in range(3)]
+    def test_non_x_sources_are_ignored(self):
+        items = [{
+            "id": f"web_new{i}", "source_type": "web", "source_name": "אתר חדש",
+            "url": f"https://example.com/{i}", "priority": "high", "category": "conflict",
+            "title": "דיווח: תקיפה בלבנון", "summary": "דיווח: תקיפה בלבנון",
+        } for i in range(3)]
         state = cs.update_state({"sequence": 0, "entries": []}, items, self.known, self.now)
-        e = state["entries"][0]
-        self.assertEqual(e["source_type"], "youtube")
-        self.assertEqual(e["key"], "yt:UCnewcandidate0000000001")
-        self.assertEqual(e["status"], "recommended")
-        summary = cs.summarize(state)
-        self.assertEqual(summary["youtube_recommended_count"], 1)
-        self.assertEqual(summary["x_recommended_count"], 0)
+        self.assertEqual(state["entries"], [])
+        self.assertEqual(cs.summarize(state)["recommended_count"], 0)
 
     # (d) supplemental (⚪) items are ignored -------------------------------------------
     def test_supplemental_and_medium_ignored(self):
@@ -198,11 +164,10 @@ class CandidateSourcesTests(unittest.TestCase):
 
     # (e) Hebrew-language gate: only Hebrew-language / Israeli items qualify ----------------
     def test_pure_english_item_is_ignored(self):
-        # FRANCE 24 English / pure English item -> must NOT be tracked
         items = [
-            yt_item("yt_en1", "UCfrance24english00000001", "FRANCE 24 English", priority="critical",
-                    title="Iran tensions rise in Strait of Hormuz",
-                    summary="Tensions rise in the Strait of Hormuz as Iran threatens shipping."),
+            x_item("x_en2", "f24_handle", priority="critical", source_name="FRANCE 24 English",
+                   title="Iran tensions rise in Strait of Hormuz",
+                   summary="Tensions rise in the Strait of Hormuz as Iran threatens shipping."),
             x_item("x_en1", "english_handle", priority="high", source_name="Mario Nawfal",
                    title="Iran tensions rise in Strait of Hormuz",
                    summary="Iran tensions rise in Strait of Hormuz after naval incidents."),
@@ -222,40 +187,31 @@ class CandidateSourcesTests(unittest.TestCase):
         self.assertEqual(state["entries"][0]["count"], 1)
         self.assertEqual(state["entries"][0]["status"], "watching")
 
-    def test_hebrew_youtube_channel_with_hebrew_description_is_tracked(self):
-        items = [yt_item("yt_he1", "UChebrewchannel000000001", "ערוץ חדש", priority="critical",
-                         title="דיווח: תקיפה בלבנון",
-                         summary="דיווח ראשוני: תקיפה בלבנון, פרטים נוספים בהמשך")]
+    def test_hebrew_x_item_with_hebrew_text_is_tracked(self):
+        items = [x_item("x_he1", "UChebrewchannel", priority="critical",
+                        title="דיווח: תקיפה בלבנון",
+                        summary="דיווח ראשוני: תקיפה בלבנון, פרטים נוספים בהמשך")]
         state = cs.update_state({"sequence": 0, "entries": []}, items, self.known, self.now)
         self.assertEqual(len(state["entries"]), 1)
-        self.assertEqual(state["entries"][0]["key"], "yt:UChebrewchannel000000001")
+        self.assertEqual(state["entries"][0]["key"], "x:uchebrewchannel")
 
-    def test_non_hebrew_outlet_with_localized_hebrew_title_is_ignored(self):
-        # YouTube machine-translates titles into Hebrew: the outlet blocklist and the
-        # YouTube description rule must still drop these English outlets.
+    def test_non_hebrew_outlet_with_hebrew_title_is_ignored(self):
         items = [
-            yt_item("yt_f24a", "UCQfwfsi5VrQ8yKZ-UWmAEFg", "FRANCE 24 English", priority="critical",
-                    title="תקיפה ישראלית הרגה מפקד חיזבאללה",
-                    summary="Israel is vowing to continue its strikes after killing Hezbollah's chief."),
-            yt_item("yt_nyp1", "UCrvhNP_lWuPIP6QZzJmM-bw", "New York Post", priority="critical",
-                    title="כאוס בלבנון: קבוצות חיזבאללה הציתו שריפות",
-                    summary="Hezbollah supporters choked off Beirut's airport road Saturday."),
-            yt_item("yt_fox1", "UCXIJgqnII2ZOINSWNOGFThA", "Fox News", priority="high",
-                    title="צפו: הפגנות אלימות נגד הממשלה נמשכות בישראל",
-                    summary="ראש ממשלת ישראל מדבר בגלוי נגד העימותים האלימים בתל אביב"),
-            yt_item("yt_ntd1", "UC8Ioh4atNDO5a0Vy2qFmauQ", "NTD", priority="critical",
-                    title="אייזנקוט עשוי שלא להבין את טראמפ", summary="#איראן #נתניהו נשיא ארה\"ב דונלד"),
+            x_item("x_f24a", "f24a", priority="critical", source_name="FRANCE 24 English",
+                   title="תקיפה ישראלית הרגה מפקד חיזבאללה",
+                   summary="Israel is vowing to continue its strikes after killing Hezbollah's chief."),
+            x_item("x_nyp1", "nyp1", priority="critical", source_name="New York Post",
+                   title="כאוס בלבנון: קבוצות חיזבאללה הציתו שריפות",
+                   summary="Hezbollah supporters choked off Beirut's airport road Saturday."),
+            x_item("x_fox1", "fox1", priority="high", source_name="Fox News",
+                   title="צפו: הפגנות אלימות נגד הממשלה נמשכות בישראל",
+                   summary="ראש ממשלת ישראל מדבר בגלוי נגד העימותים האלימים בתל אביב"),
+            x_item("x_ntd1", "ntd1", priority="critical", source_name="NTD",
+                   title="אייזנקוט עשוי שלא להבין את טראמפ", summary="#איראן #נתניהו נשיא ארה\"ב דונלד"),
         ]
         state = cs.update_state({"sequence": 0, "entries": []}, items, self.known, self.now)
         self.assertEqual(state["entries"], [])
         self.assertEqual(state["total_tracked"], 0)
-
-    def test_youtube_hebrew_title_with_english_description_is_ignored(self):
-        items = [yt_item("yt_mix1", "UCsomeenglishchannel00001", "Some World News", priority="critical",
-                         title="דיווח: תקיפה בלבנון",
-                         summary="Israeli strikes hit targets in Lebanon overnight, officials say.")]
-        state = cs.update_state({"sequence": 0, "entries": []}, items, self.known, self.now)
-        self.assertEqual(state["entries"], [])
 
     def test_single_hebrew_letter_and_persian_translation_do_not_qualify(self):
         items = [
@@ -278,7 +234,7 @@ class CandidateSourcesTests(unittest.TestCase):
 
     def test_reseed_drops_old_non_hebrew_entries_and_bumps_sequence(self):
         old_state = {"sequence": 1, "entries": [{
-            "source_type": "youtube", "key": "yt:UColdoutlet", "handle_or_id": "UColdoutlet",
+            "source_type": "x", "key": "x:oldoutlet", "handle_or_id": "oldoutlet",
             "name": "FRANCE 24 English", "url": "", "item_ids": ["yt_old1", "yt_old2"],
             "count": 2, "critical_count": 2, "high_count": 0, "categories": {},
             "status": "watching",
@@ -290,7 +246,7 @@ class CandidateSourcesTests(unittest.TestCase):
         )
         self.assertEqual(state["sequence"], 2)
         self.assertEqual([e["key"] for e in state["entries"]], ["x:heb_handle"])
-        self.assertNotIn("yt:UColdoutlet", [e["key"] for e in state["entries"]])
+        self.assertNotIn("x:oldoutlet", [e["key"] for e in state["entries"]])
 
 
 if __name__ == "__main__":

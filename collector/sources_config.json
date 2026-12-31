@@ -1,20 +1,19 @@
 {
- "version": 3,
- "updated_at": "2026-12-29",
+ "version": 4,
+ "updated_at": "2026-12-31",
  "timezone": "Asia/Tehran",
  "max_feed_items": 500,
  "max_item_age_hours": 240,
  "max_seen_ids": 20000,
  "request_timeout_seconds": 20,
  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36 HebrewOSINTMonitor/2.0",
- "notes_fa": "فقط دو منبع: کانال‌های تأییدشدهٔ یوتیوب (RSS رسمی) + جست‌وجوی تازه‌های یوتیوب (مرتب‌سازی بر اساس زمان انتشار) + لایهٔ ایکس (اختیاری X API v2 با X_BEARER_TOKEN؛ در نبود توکن، تلاش صادقانه و خطاپذیر با موتورهای جست‌وجوی عمومی برای یافتن لینک‌های x.com/…/status/…). هیچ RSS خبری، Google News یا تلگرامی وجود ندارد. همهٔ کانال‌ها/لینک‌ها در ۲۰۲۶-۱۲-۲۸ زنده تست شده‌اند.",
+ "notes_fa": "فقط یک منبع: ایکس (X). لایهٔ ایکس: (۱) twikit اختیاری و رایگان با X_COOKIES_JSON؛ (۲) X API v2 اختیاری با X_BEARER_TOKEN؛ (۳) تلاش صادقانه و خطاپذیر با موتورهای جست‌وجوی عمومی (DuckDuckGo HTML و Bing RSS) برای یافتن لینک‌های x.com/…/status/…؛ به‌همراه فهرست ۱۶۳ حساب عبری‌زبان ایکس در sources_x.json (۵۷ اولویت ۱ + ۱۰۶ اولویت ۲). هیچ RSS خبری، Google News یا تلگرامی وجود ندارد.",
  "priority_rules": {
   "critical": "امتیاز >= 6 — 🔴 فوق‌العاده مهم و فوری",
   "high": "امتیاز 3 تا 5 — 🟠 بسیار مهم",
   "medium": "امتیاز 1 تا 2 — 🟡 مهم",
   "supplemental": "امتیاز 0 — ⚪ تکمیلی (ویدئوهای مرتبط بدون کلیدواژهٔ محور)",
   "source_boost": {
-   "youtube": 3,
    "x": 2
   }
  },
@@ -568,251 +567,6 @@
    ]
   }
  },
- "youtube_channels": [
-  {
-   "name": "כאן | חדשות - תאגיד השידור הישראלי",
-   "name_fa": "کان | اخبار — سازمان پخش عمومی اسرائیل",
-   "handle": "@kan_news",
-   "channel_id": "UC_HwfTAcjBESKZRJq6BTCpg",
-   "url": "https://www.youtube.com/channel/UC_HwfTAcjBESKZRJq6BTCpg",
-   "category_hint": "internal",
-   "focus_fa": "اخبار، امنیت، ایران، جبهه شمالی"
-  },
-  {
-   "name": "חדשות 13",
-   "name_fa": "اخبار ۱۳ (شبکه ۱۳)",
-   "handle": "@news13",
-   "channel_id": "UCvQmPpU20hw1Trss_CVwaew",
-   "url": "https://www.youtube.com/channel/UCvQmPpU20hw1Trss_CVwaew",
-   "category_hint": "internal",
-   "focus_fa": "اخبار، امنیت، سیاسی"
-  },
-  {
-   "name": "C14",
-   "name_fa": "سی۱۴ — شبکه ۱۴",
-   "handle": "@c14news",
-   "channel_id": "UCKEImtWikw9usC1pl_9m1nQ",
-   "url": "https://www.youtube.com/channel/UCKEImtWikw9usC1pl_9m1nQ",
-   "category_hint": "internal",
-   "focus_fa": "اخبار، راست سیاسی، امنیت"
-  },
-  {
-   "name": "ישראל היום - Israel Hayom",
-   "name_fa": "اسرائیل هیوم",
-   "handle": "@israelhayom",
-   "channel_id": "UCYNmQ9W-0CYoW8a4thzxB0g",
-   "url": "https://www.youtube.com/channel/UCYNmQ9W-0CYoW8a4thzxB0g",
-   "category_hint": "internal",
-   "focus_fa": "اخبار، سیاسی، امنیت"
-  },
-  {
-   "name": "ynet",
-   "name_fa": "ینیوت (یديعوت آحرونوت)",
-   "handle": "@ynet",
-   "channel_id": "UCpSSzrovhI4fA2PQNItecUA",
-   "url": "https://www.youtube.com/channel/UCpSSzrovhI4fA2PQNItecUA",
-   "category_hint": "internal",
-   "focus_fa": "اخبار، امنیت، اقتصادی"
-  },
-  {
-   "name": "GLZ Radio גלצ",
-   "name_fa": "رادیو گالیم تساهال (گلگ‌تز)",
-   "handle": "@glzradio",
-   "channel_id": "UCDqXTwewuU7YkmrpCousIIg",
-   "url": "https://www.youtube.com/channel/UCDqXTwewuU7YkmrpCousIIg",
-   "category_hint": "internal",
-   "focus_fa": "رادیو، اخبار، امنیت"
-  },
-  {
-   "name": "ערוץ כנסת 99",
-   "name_fa": "کانال کنست ۹۹",
-   "handle": "@knesset99",
-   "channel_id": "UCpjNXONNE-JUz7QACB1Cgcw",
-   "url": "https://www.youtube.com/channel/UCpjNXONNE-JUz7QACB1Cgcw",
-   "category_hint": "internal",
-   "focus_fa": "کنست، قانون‌گذاری، سیاسی"
-  },
-  {
-   "name": "רשת 13",
-   "name_fa": "شبکه ۱۳ (رشت)",
-   "handle": "@reshet13",
-   "channel_id": "UCOyYs3ZtsGMmt3L5eaywsXA",
-   "url": "https://www.youtube.com/channel/UCOyYs3ZtsGMmt3L5eaywsXA",
-   "category_hint": "internal",
-   "focus_fa": "اخبار، سرگرمی، سیاسی"
-  },
-  {
-   "name": "i24NEWS עברית",
-   "name_fa": "آی۲۴ نیوز عبری",
-   "handle": "@i24NEWS_HE",
-   "channel_id": "UCisowXt5wZkp2sR3rFh9lnQ",
-   "url": "https://www.youtube.com/channel/UCisowXt5wZkp2sR3rFh9lnQ",
-   "category_hint": "iran",
-   "focus_fa": "اخبار، ایران، منطقه"
-  },
-  {
-   "name": "ערוץ 10",
-   "name_fa": "کانال ۱۰ اسرائیل",
-   "handle": "@tv10israel",
-   "channel_id": "UCMw0hN39IPLXbHDknSLM04A",
-   "url": "https://www.youtube.com/channel/UCMw0hN39IPLXbHDknSLM04A",
-   "category_hint": "cyber",
-   "focus_fa": "اخبار، فناوری، سایبری"
-  },
-  {
-   "name": "מעריב אונליין Maariv Online",
-   "name_fa": "معاریو آنلاین",
-   "handle": "@MaarivOnline",
-   "channel_id": "UC_8c9z45ij9CUOUp14xz-dA",
-   "url": "https://www.youtube.com/channel/UC_8c9z45ij9CUOUp14xz-dA",
-   "category_hint": "internal",
-   "focus_fa": "اخبار، سیاسی، امنیت"
-  },
-  {
-   "name": "Calcalist | כלכליסט",
-   "name_fa": "کالکالیست",
-   "handle": "@calcalist",
-   "channel_id": "UCnl6VjqWdAIqbuhPb7XR7LA",
-   "url": "https://www.youtube.com/channel/UCnl6VjqWdAIqbuhPb7XR7LA",
-   "category_hint": "internal",
-   "focus_fa": "اقتصاد، فناوری، بازار"
-  },
-  {
-   "name": "גלובס Globes",
-   "name_fa": "گلوبس",
-   "handle": "@Globes",
-   "channel_id": "UCnX_m_iaFUvIjGSZ1K1fsAA",
-   "url": "https://www.youtube.com/channel/UCnX_m_iaFUvIjGSZ1K1fsAA",
-   "category_hint": "internal",
-   "focus_fa": "اقتصاد، فناوری، بازار"
-  },
-  {
-   "name": "כאן | דיגיטל - תאגיד השידור הישראלי",
-   "name_fa": "کان دیجیتال — سازمان پخش عمومی اسرائیل",
-   "handle": "@kan_digital",
-   "channel_id": "UCDJ6HHS5wkNaSREumdJRYhg",
-   "url": "https://www.youtube.com/channel/UCDJ6HHS5wkNaSREumdJRYhg",
-   "category_hint": "internal",
-   "focus_fa": "اخبار دیجیتال، تحلیل"
-  },
-  {
-   "name": "ערוץ 7",
-   "name_fa": "کانال ۷ (عروتس ۷)",
-   "handle": "@arutz7",
-   "channel_id": "UCdURFUatW3GUF_0k1F0tcxA",
-   "url": "https://www.youtube.com/channel/UCdURFUatW3GUF_0k1F0tcxA",
-   "category_hint": "internal",
-   "focus_fa": "اخبار، راست سیاسی"
-  },
-  {
-   "name": "כיכר השבת",
-   "name_fa": "کیکار هشابات",
-   "handle": "@kikar",
-   "channel_id": "UCKK1JzwJzAVVJToQ4ezjDtg",
-   "url": "https://www.youtube.com/channel/UCKK1JzwJzAVVJToQ4ezjDtg",
-   "category_hint": "internal",
-   "focus_fa": "اخبار، حریدی، سیاسی"
-  },
-  {
-   "name": "סרוגים",
-   "name_fa": "سروگیم",
-   "handle": "@srugim",
-   "channel_id": "UCT_fHXxrIlPq6UEz4b64J6g",
-   "url": "https://www.youtube.com/channel/UCT_fHXxrIlPq6UEz4b64J6g",
-   "category_hint": "internal",
-   "focus_fa": "اخبار، مذهبی-ملی، سیاسی"
-  },
-  {
-   "name": "103fm",
-   "name_fa": "رادیو ۱۰۳ اف‌ام",
-   "handle": "@radio103fm",
-   "channel_id": "UCW4jrUdKsLeZ42v0oonhMXA",
-   "url": "https://www.youtube.com/channel/UCW4jrUdKsLeZ42v0oonhMXA",
-   "category_hint": "internal",
-   "focus_fa": "رادیو، گفت‌وگو، سیاسی"
-  },
-  {
-   "name": "עדכוני צה״ל",
-   "name_fa": "به‌روزرسانی‌های ارتش اسرائیل (دובר تساهال)",
-   "handle": "@idfupdates",
-   "channel_id": "UCmDmEyDk1hIz60_YgFwpkJw",
-   "url": "https://www.youtube.com/channel/UCmDmEyDk1hIz60_YgFwpkJw",
-   "category_hint": "conflict",
-   "focus_fa": "ارتش، عملیات، رسمی"
-  },
-  {
-   "name": "שירות הביטחון הכללי - Israeli Security Agency",
-   "name_fa": "شاباک — سازمان امنیت داخلی اسرائیل",
-   "handle": "@shabak",
-   "channel_id": "UCL_ch4us9Gnx9H5uw8iBFKw",
-   "url": "https://www.youtube.com/channel/UCL_ch4us9Gnx9H5uw8iBFKw",
-   "category_hint": "intel",
-   "focus_fa": "اطلاعات، امنیت داخلی، رسمی"
-  },
-  {
-   "name": "Haaretz.com",
-   "name_fa": "هاآرتس",
-   "handle": "@Haaretz",
-   "channel_id": "UCJboXXfoy9Ik4MKU9cpA-Uw",
-   "url": "https://www.youtube.com/channel/UCJboXXfoy9Ik4MKU9cpA-Uw",
-   "category_hint": "expose",
-   "focus_fa": "اخبار، تحقیقی، سیاسی"
-  },
-  {
-   "name": "קשת 12",
-   "name_fa": "کشت ۱۲ (شبکه ۱۲)",
-   "handle": "@keshet12",
-   "channel_id": "UC5KbmHkBV59FzJ-Dr5wfrKg",
-   "url": "https://www.youtube.com/channel/UC5KbmHkBV59FzJ-Dr5wfrKg",
-   "category_hint": "internal",
-   "focus_fa": "اخبار، سرگرمی، سیاسی"
-  },
-  {
-   "name": "החדשות",
-   "name_fa": "اخبار N12 (شبکه ۱۲)",
-   "handle": "@N12news",
-   "channel_id": "UCZH1ZFHSLSZEh_Ek2L-vrgA",
-   "category_hint": "internal",
-   "focus_fa": "اخبار، امنیت، سیاسی",
-   "url": "https://www.youtube.com/channel/UCZH1ZFHSLSZEh_Ek2L-vrgA"
-  },
-  {
-   "name": "TheMarker Online",
-   "name_fa": "دِ مارکر (تمارکر)",
-   "handle": "@TheMarker",
-   "channel_id": "UCRln2i4J8S7L8apCoGuCDzg",
-   "category_hint": "internal",
-   "focus_fa": "اقتصاد، بازار، فناوری",
-   "url": "https://www.youtube.com/channel/UCRln2i4J8S7L8apCoGuCDzg"
-  },
-  {
-   "name": "INSS ISRAEL",
-   "name_fa": "موسسه مطالعات امنیت ملی اسرائیل (INSS)",
-   "handle": "@INSSIsrael",
-   "channel_id": "UC_pnbWCKZ4TJaMAYiX1FfbQ",
-   "category_hint": "intel",
-   "focus_fa": "تحلیل راهبردی، امنیت ملی، اطلاعات",
-   "url": "https://www.youtube.com/channel/UC_pnbWCKZ4TJaMAYiX1FfbQ"
-  },
-  {
-   "name": "The Knesset",
-   "name_fa": "کنست اسرائیل (کانال رسمی)",
-   "handle": "@knesset",
-   "channel_id": "UC4elaDPpw25TipG2U33paLA",
-   "category_hint": "internal",
-   "focus_fa": "کنست، قانون‌گذاری، کمیته‌ها",
-   "url": "https://www.youtube.com/channel/UC4elaDPpw25TipG2U33paLA"
-  },
-  {
-   "name": "כאן 11 - תאגיד השידור הישראלי",
-   "name_fa": "کان ۱۱ — سازمان پخش عمومی اسرائیل",
-   "handle": "@Kan11News",
-   "channel_id": "UCKqFqiCe1dCUxRe0_YNZ6gg",
-   "category_hint": "internal",
-   "focus_fa": "اخبار، مستند، سیاسی",
-   "url": "https://www.youtube.com/channel/UCKqFqiCe1dCUxRe0_YNZ6gg"
-  }
- ],
  "x_api": {
   "enabled_if_env": "X_BEARER_TOKEN",
   "endpoint": "https://api.x.com/2/tweets/search/recent",
@@ -1135,96 +889,7 @@
   "מרתון"
  ],
  "noise_note_fa": "موارد حاوی این واژه‌ها فقط در صورتی نگه داشته می‌شوند که حداقل یک کلیدواژه فوری (سطح critical) داشته باشند.",
- "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X) و یوتیوب",
- "youtube_search": {
-  "enabled": true,
-  "endpoint": "https://www.youtube.com/results",
-  "sort_param": "sp=CAI%3D",
-  "max_results_per_query": 20,
-  "note_fa": "جست‌وجوی آزاد و رایگان یوتیوب مرتب‌شده بر اساس تاریخ انتشار برای کشف ویدئوهای تازهٔ عبری‌زبان از کانال‌های کمترشناخته‌شده. خروجی با videoId با کانال‌های ثابت یکی می‌شود تا تکراری ثبت نشود.",
-  "queries": [
-   {
-    "id": "yt_iran",
-    "category_hint": "iran",
-    "query": "איראן תקיפה"
-   },
-   {
-    "id": "yt_irgc",
-    "category_hint": "iran",
-    "query": "משמרות המהפכה איראן"
-   },
-   {
-    "id": "yt_nuclear",
-    "category_hint": "iran",
-    "query": "תוכנית הגרעין האיראנית"
-   },
-   {
-    "id": "yt_conflict",
-    "category_hint": "conflict",
-    "query": "מלחמה עם איראן טילים"
-   },
-   {
-    "id": "yt_rockets",
-    "category_hint": "conflict",
-    "query": "שיגור טילים יירוט ישראל"
-   },
-   {
-    "id": "yt_lebanon",
-    "category_hint": "resistance",
-    "query": "חיזבאללה לבנון תקיפה"
-   },
-   {
-    "id": "yt_gaza",
-    "category_hint": "resistance",
-    "query": "חמאס עזה צה״ל"
-   },
-   {
-    "id": "yt_yemen",
-    "category_hint": "resistance",
-    "query": "החות׳ים תימן טילים"
-   },
-   {
-    "id": "yt_politics",
-    "category_hint": "internal",
-    "query": "נתניהו איזנקוט הקבינט"
-   },
-   {
-    "id": "yt_protest",
-    "category_hint": "internal",
-    "query": "מחאה הפגנה ישראל"
-   },
-   {
-    "id": "yt_intel",
-    "category_hint": "intel",
-    "query": "המוסד שב״כ ריגול"
-   },
-   {
-    "id": "yt_8200",
-    "category_hint": "intel",
-    "query": "יחידה 8200 אמ״ן"
-   },
-   {
-    "id": "yt_cyber",
-    "category_hint": "cyber",
-    "query": "מתקפת סייבר האקרים ישראל"
-   },
-   {
-    "id": "yt_leak",
-    "category_hint": "cyber",
-    "query": "דליפת מידע פריצה"
-   },
-   {
-    "id": "yt_expose",
-    "category_hint": "expose",
-    "query": "תחקיר חשיפה בלעדי"
-   },
-   {
-    "id": "yt_first",
-    "category_hint": "expose",
-    "query": "פרסום ראשון הותר לפרסום"
-   }
-  ]
- },
+ "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
  "x_free_search": {
   "enabled": true,
   "note_fa": "لایهٔ جایگزین و رایگان وقتی X_BEARER_TOKEN نیست: جست‌وجوی site:x.com/<عبارت عبری> در موتورهای عمومی (DuckDuckGo HTML و Bing RSS). این روش نمایهٔ تأخیری/ناقص دارد و ممکن است از برخی IPها مسدود شود؛ کد آن خطاپذیر است و نتیجهٔ واقعی هر تلاش در stats.json ثبت می‌شود.",
@@ -1291,7 +956,6 @@
   "max_new_translations_per_run": 900
  },
  "claim_status_rules_fa": {
-  "default_youtube": "گزارش رسانه‌ای",
   "default_x": "ادعای رسانه‌ای / پست ایکس (بررسی مستقل نشده)",
   "official": "موضع رسمی",
   "analysis": "تحلیل کارشناسی",

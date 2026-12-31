@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>رصد عبری · ایکس و یوتیوب</title>
-<meta name="description" content="رصد شبانه‌روزی ویدئوهای عبری‌زبان ایکس و یوتیوب با ترجمهٔ فارسی — نسخهٔ رایگان و مستقل دسکتاپ ویندوز">
+<title>رصد عبری · ایکس</title>
+<meta name="description" content="رصد شبانه‌روزی ویدئوهای عبری‌زبان ایکس با ترجمهٔ فارسی — نسخهٔ رایگان و مستقل دسکتاپ ویندوز">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234F8CFF'/%3E%3Ccircle cx='50' cy='50' r='28' fill='none' stroke='white' stroke-width='6' opacity='.55'/%3E%3Ccircle cx='50' cy='50' r='13' fill='none' stroke='white' stroke-width='6' opacity='.85'/%3E%3Ccircle cx='50' cy='50' r='5' fill='white'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +15,7 @@
   --bg:#0B1020; --surface:#131B31; --surface2:#1B2542; --surface3:#222E52;
   --primary:#4F8CFF; --secondary:#22D3EE; --text:#E6ECF7; --text2:#94A3B8; --muted:#64748B;
   --critical:#FF3B4E; --high:#FF9F1C; --medium:#FFD166; --supp:#8A94A8;
-  --outline:#2B375C; --success:#34D399; --x:#E2E8F0; --yt:#FF5252;
+  --outline:#2B375C; --success:#34D399; --x:#E2E8F0;
   --radius:16px; --radius-sm:10px;
   --font:"Vazirmatn","Segoe UI",Tahoma,"Iranian Sans",sans-serif;
   --shadow:0 14px 34px rgba(0,0,0,.45);
@@ -117,7 +117,6 @@ main{max-width:1440px; margin:0 auto; padding:20px 22px 46px}
 .b-high{color:#FFB65C; background:rgba(255,159,28,.13); border-color:rgba(255,159,28,.42)}
 .b-medium{color:#FFE08A; background:rgba(255,209,102,.13); border-color:rgba(255,209,102,.42)}
 .b-supplemental{color:#A5AEC0; background:rgba(138,148,168,.13); border-color:rgba(138,148,168,.38)}
-.b-src-youtube{color:#FF7B7B; background:rgba(255,82,82,.13); border-color:rgba(255,82,82,.4)}
 .b-src-x{color:#E2E8F0; background:rgba(226,232,240,.1); border-color:rgba(226,232,240,.32)}
 .b-cat{color:var(--cc,#7FA9FF); background:rgba(79,140,255,.14); border-color:rgba(79,140,255,.38)}
 @supports (background: color-mix(in srgb, red 10%, transparent)){
@@ -140,7 +139,7 @@ main{max-width:1440px; margin:0 auto; padding:20px 22px 46px}
 .kpi-value.txt{font-size:19px; padding:3px 0}
 .kpi-hint{font-size:10.5px; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
 .kpi.k-critical{--kc:#FF3B4E} .kpi.k-high{--kc:#FF9F1C} .kpi.k-medium{--kc:#FFD166} .kpi.k-supp{--kc:#8A94A8}
-.kpi.k-primary{--kc:#4F8CFF} .kpi.k-secondary{--kc:#22D3EE} .kpi.k-yt{--kc:#FF5252} .kpi.k-x{--kc:#CBD5E1}
+.kpi.k-primary{--kc:#4F8CFF} .kpi.k-secondary{--kc:#22D3EE} .kpi.k-x{--kc:#CBD5E1}
 .kpi.k-success{--kc:#34D399} .kpi.k-muted{--kc:#7b8aa5}
 .stats-strip{display:flex; flex-wrap:wrap; gap:6px 20px; background:rgba(19,27,49,.72); border:1px solid var(--outline); border-radius:12px; padding:9px 14px; font-size:11.5px; color:var(--text2); margin-bottom:16px; align-items:center}
 .stats-strip b{color:#CBD5E1}
@@ -264,7 +263,7 @@ main{max-width:1440px; margin:0 auto; padding:20px 22px 46px}
 .vthumb img{width:100%; height:100%; object-fit:cover; display:block; transition:.35s}
 .vcard:hover .vthumb img{transform:scale(1.06)}
 .vplay{position:absolute; inset:0; margin:auto; width:50px; height:50px; border-radius:50%; background:rgba(0,0,0,.62); border:1px solid rgba(255,255,255,.28); display:grid; place-items:center; color:#fff; font-size:18px; transition:.15s; -webkit-backdrop-filter:blur(3px); backdrop-filter:blur(3px)}
-.vcard:hover .vplay{background:var(--yt); border-color:var(--yt); transform:scale(1.08)}
+.vcard:hover .vplay{background:var(--x); border-color:var(--x); transform:scale(1.08)}
 .vthumb .dur-badge{bottom:9px; left:9px; font-size:11px; padding:2px 7px}
 .vbody{padding:12px 13px; display:flex; flex-direction:column; gap:7px; flex:1}
 .vtitle{margin:0; font-size:13.5px; font-weight:700; line-height:1.85; overflow:hidden; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow-wrap:anywhere}
@@ -368,8 +367,8 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
           </svg>
         </div>
         <div>
-          <h1>رصد عبری <span style="opacity:.55">·</span> ایکس و یوتیوب</h1>
-          <p class="tagline">رصد شبانه‌روزی ویدئوهای عبری‌زبان — فقط ایکس و یوتیوب</p>
+          <h1>رصد عبری <span style="opacity:.55">·</span> ایکس</h1>
+          <p class="tagline">رصد شبانه‌روزی ویدئوهای عبری‌زبان — فقط ایکس</p>
         </div>
       </div>
       <div class="header-actions">
@@ -398,7 +397,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
   <!-- ===== فید اخبار ===== -->
   <section id="view-feed" class="view hidden">
     <div class="view-head">
-      <div><h2>فید اخبار</h2><p class="sub">همهٔ ویدئوهای ترجمه‌شدهٔ ایکس و یوتیوب — با فیلتر اولویت، منبع و ۷ محور</p></div>
+      <div><h2>فید اخبار</h2><p class="sub">همهٔ ویدئوهای ترجمه‌شدهٔ ایکس — با فیلتر اولویت، منبع و ۷ محور</p></div>
       <div class="feed-count" id="feedCount">—</div>
     </div>
     <div class="filter-panel">
@@ -449,7 +448,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
   <!-- ===== منابع و تنظیمات ===== -->
   <section id="view-settings" class="view hidden">
     <div class="view-head">
-      <div><h2>منابع و تنظیمات</h2><p class="sub" id="settingsSub">بانک منابع واقعی: حساب‌های ایکس و کانال‌های یوتیوب — فقط همین دو منبع</p></div>
+      <div><h2>منابع و تنظیمات</h2><p class="sub" id="settingsSub">بانک منابع واقعی: حساب‌های ایکس — تنها منبع این برنامه</p></div>
       <div class="feed-count" id="settingsCount">—</div>
     </div>
 
@@ -501,8 +500,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     <div class="panel">
       <div class="panel-row">
         <div class="src-tabs" id="srcTabs">
-          <button type="button" class="chip" data-act="src-tab" data-tab="x">𝕏 حساب‌های ایکس (<span id="sxTabCount">…</span>)</button>
-          <button type="button" class="chip" data-act="src-tab" data-tab="y">▶ کانال‌های یوتیوب (<span id="syTabCount">…</span>)</button>
+          <button type="button" class="chip on" data-act="src-tab" data-tab="x">𝕏 حساب‌های ایکس (<span id="sxTabCount">…</span>)</button>
         </div>
         <div class="src-search">
           <div class="search-box" style="min-width:250px"><span class="si">🔎</span><input id="accSearch" type="search" autocomplete="off" placeholder="جست‌وجو در نام، شناسه، حوزهٔ پوشش، وابستگی…"></div>
@@ -522,7 +520,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
 </main>
 
 <footer>
-  <div>فقط ایکس و یوتیوب — هیچ RSS خبری، Google News یا تلگرامی وجود ندارد. · دادهٔ زنده از GitHub Actions (هر ۳۰ دقیقه) · «رصد عبری · ایکس و یوتیوب» — نسخهٔ دسکتاپ ویندوز ۱٫۰٫۰ — رایگان و مستقل</div>
+  <div>فقط ایکس — هیچ RSS خبری، Google News یا تلگرامی وجود ندارد. · دادهٔ زنده از GitHub Actions (هر ۳۰ دقیقه) · «رصد عبری · ایکس» — نسخهٔ دسکتاپ ویندوز ۱٫۱٫۰ — رایگان و مستقل</div>
 </footer>
 
 <div id="toasts" class="toasts" aria-live="polite"></div>
@@ -602,7 +600,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     expose: { short: 'افشاگری', full: 'افشاگری‌ها و گزارش‌های اختصاصی', icon: '📣', color: '#F472B6' }
   };
   var CAT_ORDER = ['iran', 'conflict', 'resistance', 'internal', 'intel', 'cyber', 'expose'];
-  var SRC_LABEL = { youtube: 'یوتیوب', x: 'ایکس' };
+  var SRC_LABEL = { x: 'ایکس' };
   var TR_LABEL = { gemini: 'هوش مصنوعی Gemini', groq: 'هوش مصنوعی Groq', google_free: 'ترجمهٔ رایگان Google Translate', untranslated: 'بدون ترجمه' };
   var TWIKIT = { ok: 'فعال', not_configured: 'پیکربندی‌نشده', error: 'خطا', disabled: 'غیرفعال', missing: 'نامشخص' };
   var DEFAULTS = { repo: 'roohollahraf-arch/Roohollahraff', intervalMin: 10, auto: true, notify: false };
@@ -613,7 +611,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
   var S = {
     repo: DEFAULTS.repo,
     settings: { intervalMin: 10, auto: true, notify: false },
-    feed: null, stats: null, sx: null, sy: null, syCfg: null,
+    feed: null, stats: null, sx: null,
     connected: false, syncing: false, lastError: null, lastFetchAt: null,
     view: 'dashboard',
     filters: { q: '', src: 'all', prio: 'all', cat: 'all', recent: false, sort: 'new' },
@@ -656,17 +654,6 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
       throw err;
     }).finally(function () { if (to) clearTimeout(to); });
   }
-  function ytChannels() {
-    var d = S.sy || S.syCfg;
-    if (!d) return [];
-    if (Array.isArray(d.channels)) return d.channels.map(function (c) {
-      return { name: c.name, name_fa: c.name_fa, handle: c.handle, channel_id: c.channel_id, url: c.url, category: c.category || 'internal', focus_fa: c.focus_fa };
-    });
-    if (Array.isArray(d.youtube_channels)) return d.youtube_channels.map(function (c) {
-      return { name: c.name, name_fa: c.name_fa, handle: c.handle, channel_id: c.channel_id, url: c.url, category: c.category || c.category_hint || 'internal', focus_fa: c.focus_fa };
-    });
-    return [];
-  }
   function catMeta(c) {
     var base = CAT_META[c] || { short: c || 'نامشخص', full: c || 'نامشخص', icon: '📌', color: '#4F8CFF' };
     var fromFeed = S.feed && S.feed.categories && S.feed.categories[c];
@@ -674,18 +661,8 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     return base;
   }
   function prioRank(p) { return (PRIO[p] || PRIO.supplemental).rank; }
-  function ytId(it) {
-    var u = String((it && it.url) || '');
-    var m = u.match(/[?&]v=([A-Za-z0-9_-]{6,})/) || u.match(/youtu\.be\/([A-Za-z0-9_-]{6,})/) ||
-      u.match(/\/shorts\/([A-Za-z0-9_-]{6,})/) || u.match(/\/live\/([A-Za-z0-9_-]{6,})/) || u.match(/\/embed\/([A-Za-z0-9_-]{6,})/);
-    return m ? m[1] : null;
-  }
   function thumbUrl(it) {
     if (!it) return '';
-    if (it.source_type === 'youtube') {
-      var id = ytId(it);
-      if (id) return 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
-    }
     return it.thumbnail_url ? safeUrl(it.thumbnail_url) : '';
   }
   function shortName(it) {
@@ -822,7 +799,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
   function exportSaved() {
     var arr = savedList();
     if (!arr.length) { toast('موردی برای خروجی گرفتن نیست', 'info'); return; }
-    var payload = JSON.stringify({ app: 'رصد عبری · ایکس و یوتیوب', version: 1, exported_at: new Date().toISOString(), count: arr.length, items: arr }, null, 1);
+    var payload = JSON.stringify({ app: 'رصد عبری · ایکس', version: 2, exported_at: new Date().toISOString(), count: arr.length, items: arr }, null, 1);
     var d = new Date();
     var fname = 'hebrew-osint-bookmarks-' + d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0') + '.json';
     if (pyReady && window.pywebview && window.pywebview.api && window.pywebview.api.save_export) {
@@ -997,8 +974,6 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     var cs = LS.get('cacheStats', null);
     if (cs && cs.stats) S.stats = cs.stats;
     var sx = LS.get('cacheSx', null); if (sx && Array.isArray(sx.accounts)) S.sx = sx;
-    var sy = LS.get('cacheSy', null); if (sy) S.sy = sy;
-    var yc = LS.get('cacheSyCfg', null); if (yc) S.syCfg = yc;
   }
   function sync(manual) {
     if (S.syncing) { if (manual) toast('همگام‌سازی در حال انجام است…', 'info', 1800); return; }
@@ -1019,19 +994,9 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
       LS.set('cacheFeed', { ts: S.lastFetchAt, feed: feed });
       LS.set('cacheStats', { ts: S.lastFetchAt, stats: stats || null });
       handleNewCritical(feed);
-      return Promise.all([
-        fetchJson(base + 'app/app/src/main/assets/sources_x.json').then(function (sx) {
-          if (sx && Array.isArray(sx.accounts)) { S.sx = sx; LS.set('cacheSx', sx); }
-        }).catch(function (e1) { console.warn('sources_x', e1); }),
-        fetchJson(base + 'app/app/src/main/assets/sources_youtube.json').then(function (sy) {
-          if (sy) { S.sy = sy; LS.set('cacheSy', sy); }
-        }).catch(function (e2) {
-          console.warn('sources_youtube', e2);
-          return fetchJson(base + 'collector/sources_config.json').then(function (yc) {
-            if (yc) { S.syCfg = yc; LS.set('cacheSyCfg', yc); }
-          }).catch(function (e3) { console.warn('sources_config', e3); });
-        })
-      ]);
+      return fetchJson(base + 'app/app/src/main/assets/sources_x.json').then(function (sx) {
+        if (sx && Array.isArray(sx.accounts)) { S.sx = sx; LS.set('cacheSx', sx); }
+      }).catch(function (e1) { console.warn('sources_x', e1); });
     }).then(function () {
       renderAll();
       if (manual) toast('همگام‌سازی موفق — ' + fa(S.feed.total_items != null ? S.feed.total_items : S.feed.items.length) + ' مورد', 'ok', 2600);
@@ -1153,7 +1118,6 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     if (key === 'twikit') { switchView('settings'); return; }
     if (key === 'total') applyQuickFilter({});
     else if (key === 'h24') applyQuickFilter({ recent: true });
-    else if (key === 'yt') applyQuickFilter({ src: 'youtube' });
     else if (key === 'x') applyQuickFilter({ src: 'x' });
     else if (key === 'critical' || key === 'high' || key === 'medium' || key === 'supplemental') applyQuickFilter({ prio: key });
   }
@@ -1189,19 +1153,18 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
   function renderDashboard() {
     var el = $('#view-dashboard');
     if (!el) return;
-    var head = '<div class="view-head"><div><h2>داشبورد رصد عبری</h2><p class="sub">رصد شبانه‌روزی ویدئوهای عبری‌زبان — فقط ایکس و یوتیوب</p></div>' +
+    var head = '<div class="view-head"><div><h2>داشبورد رصد عبری</h2><p class="sub">رصد شبانه‌روزی ویدئوهای عبری‌زبان — فقط ایکس</p></div>' +
       '<div class="feed-count">امروز (تهران): ' + esc(fa(tehranJalali(new Date().toISOString()).split(' ')[0])) + '</div></div>';
     if (!S.feed) {
       el.innerHTML = head + loadingHtml('داده‌های داشبورد');
       return;
     }
-    var items = (S.feed.items || []).filter(function (i) { return i.source_type === 'youtube' || i.source_type === 'x'; });
+    var items = (S.feed.items || []).filter(function (i) { return i.source_type === 'x'; });
     var st = S.stats || {};
     var crit = items.filter(function (i) { return i.priority === 'critical'; });
     var high = items.filter(function (i) { return i.priority === 'high'; });
     var med = items.filter(function (i) { return i.priority === 'medium'; });
     var supp = items.filter(function (i) { return i.priority === 'supplemental'; });
-    var yts = items.filter(function (i) { return i.source_type === 'youtube'; });
     var xs = items.filter(function (i) { return i.source_type === 'x'; });
     var h24 = items.filter(isRecent24);
 
@@ -1215,11 +1178,10 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     } else if (st.x_api_enabled) { twLabel = 'X API فعال'; twCls = 'k-success'; twHint = fa(st.x_api_items != null ? st.x_api_items : 0) + ' مورد از X API'; }
 
     var kpis = '';
-    kpis += kpiHtml('k-primary', '🎞️', 'کل ویدئوها', fa(items.length), 'آرشیو فعلی (ایکس + یوتیوب)', 'total', false);
+    kpis += kpiHtml('k-primary', '🎞️', 'کل ویدئوها', fa(items.length), 'آرشیو فعلی (ایکس)', 'total', false);
     kpis += kpiHtml('k-critical', '🔴', 'فوری', fa(crit.length), '🔴 فوق‌العاده مهم و فوری', 'critical', false);
     kpis += kpiHtml('k-high', '🟠', 'مهم', fa(high.length), '🟠 بسیار مهم', 'high', false);
     kpis += kpiHtml('k-supp', '⚪', 'تکمیلی', fa(supp.length), '⚪ ویدئوهای مرتبط بدون کلیدواژهٔ محور', 'supplemental', false);
-    kpis += kpiHtml('k-yt', '▶️', 'یوتیوب', fa(yts.length), 'کانال‌های عبری‌زبان یوتیوب', 'yt', false);
     kpis += kpiHtml('k-x', '𝕏', 'ایکس', fa(xs.length), 'پست‌ها و ویدئوهای ایکس', 'x', false);
     kpis += kpiHtml('k-secondary', '⏱️', '۲۴ ساعت اخیر', fa(h24.length), 'نسبت به زمان آخرین اجرا', 'h24', false);
     kpis += kpiHtml('k-primary', '🛰️', 'وضعیت twikit', twLabel, twHint, 'twikit', true);
@@ -1285,7 +1247,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     var rel = relTime(it.published_at);
     var kws = (it.matched_keywords || []).slice(0, 5);
     var savedChip = (opts.savedMode && opts.savedAt) ? '<span class="saved-chip">★ ذخیره‌شده: ' + esc(tehranJalali(new Date(opts.savedAt).toISOString())) + '</span>' : '';
-    var xph = '<div class="x-ph"><b>' + (it.source_type === 'x' ? '𝕏' : '▶') + '</b><span>' + esc((it.source_type === 'x' ? 'ویدئوی ایکس' : 'ویدئوی یوتیوب') + ' — ' + shortName(it)) + '</span></div>';
+    var xph = '<div class="x-ph"><b>𝕏</b><span>' + esc('ویدئوی ایکس — ' + shortName(it)) + '</span></div>';
     var media = '<div class="fc-media' + (thumb ? '' : ' noimg') + '" data-act="open" data-url="' + esc(url) + '" role="button" tabindex="0" title="باز کردن منبع">' +
       (thumb ? '<img loading="lazy" src="' + esc(thumb) + '" alt="" referrerpolicy="no-referrer">' : '') +
       xph +
@@ -1326,7 +1288,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
           '<button type="button" class="btn btn-ghost btn-sm js-save' + (saved ? ' saved' : '') + '" data-act="save" data-id="' + esc(it.id) + '">' + (saved ? '★ نشان‌شده' : '☆ نشان‌کردن') + '</button>' +
           '<button type="button" class="btn btn-ghost btn-sm" data-act="copy" data-url="' + esc(url) + '">⧉ کپی لینک</button>' +
           '<span class="spacer"></span>' +
-          '<a class="btn btn-primary btn-sm" data-ext href="' + esc(url) + '">' + (it.source_type === 'youtube' ? '▶ بازکردن در یوتیوب' : '↗ بازکردن در ایکس') + '</a>' +
+          '<a class="btn btn-primary btn-sm" data-ext href="' + esc(url) + '">↗ بازکردن در ایکس</a>' +
         '</div>' +
       '</div>' +
     '</article>';
@@ -1337,7 +1299,6 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     var f = S.filters;
     var sc = $('#srcChips');
     if (sc) sc.innerHTML = chipsHtml('f-src', 'all', 'همه', f.src === 'all', items.length) +
-      chipsHtml('f-src', 'youtube', '▶ یوتیوب', f.src === 'youtube', cnt(function (i) { return i.source_type === 'youtube'; })) +
       chipsHtml('f-src', 'x', '𝕏 ایکس', f.src === 'x', cnt(function (i) { return i.source_type === 'x'; }));
     var pc = $('#prioChips');
     if (pc) {
@@ -1365,7 +1326,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     var f = S.filters;
     var q = String(f.q || '').trim().toLowerCase();
     var out = items.filter(function (it) {
-      if (it.source_type !== 'youtube' && it.source_type !== 'x') return false;
+      if (it.source_type !== 'x') return false;
       if (f.src !== 'all' && it.source_type !== f.src) return false;
       if (f.prio !== 'all' && it.priority !== f.prio) return false;
       if (f.cat !== 'all' && it.category !== f.cat) return false;
@@ -1432,7 +1393,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     var saved = isSaved(it.id);
     var title = it.title_fa || it.title || 'بدون عنوان';
     var jtime = it.published_at_jalali_fa || tehranJalali(it.published_at);
-    var xph = '<div class="x-ph"><b>' + (it.source_type === 'x' ? '𝕏' : '▶') + '</b><span>' + esc((it.source_type === 'x' ? 'ویدئوی ایکس' : 'ویدئوی یوتیوب') + ' — ' + shortName(it)) + '</span></div>';
+    var xph = '<div class="x-ph"><b>𝕏</b><span>' + esc('ویدئوی ایکس — ' + shortName(it)) + '</span></div>';
     return '<article class="vcard p-' + esc(it.priority || 'supplemental') + '" data-id="' + esc(it.id) + '">' +
       '<div class="vthumb' + (thumb ? '' : ' noimg') + '" data-act="open" data-url="' + esc(url) + '" role="button" tabindex="0" title="باز کردن ویدئو">' +
         (thumb ? '<img loading="lazy" src="' + esc(thumb) + '" alt="" referrerpolicy="no-referrer">' : '') +
@@ -1448,7 +1409,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
         '<div class="vactions">' +
           '<button type="button" class="icon-btn js-save' + (saved ? ' saved' : '') + '" data-act="save" data-id="' + esc(it.id) + '" title="' + (saved ? 'حذف از نشان‌شده‌ها' : 'نشان‌کردن') + '">' + (saved ? '★' : '☆') + '</button>' +
           '<span class="spacer"></span>' +
-          '<a class="btn btn-ghost btn-sm" data-ext href="' + esc(url) + '">' + (it.source_type === 'youtube' ? '▶ پخش در یوتیوب' : '↗ مشاهده در ایکس') + '</a>' +
+          '<a class="btn btn-ghost btn-sm" data-ext href="' + esc(url) + '">↗ مشاهده در ایکس</a>' +
         '</div>' +
       '</div>' +
     '</article>';
@@ -1458,7 +1419,6 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     var vids = items.filter(function (i) { return i.is_video !== false; });
     var sc = $('#vSrcChips');
     if (sc) sc.innerHTML = chipsHtml('v-src', 'all', 'همه', S.vf.src === 'all', vids.length) +
-      chipsHtml('v-src', 'youtube', '▶ یوتیوب', S.vf.src === 'youtube', vids.filter(function (i) { return i.source_type === 'youtube'; }).length) +
       chipsHtml('v-src', 'x', '𝕏 ایکس', S.vf.src === 'x', vids.filter(function (i) { return i.source_type === 'x'; }).length);
     var pc = $('#vPrioChips');
     if (pc) {
@@ -1584,14 +1544,12 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
   }
   function renderSourceTabCounts() {
     var sxN = (S.sx && Array.isArray(S.sx.accounts)) ? S.sx.accounts.length : null;
-    var syN = ytChannels().length || null;
-    var ex = $('#sxTabCount'), ey = $('#syTabCount');
+    var ex = $('#sxTabCount');
     if (ex) ex.textContent = sxN != null ? fa(sxN) : '…';
-    if (ey) ey.textContent = syN != null ? fa(syN) : '…';
     var sub = $('#settingsSub');
-    if (sub) sub.textContent = 'بانک ' + (syN != null ? fa(syN) : '…') + ' کانال تأییدشدهٔ یوتیوب + ' + (sxN != null ? fa(sxN) : '…') + ' حساب واقعی ایکس — فقط همین دو منبع';
+    if (sub) sub.textContent = 'بانک ' + (sxN != null ? fa(sxN) : '…') + ' حساب واقعی ایکس — تنها منبع این برنامه';
     var scn = $('#settingsCount');
-    if (scn) scn.textContent = (syN != null && sxN != null) ? (fa(syN) + ' کانال یوتیوب · ' + fa(sxN) + ' حساب ایکس') : 'در حال بارگذاری منابع…';
+    if (scn) scn.textContent = (sxN != null) ? (fa(sxN) + ' حساب ایکس') : 'در حال بارگذاری منابع…';
   }
   function xAccHtml(a) {
     var m = catMeta(a.category);
@@ -1612,26 +1570,6 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
       '<div class="acc-actions">' +
         '<a class="btn btn-primary btn-sm" data-ext href="' + esc(url) + '">باز کردن در X ↗</a>' +
         (surl !== '#' ? '<a class="btn btn-ghost btn-sm" data-ext href="' + esc(surl) + '">جست‌وجوی ویدئوهای حساب</a>' : '') +
-      '</div>' +
-    '</div>';
-  }
-  function ytCardHtml(c) {
-    var m = catMeta(c.category);
-    var url = safeUrl(c.url);
-    var vids = url !== '#' ? safeUrl(url.replace(/\/+$/, '') + '/videos') : '#';
-    return '<div class="acc-card">' +
-      '<div class="acc-head"><div>' +
-        '<div class="acc-name">' + esc(c.name_fa || c.name || c.handle) + '</div>' +
-        '<div class="acc-handle" style="direction:rtl;text-align:right;font-family:inherit;color:#94A3B8">' + esc(c.name || '') + '</div>' +
-      '</div><span class="badge b-cat" style="--cc:' + m.color + '">' + esc(m.short) + '</span></div>' +
-      (c.focus_fa ? '<p class="acc-focus">🎯 ' + esc(c.focus_fa) + '</p>' : '') +
-      '<div class="acc-pills">' +
-        (c.handle ? '<span class="pill" style="direction:ltr">' + esc(c.handle) + '</span>' : '') +
-        (c.channel_id ? '<span class="pill" style="direction:ltr">' + esc(c.channel_id) + '</span>' : '') +
-      '</div>' +
-      '<div class="acc-actions">' +
-        '<a class="btn btn-primary btn-sm" data-ext href="' + esc(url) + '">باز کردن کانال در یوتیوب ▶</a>' +
-        (vids !== '#' ? '<a class="btn btn-ghost btn-sm" data-ext href="' + esc(vids) + '">همهٔ ویدئوهای کانال</a>' : '') +
       '</div>' +
     '</div>';
   }
@@ -1659,25 +1597,6 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
       });
       if (countEl) countEl.textContent = fa(fx.length) + ' حساب از ' + fa(accounts.length) + ' حساب واقعی ایکس (فقط حساب‌های دیده‌شده در جست‌وجو — بدون حساب ساختگی)';
       listEl.innerHTML = fx.length ? fx.map(xAccHtml).join('') : emptyState('🔍', 'حسابی پیدا نشد', 'عبارت جست‌وجو یا فیلتر محور را تغییر دهید.');
-    } else {
-      var channels = ytChannels();
-      var ccounts = {};
-      channels.forEach(function (c) { ccounts[c.category] = (ccounts[c.category] || 0) + 1; });
-      if (chipsEl) {
-        chipsEl.innerHTML = chipsHtml('acc-cat', 'all', 'همه محورها', S.accCat === 'all', null) +
-          CAT_ORDER.map(function (c) { return chipsHtml('acc-cat', c, catMeta(c).short, S.accCat === c, ccounts[c] != null ? ccounts[c] : 0); }).join('');
-      }
-      if (!channels.length) {
-        if (countEl) countEl.textContent = 'در حال بارگذاری فهرست کانال‌های یوتیوب…';
-        listEl.innerHTML = skelCards(4, true);
-        return;
-      }
-      var fy = channels.filter(function (c) {
-        return (S.accCat === 'all' || c.category === S.accCat) &&
-          (!q || [c.name, c.name_fa, c.handle, c.channel_id, c.focus_fa, c.category].join(' ').toLowerCase().indexOf(q) >= 0);
-      });
-      if (countEl) countEl.textContent = fa(fy.length) + ' کانال از ' + fa(channels.length) + ' کانال تأییدشدهٔ عبری‌زبان یوتیوب (RSS رسمی، تست‌شده)';
-      listEl.innerHTML = fy.length ? fy.map(ytCardHtml).join('') : emptyState('🔍', 'کانالی پیدا نشد', 'عبارت جست‌وجو یا فیلتر محور را تغییر دهید.');
     }
   }
   function renderHonesty() {
@@ -1691,7 +1610,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     if (!el) return;
     var info = S.appInfo || {};
     var parts = [];
-    parts.push('<div>📦 <b>نسخه:</b> ' + esc(info.version || '1.0.0') + ' — نسخهٔ دسکتاپ ویندوز «رصد عبری · ایکس و یوتیوب» (رایگان و مستقل)</div>');
+    parts.push('<div>📦 <b>نسخه:</b> ' + esc(info.version || '1.1.0') + ' — نسخهٔ دسکتاپ ویندوز «رصد عبری · ایکس» (رایگان و مستقل)</div>');
     parts.push('<div>🖥️ <b>حالت اجرا:</b> ' + (pyReady ? 'برنامهٔ ویندوزی (pywebview / WebView2)' : 'فایل HTML مستقل در مرورگر') + '</div>');
     parts.push('<div>⭐ <b>محل ذخیرهٔ نشان‌شده‌ها:</b> ' + (pyReady ? '<span dir="ltr">' + esc(info.bookmarks_path || '%APPDATA%\\HebrewOsintMonitor\\bookmarks.json') + '</span>' : 'حافظهٔ محلی مرورگر (localStorage)') + '</div>');
     parts.push('<div>🔒 همهٔ داده‌ها روی همین رایانه می‌مانند؛ هیچ حسابی لازم نیست و هیچ داده‌ای به بیرون فرستاده نمی‌شود — جز دریافت فید عمومی از GitHub.</div>');

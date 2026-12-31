@@ -3,14 +3,11 @@ package com.hebreuosint.monitor.data
 import android.content.Context
 import org.json.JSONObject
 
-/** Loads the bundled source banks: 163 real X accounts (57 Priority 1 + 106 Priority 2) + verified Hebrew YouTube channels. */
+/** Loads the bundled source bank: 163 real X accounts (57 Priority 1 + 106 Priority 2). */
 object SourcesRepository {
 
     @Volatile
     private var cacheX: List<XAccount>? = null
-
-    @Volatile
-    private var cacheYt: List<YouTubeChannel>? = null
 
     fun loadXAccounts(context: Context): List<XAccount> {
         cacheX?.let { return it }
@@ -49,39 +46,6 @@ object SourcesRepository {
             // assets missing/corrupt — return whatever we have
         }
         cacheX = result
-        return result
-    }
-
-    fun loadYouTubeChannels(context: Context): List<YouTubeChannel> {
-        cacheYt?.let { return it }
-        val result = ArrayList<YouTubeChannel>()
-        try {
-            val text = context.assets.open("sources_youtube.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
-            val root = JSONObject(text)
-            val arr = root.optJSONArray("channels")
-            if (arr != null) {
-                for (i in 0 until arr.length()) {
-                    val o = arr.optJSONObject(i) ?: continue
-                    val name = o.optString("name", "").trim()
-                    val channelId = o.optString("channel_id", "").trim()
-                    if (name.isEmpty() && channelId.isEmpty()) continue
-                    result.add(
-                        YouTubeChannel(
-                            name = name,
-                            nameFa = o.optString("name_fa", name),
-                            handle = o.optString("handle", ""),
-                            channelId = channelId,
-                            url = o.optString("url", "https://www.youtube.com/channel/$channelId"),
-                            category = o.optString("category", "internal"),
-                            focusFa = o.optString("focus_fa", ""),
-                        )
-                    )
-                }
-            }
-        } catch (e: Exception) {
-            // assets missing/corrupt
-        }
-        cacheYt = result
         return result
     }
 }

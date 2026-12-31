@@ -85,7 +85,6 @@ fun AppRoot(vm: MainViewModel = viewModel()) {
     val notifyCritical by vm.notifyCritical.collectAsStateWithLifecycle()
 
     val accounts = remember { SourcesRepository.loadXAccounts(context) }
-    val youtubeChannels = remember { SourcesRepository.loadYouTubeChannels(context) }
 
     var tab by rememberSaveable { mutableStateOf("dashboard") }
     var filterPriority by rememberSaveable { mutableStateOf("all") }
@@ -211,7 +210,6 @@ fun AppRoot(vm: MainViewModel = viewModel()) {
 
                 "sources" -> SourcesScreen(
                     accounts = accounts,
-                    youtubeChannels = youtubeChannels,
                     feedUrl = feedUrl,
                     onSaveFeedUrl = { url ->
                         vm.setFeedUrl(url)

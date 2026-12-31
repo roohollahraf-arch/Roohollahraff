@@ -5,8 +5,9 @@ Publish collector output to the places that need it:
   data/feed.json            -> docs/data/feed.json  (GitHub Pages dashboard)
   data/stats.json           -> docs/data/stats.json
   data/feed.json            -> app/app/src/main/assets/feed_snapshot.json (bundled sample)
-  collector/sources_config.json (youtube_channels) -> app/app/src/main/assets/sources_youtube.json
   collector/sources_x.json  -> app/app/src/main/assets/sources_x.json
+  app/app/src/main/assets/sources_youtube.json -> empty legacy stub (X-only; kept so the
+    existing GitHub workflow `git add` path stays valid)
 
 Pure stdlib. Run after collector/monitor.py:
   python3 collector/publish.py
@@ -51,28 +52,17 @@ def main() -> int:
         shutil.copyfile(feed, ASSETS / "feed_snapshot.json")
         print(f"[copy] {feed} -> {ASSETS / 'feed_snapshot.json'}")
 
-    cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
-    channels = []
-    for ch in cfg.get("youtube_channels", []):
-        channels.append({
-            "name": ch.get("name", ""),
-            "name_fa": ch.get("name_fa", ch.get("name", "")),
-            "handle": ch.get("handle", ""),
-            "channel_id": ch.get("channel_id", ""),
-            "url": ch.get("url") or f"https://www.youtube.com/channel/{ch.get('channel_id','')}",
-            "category": ch.get("category_hint", "internal"),
-            "category_label_fa": CATEGORY_LABEL_FA.get(ch.get("category_hint", "internal"), ""),
-            "focus_fa": ch.get("focus_fa", ""),
-        })
+    # Legacy compatibility asset path: the product is X-only. Keep an empty stub
+    # because the (un-editable) GitHub workflow still runs `git add` on this path.
     out = {
-        "version": 1,
+        "version": 2,
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
-        "note_fa": "کانال‌های عبری‌زبان یوتیوب که RSS رسمی آن‌ها با پاسخ ۲۰۰ و ویدئوهای واقعی عبری تأیید شده است؛ هیچ کانال ساختگی وجود ندارد.",
-        "total": len(channels),
-        "channels": channels,
+        "note_fa": "این برنامه فقط ایکس را رصد می‌کند؛ این فایل برای سازگاری با گردش‌کار موجود خالی نگه داشته می‌شود.",
+        "total": 0,
+        "channels": [],
     }
     (ASSETS / "sources_youtube.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"[write] {ASSETS / 'sources_youtube.json'} ({len(channels)} channels)")
+    print(f"[write] {ASSETS / 'sources_youtube.json'} (legacy empty stub, 0 channels)")
 
     if SOURCES_X.exists():
         shutil.copyfile(SOURCES_X, ASSETS / "sources_x.json")

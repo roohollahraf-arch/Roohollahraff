@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Candidate source discovery tracker — Hebrew OSINT Monitor (X + YouTube only)
-==========================================================================
-Automatically tracks NEW X handles / YouTube channels that are NOT in the
-verified source banks (`collector/sources_x.json`, `collector/sources_config.json`)
+Candidate source discovery tracker — Hebrew OSINT Monitor (X only)
+==================================================================
+Automatically tracks NEW X handles that are NOT in the
+verified source bank (`collector/sources_x.json`)
 but produce passing, relevant 🔴 critical / 🟠 high items.
 
 How it works
@@ -20,16 +20,10 @@ How it works
       inside the [\u0590-\u05FF] block, so a stray symbol cannot pass).
     - Obviously non-Hebrew English/international outlets (FRANCE 24 English,
       New York Post, Associated Press, Reuters, USA TODAY, Fox News, NTD,
-      Times Now, ...) are excluded by an explicit outlet blocklist: YouTube
-      machine-localizes their video titles into Hebrew, so the Hebrew-script
-      requirement alone is not enough to drop them.
-    - For YouTube items YouTube also machine-translates the title, so when the
-      channel wrote a description (`summary` / `summary_orig` / `text`) it must
-      be Hebrew too; an English description marks the channel as non-Hebrew.
+      Times Now, ...) are excluded by an explicit outlet blocklist.
 * Known sources are skipped:
     - X: lowercase handles from `collector/sources_x.json` (163: 57 Priority 1 + 106 Priority 2)
-    - YouTube: channel IDs + normalized names/handles from `collector/sources_config.json` (27)
-* Each unknown source is keyed by `x:{handle_lower}` or `yt:{channel_id_or_name}`.
+* Each unknown source is keyed by `x:{handle_lower}`.
   The same `item_id` is NEVER counted twice (checked via `item_id_hashes`, so the
   cap on the displayed `item_ids` list cannot cause double counting).
 * `status` becomes "recommended" once `count >= 3` distinct real 🔴/🟠 items;
@@ -85,7 +79,6 @@ X_PROFILE_URL_RE = re.compile(
     r"^https?://(?:www\.|mobile\.)?(?:x|twitter)\.com/([A-Za-z0-9_]{1,15})/?$",
     re.I,
 )
-YT_CHANNEL_URL_RE = re.compile(r"youtube\.com/channel/(UC[A-Za-z0-9_-]{10,})")
 X_HANDLE_RE = re.compile(r"^[A-Za-z0-9_]{1,15}$")
 X_RESERVED_HANDLES = {
     "i", "web", "home", "search", "intent", "share", "hashtag", "explore",
@@ -108,15 +101,8 @@ MIN_HEBREW_LETTERS = 2
 ORIGINAL_TEXT_FIELDS: Tuple[str, ...] = (
     "title_orig", "original_title", "title", "summary_orig", "summary", "text",
 )
-# Body / description fields checked for YouTube items (title is machine-localized
-# into Hebrew by YouTube, the description stays in the channel's own language).
-DESCRIPTION_FIELDS: Tuple[str, ...] = ("summary_orig", "summary", "text")
-
 # Obviously non-Hebrew English/international outlets that must NEVER be tracked as
 # candidate Hebrew sources. Normalized `source_name` (lowercase, NFKC, @ stripped).
-# They are named explicitly because YouTube auto-translates their titles into Hebrew,
-# so the Hebrew-script requirement alone lets them through (their descriptions are
-# English — caught too by the YouTube description rule below).
 NON_HEBREW_OUTLET_NAMES = {
     # named in the mission brief
     "france 24 english", "france 24", "france24 english", "new york post",
@@ -136,9 +122,9 @@ NON_HEBREW_OUTLET_NAMES = {
 }
 
 NOTE_FA = (
-    "منابع کاندیدای کشف‌شدهٔ خودکار: حساب‌های ایکس یا کانال‌های یوتیوب تازه‌ای که در فهرست منابع تأییدشده "
-    "(sources_x.json / sources_config.json) نیستند ولی ویدئوی واجد شرایط 🔴 فوق‌العاده مهم یا 🟠 بسیار مهم "
-    "تولید کرده‌اند. هر منبع با کلید یکتا (x:handle یا yt:channel_id/name) ردیابی می‌شود؛ هر item_id فقط یک بار "
+    "منابع کاندیدای کشف‌شدهٔ خودکار: حساب‌های ایکس تازه‌ای که در فهرست منابع تأییدشده "
+    "(sources_x.json) نیستند ولی ویدئوی واجد شرایط 🔴 فوق‌العاده مهم یا 🟠 بسیار مهم "
+    "تولید کرده‌اند. هر منبع با کلید یکتا (x:handle) ردیابی می‌شود؛ هر item_id فقط یک بار "
     "شمرده می‌شود. با رسیدن به ۳ ویدئوی متمایز 🔴/🟠 وضعیت به «recommended» (پیشنهاد افزودن به منابع تأییدشده) "
     "تغییر می‌کند و پیش از آن «watching» است. فقط مواردی راه می‌یابند که متن اصلی‌شان (عنوان/متن اصلی، نه ترجمهٔ "
     "فارسی) حروف عبری داشته باشد؛ منابع غیرعبری‌زبان انگلیسی/بین‌المللی (France 24 English، New York Post، "
@@ -209,28 +195,7 @@ def build_known_sets(cfg: Optional[Dict[str, Any]], sources_x: Optional[Dict[str
             if m:
                 x_handles.add(m.group(1).lower())
 
-    yt_ids: set = set()
-    yt_names: set = set()
-    if isinstance(cfg, dict):
-        for ch in cfg.get("youtube_channels", []) or []:
-            if not isinstance(ch, dict):
-                continue
-            cid = str(ch.get("channel_id") or "").strip()
-            if cid:
-                yt_ids.add(cid)
-            m = YT_CHANNEL_URL_RE.search(str(ch.get("url") or ""))
-            if m:
-                yt_ids.add(m.group(1))
-            for field in ("name", "name_fa", "handle"):
-                val = ch.get(field)
-                if val:
-                    norm = normalize_name(val)
-                    if norm:
-                        yt_names.add(norm)
-            h = clean_handle(ch.get("handle"))
-            if h:
-                yt_names.add(normalize_name(h))
-    return {"x_handles": x_handles, "yt_channel_ids": yt_ids, "yt_names": yt_names}
+    return {"x_handles": x_handles}
 
 
 # --------------------------------------------------------------------------- #
@@ -267,29 +232,11 @@ def is_non_hebrew_outlet(item: Dict[str, Any]) -> bool:
     return False
 
 
-def youtube_description_is_non_hebrew(item: Dict[str, Any]) -> bool:
-    """YouTube localizes the title into Hebrew — a non-Hebrew description gives it away.
-
-    Only for YouTube items that carry a non-empty description (`summary_orig` /
-    `summary` / `text`): the description must contain Hebrew letters. An empty
-    description is fine (it does not contradict Hebrew).
-    """
-    if str(item.get("source_type") or "").strip().lower() != "youtube":
-        return False
-    for field in DESCRIPTION_FIELDS:
-        val = item.get(field)
-        if isinstance(val, str) and val.strip():
-            return count_hebrew_letters(val) < MIN_HEBREW_LETTERS
-    return False
-
-
 def qualifies_hebrew_language(item: Dict[str, Any]) -> bool:
     """Hebrew-language gate: only Hebrew-language / Israeli items qualify."""
     if not item_has_hebrew_text(item):
         return False
     if is_non_hebrew_outlet(item):
-        return False
-    if youtube_description_is_non_hebrew(item):
         return False
     return True
 
@@ -327,49 +274,11 @@ def source_identity(item: Dict[str, Any]) -> Optional[Dict[str, Any]]:
             "url": f"https://x.com/{handle}",
             "channel_id": "",
         }
-    if st == "youtube":
-        cid = str(item.get("channel_id") or "").strip()
-        if not cid:
-            m = YT_CHANNEL_URL_RE.search(str(item.get("source_url") or ""))
-            if m:
-                cid = m.group(1)
-        name = str(item.get("source_name") or "").strip()
-        source_url = str(item.get("source_url") or "").strip()
-        if cid:
-            return {
-                "source_type": "youtube",
-                "key": f"yt:{cid}",
-                "handle_or_id": cid,
-                "name": name or cid,
-                "url": source_url or f"https://www.youtube.com/channel/{cid}",
-                "channel_id": cid,
-            }
-        nname = normalize_name(name)
-        if not nname:
-            return None
-        return {
-            "source_type": "youtube",
-            "key": f"yt:{nname}",
-            "handle_or_id": nname,
-            "name": name,
-            "url": source_url,
-            "channel_id": "",
-        }
     return None
 
 
 def is_known_source(identity: Dict[str, Any], known: Dict[str, set]) -> bool:
-    if identity.get("source_type") == "x":
-        return clean_handle(identity.get("handle_or_id")).lower() in known.get("x_handles", set())
-    if identity.get("source_type") == "youtube":
-        cid = str(identity.get("channel_id") or "").strip()
-        if cid and cid in known.get("yt_channel_ids", set()):
-            return True
-        for field in ("name", "handle_or_id"):
-            norm = normalize_name(identity.get(field))
-            if norm and norm in known.get("yt_names", set()):
-                return True
-    return False
+    return clean_handle(identity.get("handle_or_id")).lower() in known.get("x_handles", set())
 
 
 # --------------------------------------------------------------------------- #
@@ -379,7 +288,7 @@ def _normalize_loaded_entry(raw: Dict[str, Any]) -> Dict[str, Any]:
     e = copy.deepcopy(raw)
     key = str(e.get("key") or "").strip()
     e["key"] = key
-    e["source_type"] = str(e.get("source_type") or ("x" if key.startswith("x:") else "youtube"))
+    e["source_type"] = "x"
     e.setdefault("handle_or_id", key.split(":", 1)[-1])
     e["handle_or_id"] = str(e.get("handle_or_id") or key.split(":", 1)[-1])
     e["name"] = str(e.get("name") or e["handle_or_id"])
@@ -440,6 +349,8 @@ def load_state(
             if not isinstance(raw, dict) or not raw.get("key"):
                 continue
             key = str(raw["key"])
+            if not key.startswith("x:"):
+                continue  # X-only tracker: ignore legacy non-X entries
             e = _normalize_loaded_entry(raw)
             cur = merged.get(key)
             if cur is None:
@@ -598,7 +509,6 @@ def summarize(state: Dict[str, Any]) -> Dict[str, Any]:
         "total_tracked": len(entries),
         "recommended_count": len(recommended),
         "x_recommended_count": sum(1 for e in recommended if e.get("source_type") == "x"),
-        "youtube_recommended_count": sum(1 for e in recommended if e.get("source_type") == "youtube"),
         "watching_count": len(entries) - len(recommended),
         "promotion_threshold": PROMOTION_THRESHOLD,
         "top_recommended": [compact_entry(e) for e in ordered[:TOP_RECOMMENDED_LIMIT]],
@@ -647,7 +557,7 @@ def print_top(summary: Dict[str, Any], limit: int = TOP_RECOMMENDED_LIMIT) -> No
     print(
         f"[candidates] tracked={summary.get('total_tracked', 0)} "
         f"recommended={summary.get('recommended_count', 0)} "
-        f"(x={summary.get('x_recommended_count', 0)}, youtube={summary.get('youtube_recommended_count', 0)}) "
+        f"(x={summary.get('x_recommended_count', 0)}) "
         f"watching={summary.get('watching_count', 0)}"
     )
     for e in (summary.get("top_recommended") or [])[:limit]:
@@ -662,7 +572,7 @@ def print_top(summary: Dict[str, Any], limit: int = TOP_RECOMMENDED_LIMIT) -> No
 # CLI (seed / manual scan of data/feed.json)
 # --------------------------------------------------------------------------- #
 def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
-    p = argparse.ArgumentParser(description="Candidate source discovery tracker (X + YouTube)")
+    p = argparse.ArgumentParser(description="Candidate source discovery tracker (X only)")
     p.add_argument("--data-dir", default=str(DATA_DIR), help="data directory (default: ./data)")
     p.add_argument("--feed", default=None, help="feed file to scan (default: <data-dir>/feed.json)")
     p.add_argument("--config", default=str(CONFIG_PATH), help="sources_config.json path")

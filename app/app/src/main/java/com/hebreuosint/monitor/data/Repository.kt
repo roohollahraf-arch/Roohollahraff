@@ -9,7 +9,7 @@ import java.net.HttpURLConnection
 import java.net.URL
 
 /**
- * Talks to the GitHub-hosted collector output (data/feed.json — X + YouTube only, Persian-first)
+ * Talks to the GitHub-hosted collector output (data/feed.json — X only, Persian-first)
  * and stores it in Room. Works completely offline between syncs; the bundled
  * assets/feed_snapshot.json gives the app a ready-to-read dataset on first launch.
  */
@@ -137,7 +137,7 @@ class Repository(private val context: Context, db: AppDatabase) {
             return if (v == "null") "" else v
         }
 
-        /** Parse a feed.json document into Room entities. ONLY youtube / x items are accepted. */
+        /** Parse a feed.json document into Room entities. ONLY source_type == "x" items are accepted. */
         fun parseFeed(json: String): List<FeedEntity> {
             val out = ArrayList<FeedEntity>()
             val root = try {
@@ -151,7 +151,7 @@ class Repository(private val context: Context, db: AppDatabase) {
                 val id = o.optString("id", "").trim()
                 val url = o.optString("url", "").trim()
                 if (id.isEmpty() || url.isEmpty()) continue
-                val sourceType = o.optString("source_type", SourceTypes.YOUTUBE).trim().lowercase()
+                val sourceType = o.optString("source_type", SourceTypes.X).trim().lowercase()
                 if (!SourceTypes.isSupported(sourceType)) continue
                 val kws = ArrayList<String>()
                 val kwArr = o.optJSONArray("matched_keywords")
@@ -192,7 +192,7 @@ class Repository(private val context: Context, db: AppDatabase) {
                         thumbnailUrl = optNullableString(o, "thumbnail_url"),
                         videoDuration = optNullableString(o, "video_duration"),
                         matchedKeywords = kws.joinToString("|"),
-                        isVideo = o.optBoolean("is_video", sourceType == SourceTypes.YOUTUBE),
+                        isVideo = o.optBoolean("is_video", true),
                     )
                 )
             }

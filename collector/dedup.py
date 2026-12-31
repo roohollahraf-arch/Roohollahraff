@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Duplicate / near-duplicate collapsing for the Hebrew OSINT feed (X + YouTube).
+Duplicate / near-duplicate collapsing for the Hebrew OSINT feed (X only).
 
-The feed aggregates 163 X accounts (57 Priority 1 + 106 Priority 2), X twikit
-keyword/from: batches and 43 YouTube sources.  The same clip, quote or headline
-is frequently reposted by several
-accounts/channels (and the same outlet often posts the clip on both X and
-YouTube).  This module collapses such reposts into the best single card while
-recording how many other sources carried the same story.
+The feed aggregates 163 X accounts (57 Priority 1 + 106 Priority 2) and X
+twikit keyword/from: batches.  The same clip, quote or headline
+is frequently reposted by several accounts.  This module collapses such
+reposts into the best single card while recording how many other sources
+carried the same story.
 
 Design (calibrated on the real 500-item feed):
   * Text normalization for Hebrew / Persian / English: strips URLs, @mentions,
@@ -20,7 +19,7 @@ Design (calibrated on the real 500-item feed):
   * Near-duplicate: token Jaccard / containment on title+summary content words
     within a 72h window, plus a rare-token overlap rule for the same event
     paraphrased by different accounts.
-  * Works inside X, inside YouTube and cross-platform (X <-> YouTube).
+  * Works inside X (same-account reposts are collapsed too).
   * Winner ranking: priority > source authority > richer content > earliest
     published timestamp.  Authority comes first from the two-tier X source bank:
     any handle with `priority_tier == 1` in `collector/sources_x.json` is
@@ -72,43 +71,6 @@ TIER1_X_HANDLES = {
     "bezalelsm", "itamarbengvir", "israel_katz",
 }
 
-# YouTube channel authority by channel id / name fragment
-TIER1_YT_CHANNEL_IDS = {
-    "UC_HwfTAcjBESKZRJq6BTCpg",  # כאן | חדשות
-    "UCvQmPpU20hw1Trss_CVwaew",  # חדשות 13
-    "UCKEImtWikw9usC1pl_9m1nQ",  # C14
-    "UCYNmQ9W-0CYoW8a4thzxB0g",  # ישראל היום
-    "UCpSSzrovhI4fA2PQNItecUA",  # ynet
-    "UCDqXTwewuU7YkmrpCousIIg",  # GLZ Radio
-    "UCpjNXONNE-JUz7QACB1Cgcw",  # ערוץ כנסת 99
-    "UCOyYs3ZtsGMmt3L5eaywsXA",  # רשת 13
-    "UCisowXt5wZkp2sR3rFh9lnQ",  # i24NEWS עברית
-    "UCMw0hN39IPLXbHDknSLM04A",  # ערוץ 10
-    "UC_8c9z45ij9CUOUp14xz-dA",  # מעריב
-    "UCnl6VjqWdAIqbuhPb7XR7LA",  # Calcalist
-    "UCnX_m_iaFUvIjGSZ1K1fsAA",  # Globes
-    "UCDJ6HHS5wkNaSREumdJRYhg",  # כאן דיגיטל
-    "UCdURFUatW3GUF_0k1F0tcxA",  # ערוץ 7
-    "UCKK1JzwJzAVVJToQ4ezjDtg",  # כיכר השבת
-    "UCT_fHXxrIlPq6UEz4b64J6g",  # סרוגים
-    "UCW4jrUdKsLeZ42v0oonhMXA",  # 103fm
-    "UCmDmEyDk1hIz60_YgFwpkJw",  # עדכוני צה״ל
-    "UCL_ch4us9Gnx9H5uw8iBFKw",  # שב״כ
-    "UCJboXXfoy9Ik4MKU9cpA-Uw",  # Haaretz
-    "UC5KbmHkBV59FzJ-Dr5wfrKg",  # קשת 12
-    "UCZH1ZFHSLSZEh_Ek2L-vrgA",  # החדשות N12
-    "UC_pnbWCKZ4TJaMAYiX1FfbQ",  # INSS
-    "UC4elaDPpw25TipG2U33paLA",  # The Knesset
-    "UCKqFqiCe1dCUxRe0_YNZ6gg",  # כאן 11
-}
-
-TIER1_YT_NAME_FRAGMENTS = (
-    "c14", "ערוץ 7", "ערוץ כנסת", "i24news", "כאן", "ynet", "חדשות 13",
-    "רשת 13", "103fm", "כיכר השבת", "the knesset", "מעריב", "themarker",
-    "כלכליסט", "גלובס", "הארץ", "haaretz", "ישראל היום", "גלצ", "רשת 13",
-    "סרוגים", "kan", "חדשות 12", "n12",
-)
-
 # Hebrew niqqud / cantillation
 _NIQQUD_RE = re.compile(r"[\u0591-\u05C7]")
 _URL_RE = re.compile(r"https?://\S+|www\.\S+", re.I)
@@ -151,7 +113,7 @@ STOPWORDS = {
     "הוא", "היא", "וכן", "אף", "עלול", "יכול", "צריך", "רוצה",
     # English / platform boilerplate
     "https", "http", "twitter", "facebook", "instagram", "tiktok",
-    "telegram", "whatsapp", "youtube", "yt", "www", "com", "html", "the",
+    "telegram", "whatsapp", "www", "com", "html", "the",
     "and", "for", "from", "with",
     # Persian function words (for translated headlines)
     "از", "به", "در", "که", "این", "آن", "با", "برای", "را", "می", "های",
@@ -161,7 +123,7 @@ STOPWORDS = {
 
 STOPWORDS |= FILLER_WORDS | SOURCE_WORDS
 
-# outlet promo boilerplate inside YouTube descriptions — cut everything from the
+# outlet promo boilerplate inside post descriptions — cut everything from the
 # first marker onward before tokenizing.
 _PROMO_RE = re.compile(
     r"(C14\s*\|\s*ערוץ החדשות"
@@ -346,14 +308,7 @@ def authority_score(item: Dict[str, Any]) -> int:
     sources_x.json (or the file is unreadable).
     """
     st = str(item.get("source_type") or "")
-    if st == "youtube":
-        cid = str(item.get("channel_id") or "")
-        name = str(item.get("source_name") or "").lower()
-        if cid in TIER1_YT_CHANNEL_IDS:
-            return 3
-        for frag in TIER1_YT_NAME_FRAGMENTS:
-            if frag in name:
-                return 3
+    if st != "x":
         return 1
     handle = x_handle(item)
     tier = _tier_lookup_from_sources_x().get(handle)
@@ -405,8 +360,6 @@ def winner_key(item: Dict[str, Any]) -> Tuple:
 
 
 def same_source_key(item: Dict[str, Any]) -> str:
-    if str(item.get("source_type") or "") == "youtube":
-        return "yt:" + str(item.get("channel_id") or item.get("source_name") or "")
     return "x:" + x_handle(item)
 
 

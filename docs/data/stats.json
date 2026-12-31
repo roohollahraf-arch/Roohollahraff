@@ -5,13 +5,12 @@
  "last_successful_run_utc": "2026-12-31T17:17:08+00:00",
  "last_successful_run_tehran": "2026-12-31T20:47:08+03:30",
  "duration_seconds": 152.23,
- "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
- "total_items": 500,
- "new_items_this_run": 25,
+ "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
+ "total_items": 402,
+ "new_items_this_run": 0,
  "fetched_items_this_run": 886,
  "by_source_type": {
-  "x": 402,
-  "youtube": 98
+  "x": 402
  },
  "by_category": {
   "internal": 311,
@@ -46,8 +45,7 @@
    "intel": 13
   },
   "by_source_type": {
-   "x": 314,
-   "youtube": 74
+   "x": 314
   }
  },
  "sources": {
@@ -55,15 +53,10 @@
   "ok": 44,
   "failed": 0,
   "by_kind_ok": {
-   "youtube": 27,
-   "youtube_search": 16,
    "x_api": 0,
    "x_twikit": 1
   },
-  "by_kind_configured": {
-   "youtube": 27,
-   "youtube_search": 16
-  },
+  "by_kind_configured": {},
   "errors": []
  },
  "x_accounts_total": 163,
@@ -177,11 +170,10 @@
   "errors": []
  },
  "honesty_notes_fa": [
-  "این پروژه فقط ایکس و یوتیوب را رصد می‌کند؛ هیچ RSS خبری، Google News یا تلگرامی وجود ندارد.",
-  "بدون X_BEARER_TOKEN، جمع‌آوری مستقیم از X API انجام نمی‌شود و لایهٔ رایگان موتور جست‌وجو تأخیر/پوشش ناقص دارد و ممکن است مسدود شود؛ همهٔ 163 حساب واقعی ایکس برای باز کردن دستی و جست‌وجوی ویدئو در اپ موجودند.",
-  "بررسی محتوای داخل ویدئو انجام نمی‌شود؛ خلاصه و ترجمه بر اساس عنوان و توضیحات است (وضعیت بررسی: «بررسی براساس توضیحات و عنوان ویدئو»).",
+  "این پروژه فقط ایکس (X) را رصد می‌کند؛ هیچ RSS خبری، Google News یا تلگرامی وجود ندارد.",
+  "بدون X_BEARER_TOKEN، جمع‌آوری مستقیم از X API انجام نمی‌شود و لایهٔ رایگان موتور جست‌وجو تأخیر/پوشش ناقص دارد و ممکن است مسدود شود؛ همهٔ حساب‌های واقعی ایکس برای باز کردن دستی و جست‌وجوی ویدئو در اپ موجودند.",
+  "بررسی محتوای داخل ویدئو انجام نمی‌شود؛ خلاصه و ترجمه بر اساس عنوان و توضیحات است (وضعیت بررسی: «بررسی براساس عنوان و توضیحات»).",
   "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، GEMINI_API_KEY یا GROQ_API_KEY رایگان را در GitHub Secrets بگذارید.",
-  "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
  "seen_ids_total": 4192,
@@ -192,16 +184,14 @@
   "clusters_merged": 22,
   "cross_platform_clusters": 11,
   "removed_by_source_type": {
-   "x": 12,
-   "youtube": 15
+   "x": 12
   },
-  "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس و یوتیوب: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
+  "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
  "candidate_sources_summary": {
   "total_tracked": 200,
   "recommended_count": 52,
   "x_recommended_count": 52,
-  "youtube_recommended_count": 0,
   "watching_count": 148,
   "promotion_threshold": 3,
   "top_recommended": [
@@ -4127,31 +4117,6 @@
     "status": "watching"
    },
    {
-    "source_type": "youtube",
-    "key": "yt:UCYoV_0_pfTJVyI-GtlGa7Sg",
-    "handle_or_id": "UCYoV_0_pfTJVyI-GtlGa7Sg",
-    "name": "secret operations || מבצעים סודיים",
-    "url": "https://www.youtube.com/channel/UCYoV_0_pfTJVyI-GtlGa7Sg",
-    "item_ids": [
-     "yt_f929a938d309bcc3"
-    ],
-    "item_id_hashes": [
-     "585face020b2bee6"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "intel": 1
-    },
-    "first_seen_at": "2026-12-29T20:35:40+00:00",
-    "last_seen_at": "2026-12-29T20:35:40+00:00",
-    "sample_title_fa": "فایل 054 - عملیات \"دستگاه های رادیویی\" 2024، موساد",
-    "sample_url": "https://www.youtube.com/watch?v=h3L50iy6DUs",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
     "source_type": "x",
     "key": "x:yechiel_pepper",
     "handle_or_id": "yechiel_pepper",
@@ -4198,56 +4163,6 @@
     "last_seen_at": "2026-12-29T18:40:17+00:00",
     "sample_title_fa": "فرماندهی مرکزی ارتش آمریکا اعلام کرد که صبح زود یک شناور بدون سرنشین سپاه پاسداران را که از سواحل ایران خارج شده بود و مظنون به مین گذاری بود، در یک حمله دقیق منهدم کرد.",
     "sample_url": "https://x.com/iran_news9/status/2137843733060063383",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "youtube",
-    "key": "yt:UCYIGTBBUygIUIk-EXVLUB3Q",
-    "handle_or_id": "UCYIGTBBUygIUIk-EXVLUB3Q",
-    "name": "AI1",
-    "url": "https://www.youtube.com/channel/UCYIGTBBUygIUIk-EXVLUB3Q",
-    "item_ids": [
-     "yt_6ef9c73827156ac4"
-    ],
-    "item_id_hashes": [
-     "865d4fa3a066adeb"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-29T18:40:17+00:00",
-    "sample_title_fa": "موجی از حملات اسرائیل به دره لبنان، یک روز پس از ترور رئیس ستاد حزب الله",
-    "sample_url": "https://www.youtube.com/watch?v=odbkN7RM_gg",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "youtube",
-    "key": "yt:UCbVdaroYT9-YdKTrlN8rqkQ",
-    "handle_or_id": "UCbVdaroYT9-YdKTrlN8rqkQ",
-    "name": "Contento Now נתנאל סמריק",
-    "url": "https://www.youtube.com/channel/UCbVdaroYT9-YdKTrlN8rqkQ",
-    "item_ids": [
-     "yt_13ad5a870f1b64a8"
-    ],
-    "item_id_hashes": [
-     "4779629857594344"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "expose": 1
-    },
-    "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-29T18:40:17+00:00",
-    "sample_title_fa": "رئیس سابق موساد: چرا به میدان رفتم • ناتانیل اسماریک کنتنتو انتشارات",
-    "sample_url": "https://www.youtube.com/watch?v=4S4Y10d5lyU",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -4402,31 +4317,6 @@
     "status": "watching"
    },
    {
-    "source_type": "youtube",
-    "key": "yt:UCTxZFdjuHEUIxLlZlFPUSZg",
-    "handle_or_id": "UCTxZFdjuHEUIxLlZlFPUSZg",
-    "name": "Israel Chronicle",
-    "url": "https://www.youtube.com/channel/UCTxZFdjuHEUIxLlZlFPUSZg",
-    "item_ids": [
-     "yt_e79cce8a979679db"
-    ],
-    "item_id_hashes": [
-     "2e9be245f99e3c3c"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T12:45:20+00:00",
-    "last_seen_at": "2026-12-29T12:45:20+00:00",
-    "sample_title_fa": "آیزنکوت از نتانیاهو خواست تظاهرات را آرام کند: 342 زخمی شدند و شین بت دست ایران را تشخیص داد.",
-    "sample_url": "https://www.youtube.com/watch?v=tY1PrYpSEZ4",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
     "source_type": "x",
     "key": "x:yarivop",
     "handle_or_id": "yarivop",
@@ -4498,31 +4388,6 @@
     "last_seen_at": "2026-12-29T09:44:27+00:00",
     "sample_title_fa": "هیچ محدودیتی برای تحریک وجود ندارد: یانون ماگال اعضای کنست را با تروریست های نوا مقایسه می کند. او فقط فراموش کرد که تروریست هایی که در هفتم اکتبر ما را به قتل رساندند، تجاوز کردند و قتل عام کردند، توسط حامی او، بنیامین - حماس یک دارایی است",
     "sample_url": "https://x.com/ZerMoran/status/2137845052671963449",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "youtube",
-    "key": "yt:UC1yBKRuGpC1tSM73A0ZjYjQ",
-    "handle_or_id": "UC1yBKRuGpC1tSM73A0ZjYjQ",
-    "name": "The Young Turks",
-    "url": "https://www.youtube.com/channel/UC1yBKRuGpC1tSM73A0ZjYjQ",
-    "item_ids": [
-     "yt_ed8e4a844cf067ad"
-    ],
-    "item_id_hashes": [
-     "2feb36e022eb42c8"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T08:46:24+00:00",
-    "last_seen_at": "2026-12-29T08:46:24+00:00",
-    "sample_title_fa": "اسرائیل دور دیگری از حملات خود را در لبنان آغاز کرد",
-    "sample_url": "https://www.youtube.com/watch?v=ke1MnPTG84c",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -4623,31 +4488,6 @@
     "last_seen_at": "2026-12-29T07:48:22+00:00",
     "sample_title_fa": "دستیابی به پدیده هایی مانند جنگ داخلی امکان پذیر است.",
     "sample_url": "https://x.com/UnxeptableD/status/2137132265796931851",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "youtube",
-    "key": "yt:UCSkVNIwAb84SlKI0rdT022g",
-    "handle_or_id": "UCSkVNIwAb84SlKI0rdT022g",
-    "name": "שם קוד",
-    "url": "https://www.youtube.com/channel/UCSkVNIwAb84SlKI0rdT022g",
-    "item_ids": [
-     "yt_39a7020232b3c3ce"
-    ],
-    "item_id_hashes": [
-     "6047d1cf22bc7c3b"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "intel": 1
-    },
-    "first_seen_at": "2026-12-29T07:48:22+00:00",
-    "last_seen_at": "2026-12-29T07:48:22+00:00",
-    "sample_title_fa": "عملیات الماس: چگونه موساد یک جت جنگنده را از عراق دزدید",
-    "sample_url": "https://www.youtube.com/watch?v=PyLjotnvI5I",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -4998,281 +4838,6 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "هانا آیزنکوت آمد تا نتانیاهو را از بالفور بیرون کند",
     "sample_url": "https://x.com/yiftachsam/status/2137643805264285962",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "youtube",
-    "key": "yt:UC5UAME1br_y0esQ6QPR928A",
-    "handle_or_id": "UC5UAME1br_y0esQ6QPR928A",
-    "name": "Einat Meyron Cyber Resilience",
-    "url": "https://www.youtube.com/channel/UC5UAME1br_y0esQ6QPR928A",
-    "item_ids": [
-     "yt_95fb832b1eee1cd9"
-    ],
-    "item_id_hashes": [
-     "c9cc4eeac84ef093"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "cyber": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "اسرائیل و سراسر جهان تنها در این هفته با ده ها حمله سایبری روبرو هستند.",
-    "sample_url": "https://www.youtube.com/watch?v=BpuPVW5VVqY",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "youtube",
-    "key": "yt:UCKdw0M24kMBgROg0O4tx5nA",
-    "handle_or_id": "UCKdw0M24kMBgROg0O4tx5nA",
-    "name": "עידית בר Idit Bar",
-    "url": "https://www.youtube.com/channel/UCKdw0M24kMBgROg0O4tx5nA",
-    "item_ids": [
-     "yt_983e57ed32c83a68"
-    ],
-    "item_id_hashes": [
-     "81517d434489c1b1"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "کلیدها در تهران: واکنش حزب الله به ترور ابوعیسی رئیس ستاد کل ارتش",
-    "sample_url": "https://www.youtube.com/watch?v=j1Q2Sbmon94",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "youtube",
-    "key": "yt:UCMWy2YQ0br3rmNcfIFmtQhw",
-    "handle_or_id": "UCMWy2YQ0br3rmNcfIFmtQhw",
-    "name": "Elirandahan1",
-    "url": "https://www.youtube.com/channel/UCMWy2YQ0br3rmNcfIFmtQhw",
-    "item_ids": [
-     "yt_3f307cff2cd9b96d"
-    ],
-    "item_id_hashes": [
-     "b6ff75ca1e188630"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "expose": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "خشونت پلیس؟ افشای اختصاصی: جراحات فعال 19 ساله دست راستی که در پشت صحنه دستگیر شد",
-    "sample_url": "https://www.youtube.com/watch?v=QvFOoeBqPWY",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "youtube",
-    "key": "yt:UCUc1SFhl5CD25j_sBX0rY7w",
-    "handle_or_id": "UCUc1SFhl5CD25j_sBX0rY7w",
-    "name": "פרויקט 001",
-    "url": "https://www.youtube.com/channel/UCUc1SFhl5CD25j_sBX0rY7w",
-    "item_ids": [
-     "yt_f26f65b0da8694f0"
-    ],
-    "item_id_hashes": [
-     "8949ff8ad731da06"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "intel": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "گره | سلاح مخفی دنیای جاسوسی: چگونه زنان به مکان هایی می رسند که هیچ مردی نمی تواند؟ - کاشته شده",
-    "sample_url": "https://www.youtube.com/watch?v=SoEqCElJfts",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "youtube",
-    "key": "yt:UCXhkKZZx9tcw4QgQgncvllA",
-    "handle_or_id": "UCXhkKZZx9tcw4QgQgncvllA",
-    "name": "Vital Cyber News",
-    "url": "https://www.youtube.com/channel/UCXhkKZZx9tcw4QgQgncvllA",
-    "item_ids": [
-     "yt_17367c5bd82cad63"
-    ],
-    "item_id_hashes": [
-     "28ec0ea7fd8b0be0"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "cyber": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "جدید به Vital Cyber ​​News - Weekly Cyber ​​Roundup Video Edition | سایبری که برای همه مناسب است",
-    "sample_url": "https://www.youtube.com/watch?v=7rUUCfYNgag",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "youtube",
-    "key": "yt:UCYCSo8fmQrcqBVRTpO4KNJQ",
-    "handle_or_id": "UCYCSo8fmQrcqBVRTpO4KNJQ",
-    "name": "WEB-A | נגישות דיגיטלית והגנת הפרטיות",
-    "url": "https://www.youtube.com/channel/UCYCSo8fmQrcqBVRTpO4KNJQ",
-    "item_ids": [
-     "yt_9298a6fd62c30751"
-    ],
-    "item_id_hashes": [
-     "e6796f56c029d4c0"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "cyber": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "5 گام ساده که از نفوذ سایبری بعدی در تجارت شما جلوگیری می کند (قبل از اینکه خیلی دیر شود!)",
-    "sample_url": "https://www.youtube.com/watch?v=it-Ia4tPIPo",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "youtube",
-    "key": "yt:UCdaSzHHdW1Wkdp0vxQX_0mg",
-    "handle_or_id": "UCdaSzHHdW1Wkdp0vxQX_0mg",
-    "name": "היה ונברא",
-    "url": "https://www.youtube.com/channel/UCdaSzHHdW1Wkdp0vxQX_0mg",
-    "item_ids": [
-     "yt_7140d47c48418c2e"
-    ],
-    "item_id_hashes": [
-     "d75303fc4af0e0c6"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "iran": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "تروری که ایران را تکان داد: پدر برنامه هسته ای اینگونه حذف شد",
-    "sample_url": "https://www.youtube.com/watch?v=d9lCrUsRbPQ",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "youtube",
-    "key": "yt:UCffh2aFa57g72HoAnPNdmcA",
-    "handle_or_id": "UCffh2aFa57g72HoAnPNdmcA",
-    "name": "Theater Brief Daily",
-    "url": "https://www.youtube.com/channel/UCffh2aFa57g72HoAnPNdmcA",
-    "item_ids": [
-     "yt_8c859f3e7e1d9ef0"
-    ],
-    "item_id_hashes": [
-     "52842fdf7ebb7d5b"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "موشک های زمین به زمین حوثی ها بر غزه: آنچه می دانیم",
-    "sample_url": "https://www.youtube.com/watch?v=Lb0BfdAcqkc",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "youtube",
-    "key": "yt:UCls_moQRw3PjwqqwYxkp94Q",
-    "handle_or_id": "UCls_moQRw3PjwqqwYxkp94Q",
-    "name": "ינון מגל Yinon Magal",
-    "url": "https://www.youtube.com/channel/UCls_moQRw3PjwqqwYxkp94Q",
-    "item_ids": [
-     "yt_bbbeb6d88f6bb19c"
-    ],
-    "item_id_hashes": [
-     "40820ed9eef01675"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "intel": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "داستان شگفت انگیز بن کاسپیت در مورد رئیس موساد گادی بارنیا که تقریبا گریه کرد",
-    "sample_url": "https://www.youtube.com/watch?v=RSEZJzGFI-g",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "youtube",
-    "key": "yt:UCrrXvYmau-9oMA6XJKZS2fQ",
-    "handle_or_id": "UCrrXvYmau-9oMA6XJKZS2fQ",
-    "name": "DWS News",
-    "url": "https://www.youtube.com/channel/UCrrXvYmau-9oMA6XJKZS2fQ",
-    "item_ids": [
-     "yt_450b94f59dc5421d"
-    ],
-    "item_id_hashes": [
-     "1e7fa1ab7a70f5a8"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "فلش خبری: حزب الله در حال برگزاری مراسم تشییع جنازه فرمانده کشته شده در حمله اسرائیل در لبنان AH24",
-    "sample_url": "https://www.youtube.com/watch?v=bPRGmgUoQnI",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "youtube",
-    "key": "yt:UCxJbmbgAozco82Tm56vINfQ",
-    "handle_or_id": "UCxJbmbgAozco82Tm56vINfQ",
-    "name": "Think Media | Adam Atias",
-    "url": "https://www.youtube.com/channel/UCxJbmbgAozco82Tm56vINfQ",
-    "item_ids": [
-     "yt_e5386966dd764233"
-    ],
-    "item_id_hashes": [
-     "5cf50a8e90e8f934"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "cyber": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "همه گیری سایبری | حمله سایبری که همه برای آن آماده می شوند: در سال 2027 چه چیزی در انتظار ما است؟",
-    "sample_url": "https://www.youtube.com/watch?v=IQHihb62eNc",
     "sample_priority": "critical",
     "status": "watching"
    },

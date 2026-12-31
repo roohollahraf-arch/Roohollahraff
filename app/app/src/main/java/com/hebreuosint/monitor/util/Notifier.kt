@@ -53,14 +53,14 @@ object Notifier {
         val faCount = TimeFormat.toFaDigits(count.toString())
         val notif = NotificationCompat.Builder(context, CHANNEL_ID)
             .setSmallIcon(R.drawable.ic_stat_alert)
-            .setContentTitle("🔴 $faCount مورد فوری جدید — رصد عبری · ایکس و یوتیوب")
+            .setContentTitle("🔴 $faCount مورد فوری جدید — رصد عبری · ایکس")
             .setContentText(
                 firstTitleFa?.takeIf { it.isNotBlank() }?.take(120)
-                    ?: "موارد فوری تازه در فید ایکس و یوتیوب دریافت شد"
+                    ?: "موارد فوری تازه در فید ایکس دریافت شد"
             )
             .setStyle(androidx.core.app.NotificationCompat.BigTextStyle().bigText(
                 firstTitleFa?.takeIf { it.isNotBlank() }?.take(240)
-                    ?: "موارد فوری تازه در فید ایکس و یوتیوب دریافت شد"
+                    ?: "موارد فوری تازه در فید ایکس دریافت شد"
             ))
             .setPriority(NotificationCompat.PRIORITY_HIGH)
             .setAutoCancel(true)

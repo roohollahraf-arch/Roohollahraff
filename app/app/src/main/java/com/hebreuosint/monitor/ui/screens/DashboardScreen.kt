@@ -71,7 +71,6 @@ fun DashboardScreen(
     val highCount = remember(items) { items.count { it.priority == Priorities.HIGH } }
     val mediumCount = remember(items) { items.count { it.priority == Priorities.MEDIUM } }
     val supplementalCount = remember(items) { items.count { it.priority == Priorities.SUPPLEMENTAL } }
-    val youtubeCount = remember(items) { items.count { it.sourceType == SourceTypes.YOUTUBE } }
     val xCount = remember(items) { items.count { it.sourceType == SourceTypes.X } }
     val translatedCount = remember(items) { items.count { it.translationSource != "untranslated" } }
     val aiTranslatedCount = remember(items) { items.count { it.translationSource == "gemini" || it.translationSource == "groq" } }
@@ -101,7 +100,7 @@ fun DashboardScreen(
             Row(verticalAlignment = Alignment.CenterVertically) {
                 ScreenHeader(
                     title = "داشبورد رصد عبری",
-                    subtitle = "رصد شبانه‌روزی ویدئوهای عبری‌زبان — فقط ایکس و یوتیوب",
+                    subtitle = "رصد شبانه‌روزی ویدئوهای عبری‌زبان — فقط ایکس",
                     modifier = Modifier.weight(1f),
                 )
                 IconButton(onClick = onRefresh, enabled = !syncing) {
@@ -192,15 +191,15 @@ fun DashboardScreen(
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
                 StatBox(
-                    value = fa.toFaDigits(youtubeCount.toString()),
-                    label = "یوتیوب",
-                    accent = Secondary,
-                    modifier = Modifier.weight(1f),
-                )
-                StatBox(
                     value = fa.toFaDigits(xCount.toString()),
                     label = "ایکس",
                     accent = Primary,
+                    modifier = Modifier.weight(1f),
+                )
+                StatBox(
+                    value = fa.toFaDigits(criticalCount.toString()),
+                    label = "🔴 فوری",
+                    accent = Critical,
                     modifier = Modifier.weight(1f),
                 )
                 StatBox(
@@ -245,7 +244,7 @@ fun DashboardScreen(
                 }
                 Spacer(Modifier.height(10.dp))
                 Text(
-                    text = "منابع: یوتیوب ${fa.toFaDigits(youtubeCount.toString())} • ایکس ${fa.toFaDigits(xCount.toString())} (هیچ منبع خبری غیر از این دو وجود ندارد)",
+                    text = "منابع: ایکس ${fa.toFaDigits(xCount.toString())} (تنها منبع این برنامه)",
                     color = TextSecondary,
                     fontSize = 11.sp,
                 )
@@ -303,7 +302,6 @@ fun DashboardScreen(
                 Spacer(Modifier.height(8.dp))
                 LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     item { SelectChip("🔴 فقط فوری", false, { onQuickFilter(Priorities.CRITICAL, null, null) }) }
-                    item { SelectChip("🎬 یوتیوب", false, { onQuickFilter(null, SourceTypes.YOUTUBE, null) }) }
                     item { SelectChip("✖ ایکس", false, { onQuickFilter(null, SourceTypes.X, null) }) }
                     item { SelectChip("📰 همه موارد", false, { onQuickFilter(null, null, null) }) }
                 }

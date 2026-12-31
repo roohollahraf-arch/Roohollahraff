@@ -75,7 +75,7 @@ fun FeedScreen(
         Column(modifier = Modifier.padding(horizontal = 16.dp)) {
             ScreenHeader(
                 title = "فید اخبار",
-                subtitle = "آرشیو زندهٔ ${TimeFormat.toFaDigits(items.size.toString())} مورد از ایکس و یوتیوب؛ ترجمهٔ فارسی در صدر هر کارت",
+                subtitle = "آرشیو زندهٔ ${TimeFormat.toFaDigits(items.size.toString())} مورد از ایکس؛ ترجمهٔ فارسی در صدر هر کارت",
             )
             OutlinedTextField(
                 value = query,

@@ -51,7 +51,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.hebreuosint.monitor.data.Categories
 import com.hebreuosint.monitor.data.XAccount
-import com.hebreuosint.monitor.data.YouTubeChannel
 import com.hebreuosint.monitor.ui.components.ScreenHeader
 import com.hebreuosint.monitor.ui.components.SectionCard
 import com.hebreuosint.monitor.ui.components.SelectChip
@@ -70,7 +69,6 @@ import com.hebreuosint.monitor.util.TimeFormat
 @Composable
 fun SourcesScreen(
     accounts: List<XAccount>,
-    youtubeChannels: List<YouTubeChannel>,
     feedUrl: String,
     onSaveFeedUrl: (String) -> Unit,
     autoSync: Boolean,
@@ -85,22 +83,20 @@ fun SourcesScreen(
     onRefresh: () -> Unit,
     onLoadBundled: () -> Unit,
 ) {
-    var section by rememberSaveable { mutableStateOf(0) } // 0 = youtube, 1 = x accounts, 2 = settings
+    var section by rememberSaveable { mutableStateOf(0) } // 0 = x accounts, 1 = settings
 
     Column(modifier = Modifier.fillMaxSize().padding(horizontal = 16.dp)) {
         ScreenHeader(
             title = "منابع و تنظیمات",
-            subtitle = "بانک ${TimeFormat.toFaDigits(youtubeChannels.size.toString())} کانال یوتیوب + ${TimeFormat.toFaDigits(accounts.size.toString())} حساب واقعی ایکس — فقط همین دو منبع",
+            subtitle = "بانک ${TimeFormat.toFaDigits(accounts.size.toString())} حساب واقعی ایکس — تنها منبع این برنامه",
         )
         LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            item { SelectChip("کانال‌های یوتیوب (${TimeFormat.toFaDigits(youtubeChannels.size.toString())})", section == 0, { section = 0 }) }
-            item { SelectChip("حساب‌های ایکس (${TimeFormat.toFaDigits(accounts.size.toString())})", section == 1, { section = 1 }) }
-            item { SelectChip("تنظیمات و آرشیو", section == 2, { section = 2 }) }
+            item { SelectChip("حساب‌های ایکس (${TimeFormat.toFaDigits(accounts.size.toString())})", section == 0, { section = 0 }) }
+            item { SelectChip("تنظیمات و آرشیو", section == 1, { section = 1 }) }
         }
         Spacer(Modifier.height(8.dp))
         when (section) {
-            0 -> YouTubeSection(channels = youtubeChannels, modifier = Modifier.weight(1f))
-            1 -> XAccountsSection(accounts = accounts, modifier = Modifier.weight(1f))
+            0 -> XAccountsSection(accounts = accounts, modifier = Modifier.weight(1f))
             else -> SettingsSection(
                 feedUrl = feedUrl,
                 onSaveFeedUrl = onSaveFeedUrl,
@@ -117,134 +113,6 @@ fun SourcesScreen(
                 onLoadBundled = onLoadBundled,
                 modifier = Modifier.weight(1f),
             )
-        }
-    }
-}
-
-@Composable
-private fun YouTubeSection(channels: List<YouTubeChannel>, modifier: Modifier = Modifier) {
-    var query by rememberSaveable { mutableStateOf("") }
-    var category by rememberSaveable { mutableStateOf("all") }
-
-    val filtered = remember(channels, query, category) {
-        val q = query.trim().lowercase()
-        channels.filter { ch ->
-            val matchCat = category == "all" || ch.category == category
-            val matchQuery = q.isEmpty() ||
-                ch.name.lowercase().contains(q) ||
-                ch.nameFa.lowercase().contains(q) ||
-                ch.handle.lowercase().contains(q) ||
-                ch.focusFa.lowercase().contains(q)
-            matchCat && matchQuery
-        }
-    }
-
-    Column(modifier = modifier) {
-        OutlinedTextField(
-            value = query,
-            onValueChange = { query = it },
-            singleLine = true,
-            placeholder = { Text("جستجو در نام کانال، شناسه یا حوزهٔ پوشش…", fontSize = 13.sp) },
-            leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null, tint = TextSecondary) },
-            modifier = Modifier.fillMaxWidth(),
-            shape = RoundedCornerShape(14.dp),
-            textStyle = TextStyle(fontSize = 13.sp, color = TextPrimary),
-            colors = OutlinedTextFieldDefaults.colors(
-                focusedBorderColor = Primary,
-                unfocusedBorderColor = Outline,
-                cursorColor = Primary,
-                focusedContainerColor = Surface,
-                unfocusedContainerColor = Surface,
-                focusedPlaceholderColor = TextSecondary,
-                unfocusedPlaceholderColor = TextSecondary,
-            ),
-        )
-        Spacer(Modifier.height(6.dp))
-        LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            item { SelectChip("همه محورها", category == "all", { category = "all" }) }
-            Categories.labels.forEach { (cid, _) ->
-                item(key = "yt_cat_$cid") {
-                    SelectChip(Categories.shortLabel(cid), category == cid, { category = cid })
-                }
-            }
-        }
-        Spacer(Modifier.height(6.dp))
-        Text(
-            text = "${TimeFormat.toFaDigits(filtered.size.toString())} کانال از ${TimeFormat.toFaDigits(channels.size.toString())} کانال تأییدشدهٔ عبری‌زبان یوتیوب (RSS رسمی، تست‌شده)",
-            color = TextSecondary,
-            fontSize = 11.sp,
-        )
-        Spacer(Modifier.height(4.dp))
-        LazyColumn(
-            modifier = Modifier.fillMaxSize(),
-            contentPadding = PaddingValues(bottom = 24.dp),
-            verticalArrangement = Arrangement.spacedBy(10.dp),
-        ) {
-            items(filtered, key = { "yt_${it.channelId}" }) { ch ->
-                YouTubeChannelCard(ch)
-            }
-        }
-    }
-}
-
-@Composable
-private fun YouTubeChannelCard(ch: YouTubeChannel) {
-    val context = LocalContext.current
-    Column(
-        modifier = Modifier
-            .fillMaxWidth()
-            .clip(RoundedCornerShape(14.dp))
-            .background(Surface)
-            .border(1.dp, Outline, RoundedCornerShape(14.dp))
-            .padding(12.dp)
-    ) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Column(modifier = Modifier.weight(1f)) {
-                Text(text = ch.nameFa.ifBlank { ch.name }, color = TextPrimary, fontSize = 14.sp, fontWeight = FontWeight.Bold)
-                Text(text = ch.name, color = TextSecondary, fontSize = 11.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
-            }
-            Box {
-                Text(
-                    text = Categories.shortLabel(ch.category),
-                    color = Primary,
-                    fontSize = 10.sp,
-                    fontWeight = FontWeight.Bold,
-                    modifier = Modifier
-                        .clip(RoundedCornerShape(6.dp))
-                        .background(Primary.copy(alpha = 0.14f))
-                        .padding(horizontal = 8.dp, vertical = 3.dp),
-                )
-            }
-        }
-        if (ch.focusFa.isNotBlank()) {
-            Spacer(Modifier.height(5.dp))
-            Text(text = "حوزهٔ پوشش: ${ch.focusFa}", color = TextPrimary, fontSize = 12.sp, lineHeight = 18.sp)
-        }
-        Spacer(Modifier.height(4.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            if (ch.handle.isNotBlank()) Pill(text = ch.handle)
-            if (ch.channelId.isNotBlank()) Pill(text = ch.channelId)
-        }
-        Spacer(Modifier.height(8.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Box(
-                modifier = Modifier
-                    .clip(RoundedCornerShape(8.dp))
-                    .background(Primary.copy(alpha = 0.18f))
-                    .clickable { Intents.openUrl(context, ch.url) }
-                    .padding(horizontal = 12.dp, vertical = 6.dp)
-            ) {
-                Text(text = "باز کردن کانال در یوتیوب", color = Primary, fontSize = 12.sp, fontWeight = FontWeight.Bold)
-            }
-            Box(
-                modifier = Modifier
-                    .clip(RoundedCornerShape(8.dp))
-                    .background(SurfaceVariant)
-                    .clickable { Intents.openUrl(context, ch.url.trimEnd('/') + "/videos") }
-                    .padding(horizontal = 12.dp, vertical = 6.dp)
-            ) {
-                Text(text = "همهٔ ویدیوهای کانال", color = TextPrimary, fontSize = 12.sp)
-            }
         }
     }
 }
@@ -563,8 +431,8 @@ private fun SettingsSection(
             Text("یادداشت صادقانه دربارهٔ ایکس (X)", color = TextPrimary, fontSize = 14.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(6.dp))
             Text(
-                text = "این برنامه فقط ایکس و یوتیوب را رصد می‌کند؛ هیچ RSS خبری، Google News یا تلگرامی وجود ندارد. " +
-                    "جمع‌آوری خودکار مستقیم از ایکس فقط با توکن رسمی X API v2 (متغیر مخفی X_BEARER_TOKEN) انجام می‌شود؛ بدون توکن، جمع‌آور لایهٔ رایگان موتور جست‌وجوی عمومی (DuckDuckGo/Bing) را برای یافتن لینک‌های ویدئویی x.com امتحان می‌کند که نمایهٔ ناقص و تأخیری دارد و ممکن است مسدود شود. " +
+                text = "این برنامه فقط ایکس (X) را رصد می‌کند؛ هیچ RSS خبری، Google News یا تلگرامی وجود ندارد. " +
+                    "جمع‌آوری خودکار مستقیم از ایکس با لایهٔ twikit (متغیر مخفی X_COOKIES_JSON) و توکن رسمی X API v2 (متغیر مخفی X_BEARER_TOKEN) و لایهٔ رایگان موتور جست‌وجوی عمومی (DuckDuckGo/Bing) انجام می‌شود؛ بدون توکن و کوکی، لایهٔ موتور جست‌وجو نمایهٔ ناقص و تأخیری دارد و ممکن است مسدود شود. " +
                     "همهٔ ۱۶۳ حساب واقعی ایکس (۵۷ اولویت ۱ + ۱۰۶ اولویت ۲) در تب «حساب‌های ایکس» برای باز کردن دستی پروفایل و جست‌وجوی ویدئوهای همان حساب در اپ X در دسترس‌اند. " +
                     "محتوای داخل ویدئو تماشا نمی‌شود؛ خلاصه و ترجمه بر اساس عنوان و توضیحات است و وضعیت بررسی هر مورد صادقانه در کارت نوشته می‌شود.",
                 color = TextSecondary,

@@ -18,7 +18,6 @@ val Supplemental = Color(0xFF8A94A8)
 val Outline = Color(0xFF2B375C)
 val Success = Color(0xFF34D399)
 val AccentX = Color(0xFFE2E8F0)
-val AccentYoutube = Color(0xFFFF5252)
 
 fun priorityColor(priority: String): Color = when (priority) {
     "critical" -> Critical
@@ -27,8 +26,4 @@ fun priorityColor(priority: String): Color = when (priority) {
     else -> Supplemental
 }
 
-fun sourceTypeColor(sourceType: String): Color = when (sourceType) {
-    "youtube" -> AccentYoutube
-    "x" -> AccentX
-    else -> AccentX
-}
+fun sourceTypeColor(sourceType: String): Color = AccentX

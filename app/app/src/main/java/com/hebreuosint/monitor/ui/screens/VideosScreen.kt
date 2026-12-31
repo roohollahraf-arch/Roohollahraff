@@ -38,12 +38,10 @@ fun VideosScreen(
 ) {
     var filter by rememberSaveable { mutableStateOf("all") }
 
-    val videos = remember(items) { items.filter { it.isVideo || it.sourceType == SourceTypes.YOUTUBE } }
+    val videos = remember(items) { items.filter { it.isVideo || it.sourceType == SourceTypes.X } }
     val filtered = remember(videos, filter) {
         when (filter) {
             "critical" -> videos.filter { it.priority == Priorities.CRITICAL }
-            "youtube" -> videos.filter { it.sourceType == SourceTypes.YOUTUBE }
-            "x" -> videos.filter { it.sourceType == SourceTypes.X }
             "high" -> videos.filter { it.priority == Priorities.HIGH }
             else -> videos
         }
@@ -53,15 +51,13 @@ fun VideosScreen(
         Column(modifier = Modifier.padding(horizontal = 16.dp)) {
             ScreenHeader(
                 title = "ویدیوها",
-                subtitle = "ویدیوهای عبری‌زبان یوتیوب و ایکس با عنوان و خلاصهٔ فارسی؛ برای پخش یک لمس بزنید",
+                subtitle = "ویدیوهای عبری‌زبان ایکس با عنوان و خلاصهٔ فارسی؛ برای مشاهده یک لمس بزنید",
             )
             Spacer(Modifier.height(4.dp))
             LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 item { SelectChip("همه ویدیوها", filter == "all", { filter = "all" }) }
                 item { SelectChip("🔴 فوری", filter == "critical", { filter = "critical" }) }
                 item { SelectChip("🟠 بسیار مهم", filter == "high", { filter = "high" }) }
-                item { SelectChip("یوتیوب", filter == "youtube", { filter = "youtube" }) }
-                item { SelectChip("ایکس", filter == "x", { filter = "x" }) }
             }
             Spacer(Modifier.height(8.dp))
             Text(

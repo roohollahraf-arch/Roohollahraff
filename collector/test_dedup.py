@@ -35,24 +35,6 @@ def x_item(item_id, handle, *, title, summary="", priority="high", source_name=N
     }
 
 
-def yt_item(item_id, channel_id, name, *, title, summary="", priority="high",
-            published="2026-12-29T10:00:00+00:00", title_fa="عنوان یوتیوب"):
-    return {
-        "id": item_id,
-        "source_type": "youtube",
-        "source_name": name,
-        "channel_id": channel_id,
-        "url": f"https://www.youtube.com/watch?v={item_id}",
-        "priority": priority,
-        "title": title,
-        "summary": summary or title,
-        "title_fa": title_fa,
-        "note_fa": "یادداشت یوتیوب",
-        "published_at": published,
-        "first_seen_at": published,
-    }
-
-
 class TestNormalization(unittest.TestCase):
     def test_normalize_strips_urls_mentions_hashtags_niqqud_punctuation(self):
         raw = 'צפו🎥: "מִשְׁפָּט" עם @kann_news #חדשות https://t.co/abc123!'
@@ -120,51 +102,50 @@ class TestDuplicates(unittest.TestCase):
         kept, rep = dedup.dedupe_items(items)
         self.assertEqual(rep["removed"], 1)
 
-    def test_youtube_channel_suffix_dup(self):
+    def test_source_suffix_dup(self):
         items = [
-            yt_item("yt1", "UCKEImtWikw9usC1pl_9m1nQ", "C14", priority="supplemental",
-                    title="ריבונות במכירת חיסול: החוקים שמקדמות המפלגות הערביות ומסכנות את ישראל"),
-            yt_item("yt2", "UCKEImtWikw9usC1pl_9m1nQ", "C14", priority="supplemental",
-                    published="2026-12-29T14:58:00+00:00",
-                    title="ריבונות במכירת חיסול: החוקים שמקדמות המפלגות הערביות ומסכנות את ישראל | חדשות 14"),
+            x_item("1", "c14_news", priority="supplemental",
+                   title="ריבונות במכירת חיסול: החוקים שמקדמות המפלגות הערביות ומסכנות את ישראל"),
+            x_item("2", "c14_news", priority="supplemental",
+                   published="2026-12-29T14:58:00+00:00",
+                   title="ריבונות במכירת חיסול: החוקים שמקדמות המפלגות הערביות ומסכנות את ישראל | חדשות 14"),
         ]
         kept, rep = dedup.dedupe_items(items)
         self.assertEqual(rep["removed"], 1)
         self.assertEqual(len(kept), 1)
 
-    def test_youtube_boilerplate_does_not_glue_unrelated_videos(self):
+    def test_outlet_boilerplate_does_not_glue_unrelated_posts(self):
         promo = (" C14 | ערוץ החדשות של ישראל • הצטרפו אלינו עכשיו גם ב: אפליקציה ◄ https://onelink.to/x "
                  "פייסבוק טוויטר אינסטגרם טיקטוק ערוץ 14 גאה להציג טלוויזיה ערכית שחרטה על דגלה")
         items = [
-            yt_item("yt1", "UCKEImtWikw9usC1pl_9m1nQ", "C14", priority="supplemental",
-                    title="ריבונות במכירת חיסול: החוקים שמקדמות המפלגות הערביות ומסכנות את ישראל",
-                    summary="ריבונות במכירת חיסול | דנה ורון על חבילת החוקים" + promo),
-            yt_item("yt2", "UCKEImtWikw9usC1pl_9m1nQ", "C14", priority="supplemental",
-                    title="לא מוריד רגל מהגז: משרת הקבע המבוגר בצה\"ל מכין נהגי העתיד",
-                    summary="לא מוריד רגל מהגז: משרת הקבע המבוגר" + promo),
+            x_item("1", "c14_news", priority="supplemental",
+                   title="ריבונות במכירת חיסול: החוקים שמקדמות המפלגות הערביות ומסכנות את ישראל",
+                   summary="ריבונות במכירת חיסול | דנה ורון על חבילת החוקים" + promo),
+            x_item("2", "c14_news", priority="supplemental",
+                   title="לא מוריד רגל מהגז: משרת הקבע המבוגר בצה\"ל מכין נהגי העתיד",
+                   summary="לא מוריד רגל מהגז: משרת הקבע המבוגר" + promo),
         ]
         kept, rep = dedup.dedupe_items(items)
         self.assertEqual(rep["removed"], 0)  # unrelated stories stay separate
 
-    def test_cross_platform_x_youtube_dup(self):
+    def test_same_account_similar_repost_merges(self):
         headline = "עו\"ד עמית בכר תקף את חיילינו הגיבורים: \"אתם לא יהודים\" - והתנצל"
         items = [
             x_item("x1", "C14_news", title=headline, priority="high",
                    published="2026-12-29T06:01:00+00:00"),
-            yt_item("yt1", "UCKEImtWikw9usC1pl_9m1nQ", "C14", title=headline, priority="high",
-                    summary=headline + " צפו בקטע המלא מתוך תוכנית הבוקר"),
+            x_item("x2", "C14_news", title=headline, priority="high",
+                   summary=headline + " צפו בקטע המלא מתוך תוכנית הבוקר"),
         ]
         kept, rep = dedup.dedupe_items(items)
         self.assertEqual(rep["removed"], 1)
-        self.assertEqual(rep["cross_platform_clusters"], 1)
         self.assertEqual(len(kept), 1)
 
     def test_72h_window_keeps_old_recurring_item_separate(self):
         items = [
-            yt_item("yt1", "UCpjNXONNE-JUz7QACB1Cgcw", "ערוץ כנסת 99", priority="supplemental",
-                    title="שידור חי | מליאת הכנסת", published="2026-12-25T10:00:00+00:00"),
-            yt_item("yt2", "UCpjNXONNE-JUz7QACB1Cgcw", "ערוץ כנסת 99", priority="supplemental",
-                    title="שידור חי | מליאת הכנסת", published="2026-12-29T10:00:00+00:00"),
+            x_item("1", "knesset99", priority="supplemental",
+                   title="שידור חי | מליאת הכנסת", published="2026-12-25T10:00:00+00:00"),
+            x_item("2", "knesset99", priority="supplemental",
+                   title="שידור חי | מליאת הכנסת", published="2026-12-29T10:00:00+00:00"),
         ]
         kept, rep = dedup.dedupe_items(items)
         self.assertEqual(rep["removed"], 0)

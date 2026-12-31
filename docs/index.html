@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>رصد عبری · ایکس و یوتیوب — آرشیو زنده</title>
+<title>رصد عبری · ایکس — آرشیو زنده</title>
 <style>
   :root { color-scheme: dark; }
   * { box-sizing: border-box; }
@@ -25,7 +25,6 @@
   .p-high { background: rgba(255,159,28,.16); color: #FF9F1C; }
   .p-medium { background: rgba(255,209,102,.16); color: #FFD166; }
   .p-supplemental { background: rgba(138,148,168,.16); color: #8A94A8; }
-  .src-youtube { background: rgba(255,82,82,.16); color: #FF7B7B; }
   .src-x { background: rgba(226,232,240,.14); color: #E2E8F0; }
   .cat { background: rgba(79,140,255,.14); color: #7FA9FF; }
   .title { display: block; margin: 8px 0 4px; font-size: 15px; font-weight: bold; color: #E6ECF7; text-decoration: none; line-height: 1.8; }
@@ -47,25 +46,23 @@
 </head>
 <body>
 <header>
-  <h1>رصد عبری · ایکس و یوتیوب</h1>
+  <h1>رصد عبری · ایکس</h1>
   <div class="sub" id="sub">در حال بارگذاری…</div>
 </header>
 <div class="stat" id="stat"></div>
 <div class="bar" id="prioBar"></div>
-<div class="bar" id="srcBar"></div>
 <div class="bar" id="catBar"></div>
 <input class="search" id="search" type="search" placeholder="جست‌وجو در عنوان و خلاصهٔ فارسی یا متن اصلی عبری…">
 <main id="list"></main>
 <footer>
-  فقط ایکس و یوتیوب — هیچ RSS خبری، Google News یا تلگرامی وجود ندارد.
+  فقط ایکس — هیچ RSS خبری، Google News یا تلگرامی وجود ندارد.
   ترجمهٔ فارسی: <span id="trSrc">—</span>. این صفحه از <code>data/feed.json</code> ساخته می‌شود و هر ۳۰ دقیقه با GitHub Actions به‌روز می‌شود.
 </footer>
 
 <script>
 (function () {
-  var feed = null, prio = 'all', src = 'all', cat = 'all', q = '';
+  var feed = null, prio = 'all', cat = 'all', q = '';
   var PRIORITY = { critical: '🔴 فوق‌العاده مهم و فوری', high: '🟠 بسیار مهم', medium: '🟡 مهم', supplemental: '⚪ تکمیلی' };
-  var SOURCES = { youtube: 'یوتیوب', x: 'ایکس' };
   var CATS = { iran: 'ایران و تحولات مرتبط', conflict: 'جنگ و تقابل ایران و اسرائیل', resistance: 'محور مقاومت و جبهه‌های منطقه‌ای', internal: 'بحران‌ها و اختلافات داخلی اسرائیل', intel: 'اطلاعات، جاسوسی و نفوذ', cyber: 'حملات سایبری و هک', expose: 'افشاگری‌ها و گزارش‌های اختصاصی' };
   var TR = { gemini: 'هوش مصنوعی Gemini', groq: 'هوش مصنوعی Groq', google_free: 'ترجمهٔ رایگان Google Translate', untranslated: 'بدون ترجمه' };
 
@@ -75,120 +72,118 @@
     if (text !== undefined && text !== null) e.textContent = text;
     return e;
   }
-
   function chip(text, on, fn) {
     var b = el('button', 'chip' + (on ? ' on' : ''), text);
     b.type = 'button';
-    b.onclick = fn;
+    b.addEventListener('click', fn);
     return b;
   }
+  function faDigits(s) { return String(s).replace(/\d/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'[+d]; }); }
 
-  function buildBars() {
-    var p = document.getElementById('prioBar'); p.textContent = '';
-    p.appendChild(chip('همه اولویت‌ها', prio === 'all', function () { prio = 'all'; render(); }));
-    Object.keys(PRIORITY).forEach(function (k) {
-      p.appendChild(chip(PRIORITY[k], prio === k, function () { prio = k; render(); }));
-    });
-    var s = document.getElementById('srcBar'); s.textContent = '';
-    s.appendChild(chip('همه منابع (ایکس و یوتیوب)', src === 'all', function () { src = 'all'; render(); }));
-    Object.keys(SOURCES).forEach(function (k) {
-      s.appendChild(chip(SOURCES[k], src === k, function () { src = k; render(); }));
-    });
-    var c = document.getElementById('catBar'); c.textContent = '';
-    c.appendChild(chip('همه محورها', cat === 'all', function () { cat = 'all'; render(); }));
-    Object.keys(CATS).forEach(function (k) {
-      c.appendChild(chip(CATS[k], cat === k, function () { cat = k; render(); }));
-    });
+  function items() {
+    var arr = (feed && Array.isArray(feed.items)) ? feed.items : [];
+    return arr.filter(function (it) { return it && it.source_type === 'x'; });
   }
-
-  function fmtTehran(iso) {
-    if (!iso) return '—';
-    return iso.replace('T', ' ').replace('+03:30', '').replace('+00:00', ' (UTC)');
-  }
-
-  function render() {
-    buildBars();
-    var list = document.getElementById('list');
-    list.textContent = '';
-    if (!feed || !feed.items) { list.textContent = 'داده‌ای موجود نیست'; return; }
+  function filtered() {
     var qq = q.trim().toLowerCase();
-    var items = feed.items.filter(function (it) {
-      if (it.source_type !== 'youtube' && it.source_type !== 'x') return false;
+    return items().filter(function (it) {
       if (prio !== 'all' && it.priority !== prio) return false;
-      if (src !== 'all' && it.source_type !== src) return false;
       if (cat !== 'all' && it.category !== cat) return false;
       if (qq) {
-        var hay = [it.title_fa, it.summary_fa, it.note_fa, it.title, it.summary, it.source_name, it.source_name_fa].join(' ').toLowerCase();
+        var hay = [it.title_fa, it.summary_fa, it.note_fa, it.title, it.summary, it.source_name, it.source_name_fa, it.claim_status_fa].join(' ').toLowerCase();
         if (hay.indexOf(qq) === -1) return false;
       }
       return true;
     });
-    var st = document.getElementById('stat'); st.textContent = '';
-    [['کل آرشیو', feed.total_items], ['نمایش', items.length], ['آخرین به‌روزرسانی (تهران)', fmtTehran(feed.generated_at_tehran)], ['تاریخ شمسی', feed.generated_at_jalali_fa || '—']].forEach(function (pair) {
-      var span = el('span', '', pair[0] + ': ');
-      span.appendChild(el('b', '', String(pair[1])));
-      st.appendChild(span);
+  }
+
+  function card(it) {
+    var c = el('article', 'card ' + (it.priority || 'supplemental'));
+    var meta = el('div', 'meta');
+    meta.appendChild(el('span', 'badge p-' + (it.priority || 'supplemental'), PRIORITY[it.priority] || it.priority || ''));
+    meta.appendChild(el('span', 'badge src-x', 'ایکس'));
+    meta.appendChild(el('span', 'badge cat', CATS[it.category] || it.category || ''));
+    meta.appendChild(el('span', null, (it.source_name_fa || it.source_name || '') + ' • ' + (it.published_at_jalali_fa || it.published_at_tehran || '')));
+    c.appendChild(meta);
+    var a = el('a', 'title', it.title_fa || it.title || '—');
+    a.href = it.url || '#';
+    a.target = '_blank';
+    a.rel = 'noopener';
+    c.appendChild(a);
+    if (it.thumbnail_url) {
+      var img = el('img', 'thumb');
+      img.src = it.thumbnail_url;
+      img.loading = 'lazy';
+      img.alt = '';
+      img.referrerPolicy = 'no-referrer';
+      c.appendChild(img);
+    }
+    if (it.summary_fa && it.summary_fa !== (it.title_fa || it.title)) c.appendChild(el('div', 'sum', it.summary_fa));
+    if (it.note_fa) c.appendChild(el('div', 'note', '🔍 ' + it.note_fa));
+    var st = el('div', 'status', [it.claim_status_fa ? 'وضعیت ادعا: ' + it.claim_status_fa : '', it.review_status_fa ? 'وضعیت بررسی: ' + it.review_status_fa : ''].filter(Boolean).join(' • '));
+    c.appendChild(st);
+    var d = el('details');
+    d.appendChild(el('summary', null, 'نمایش متن اصلی عبری (برای راستی‌آزمایی)'));
+    var box = el('div', 'he');
+    box.appendChild(el('div', 'he-title', it.title || ''));
+    if (it.summary) box.appendChild(el('div', 'he-sum', it.summary));
+    d.appendChild(box);
+    c.appendChild(d);
+    var a2 = el('a', 'open', '↗ مشاهدهٔ پست در ایکس');
+    a2.href = it.url || '#';
+    a2.target = '_blank';
+    a2.rel = 'noopener';
+    c.appendChild(a2);
+    return c;
+  }
+
+  function renderBars() {
+    var all = items();
+    var pb = document.getElementById('prioBar');
+    pb.innerHTML = '';
+    pb.appendChild(chip('همه اولویت‌ها (' + faDigits(all.length) + ')', prio === 'all', function () { prio = 'all'; render(); }));
+    Object.keys(PRIORITY).forEach(function (p) {
+      var n = all.filter(function (it) { return it.priority === p; }).length;
+      pb.appendChild(chip(PRIORITY[p] + ' (' + faDigits(n) + ')', prio === p, function () { prio = p; render(); }));
     });
-    var trs = {};
-    feed.items.forEach(function (it) { trs[it.translation_source] = (trs[it.translation_source] || 0) + 1; });
-    document.getElementById('trSrc').textContent = Object.keys(trs).map(function (k) { return (TR[k] || k) + ' (' + trs[k] + ')'; }).join(' • ');
-
-    items.slice(0, 300).forEach(function (it) {
-      var card = el('div', 'card ' + (it.priority || ''));
-      if (it.thumbnail_url) {
-        var img = el('img', 'thumb');
-        img.loading = 'lazy'; img.alt = ''; img.src = it.thumbnail_url;
-        card.appendChild(img);
-      }
-      var meta = el('div', 'meta');
-      meta.appendChild(el('span', 'badge p-' + (it.priority || 'supplemental'), PRIORITY[it.priority] || it.priority || ''));
-      meta.appendChild(el('span', 'badge src-' + it.source_type, SOURCES[it.source_type] || it.source_type));
-      meta.appendChild(el('span', 'badge cat', CATS[it.category] || it.category || ''));
-      meta.appendChild(el('span', '', (it.source_name_fa || it.source_name || '') + (it.source_name_fa && it.source_name && it.source_name_fa !== it.source_name ? ' (' + it.source_name + ')' : '')));
-      meta.appendChild(el('span', '', '🕒 ' + fmtTehran(it.published_at_tehran || it.published_at) + (it.published_at_jalali_fa ? ' — ' + it.published_at_jalali_fa : '')));
-      card.appendChild(meta);
-
-      var a = el('a', 'title', it.title_fa || it.title || '');
-      a.href = it.url; a.target = '_blank'; a.rel = 'noopener';
-      card.appendChild(a);
-
-      if (it.summary_fa && it.summary_fa !== it.title_fa) {
-        card.appendChild(el('div', 'sum', it.summary_fa));
-      }
-      if (it.note_fa) {
-        card.appendChild(el('div', 'note', '🔍 نکته مهم: ' + it.note_fa));
-      }
-      if (it.claim_status_fa || it.review_status_fa) {
-        card.appendChild(el('div', 'status', '📊 وضعیت ادعا: ' + (it.claim_status_fa || '—') + ' • ✅ وضعیت بررسی: ' + (it.review_status_fa || '—') + (it.video_duration ? ' • ⏱ ' + it.video_duration : '')));
-      }
-
-      var det = el('details');
-      det.appendChild(el('summary', '', 'نمایش متن اصلی عبری (برای راستی‌آزمایی)'));
-      var he = el('div', 'he');
-      he.appendChild(el('div', 'he-title', it.title || ''));
-      if (it.summary && it.summary !== it.title) he.appendChild(el('div', 'he-sum', it.summary));
-      det.appendChild(he);
-      card.appendChild(det);
-
-      var open = el('a', 'open', it.source_type === 'youtube' ? '▶ پخش در یوتیوب' : '↗ مشاهدهٔ پست در ایکس');
-      open.href = it.url; open.target = '_blank'; open.rel = 'noopener';
-      card.appendChild(open);
-
-      list.appendChild(card);
+    var cb = document.getElementById('catBar');
+    cb.innerHTML = '';
+    cb.appendChild(chip('همه محورها', cat === 'all', function () { cat = 'all'; render(); }));
+    Object.keys(CATS).forEach(function (c) {
+      var n = all.filter(function (it) { return it.category === c; }).length;
+      cb.appendChild(chip(CATS[c] + ' (' + faDigits(n) + ')', cat === c, function () { cat = c; render(); }));
     });
+  }
+
+  function render() {
+    if (!feed) return;
+    renderBars();
+    var list = document.getElementById('list');
+    list.innerHTML = '';
+    var arr = filtered();
+    var stat = document.getElementById('stat');
+    stat.innerHTML = '';
+    var b1 = el('span', null, 'کل موارد: '); b1.appendChild(el('b', null, faDigits(items().length))); stat.appendChild(b1);
+    var b2 = el('span', null, 'نمایش: '); b2.appendChild(el('b', null, faDigits(arr.length))); stat.appendChild(b2);
+    document.getElementById('sub').textContent = 'آرشیو زندهٔ ویدئوهای عبری‌زبان ایکس — آخرین به‌روزرسانی (تهران): ' + String(feed.generated_at_jalali_fa || feed.generated_at_tehran || feed.generated_at || '—') + ' — ' + faDigits(items().length) + ' مورد';
+    if (!arr.length) { list.appendChild(el('div', 'card', 'موردی با این فیلترها پیدا نشد.')); return; }
+    arr.forEach(function (it) { list.appendChild(card(it)); });
   }
 
   document.getElementById('search').addEventListener('input', function (e) { q = e.target.value || ''; render(); });
 
-  fetch('./data/feed.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' })
-    .then(function (r) { return r.json(); })
+  fetch('data/feed.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (j) {
       feed = j;
-      document.getElementById('sub').textContent = 'آرشیو زندهٔ ویدئوهای عبری‌زبان ایکس و یوتیوب — آخرین به‌روزرسانی (تهران): ' + fmtTehran(j.generated_at_tehran) + ' — ' + (j.total_items || 0) + ' مورد. ترجمه‌ها فارسی و متن اصلی عبری برای راستی‌آزمایی در هر کارت موجود است.';
+      var srcs = {};
+      items().forEach(function (it) { if (it.translation_source) srcs[it.translation_source] = (srcs[it.translation_source] || 0) + 1; });
+      var top = Object.keys(srcs).sort(function (a, b) { return srcs[b] - srcs[a]; })[0];
+      document.getElementById('trSrc').textContent = TR[top] || top || '—';
       render();
     })
-    .catch(function (e) {
-      document.getElementById('sub').textContent = 'خطا در بارگذاری داده: ' + e.message;
+    .catch(function (err) {
+      document.getElementById('sub').textContent = 'خطا در بارگذاری آرشیو: ' + err.message;
     });
 })();
 </script>

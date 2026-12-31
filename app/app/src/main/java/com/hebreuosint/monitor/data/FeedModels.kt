@@ -118,17 +118,6 @@ data class XAccount(
     val searchUrlX: String,
 )
 
-/** One verified Hebrew/Israeli YouTube channel (assets/sources_youtube.json). */
-data class YouTubeChannel(
-    val name: String,
-    val nameFa: String,
-    val handle: String,
-    val channelId: String,
-    val url: String,
-    val category: String,
-    val focusFa: String,
-)
-
 /** Result of a sync attempt. */
 data class SyncResult(
     val ok: Boolean,
@@ -202,18 +191,16 @@ object Priorities {
 }
 
 object SourceTypes {
-    const val YOUTUBE = "youtube"
     const val X = "x"
 
-    val all = listOf(YOUTUBE, X)
+    val all = listOf(X)
 
     fun label(type: String): String = when (type) {
-        YOUTUBE -> "یوتیوب"
         X -> "ایکس"
         else -> type
     }
 
-    fun isSupported(type: String): Boolean = type == YOUTUBE || type == X
+    fun isSupported(type: String): Boolean = type == X
 }
 
 object TranslationSources {

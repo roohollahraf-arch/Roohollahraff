@@ -1,43 +1,43 @@
 {
  "editorial_version": "1.2.0",
- "generated_at_utc": "2026-12-31T17:59:49+00:00",
- "total_items": 417,
+ "generated_at_utc": "2026-12-31T18:02:41+00:00",
+ "total_items": 433,
  "editorial_group_counts": {
-  "CORE": 394,
+  "CORE": 410,
   "EXPLORE": 23
  },
  "editorial_status_counts": {
   "ACTIVE": 68,
-  "REVIEW": 224,
-  "ARCHIVE": 125
+  "REVIEW": 234,
+  "ARCHIVE": 131
  },
  "active_count": 68,
- "review_count": 224,
- "archive_count": 125,
+ "review_count": 234,
+ "archive_count": 131,
  "by_angle": {
-  "contrast": 216,
-  "qa": 97,
-  "expose": 30,
-  "testimony": 25,
+  "contrast": 226,
+  "qa": 100,
+  "expose": 31,
+  "testimony": 27,
   "conditional_forecast": 22,
   "critique": 12,
   "identity": 9,
   "mechanism": 6
  },
  "by_core_family": {
-  "D": 194,
-  "E": 85,
-  "C": 53,
-  "A": 49,
+  "D": 203,
+  "E": 88,
+  "C": 54,
+  "A": 52,
   "B": 8,
   "F": 5
  },
  "by_urgency": {
-  "low": 363,
+  "low": 379,
   "medium": 54
  },
  "coverage_counts": {
-  "TEXT_ONLY": 417,
+  "TEXT_ONLY": 433,
   "MEDIA_UNAVAILABLE": 0,
   "THREAD_PARTIAL": 0,
   "INCONCLUSIVE": 0

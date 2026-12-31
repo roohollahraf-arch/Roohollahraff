@@ -25,7 +25,10 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.hebreuosint.monitor.data.Categories
+import com.hebreuosint.monitor.data.EditorialGroups
+import com.hebreuosint.monitor.data.EditorialStatuses
 import com.hebreuosint.monitor.data.FeedItem
+import com.hebreuosint.monitor.data.NarrativeAngles
 import com.hebreuosint.monitor.data.Priorities
 import com.hebreuosint.monitor.data.SourceTypes
 import com.hebreuosint.monitor.ui.components.EmptyState
@@ -50,14 +53,26 @@ fun FeedScreen(
     onSourceChange: (String) -> Unit,
     categoryFilter: String,
     onCategoryChange: (String) -> Unit,
+    editorialFilter: String,
+    onEditorialChange: (String) -> Unit,
+    angleFilter: String,
+    onAngleChange: (String) -> Unit,
     onToggleSaved: (FeedItem) -> Unit,
 ) {
-    val filtered = remember(items, query, priorityFilter, sourceFilter, categoryFilter) {
+    val filtered = remember(items, query, priorityFilter, sourceFilter, categoryFilter, editorialFilter, angleFilter) {
         val q = query.trim().lowercase()
         items.filter { item ->
             val matchPriority = priorityFilter == "all" || item.priority == priorityFilter
             val matchSource = sourceFilter == "all" || item.sourceType == sourceFilter
             val matchCategory = categoryFilter == "all" || item.category == categoryFilter
+            val matchEditorial = when (editorialFilter) {
+                "all" -> true
+                "CORE" -> item.editorialGroup.equals(EditorialGroups.CORE, ignoreCase = true)
+                "EXPLORE" -> item.editorialGroup.equals(EditorialGroups.EXPLORE, ignoreCase = true)
+                "REVIEW" -> item.editorialStatus.equals(EditorialStatuses.REVIEW, ignoreCase = true)
+                else -> true
+            }
+            val matchAngle = angleFilter == "all" || item.narrativeAngle == angleFilter
             val matchQuery = q.isEmpty() ||
                 item.titleFa.lowercase().contains(q) ||
                 item.summaryFa.lowercase().contains(q) ||
@@ -66,8 +81,11 @@ fun FeedScreen(
                 item.summary.lowercase().contains(q) ||
                 item.sourceName.lowercase().contains(q) ||
                 item.sourceNameFa.lowercase().contains(q) ||
+                item.claimId.lowercase().contains(q) ||
+                item.narrativeAngleLabelFa.lowercase().contains(q) ||
+                item.coreFamilyLabelFa.lowercase().contains(q) ||
                 item.matchedKeywords.any { it.lowercase().contains(q) }
-            matchPriority && matchSource && matchCategory && matchQuery
+            matchPriority && matchSource && matchCategory && matchEditorial && matchAngle && matchQuery
         }
     }
 
@@ -135,6 +153,22 @@ fun FeedScreen(
                             selected = categoryFilter == cid,
                             onClick = { onCategoryChange(cid) },
                         )
+                    }
+                }
+            }
+            Spacer(Modifier.height(6.dp))
+            LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                item { SelectChip("همه (گروه تحریریه)", editorialFilter == "all", { onEditorialChange("all") }) }
+                item { SelectChip("اصلی (CORE)", editorialFilter == "CORE", { onEditorialChange("CORE") }) }
+                item { SelectChip("اکتشافی (EXPLORE)", editorialFilter == "EXPLORE", { onEditorialChange("EXPLORE") }) }
+                item { SelectChip("بازبینی (REVIEW)", editorialFilter == "REVIEW", { onEditorialChange("REVIEW") }) }
+            }
+            Spacer(Modifier.height(6.dp))
+            LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                item { SelectChip("همهٔ زاویه‌ها", angleFilter == "all", { onAngleChange("all") }) }
+                NarrativeAngles.labels.forEach { (key, label) ->
+                    item(key = "a_$key") {
+                        SelectChip(text = "🧭 $label", selected = angleFilter == key, onClick = { onAngleChange(key) })
                     }
                 }
             }

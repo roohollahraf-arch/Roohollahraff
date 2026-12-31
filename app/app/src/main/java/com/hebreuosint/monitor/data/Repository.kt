@@ -137,6 +137,25 @@ class Repository(private val context: Context, db: AppDatabase) {
             return if (v == "null") "" else v
         }
 
+        private fun optInt(o: JSONObject, key: String): Int {
+            if (!o.has(key) || o.isNull(key)) return 0
+            return try { o.optInt(key, 0) } catch (e: Exception) { 0 }
+        }
+
+        private fun optRubric(o: JSONObject): String {
+            val arr = o.optJSONArray("rubric") ?: return ""
+            val out = ArrayList<String>()
+            for (i in 0 until arr.length()) {
+                try { out.add(arr.optInt(i, 0).toString()) } catch (e: Exception) { }
+            }
+            return out.joinToString("|")
+        }
+
+        private fun optBool(o: JSONObject, key: String): Boolean {
+            if (!o.has(key) || o.isNull(key)) return false
+            return o.optBoolean(key, false)
+        }
+
         /** Parse a feed.json document into Room entities. ONLY source_type == "x" items are accepted. */
         fun parseFeed(json: String): List<FeedEntity> {
             val out = ArrayList<FeedEntity>()
@@ -193,6 +212,37 @@ class Repository(private val context: Context, db: AppDatabase) {
                         videoDuration = optNullableString(o, "video_duration"),
                         matchedKeywords = kws.joinToString("|"),
                         isVideo = o.optBoolean("is_video", true),
+                        editorialGroup = optText(o, "editorial_group"),
+                        editorialGroupLabelFa = optText(o, "editorial_group_label_fa"),
+                        coreFamily = optText(o, "core_family"),
+                        coreFamilyLabelFa = optText(o, "core_family_label_fa"),
+                        narrativeAngle = optText(o, "narrative_angle"),
+                        narrativeAngleLabelFa = optText(o, "narrative_angle_label_fa"),
+                        finalScore = optInt(o, "final_score"),
+                        semanticScore = optInt(o, "semantic_score"),
+                        lexicalScore = optInt(o, "lexical_score"),
+                        refMatchScore = optInt(o, "ref_match_score"),
+                        refId = optInt(o, "ref_id"),
+                        refTitleFa = optText(o, "ref_title_fa"),
+                        refDiffFa = optText(o, "ref_diff_fa"),
+                        rubric = optRubric(o),
+                        coverage = optText(o, "coverage"),
+                        coverageLabelFa = optText(o, "coverage_label_fa"),
+                        coverageNoteFa = optText(o, "coverage_note_fa"),
+                        editorialStatus = optText(o, "editorial_status"),
+                        editorialStatusLabelFa = optText(o, "editorial_status_label_fa"),
+                        confidence = optText(o, "confidence"),
+                        confidenceLabelFa = optText(o, "confidence_label_fa"),
+                        urgency = optText(o, "urgency"),
+                        urgencyLabelFa = optText(o, "urgency_label_fa"),
+                        claimId = optText(o, "claim_id"),
+                        evolutionLabel = optText(o, "evolution_label"),
+                        cautionFa = optText(o, "caution_fa"),
+                        attributionFa = optText(o, "attribution_fa"),
+                        eventStatusFa = optText(o, "event_status_fa"),
+                        twoLevelNoteFa = optText(o, "two_level_note_fa"),
+                        origin = optText(o, "origin"),
+                        duplicate = optBool(o, "duplicate"),
                     )
                 )
             }

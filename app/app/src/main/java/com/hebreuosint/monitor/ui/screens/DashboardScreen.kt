@@ -62,7 +62,7 @@ fun DashboardScreen(
     hasFeedUrl: Boolean,
     syncing: Boolean,
     onRefresh: () -> Unit,
-    onQuickFilter: (priority: String?, sourceType: String?, category: String?) -> Unit,
+    onQuickFilter: (priority: String?, sourceType: String?, category: String?, editorial: String?) -> Unit,
     onToggleSaved: (FeedItem) -> Unit,
 ) {
     val fa = TimeFormat
@@ -85,6 +85,19 @@ fun DashboardScreen(
         Categories.labels.keys.associateWith { cid -> items.count { it.category == cid } }
     }
     val maxCategory = remember(categoryCounts) { (categoryCounts.values.maxOrNull() ?: 1).coerceAtLeast(1) }
+    // ---- v1.2.0 editorial rollups computed locally over the loaded feed ----
+    val coreCount = remember(items) { items.count { it.editorialGroup.equals("CORE", ignoreCase = true) } }
+    val exploreCount = remember(items) { items.count { it.editorialGroup.equals("EXPLORE", ignoreCase = true) } }
+    val editorialTotal = coreCount + exploreCount
+    val corePct = if (editorialTotal > 0) (coreCount * 100f / editorialTotal) else 0f
+    val explorePct = if (editorialTotal > 0) 100f - corePct else 0f
+    val corePctInt = kotlin.math.round(corePct).toInt()
+    val explorePctInt = kotlin.math.round(explorePct).toInt()
+    val reviewCount = remember(items) { items.count { it.isEditorialReview } }
+    val activeCount = remember(items) { items.count { it.isEditorialActive } }
+    val coverageCounts = remember(items) {
+        items.groupingBy { it.coverage.ifBlank { "" } }.eachCount()
+    }
     val highlights = remember(items) {
         (items.filter { it.priority == Priorities.CRITICAL } + items.filter { it.priority == Priorities.HIGH })
             .distinctBy { it.id }
@@ -213,6 +226,68 @@ fun DashboardScreen(
 
         item {
             SectionCard {
+                Text("نسبت ۷۰/۳۰ — اصلی (CORE) در برابر اکتشافی (EXPLORE)", color = TextPrimary, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+                Spacer(Modifier.height(8.dp))
+                Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth()) {
+                    Text("اصلی: ${fa.toFaDigits(coreCount.toString())} (${fa.toFaDigits(corePctInt.toString())}٪)", color = Primary, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                    Spacer(Modifier.weight(1f))
+                    Text("اکتشافی: ${fa.toFaDigits(exploreCount.toString())} (${fa.toFaDigits(explorePctInt.toString())}٪)", color = Secondary, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                }
+                Spacer(Modifier.height(6.dp))
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(10.dp)
+                        .clip(RoundedCornerShape(50))
+                        .background(SurfaceVariant)
+                ) {
+                    if (editorialTotal > 0) {
+                        if (coreCount > 0) {
+                            Box(
+                                modifier = Modifier
+                                    .weight(coreCount.toFloat())
+                                    .height(10.dp)
+                                    .background(Primary)
+                            )
+                        }
+                        if (exploreCount > 0) {
+                            Box(
+                                modifier = Modifier
+                                    .weight(exploreCount.toFloat())
+                                    .height(10.dp)
+                                    .background(Secondary)
+                            )
+                        }
+                    }
+                }
+                Spacer(Modifier.height(8.dp))
+                Text(
+                    text = "🎯 منتخب/فعال: ${fa.toFaDigits(activeCount.toString())} مورد • 🟡 بازبینی (REVIEW): ${fa.toFaDigits(reviewCount.toString())} مورد",
+                    color = TextPrimary,
+                    fontSize = 12.sp,
+                    fontWeight = FontWeight.Bold,
+                )
+                Spacer(Modifier.height(4.dp))
+                val covText = buildString {
+                    val textOnly = coverageCounts["TEXT_ONLY"] ?: 0
+                    val mediaUnavailable = coverageCounts["MEDIA_UNAVAILABLE"] ?: 0
+                    val threadPartial = coverageCounts["THREAD_PARTIAL"] ?: 0
+                    val inconclusive = coverageCounts["INCONCLUSIVE"] ?: 0
+                    append("👁 پوشش واقعی: فقط متن/کپشن ${fa.toFaDigits(textOnly.toString())} • رسانه در دسترس نیست ${fa.toFaDigits(mediaUnavailable.toString())} • رشته ناقص ${fa.toFaDigits(threadPartial.toString())} • نتیجه نامعین ${fa.toFaDigits(inconclusive.toString())}")
+                }
+                Text(text = covText, color = TextSecondary, fontSize = 11.sp, lineHeight = 17.sp)
+                Spacer(Modifier.height(4.dp))
+                Text(
+                    text = "هیچ ادعایی دربارهٔ تماشای ویدیو یا شنیدن صدا نمی‌شود؛ موارد دارای متن فقط کپشن/متن پست خوانده شده‌اند. نسبت ۷۰/۳۰ هدف تحریریه است، نه وزن متن در برابر ویدیو.",
+                    color = TextSecondary,
+                    fontSize = 10.sp,
+                    lineHeight = 15.sp,
+                )
+            }
+        }
+
+        item {
+            SectionCard {
                 Text("وضعیت ترجمهٔ فارسی", color = TextPrimary, fontSize = 14.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(6.dp))
                 Text(
@@ -301,9 +376,12 @@ fun DashboardScreen(
                 Text("فیلترهای سریع", color = TextPrimary, fontSize = 14.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.height(8.dp))
                 LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    item { SelectChip("🔴 فقط فوری", false, { onQuickFilter(Priorities.CRITICAL, null, null) }) }
-                    item { SelectChip("✖ ایکس", false, { onQuickFilter(null, SourceTypes.X, null) }) }
-                    item { SelectChip("📰 همه موارد", false, { onQuickFilter(null, null, null) }) }
+                    item { SelectChip("🔴 فقط فوری", false, { onQuickFilter(Priorities.CRITICAL, null, null, null) }) }
+                    item { SelectChip("✖ ایکس", false, { onQuickFilter(null, SourceTypes.X, null, null) }) }
+                    item { SelectChip("🎯 اصلی (CORE)", false, { onQuickFilter(null, null, null, "CORE") }) }
+                    item { SelectChip("🧭 اکتشافی (EXPLORE)", false, { onQuickFilter(null, null, null, "EXPLORE") }) }
+                    item { SelectChip("🟡 بازبینی (REVIEW)", false, { onQuickFilter(null, null, null, "REVIEW") }) }
+                    item { SelectChip("📰 همه موارد", false, { onQuickFilter(null, null, null, null) }) }
                 }
             }
         }

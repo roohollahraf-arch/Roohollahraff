@@ -36,6 +36,38 @@ data class FeedEntity(
     @ColumnInfo(name = "is_video") val isVideo: Boolean,
     val saved: Boolean = false,
     @ColumnInfo(name = "saved_at") val savedAt: Long = 0L,
+    // ---- v1.2.0 editorial radar fields (defaults keep old snapshots working) ----
+    @ColumnInfo(name = "editorial_group") val editorialGroup: String = "",
+    @ColumnInfo(name = "editorial_group_label_fa") val editorialGroupLabelFa: String = "",
+    @ColumnInfo(name = "core_family") val coreFamily: String = "",
+    @ColumnInfo(name = "core_family_label_fa") val coreFamilyLabelFa: String = "",
+    @ColumnInfo(name = "narrative_angle") val narrativeAngle: String = "",
+    @ColumnInfo(name = "narrative_angle_label_fa") val narrativeAngleLabelFa: String = "",
+    @ColumnInfo(name = "final_score") val finalScore: Int = 0,
+    @ColumnInfo(name = "semantic_score") val semanticScore: Int = 0,
+    @ColumnInfo(name = "lexical_score") val lexicalScore: Int = 0,
+    @ColumnInfo(name = "ref_match_score") val refMatchScore: Int = 0,
+    @ColumnInfo(name = "ref_id") val refId: Int = 0,
+    @ColumnInfo(name = "ref_title_fa") val refTitleFa: String = "",
+    @ColumnInfo(name = "ref_diff_fa") val refDiffFa: String = "",
+    @ColumnInfo(name = "rubric") val rubric: String = "",
+    @ColumnInfo(name = "coverage") val coverage: String = "",
+    @ColumnInfo(name = "coverage_label_fa") val coverageLabelFa: String = "",
+    @ColumnInfo(name = "coverage_note_fa") val coverageNoteFa: String = "",
+    @ColumnInfo(name = "editorial_status") val editorialStatus: String = "",
+    @ColumnInfo(name = "editorial_status_label_fa") val editorialStatusLabelFa: String = "",
+    @ColumnInfo(name = "confidence") val confidence: String = "",
+    @ColumnInfo(name = "confidence_label_fa") val confidenceLabelFa: String = "",
+    @ColumnInfo(name = "urgency") val urgency: String = "",
+    @ColumnInfo(name = "urgency_label_fa") val urgencyLabelFa: String = "",
+    @ColumnInfo(name = "claim_id") val claimId: String = "",
+    @ColumnInfo(name = "evolution_label") val evolutionLabel: String = "",
+    @ColumnInfo(name = "caution_fa") val cautionFa: String = "",
+    @ColumnInfo(name = "attribution_fa") val attributionFa: String = "",
+    @ColumnInfo(name = "event_status_fa") val eventStatusFa: String = "",
+    @ColumnInfo(name = "two_level_note_fa") val twoLevelNoteFa: String = "",
+    @ColumnInfo(name = "origin") val origin: String = "",
+    @ColumnInfo(name = "duplicate") val duplicate: Boolean = false,
 )
 
 /** UI model used by the Compose screens. */
@@ -64,6 +96,38 @@ data class FeedItem(
     val isVideo: Boolean,
     val saved: Boolean,
     val savedAt: Long,
+    // ---- v1.2.0 editorial radar fields ----
+    val editorialGroup: String = "",
+    val editorialGroupLabelFa: String = "",
+    val coreFamily: String = "",
+    val coreFamilyLabelFa: String = "",
+    val narrativeAngle: String = "",
+    val narrativeAngleLabelFa: String = "",
+    val finalScore: Int = 0,
+    val semanticScore: Int = 0,
+    val lexicalScore: Int = 0,
+    val refMatchScore: Int = 0,
+    val refId: Int = 0,
+    val refTitleFa: String = "",
+    val refDiffFa: String = "",
+    val rubric: List<Int> = emptyList(),
+    val coverage: String = "",
+    val coverageLabelFa: String = "",
+    val coverageNoteFa: String = "",
+    val editorialStatus: String = "",
+    val editorialStatusLabelFa: String = "",
+    val confidence: String = "",
+    val confidenceLabelFa: String = "",
+    val urgency: String = "",
+    val urgencyLabelFa: String = "",
+    val claimId: String = "",
+    val evolutionLabel: String = "",
+    val cautionFa: String = "",
+    val attributionFa: String = "",
+    val eventStatusFa: String = "",
+    val twoLevelNoteFa: String = "",
+    val origin: String = "",
+    val duplicate: Boolean = false,
 ) {
     /** Persian headline shown prominently on cards (falls back to Hebrew if untranslated). */
     val displayTitle: String get() = titleFa.ifBlank { title }
@@ -73,6 +137,10 @@ data class FeedItem(
     val displaySource: String get() = sourceNameFa.ifBlank { sourceName }
     /** Exact Tehran timestamp (falls back to UTC field). */
     val displayTehran: String get() = publishedAtTehran.ifBlank { publishedAt }
+    /** v1.2.0: true when the editorial engine marked it as selected/active. */
+    val isEditorialActive: Boolean get() = editorialStatus.equals("ACTIVE", ignoreCase = true)
+    val isEditorialReview: Boolean get() = editorialStatus.equals("REVIEW", ignoreCase = true)
+    val hasEditorial: Boolean get() = editorialGroup.isNotBlank() || editorialStatus.isNotBlank() || finalScore > 0
 }
 
 fun FeedEntity.toModel(): FeedItem = FeedItem(
@@ -100,6 +168,37 @@ fun FeedEntity.toModel(): FeedItem = FeedItem(
     isVideo = isVideo,
     saved = saved,
     savedAt = savedAt,
+    editorialGroup = editorialGroup,
+    editorialGroupLabelFa = editorialGroupLabelFa,
+    coreFamily = coreFamily,
+    coreFamilyLabelFa = coreFamilyLabelFa,
+    narrativeAngle = narrativeAngle,
+    narrativeAngleLabelFa = narrativeAngleLabelFa,
+    finalScore = finalScore,
+    semanticScore = semanticScore,
+    lexicalScore = lexicalScore,
+    refMatchScore = refMatchScore,
+    refId = refId,
+    refTitleFa = refTitleFa,
+    refDiffFa = refDiffFa,
+    rubric = rubric.split('|').mapNotNull { it.trim().toIntOrNull() },
+    coverage = coverage,
+    coverageLabelFa = coverageLabelFa,
+    coverageNoteFa = coverageNoteFa,
+    editorialStatus = editorialStatus,
+    editorialStatusLabelFa = editorialStatusLabelFa,
+    confidence = confidence,
+    confidenceLabelFa = confidenceLabelFa,
+    urgency = urgency,
+    urgencyLabelFa = urgencyLabelFa,
+    claimId = claimId,
+    evolutionLabel = evolutionLabel,
+    cautionFa = cautionFa,
+    attributionFa = attributionFa,
+    eventStatusFa = eventStatusFa,
+    twoLevelNoteFa = twoLevelNoteFa,
+    origin = origin,
+    duplicate = duplicate,
 )
 
 /** One real X account from the 163-account two-tier source bank (57 Priority 1 + 106 Priority 2; assets/sources_x.json). */
@@ -211,4 +310,54 @@ object TranslationSources {
         "untranslated" -> "ترجمه‌نشده"
         else -> src
     }
+}
+
+/** v1.2.0 editorial helpers (6 CORE families + EXPLORE, 8 narrative angles, coverage honesty). */
+object EditorialGroups {
+    const val CORE = "CORE"
+    const val EXPLORE = "EXPLORE"
+
+    fun shortLabel(group: String): String = when (group.uppercase()) {
+        CORE -> "اصلی (CORE)"
+        EXPLORE -> "اکتشافی (EXPLORE)"
+        else -> group
+    }
+}
+
+object EditorialStatuses {
+    const val ACTIVE = "ACTIVE"
+    const val REVIEW = "REVIEW"
+    const val ARCHIVE = "ARCHIVE"
+
+    fun label(status: String): String = when (status.uppercase()) {
+        ACTIVE -> "منتخب/فعال"
+        REVIEW -> "بازبینی سردبیر"
+        ARCHIVE -> "آرشیو"
+        else -> status
+    }
+}
+
+object CoverageLabels {
+    fun label(code: String): String = when (code.uppercase()) {
+        "TEXT_ONLY" -> "فقط متن/کپشن"
+        "MEDIA_UNAVAILABLE" -> "رسانه در دسترس نیست"
+        "THREAD_PARTIAL" -> "رشته ناقص"
+        "INCONCLUSIVE" -> "نتیجه نامعین"
+        else -> code
+    }
+}
+
+object NarrativeAngles {
+    val labels: Map<String, String> = linkedMapOf(
+        "contrast" to "تضاد",
+        "expose" to "افشا",
+        "critique" to "نقد",
+        "testimony" to "شهادت",
+        "identity" to "هویت",
+        "conditional_forecast" to "پیش‌بینی مشروط",
+        "mechanism" to "سازوکار",
+        "qa" to "پرسش‌وپاسخ",
+    )
+
+    fun label(key: String): String = labels[key] ?: key
 }

@@ -90,6 +90,8 @@ fun AppRoot(vm: MainViewModel = viewModel()) {
     var filterPriority by rememberSaveable { mutableStateOf("all") }
     var filterSource by rememberSaveable { mutableStateOf("all") }
     var filterCategory by rememberSaveable { mutableStateOf("all") }
+    var filterEditorial by rememberSaveable { mutableStateOf("all") }
+    var filterAngle by rememberSaveable { mutableStateOf("all") }
     var searchQuery by rememberSaveable { mutableStateOf("") }
 
     val permissionLauncher = rememberLauncherForActivityResult(
@@ -175,10 +177,12 @@ fun AppRoot(vm: MainViewModel = viewModel()) {
                     hasFeedUrl = feedUrl.isNotBlank(),
                     syncing = syncState.syncing,
                     onRefresh = { vm.refresh() },
-                    onQuickFilter = { priority, sourceType, category ->
+                    onQuickFilter = { priority, sourceType, category, editorial ->
                         filterPriority = priority ?: "all"
                         filterSource = sourceType ?: "all"
                         filterCategory = category ?: "all"
+                        filterEditorial = editorial ?: "all"
+                        filterAngle = "all"
                         searchQuery = ""
                         tab = "feed"
                     },
@@ -195,6 +199,10 @@ fun AppRoot(vm: MainViewModel = viewModel()) {
                     onSourceChange = { filterSource = it },
                     categoryFilter = filterCategory,
                     onCategoryChange = { filterCategory = it },
+                    editorialFilter = filterEditorial,
+                    onEditorialChange = { filterEditorial = it },
+                    angleFilter = filterAngle,
+                    onAngleChange = { filterAngle = it },
                     onToggleSaved = { vm.toggleSaved(it) },
                 )
 

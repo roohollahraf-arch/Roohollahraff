@@ -23,7 +23,7 @@ from pathlib import Path
 
 APP_NAME = "HebrewOsintMonitor"
 APP_TITLE = "رصد عبری · ایکس"
-APP_VERSION = "1.1.0"
+APP_VERSION = "1.2.0"
 WIN_W, WIN_H = 1280, 820
 MIN_W, MIN_H = 900, 600
 BG_COLOR = "#0b1020"

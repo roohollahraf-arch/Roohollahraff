@@ -37,13 +37,20 @@ fun VideosScreen(
     onToggleSaved: (FeedItem) -> Unit,
 ) {
     var filter by rememberSaveable { mutableStateOf("all") }
+    var editorialFilter by rememberSaveable { mutableStateOf("all") }
 
     val videos = remember(items) { items.filter { it.isVideo || it.sourceType == SourceTypes.X } }
-    val filtered = remember(videos, filter) {
-        when (filter) {
+    val filtered = remember(videos, filter, editorialFilter) {
+        val byPrio = when (filter) {
             "critical" -> videos.filter { it.priority == Priorities.CRITICAL }
             "high" -> videos.filter { it.priority == Priorities.HIGH }
             else -> videos
+        }
+        when (editorialFilter) {
+            "CORE" -> byPrio.filter { it.editorialGroup.equals("CORE", ignoreCase = true) }
+            "EXPLORE" -> byPrio.filter { it.editorialGroup.equals("EXPLORE", ignoreCase = true) }
+            "REVIEW" -> byPrio.filter { it.isEditorialReview }
+            else -> byPrio
         }
     }
 
@@ -58,6 +65,13 @@ fun VideosScreen(
                 item { SelectChip("همه ویدیوها", filter == "all", { filter = "all" }) }
                 item { SelectChip("🔴 فوری", filter == "critical", { filter = "critical" }) }
                 item { SelectChip("🟠 بسیار مهم", filter == "high", { filter = "high" }) }
+            }
+            Spacer(Modifier.height(6.dp))
+            LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                item { SelectChip("همه", editorialFilter == "all", { editorialFilter = "all" }) }
+                item { SelectChip("اصلی (CORE)", editorialFilter == "CORE", { editorialFilter = "CORE" }) }
+                item { SelectChip("اکتشافی (EXPLORE)", editorialFilter == "EXPLORE", { editorialFilter = "EXPLORE" }) }
+                item { SelectChip("بازبینی (REVIEW)", editorialFilter == "REVIEW", { editorialFilter = "REVIEW" }) }
             }
             Spacer(Modifier.height(8.dp))
             Text(

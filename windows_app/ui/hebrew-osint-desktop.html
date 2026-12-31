@@ -123,6 +123,32 @@ main{max-width:1440px; margin:0 auto; padding:20px 22px 46px}
   .b-cat{background:color-mix(in srgb, var(--cc,#4F8CFF) 14%, transparent); border-color:color-mix(in srgb, var(--cc,#4F8CFF) 42%, transparent)}
 }
 .badges-row{display:flex; align-items:center; gap:6px; flex-wrap:wrap; font-size:11px; color:var(--text2)}
+/* ---------- v1.2.0 editorial ---------- */
+.b-grp-core{color:#8DB8FF; background:rgba(79,140,255,.16); border-color:rgba(79,140,255,.5)}
+.b-grp-explore{color:#C4B5FD; background:rgba(167,139,250,.16); border-color:rgba(167,139,250,.5)}
+.b-review{color:#FFD166; background:rgba(255,209,102,.16); border-color:rgba(255,209,102,.55)}
+.b-angle{color:#67E8F9; background:rgba(34,211,238,.13); border-color:rgba(34,211,238,.42)}
+.b-score{color:#6EE7B7; background:rgba(52,211,153,.13); border-color:rgba(52,211,153,.42)}
+.b-score.s90{color:#FF7A86; background:rgba(255,59,78,.14); border-color:rgba(255,59,78,.45)}
+.b-score.s75{color:#FFB261; background:rgba(255,159,28,.14); border-color:rgba(255,159,28,.45)}
+.b-cov{color:#B6C2D6; background:rgba(148,163,184,.12); border-color:rgba(148,163,184,.38)}
+.b-cov.c-ok{color:#6EE7B7; background:rgba(52,211,153,.12); border-color:rgba(52,211,153,.4)}
+.evo-line{font-size:11.5px; font-weight:800; color:#FFD166; background:rgba(255,209,102,.09); border:1px solid rgba(255,209,102,.32); border-radius:8px; padding:4px 9px; line-height:1.8}
+.editorial-box{margin-top:2px; background:var(--surface2); border:1px solid var(--outline); border-radius:11px; padding:8px 10px; display:flex; flex-direction:column; gap:4px; font-size:10.5px; color:var(--text2); line-height:1.9}
+.editorial-box .ed-score{color:var(--text); font-weight:700; font-size:11px}
+.editorial-box .ed-warn{color:#FFD166}
+.editorial-box .ed-codes{font-size:9.5px; color:var(--muted); text-align:right}
+.editorial-box code{font-family:Consolas,monospace; font-size:9.5px; background:rgba(79,140,255,.1); border-radius:4px; padding:0 4px; direction:ltr; display:inline-block}
+.meter-card{background:var(--surface); border:1px solid var(--outline); border-radius:14px; padding:12px 14px; margin-bottom:16px}
+.meter-head{display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; font-size:12.5px; font-weight:700; margin-bottom:8px}
+.meter-bar{display:flex; height:12px; border-radius:99px; overflow:hidden; background:var(--surface2); border:1px solid var(--outline)}
+.meter-bar .m-core{background:linear-gradient(90deg,#4F8CFF,#7FA9FF); height:100%}
+.meter-bar .m-explore{background:linear-gradient(90deg,#A78BFA,#22D3EE); height:100%}
+.meter-legend{display:flex; flex-wrap:wrap; gap:6px 14px; margin-top:8px; font-size:11.5px; color:var(--text2); align-items:center}
+.meter-legend .dot{display:inline-block; width:9px; height:9px; border-radius:50%; margin-left:5px}
+.meter-foot{margin-top:6px; font-size:10.5px; color:var(--muted); line-height:1.85}
+.meter-btn{appearance:none; cursor:pointer; background:rgba(255,209,102,.12); border:1px solid rgba(255,209,102,.4); color:#FFD166; border-radius:99px; padding:2px 10px; font-family:inherit; font-size:11px; font-weight:700}
+.meter-btn:hover{border-color:#FFD166}
 .pill{font-size:10px; color:var(--text2); background:rgba(11,16,32,.5); border:1px solid rgba(43,55,92,.8); border-radius:6px; padding:1px 6px; white-space:nowrap}
 
 /* ---------- KPI ---------- */
@@ -397,7 +423,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
   <!-- ===== فید اخبار ===== -->
   <section id="view-feed" class="view hidden">
     <div class="view-head">
-      <div><h2>فید اخبار</h2><p class="sub">همهٔ ویدئوهای ترجمه‌شدهٔ ایکس — با فیلتر اولویت، منبع و ۷ محور</p></div>
+      <div><h2>فید اخبار</h2><p class="sub">همهٔ موارد ترجمه‌شدهٔ ایکس — با فیلتر اولویت، منبع، ۷ محور، گروه تحریریه (CORE/EXPLORE/REVIEW) و زاویهٔ روایت</p></div>
       <div class="feed-count" id="feedCount">—</div>
     </div>
     <div class="filter-panel">
@@ -412,6 +438,8 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
       <div class="filter-row"><span class="filter-label">منبع</span><div class="chips" id="srcChips"></div></div>
       <div class="filter-row"><span class="filter-label">اولویت</span><div class="chips" id="prioChips"></div></div>
       <div class="filter-row"><span class="filter-label">محور</span><div class="chips" id="catChips"></div></div>
+      <div class="filter-row"><span class="filter-label">گروه</span><div class="chips" id="grpChips"></div></div>
+      <div class="filter-row"><span class="filter-label">زاویه</span><div class="chips" id="angleChips"></div></div>
     </div>
     <div id="feedList" class="feed-list"></div>
     <div id="feedMore" class="more-wrap"></div>
@@ -426,6 +454,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     <div class="filter-panel compact">
       <div class="filter-row"><span class="filter-label">منبع</span><div class="chips" id="vSrcChips"></div></div>
       <div class="filter-row"><span class="filter-label">اولویت</span><div class="chips" id="vPrioChips"></div></div>
+      <div class="filter-row"><span class="filter-label">گروه</span><div class="chips" id="vGrpChips"></div></div>
     </div>
     <div id="videoGrid" class="video-grid"></div>
     <div id="videoMore" class="more-wrap"></div>
@@ -520,7 +549,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
 </main>
 
 <footer>
-  <div>فقط ایکس — هیچ RSS خبری، Google News یا تلگرامی وجود ندارد. · دادهٔ زنده از GitHub Actions (هر ۳۰ دقیقه) · «رصد عبری · ایکس» — نسخهٔ دسکتاپ ویندوز ۱٫۱٫۰ — رایگان و مستقل</div>
+  <div>فقط ایکس — هیچ RSS خبری، Google News یا تلگرامی وجود ندارد. · دادهٔ زنده از GitHub Actions (هر ۳۰ دقیقه) · «رصد عبری · ایکس» — نسخهٔ دسکتاپ ویندوز ۱٫۲٫۰ — رایگان و مستقل</div>
 </footer>
 
 <div id="toasts" class="toasts" aria-live="polite"></div>
@@ -602,6 +631,12 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
   var CAT_ORDER = ['iran', 'conflict', 'resistance', 'internal', 'intel', 'cyber', 'expose'];
   var SRC_LABEL = { x: 'ایکس' };
   var TR_LABEL = { gemini: 'هوش مصنوعی Gemini', groq: 'هوش مصنوعی Groq', google_free: 'ترجمهٔ رایگان Google Translate', untranslated: 'بدون ترجمه' };
+  /* v1.2.0 editorial */
+  var GROUP_LABEL = { CORE: 'اصلی (CORE)', EXPLORE: 'اکتشافی (EXPLORE)' };
+  var COV_LABEL = { TEXT_ONLY: 'فقط متن/کپشن', MEDIA_UNAVAILABLE: 'رسانه در دسترس نیست', THREAD_PARTIAL: 'رشته ناقص', INCONCLUSIVE: 'نتیجه نامعین' };
+  var ANGLE_LABEL = { contrast: 'تضاد', expose: 'افشا', critique: 'نقد', testimony: 'شهادت', identity: 'هویت', conditional_forecast: 'پیش‌بینی مشروط', mechanism: 'سازوکار', qa: 'پرسش‌وپاسخ' };
+  var ANGLE_KEYS = ['contrast', 'expose', 'critique', 'testimony', 'identity', 'conditional_forecast', 'mechanism', 'qa'];
+  var STATUS_LABEL = { ACTIVE: 'منتخب/فعال', REVIEW: 'بازبینی سردبیر', ARCHIVE: 'آرشیو' };
   var TWIKIT = { ok: 'فعال', not_configured: 'پیکربندی‌نشده', error: 'خطا', disabled: 'غیرفعال', missing: 'نامشخص' };
   var DEFAULTS = { repo: 'roohollahraf-arch/Roohollahraff', intervalMin: 10, auto: true, notify: false };
   var PAGE_SIZE = 24;
@@ -614,8 +649,8 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     feed: null, stats: null, sx: null,
     connected: false, syncing: false, lastError: null, lastFetchAt: null,
     view: 'dashboard',
-    filters: { q: '', src: 'all', prio: 'all', cat: 'all', recent: false, sort: 'new' },
-    vf: { src: 'all', prio: 'all' },
+    filters: { q: '', src: 'all', prio: 'all', cat: 'all', grp: 'all', angle: 'all', recent: false, sort: 'new' },
+    vf: { src: 'all', prio: 'all', grp: 'all' },
     feedLimit: PAGE_SIZE, videoLimit: PAGE_SIZE,
     saved: {},
     sourcesTab: 'x', accCat: 'all', accQuery: '',
@@ -703,6 +738,62 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
   function catBadge(c) {
     var m = catMeta(c);
     return '<span class="badge b-cat" style="--cc:' + m.color + '">' + esc(m.short) + '</span>';
+  }
+  function groupBadge(g) {
+    if (!g) return '';
+    var isCore = String(g).toUpperCase() === 'CORE';
+    return '<span class="badge ' + (isCore ? 'b-grp-core' : 'b-grp-explore') + '">' + esc(GROUP_LABEL[String(g).toUpperCase()] || g) + '</span>';
+  }
+  function reviewBadge() { return '<span class="badge b-review">بازبینی (REVIEW)</span>'; }
+  function angleBadge(a, label) {
+    if (!a) return '';
+    return '<span class="badge b-angle">🧭 ' + esc(label || ANGLE_LABEL[a] || a) + '</span>';
+  }
+  function scoreBadge(n) {
+    n = Number(n || 0); if (!n) return '';
+    var cls = n >= 90 ? ' s90' : (n >= 75 ? ' s75' : '');
+    return '<span class="badge b-score' + cls + '">🎯 ' + fa(n) + '/۹۹</span>';
+  }
+  function coverageBadge(code, label) {
+    if (!code) return '';
+    var cls = String(code).toUpperCase() === 'TEXT_ONLY' ? ' c-ok' : '';
+    return '<span class="badge b-cov' + cls + '">👁 ' + esc(label || COV_LABEL[String(code).toUpperCase()] || code) + '</span>';
+  }
+  function editorialBadges(it) {
+    var h = '';
+    if (it.editorial_status === 'REVIEW') h += reviewBadge();
+    if (it.editorial_group) h += groupBadge(it.editorial_group);
+    if (it.narrative_angle) h += angleBadge(it.narrative_angle, it.narrative_angle_label_fa);
+    if (it.final_score) h += scoreBadge(it.final_score);
+    if (it.coverage) h += coverageBadge(it.coverage, it.coverage_label_fa);
+    return h;
+  }
+  function editorialBox(it) {
+    if (it.editorial_group == null && it.editorial_status == null && !it.final_score) return '';
+    var rows = [];
+    if (it.final_score != null) {
+      rows.push('<div class="ed-score">🎯 امتیاز نهایی ' + fa(it.final_score) + '/۹۹ • معنایی ' + fa(it.semantic_score || 0) + '/۱۰۰ • واژگانی ' + fa(it.lexical_score || 0) + '/۹۰ • شباهت مرجع ' + fa(it.ref_match_score || 0) + '/۲۵</div>');
+    }
+    var meta = [];
+    if (it.core_family_label_fa) meta.push('خانوادهٔ اصلی: ' + it.core_family_label_fa);
+    if (it.urgency_label_fa) meta.push('فوریت: ' + it.urgency_label_fa);
+    if (it.confidence_label_fa) meta.push('اطمینان: ' + it.confidence_label_fa);
+    if (it.editorial_status_label_fa) meta.push('وضعیت تحریریه: ' + it.editorial_status_label_fa);
+    if (meta.length) rows.push('<div>🏷 ' + esc(meta.join(' • ')) + '</div>');
+    if (it.coverage) rows.push('<div>👁 پوشش واقعی: <b dir="ltr">' + esc(it.coverage) + '</b> (' + esc(it.coverage_label_fa || COV_LABEL[String(it.coverage).toUpperCase()] || '') + ')' + (it.coverage_note_fa ? ' — ' + esc(it.coverage_note_fa) : '') + '</div>');
+    if (it.claim_id || it.ref_id) {
+      var codes = '';
+      if (it.claim_id) codes += '🆔 <code>' + esc(it.claim_id) + '</code> ';
+      if (it.ref_id) codes += '• مرجع: <b>' + fa(it.ref_id) + '</b>' + (it.ref_title_fa ? ' («' + esc(it.ref_title_fa) + '»)' : '');
+      rows.push('<div class="ed-codes">' + codes + '</div>');
+    }
+    if (it.ref_diff_fa) rows.push('<div>↔ ' + esc(it.ref_diff_fa) + '</div>');
+    if (it.two_level_note_fa) rows.push('<div>⚖️ ' + esc(it.two_level_note_fa) + '</div>');
+    if (it.caution_fa) rows.push('<div class="ed-warn">⚠️ احتیاط: ' + esc(it.caution_fa) + '</div>');
+    return '<div class="editorial-box">' + rows.join('') + '</div>';
+  }
+  function evolutionHtml(it) {
+    return it.evolution_label ? '<div class="evo-line">' + esc(it.evolution_label) + '</div>' : '';
   }
   function chipsHtml(act, val, label, on, count) {
     return '<button type="button" class="chip' + (on ? ' on' : '') + '" data-act="' + act + '" data-val="' + esc(val) + '">' +
@@ -1100,14 +1191,14 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
   }
   function applyQuickFilter(o) {
     o = o || {};
-    S.filters = { q: '', src: o.src || 'all', prio: o.prio || 'all', cat: o.cat || 'all', recent: !!o.recent, sort: 'new' };
+    S.filters = { q: '', src: o.src || 'all', prio: o.prio || 'all', cat: o.cat || 'all', grp: o.grp || 'all', angle: o.angle || 'all', recent: !!o.recent, sort: 'new' };
     S.feedLimit = PAGE_SIZE;
     var fs = $('#feedSearch'); if (fs) fs.value = '';
     var so = $('#feedSort'); if (so) so.value = 'new';
     switchView('feed');
   }
   function clearFeedFilters() {
-    S.filters = { q: '', src: 'all', prio: 'all', cat: 'all', recent: false, sort: 'new' };
+    S.filters = { q: '', src: 'all', prio: 'all', cat: 'all', grp: 'all', angle: 'all', recent: false, sort: 'new' };
     S.feedLimit = PAGE_SIZE;
     var fs = $('#feedSearch'); if (fs) fs.value = '';
     var so = $('#feedSort'); if (so) so.value = 'new';
@@ -1120,6 +1211,9 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     else if (key === 'h24') applyQuickFilter({ recent: true });
     else if (key === 'x') applyQuickFilter({ src: 'x' });
     else if (key === 'critical' || key === 'high' || key === 'medium' || key === 'supplemental') applyQuickFilter({ prio: key });
+    else if (key === 'review') applyQuickFilter({ grp: 'REVIEW' });
+    else if (key === 'core') applyQuickFilter({ grp: 'CORE' });
+    else if (key === 'explore') applyQuickFilter({ grp: 'EXPLORE' });
   }
 
   /* ============================ dashboard ============================ */
@@ -1137,10 +1231,11 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     return '<div class="hl-card" data-id="' + esc(it.id) + '">' +
       '<div class="hl-rank">' + fa(idx + 1) + '</div>' +
       '<div class="hl-main">' +
-        '<div class="badges-row">' + prioBadge(it.priority) + srcBadge(it.source_type) + catBadge(it.category) +
+        '<div class="badges-row">' + prioBadge(it.priority) + srcBadge(it.source_type) + catBadge(it.category) + editorialBadges(it) +
           '<span class="fc-source">' + esc(srcName) + '</span>' +
           '<span class="fc-time">🕒 ' + esc(jtime) + '</span>' +
         '</div>' +
+        evolutionHtml(it) +
         '<a class="hl-title" dir="auto" data-ext href="' + esc(url) + '">' + esc(it.title_fa || it.title || '—') + '</a>' +
         (it.note_fa ? '<div class="hl-note" dir="auto">🔍 ' + esc(it.note_fa) + '</div>' : '') +
       '</div>' +
@@ -1167,6 +1262,29 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     var supp = items.filter(function (i) { return i.priority === 'supplemental'; });
     var xs = items.filter(function (i) { return i.source_type === 'x'; });
     var h24 = items.filter(isRecent24);
+    /* v1.2.0 editorial 70/30 meter */
+    var coreN = items.filter(function (i) { return String(i.editorial_group || '').toUpperCase() === 'CORE'; }).length;
+    var exploreN = items.filter(function (i) { return String(i.editorial_group || '').toUpperCase() === 'EXPLORE'; }).length;
+    var edTotal = coreN + exploreN;
+    var corePct = edTotal ? Math.round(coreN * 100 / edTotal) : 0;
+    var explorePct = edTotal ? 100 - corePct : 0;
+    var reviewN = items.filter(function (i) { return i.editorial_status === 'REVIEW'; }).length;
+    var activeN = items.filter(function (i) { return i.editorial_status === 'ACTIVE'; }).length;
+    var covCounts = { TEXT_ONLY: 0, MEDIA_UNAVAILABLE: 0, THREAD_PARTIAL: 0, INCONCLUSIVE: 0 };
+    items.forEach(function (i) { if (i.coverage && covCounts[i.coverage] != null) covCounts[i.coverage]++; });
+    var meter = '<div class="meter-card">' +
+      '<div class="meter-head"><span>📊 نسبت ۷۰/۳۰ — اصلی (CORE) در برابر اکتشافی (EXPLORE)</span>' +
+        '<span>🎯 منتخب: ' + fa(activeN) + ' • <button type="button" class="meter-btn" data-act="kpi" data-key="review">🟡 بازبینی (REVIEW): ' + fa(reviewN) + '</button></span></div>' +
+      '<div class="meter-bar" title="هدف: ۷۰٪ اصلی / ۳۰٪ اکتشافی">' +
+        (edTotal ? '<div class="m-core" style="width:' + corePct + '%"></div><div class="m-explore" style="width:' + explorePct + '%"></div>' : '') +
+      '</div>' +
+      '<div class="meter-legend">' +
+        '<button type="button" class="chip" data-act="kpi" data-key="core"><span class="dot" style="background:#4F8CFF"></span>اصلی (CORE): <b>' + fa(coreN) + '</b> (' + fa(corePct) + '٪)</button>' +
+        '<button type="button" class="chip" data-act="kpi" data-key="explore"><span class="dot" style="background:#A78BFA"></span>اکتشافی (EXPLORE): <b>' + fa(exploreN) + '</b> (' + fa(explorePct) + '٪)</button>' +
+        '<span>👁 پوشش واقعی: فقط متن/کپشن ' + fa(covCounts.TEXT_ONLY) + ' • رسانه در دسترس نیست ' + fa(covCounts.MEDIA_UNAVAILABLE) + ' • رشته ناقص ' + fa(covCounts.THREAD_PARTIAL) + ' • نتیجه نامعین ' + fa(covCounts.INCONCLUSIVE) + '</span>' +
+      '</div>' +
+      '<div class="meter-foot">هدف تحریریه ۷۰٪ اصلی / ۳۰٪ اکتشافی است و این نسبت وزن متن در برابر ویدیو نیست. اصلاحیه، آزمون، گزارش سلامت، سرنخ تأییدنشده و تکراری از مخرج حذف می‌شوند. هیچ ادعایی دربارهٔ تماشای ویدیو یا شنیدن صدا نمی‌شود؛ موارد دارای متن فقط کپشن/متن پست خوانده شده‌اند.</div>' +
+    '</div>';
 
     var twRaw = st.x_twikit_status;
     var twLabel = 'نامشخص', twCls = 'k-muted', twHint = 'لایهٔ اختیاری ایکس';
@@ -1223,7 +1341,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
 
     el.innerHTML = head + errBanner +
       '<div class="kpi-grid">' + kpis + '</div>' +
-      strip +
+      strip + meter +
       '<div class="sec-title">🧭 تفکیک ۷ محور <span class="hint">روی هر محور کلیک کنید تا فید بر همان محور فیلتر شود</span></div>' +
       '<div class="axis-grid">' + axes + '</div>' +
       '<div class="sec-title">🔴 آخرین ۶ مورد فوری <span class="hint">فوق‌العاده مهم و فوری — تازه‌ترین‌ها</span></div>' +
@@ -1260,12 +1378,13 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
       '<div class="fc-body">' +
         '<div class="badges-row">' +
           '<span class="badge b-' + esc(it.priority || 'supplemental') + '">' + p.emoji + ' ' + esc(p.short) + '</span>' +
-          srcBadge(it.source_type) + catBadge(it.category) +
+          srcBadge(it.source_type) + catBadge(it.category) + editorialBadges(it) +
           '<span class="fc-source" title="' + esc(rawSrc || srcName) + '">' + esc(srcName || 'منبع نامشخص') + '</span>' +
           '<span class="fc-time">🕒 ' + esc(jtime) + (rel ? ' • ' + esc(rel) : '') + '</span>' +
           (it.video_duration ? '<span class="fc-time">⏱ <span dir="ltr">' + esc(it.video_duration) + '</span></span>' : '') +
           savedChip +
         '</div>' +
+        evolutionHtml(it) +
         '<h3 class="fc-title" dir="auto">' + esc(titleFa) + '</h3>' +
         (showSum ? '<p class="fc-sum" dir="auto">' + esc(sumFa) + '</p>' : '') +
         (it.note_fa ? '<div class="note-box" dir="auto"><b>🔍 نکته خبری:</b> ' + esc(it.note_fa) + '</div>' : '') +
@@ -1273,6 +1392,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
           (it.claim_status_fa ? '<span>📊 وضعیت ادعا: ' + esc(it.claim_status_fa) + '</span>' : '') +
           (it.review_status_fa ? '<span>✅ وضعیت بررسی: ' + esc(it.review_status_fa) + '</span>' : '') +
         '</div>' : '') +
+        editorialBox(it) +
         (kws.length ? '<div class="kw-row">' + kws.map(function (k) { return '<span class="kw" dir="auto">#' + esc(k) + '</span>'; }).join('') + '</div>' : '') +
         '<details class="hebrew"><summary>نمایش متن اصلی عبری (برای راستی‌آزمایی)</summary>' +
           '<div class="he-block">' +
@@ -1320,6 +1440,26 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
       });
       cc.innerHTML = hc;
     }
+    var gc = $('#grpChips');
+    if (gc) {
+      var cntC = cnt(function (i) { return String(i.editorial_group || '').toUpperCase() === 'CORE'; });
+      var cntE = cnt(function (i) { return String(i.editorial_group || '').toUpperCase() === 'EXPLORE'; });
+      var cntR = cnt(function (i) { return i.editorial_status === 'REVIEW'; });
+      var hg = chipsHtml('f-grp', 'all', 'همه', f.grp === 'all', items.length);
+      hg += chipsHtml('f-grp', 'CORE', 'اصلی (CORE)', f.grp === 'CORE', cntC);
+      hg += chipsHtml('f-grp', 'EXPLORE', 'اکتشافی (EXPLORE)', f.grp === 'EXPLORE', cntE);
+      hg += chipsHtml('f-grp', 'REVIEW', 'بازبینی (REVIEW)', f.grp === 'REVIEW', cntR);
+      gc.innerHTML = hg;
+    }
+    var ac = $('#angleChips');
+    if (ac) {
+      var ha = chipsHtml('f-angle', 'all', 'همهٔ زاویه‌ها', f.angle === 'all', items.length);
+      ANGLE_KEYS.forEach(function (a) {
+        var n = cnt(function (i) { return i.narrative_angle === a; });
+        ha += '<button type="button" class="chip' + (f.angle === a ? ' on' : '') + '" data-act="f-angle" data-val="' + a + '">🧭 ' + esc(ANGLE_LABEL[a]) + '<span class="n">' + fa(n) + '</span></button>';
+      });
+      ac.innerHTML = ha;
+    }
   }
   function filteredFeed() {
     var items = (S.feed && S.feed.items) || [];
@@ -1330,10 +1470,16 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
       if (f.src !== 'all' && it.source_type !== f.src) return false;
       if (f.prio !== 'all' && it.priority !== f.prio) return false;
       if (f.cat !== 'all' && it.category !== f.cat) return false;
+      if (f.grp && f.grp !== 'all') {
+        if (f.grp === 'REVIEW') { if (it.editorial_status !== 'REVIEW') return false; }
+        else if (String(it.editorial_group || '').toUpperCase() !== f.grp) return false;
+      }
+      if (f.angle && f.angle !== 'all' && it.narrative_angle !== f.angle) return false;
       if (f.recent && !isRecent24(it)) return false;
       if (q) {
         var hay = [it.title_fa, it.summary_fa, it.note_fa, it.title, it.summary, it.source_name, it.source_name_fa,
-          it.category_label_fa, it.claim_status_fa, (it.matched_keywords || []).join(' ')].join(' ').toLowerCase();
+          it.category_label_fa, it.claim_status_fa, it.claim_id, it.narrative_angle_label_fa, it.core_family_label_fa,
+          it.two_level_note_fa, it.caution_fa, (it.matched_keywords || []).join(' ')].join(' ').toLowerCase();
         if (hay.indexOf(q) === -1) return false;
       }
       return true;
@@ -1403,7 +1549,8 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
         (it.video_duration ? '<span class="dur-badge">' + esc(it.video_duration) + '</span>' : '<span class="dur-badge">ویدئو</span>') +
       '</div>' +
       '<div class="vbody">' +
-        '<div class="badges-row">' + srcBadge(it.source_type) + catBadge(it.category) + '<span class="fc-time">🕒 ' + esc(jtime) + '</span></div>' +
+        '<div class="badges-row">' + srcBadge(it.source_type) + catBadge(it.category) + editorialBadges(it) + '<span class="fc-time">🕒 ' + esc(jtime) + '</span></div>' +
+        evolutionHtml(it) +
         '<h3 class="vtitle" dir="auto"><a data-ext href="' + esc(url) + '">' + esc(title) + '</a></h3>' +
         '<div class="vmeta"><span class="fc-source">' + esc(it.source_name_fa || it.source_name || '') + '</span></div>' +
         '<div class="vactions">' +
@@ -1430,6 +1577,14 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
       h += chipsHtml('v-prio', 'supplemental', '⚪ تکمیلی', S.vf.prio === 'supplemental', vids.filter(function (i) { return i.priority === 'supplemental'; }).length);
       pc.innerHTML = h;
     }
+    var vgc = $('#vGrpChips');
+    if (vgc) {
+      var hv = chipsHtml('v-grp', 'all', 'همه', S.vf.grp === 'all', vids.length);
+      hv += chipsHtml('v-grp', 'CORE', 'اصلی (CORE)', S.vf.grp === 'CORE', vids.filter(function (i) { return String(i.editorial_group || '').toUpperCase() === 'CORE'; }).length);
+      hv += chipsHtml('v-grp', 'EXPLORE', 'اکتشافی (EXPLORE)', S.vf.grp === 'EXPLORE', vids.filter(function (i) { return String(i.editorial_group || '').toUpperCase() === 'EXPLORE'; }).length);
+      hv += chipsHtml('v-grp', 'REVIEW', 'بازبینی (REVIEW)', S.vf.grp === 'REVIEW', vids.filter(function (i) { return i.editorial_status === 'REVIEW'; }).length);
+      vgc.innerHTML = hv;
+    }
     var grid = $('#videoGrid'), more = $('#videoMore'), countEl = $('#videoCount');
     if (!grid) return;
     if (!S.feed) {
@@ -1439,7 +1594,8 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
       return;
     }
     var filtered = vids.filter(function (i) {
-      return (S.vf.src === 'all' || i.source_type === S.vf.src) && (S.vf.prio === 'all' || i.priority === S.vf.prio);
+      var mGrp = (S.vf.grp === 'all') || (S.vf.grp === 'REVIEW' ? i.editorial_status === 'REVIEW' : String(i.editorial_group || '').toUpperCase() === S.vf.grp);
+      return (S.vf.src === 'all' || i.source_type === S.vf.src) && (S.vf.prio === 'all' || i.priority === S.vf.prio) && mGrp;
     });
     filtered.sort(function (a, b) { return (toDate(b.published_at) || { getTime: function () { return 0; } }).getTime() - (toDate(a.published_at) || { getTime: function () { return 0; } }).getTime(); });
     var shown = filtered.slice(0, S.videoLimit);
@@ -1610,7 +1766,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     if (!el) return;
     var info = S.appInfo || {};
     var parts = [];
-    parts.push('<div>📦 <b>نسخه:</b> ' + esc(info.version || '1.1.0') + ' — نسخهٔ دسکتاپ ویندوز «رصد عبری · ایکس» (رایگان و مستقل)</div>');
+    parts.push('<div>📦 <b>نسخه:</b> ' + esc(info.version || '1.2.0') + ' — نسخهٔ دسکتاپ ویندوز «رصد عبری · ایکس» (رایگان و مستقل)</div>');
     parts.push('<div>🖥️ <b>حالت اجرا:</b> ' + (pyReady ? 'برنامهٔ ویندوزی (pywebview / WebView2)' : 'فایل HTML مستقل در مرورگر') + '</div>');
     parts.push('<div>⭐ <b>محل ذخیرهٔ نشان‌شده‌ها:</b> ' + (pyReady ? '<span dir="ltr">' + esc(info.bookmarks_path || '%APPDATA%\\HebrewOsintMonitor\\bookmarks.json') + '</span>' : 'حافظهٔ محلی مرورگر (localStorage)') + '</div>');
     parts.push('<div>🔒 همهٔ داده‌ها روی همین رایانه می‌مانند؛ هیچ حسابی لازم نیست و هیچ داده‌ای به بیرون فرستاده نمی‌شود — جز دریافت فید عمومی از GitHub.</div>');
@@ -1663,6 +1819,9 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
       case 'f-prio': S.filters.prio = t.getAttribute('data-val'); S.feedLimit = PAGE_SIZE; renderFeedChips(); renderFeedList(); break;
       case 'f-cat': S.filters.cat = t.getAttribute('data-val'); S.feedLimit = PAGE_SIZE; renderFeedChips(); renderFeedList(); break;
       case 'f-recent': S.filters.recent = !S.filters.recent; S.feedLimit = PAGE_SIZE; renderFeedChips(); renderFeedList(); break;
+      case 'f-grp': S.filters.grp = t.getAttribute('data-val'); S.feedLimit = PAGE_SIZE; renderFeedChips(); renderFeedList(); break;
+      case 'f-angle': S.filters.angle = t.getAttribute('data-val'); S.feedLimit = PAGE_SIZE; renderFeedChips(); renderFeedList(); break;
+      case 'v-grp': S.vf.grp = t.getAttribute('data-val'); S.videoLimit = PAGE_SIZE; renderVideos(); break;
       case 'feed-more': S.feedLimit += PAGE_SIZE; renderFeedList(); break;
       case 'v-src': S.vf.src = t.getAttribute('data-val'); S.videoLimit = PAGE_SIZE; renderVideos(); break;
       case 'v-prio': S.vf.prio = t.getAttribute('data-val'); S.videoLimit = PAGE_SIZE; renderVideos(); break;

@@ -3,6 +3,8 @@ package com.hebreuosint.monitor.ui.components
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -42,13 +44,22 @@ import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
 import coil.request.ImageRequest
 import com.hebreuosint.monitor.data.Categories
+import com.hebreuosint.monitor.data.CoverageLabels
+import com.hebreuosint.monitor.data.EditorialGroups
+import com.hebreuosint.monitor.data.EditorialStatuses
 import com.hebreuosint.monitor.data.FeedItem
+import com.hebreuosint.monitor.data.NarrativeAngles
 import com.hebreuosint.monitor.data.Priorities
 import com.hebreuosint.monitor.data.SourceTypes
 import com.hebreuosint.monitor.data.TranslationSources
+import com.hebreuosint.monitor.ui.theme.Critical
+import com.hebreuosint.monitor.ui.theme.High
+import com.hebreuosint.monitor.ui.theme.Medium
 import com.hebreuosint.monitor.ui.theme.Outline
 import com.hebreuosint.monitor.ui.theme.Primary
 import com.hebreuosint.monitor.ui.theme.Secondary
+import com.hebreuosint.monitor.ui.theme.Success
+import com.hebreuosint.monitor.ui.theme.Supplemental
 import com.hebreuosint.monitor.ui.theme.Surface
 import com.hebreuosint.monitor.ui.theme.SurfaceVariant
 import com.hebreuosint.monitor.ui.theme.TextPrimary
@@ -112,6 +123,171 @@ fun CategoryBadge(category: String, modifier: Modifier = Modifier) {
             fontSize = 11.sp,
             fontWeight = FontWeight.Medium,
         )
+    }
+}
+
+// ---------------- v1.2.0 editorial badges ----------------
+@Composable
+fun EditorialGroupBadge(group: String, modifier: Modifier = Modifier) {
+    if (group.isBlank()) return
+    val isCore = group.equals(EditorialGroups.CORE, ignoreCase = true)
+    val color = if (isCore) Primary else Color(0xFFA78BFA)
+    Box(
+        modifier = modifier
+            .clip(RoundedCornerShape(6.dp))
+            .background(color.copy(alpha = 0.16f))
+            .border(1.dp, color.copy(alpha = 0.5f), RoundedCornerShape(6.dp))
+            .padding(horizontal = 7.dp, vertical = 2.dp)
+    ) {
+        Text(
+            text = if (isCore) "اصلی (CORE)" else "اکتشافی (EXPLORE)",
+            color = color,
+            fontSize = 10.sp,
+            fontWeight = FontWeight.Bold,
+        )
+    }
+}
+
+@Composable
+fun ReviewBadge(modifier: Modifier = Modifier) {
+    Box(
+        modifier = modifier
+            .clip(RoundedCornerShape(6.dp))
+            .background(Medium.copy(alpha = 0.16f))
+            .border(1.dp, Medium.copy(alpha = 0.55f), RoundedCornerShape(6.dp))
+            .padding(horizontal = 7.dp, vertical = 2.dp)
+    ) {
+        Text(text = "بازبینی (REVIEW)", color = Medium, fontSize = 10.sp, fontWeight = FontWeight.Bold)
+    }
+}
+
+@Composable
+fun AngleBadge(angle: String, labelFa: String = "", modifier: Modifier = Modifier) {
+    if (angle.isBlank()) return
+    val label = labelFa.ifBlank { NarrativeAngles.label(angle) }
+    Box(
+        modifier = modifier
+            .clip(RoundedCornerShape(6.dp))
+            .background(Secondary.copy(alpha = 0.14f))
+            .border(1.dp, Secondary.copy(alpha = 0.45f), RoundedCornerShape(6.dp))
+            .padding(horizontal = 7.dp, vertical = 2.dp)
+    ) {
+        Text(text = "🧭 $label", color = Secondary, fontSize = 10.sp, fontWeight = FontWeight.Medium)
+    }
+}
+
+@Composable
+fun ScoreBadge(score: Int, modifier: Modifier = Modifier) {
+    if (score <= 0) return
+    val color = when {
+        score >= 90 -> Critical
+        score >= 75 -> High
+        score >= 55 -> Medium
+        else -> Supplemental
+    }
+    Box(
+        modifier = modifier
+            .clip(RoundedCornerShape(6.dp))
+            .background(color.copy(alpha = 0.15f))
+            .border(1.dp, color.copy(alpha = 0.55f), RoundedCornerShape(6.dp))
+            .padding(horizontal = 7.dp, vertical = 2.dp)
+    ) {
+        Text(
+            text = "${TimeFormat.toFaDigits(score.toString())}/۹۹",
+            color = color,
+            fontSize = 10.sp,
+            fontWeight = FontWeight.Bold,
+        )
+    }
+}
+
+@Composable
+fun CoverageBadge(code: String, labelFa: String = "", modifier: Modifier = Modifier) {
+    if (code.isBlank()) return
+    val label = labelFa.ifBlank { CoverageLabels.label(code) }
+    val color = when (code.uppercase()) {
+        "TEXT_ONLY" -> Success
+        "THREAD_PARTIAL" -> Medium
+        "MEDIA_UNAVAILABLE" -> High
+        else -> Supplemental
+    }
+    Box(
+        modifier = modifier
+            .clip(RoundedCornerShape(6.dp))
+            .background(color.copy(alpha = 0.14f))
+            .border(1.dp, color.copy(alpha = 0.45f), RoundedCornerShape(6.dp))
+            .padding(horizontal = 7.dp, vertical = 2.dp)
+    ) {
+        Text(text = "👁 $label", color = color, fontSize = 10.sp, fontWeight = FontWeight.Medium)
+    }
+}
+
+/** Full editorial detail block: score, group, angle, coverage, claim id, ref & two-level note. */
+@Composable
+fun EditorialDetailsBlock(item: FeedItem, modifier: Modifier = Modifier) {
+    if (!item.hasEditorial) return
+    Column(
+        modifier = modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(10.dp))
+            .background(SurfaceVariant.copy(alpha = 0.6f))
+            .border(1.dp, Outline, RoundedCornerShape(10.dp))
+            .padding(horizontal = 9.dp, vertical = 7.dp)
+    ) {
+        if (item.finalScore > 0) {
+            Text(
+                text = "🎯 امتیاز نهایی ${TimeFormat.toFaDigits(item.finalScore.toString())}/۹۹" +
+                    " • معنایی ${TimeFormat.toFaDigits(item.semanticScore.toString())}/۱۰۰" +
+                    " • واژگانی ${TimeFormat.toFaDigits(item.lexicalScore.toString())}/۹۰" +
+                    " • شباهت مرجع ${TimeFormat.toFaDigits(item.refMatchScore.toString())}/۲۵",
+                color = TextPrimary,
+                fontSize = 10.sp,
+                lineHeight = 15.sp,
+                fontWeight = FontWeight.Bold,
+            )
+            Spacer(Modifier.height(3.dp))
+        }
+        if (item.coreFamilyLabelFa.isNotBlank()) {
+            Text(
+                text = "🏷 خانوادهٔ اصلی: ${item.coreFamilyLabelFa}" +
+                    (if (item.urgencyLabelFa.isNotBlank()) " • فوریت: ${item.urgencyLabelFa}" else "") +
+                    (if (item.confidenceLabelFa.isNotBlank()) " • اطمینان: ${item.confidenceLabelFa}" else ""),
+                color = TextSecondary,
+                fontSize = 10.sp,
+                lineHeight = 15.sp,
+            )
+        }
+        if (item.coverage.isNotBlank()) {
+            Text(
+                text = "👁 پوشش واقعی: ${item.coverage} (${item.coverageLabelFa.ifBlank { CoverageLabels.label(item.coverage) }})" +
+                    (if (item.coverageNoteFa.isNotBlank()) " — ${item.coverageNoteFa}" else ""),
+                color = TextSecondary,
+                fontSize = 10.sp,
+                lineHeight = 15.sp,
+            )
+        }
+        if (item.claimId.isNotBlank() || item.refId > 0) {
+            Spacer(Modifier.height(2.dp))
+            Text(
+                text = (if (item.claimId.isNotBlank()) "🆔 claim_id: ${item.claimId}" else "") +
+                    (if (item.refId > 0) (if (item.claimId.isNotBlank()) " • " else "") +
+                        "مرجع: ${item.refId}" + (if (item.refTitleFa.isNotBlank()) " («${item.refTitleFa}»)" else "") else ""),
+                color = TextSecondary,
+                fontSize = 9.sp,
+                lineHeight = 14.sp,
+            )
+        }
+        if (item.refDiffFa.isNotBlank()) {
+            Text(text = "↔ ${item.refDiffFa}", color = TextSecondary, fontSize = 10.sp, lineHeight = 15.sp)
+        }
+        if (item.twoLevelNoteFa.isNotBlank()) {
+            Spacer(Modifier.height(2.dp))
+            Text(text = "⚖️ ${item.twoLevelNoteFa}", color = TextSecondary, fontSize = 10.sp, lineHeight = 15.sp)
+        }
+        if (item.cautionFa.isNotBlank()) {
+            Spacer(Modifier.height(2.dp))
+            Text(text = "⚠️ احتیاط: ${item.cautionFa}", color = Medium, fontSize = 10.sp, lineHeight = 15.sp)
+        }
     }
 }
 
@@ -341,6 +517,29 @@ fun FeedItemCard(
         )
 
         Spacer(Modifier.height(6.dp))
+        if (item.hasEditorial) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(5.dp),
+                modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+            ) {
+                ScoreBadge(item.finalScore)
+                if (item.isEditorialReview) ReviewBadge() else EditorialGroupBadge(item.editorialGroup)
+                AngleBadge(item.narrativeAngle, item.narrativeAngleLabelFa)
+                CoverageBadge(item.coverage, item.coverageLabelFa)
+            }
+            Spacer(Modifier.height(4.dp))
+        }
+        if (item.evolutionLabel.isNotBlank()) {
+            Text(
+                text = item.evolutionLabel,
+                color = Medium,
+                fontSize = 11.sp,
+                fontWeight = FontWeight.Bold,
+                lineHeight = 16.sp,
+            )
+            Spacer(Modifier.height(3.dp))
+        }
         // Persian (translated) headline — shown prominently
         Text(
             text = item.displayTitle,
@@ -390,6 +589,11 @@ fun FeedItemCard(
                 fontSize = 10.sp,
                 lineHeight = 15.sp,
             )
+        }
+
+        if (item.hasEditorial) {
+            Spacer(Modifier.height(6.dp))
+            EditorialDetailsBlock(item)
         }
 
         Spacer(Modifier.height(6.dp))
@@ -511,6 +715,23 @@ fun VideoCard(
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
             )
+        }
+        if (item.hasEditorial) {
+            Spacer(Modifier.height(5.dp))
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(5.dp),
+                modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+            ) {
+                ScoreBadge(item.finalScore)
+                if (item.isEditorialReview) ReviewBadge() else EditorialGroupBadge(item.editorialGroup)
+                AngleBadge(item.narrativeAngle, item.narrativeAngleLabelFa)
+                CoverageBadge(item.coverage, item.coverageLabelFa)
+            }
+        }
+        if (item.evolutionLabel.isNotBlank()) {
+            Spacer(Modifier.height(3.dp))
+            Text(text = item.evolutionLabel, color = Medium, fontSize = 11.sp, fontWeight = FontWeight.Bold)
         }
         Spacer(Modifier.height(6.dp))
         Row(verticalAlignment = Alignment.CenterVertically) {

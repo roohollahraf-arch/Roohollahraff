@@ -1,53 +1,53 @@
 {
- "last_run_utc": "2026-12-31T16:14:33+00:00",
- "last_run_tehran": "2026-12-31T19:44:33+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۰ ۱۹:۴۴",
- "last_successful_run_utc": "2026-12-31T16:14:33+00:00",
- "last_successful_run_tehran": "2026-12-31T19:44:33+03:30",
- "duration_seconds": 53.33,
+ "last_run_utc": "2026-12-31T17:17:08+00:00",
+ "last_run_tehran": "2026-12-31T20:47:08+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۰ ۲۰:۴۷",
+ "last_successful_run_utc": "2026-12-31T17:17:08+00:00",
+ "last_successful_run_tehran": "2026-12-31T20:47:08+03:30",
+ "duration_seconds": 152.23,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس و یوتیوب",
  "total_items": 500,
- "new_items_this_run": 26,
- "fetched_items_this_run": 875,
+ "new_items_this_run": 25,
+ "fetched_items_this_run": 886,
  "by_source_type": {
-  "x": 394,
-  "youtube": 106
+  "x": 402,
+  "youtube": 98
  },
  "by_category": {
-  "internal": 317,
-  "resistance": 67,
+  "internal": 311,
+  "resistance": 69,
   "iran": 39,
-  "conflict": 33,
-  "expose": 23,
+  "conflict": 36,
+  "expose": 24,
   "intel": 20,
   "cyber": 1
  },
  "by_priority": {
-  "high": 234,
+  "high": 233,
   "critical": 180,
-  "supplemental": 86
+  "supplemental": 87
  },
  "by_translation_source": {
   "google_free": 500
  },
  "last_24h": {
-  "total": 395,
+  "total": 388,
   "by_priority": {
-   "high": 192,
-   "critical": 139,
-   "supplemental": 64
+   "high": 186,
+   "critical": 137,
+   "supplemental": 65
   },
   "by_category": {
-   "internal": 262,
-   "resistance": 46,
+   "internal": 251,
+   "resistance": 48,
    "iran": 35,
    "expose": 22,
-   "conflict": 17,
+   "conflict": 19,
    "intel": 13
   },
   "by_source_type": {
-   "x": 319,
-   "youtube": 76
+   "x": 314,
+   "youtube": 74
   }
  },
  "sources": {
@@ -70,20 +70,20 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 190,
+ "x_twikit_items": 193,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 0,
-  "tier2_cursor": 0,
+  "cursor": 3,
+  "tier2_cursor": 3,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 50,
-  "runs": 50,
+  "sequence": 51,
+  "runs": 51,
   "queries_per_run": 10,
   "handles_total": 161,
   "tier1_handles_total": 56,
@@ -92,9 +92,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_01",
+   "from_t2_02",
    "from_t2_03",
-   "from_t2_04",
-   "from_t2_05",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -104,9 +104,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_01",
+   "from_t2_02",
    "from_t2_03",
-   "from_t2_04",
-   "from_t2_05",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -118,14 +118,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_03",
-   "from_t2_04",
-   "from_t2_05"
+   "from_t2_01",
+   "from_t2_02",
+   "from_t2_03"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_03",
-   "from_t2_04",
-   "from_t2_05"
+   "from_t2_01",
+   "from_t2_02",
+   "from_t2_03"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -134,7 +134,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2026-12-31T16:14:33.667834+00:00",
+  "last_run_utc": "2026-12-31T17:17:08.221431+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -143,10 +143,10 @@
    "duckduckgo_html": {
     "requests": 7,
     "ok": 0,
-    "blocked": 7,
-    "errors": 0,
+    "blocked": 0,
+    "errors": 7,
     "links_found": 0,
-    "last_error": "blocked (challenge/anomaly page)"
+    "last_error": "URLError: <urlopen error timed out>"
    },
    "bing_rss": {
     "requests": 7,
@@ -166,10 +166,10 @@
   "tier1_configured": false,
   "tier1_provider": null,
   "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 3307,
-  "translated_this_run": 45,
+  "cache_entries": 3348,
+  "translated_this_run": 41,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 45,
+  "free_calls_this_run": 41,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 500
@@ -184,25 +184,25 @@
   "یوتیوب RSS مدت‌زمان ویدیو را نمی‌دهد (از جست‌وجوی یوتیوب استخراج می‌شود) و حداکثر ۱۵ ویدیوی آخر هر کانال را برمی‌گرداند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 4127,
+ "seen_ids_total": 4192,
  "dedup": {
-  "input_items": 615,
-  "output_items": 592,
-  "removed_this_run": 23,
-  "clusters_merged": 19,
-  "cross_platform_clusters": 10,
+  "input_items": 622,
+  "output_items": 595,
+  "removed_this_run": 27,
+  "clusters_merged": 22,
+  "cross_platform_clusters": 11,
   "removed_by_source_type": {
-   "x": 10,
-   "youtube": 13
+   "x": 12,
+   "youtube": 15
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس و یوتیوب: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
  "candidate_sources_summary": {
   "total_tracked": 200,
-  "recommended_count": 51,
-  "x_recommended_count": 51,
+  "recommended_count": 52,
+  "x_recommended_count": 52,
   "youtube_recommended_count": 0,
-  "watching_count": 149,
+  "watching_count": 148,
   "promotion_threshold": 3,
   "top_recommended": [
    {
@@ -212,12 +212,12 @@
     "name": "מה חדש. What's new❓",
     "url": "https://x.com/Gloz111",
     "status": "recommended",
-    "count": 13,
-    "critical_count": 9,
+    "count": 14,
+    "critical_count": 10,
     "high_count": 4,
-    "sample_title_fa": "سلام آقای ترامپ، می بینید در خلیج فارس چه خبر است؟",
-    "sample_url": "https://x.com/Gloz111/status/2138292851037376671",
-    "last_seen_at": "2026-12-30T15:40:36+00:00"
+    "sample_title_fa": "تظاهرات ادامه دارد... حتی امشب: هواداران حزب الله لاستیک ها را می سوزانند و جاده را در تقاطع التیونه در بیروت می بندند.",
+    "sample_url": "https://x.com/Gloz111/status/2138683573683044636",
+    "last_seen_at": "2026-12-31T17:17:08+00:00"
    },
    {
     "source_type": "x",
@@ -291,6 +291,20 @@
    },
    {
     "source_type": "x",
+    "key": "x:saher_news_24_7",
+    "handle_or_id": "Saher_News_24_7",
+    "name": "כל החדשות בזמן אמת",
+    "url": "https://x.com/Saher_News_24_7",
+    "status": "recommended",
+    "count": 7,
+    "critical_count": 4,
+    "high_count": 3,
+    "sample_title_fa": "עבדאללהי מפקד המטה הכללי של הכוחות של איראן מאיים בנקמה על חיסולו של חמינאי",
+    "sample_url": "https://x.com/Saher_News_24_7/status/2138630463904227667",
+    "last_seen_at": "2026-12-31T17:17:08+00:00"
+   },
+   {
+    "source_type": "x",
     "key": "x:yosishahbar",
     "handle_or_id": "yosishahbar",
     "name": "יוסי שחבר",
@@ -302,20 +316,6 @@
     "sample_title_fa": "یک حمله غیرعادی",
     "sample_url": "https://x.com/yosishahbar/status/2138284322138296382",
     "last_seen_at": "2026-12-30T14:44:04+00:00"
-   },
-   {
-    "source_type": "x",
-    "key": "x:saher_news_24_7",
-    "handle_or_id": "Saher_News_24_7",
-    "name": "כל החדשות בזמן אמת",
-    "url": "https://x.com/Saher_News_24_7",
-    "status": "recommended",
-    "count": 6,
-    "critical_count": 4,
-    "high_count": 2,
-    "sample_title_fa": "עבדאללהי מפקד המטה הכללי של הכוחות של איראן מאיים בנקמה על חיסולו של חמינאי",
-    "sample_url": "https://x.com/Saher_News_24_7/status/2138630463904227667",
-    "last_seen_at": "2026-12-31T14:24:47+00:00"
    },
    {
     "source_type": "x",
@@ -419,8 +419,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 63,
-  "updated_at_utc": "2026-12-31T16:14:33+00:00",
+  "sequence": 64,
+  "updated_at_utc": "2026-12-31T17:17:08+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -441,7 +441,8 @@
      "x_3fbd1cc6c9acb3df",
      "x_b39724af10555197",
      "x_6cd8130ea036eb08",
-     "x_33296b827de436bb"
+     "x_33296b827de436bb",
+     "x_8af8403e7b21c1fe"
     ],
     "item_id_hashes": [
      "faead4f33391d41a",
@@ -456,22 +457,23 @@
      "e2a08d6d4e8f16b2",
      "1300da29498fa132",
      "b0d31acb2236817d",
-     "f455ad41c506a976"
+     "f455ad41c506a976",
+     "c98ab7276a9dc8f0"
     ],
-    "count": 13,
-    "critical_count": 9,
+    "count": 14,
+    "critical_count": 10,
     "high_count": 4,
     "categories": {
      "internal": 1,
      "iran": 3,
-     "resistance": 7,
+     "resistance": 8,
      "conflict": 1,
      "intel": 1
     },
     "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-30T15:40:36+00:00",
-    "sample_title_fa": "سلام آقای ترامپ، می بینید در خلیج فارس چه خبر است؟",
-    "sample_url": "https://x.com/Gloz111/status/2138292851037376671",
+    "last_seen_at": "2026-12-31T17:17:08+00:00",
+    "sample_title_fa": "تظاهرات ادامه دارد... حتی امشب: هواداران حزب الله لاستیک ها را می سوزانند و جاده را در تقاطع التیونه در بیروت می بندند.",
+    "sample_url": "https://x.com/Gloz111/status/2138683573683044636",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -694,6 +696,44 @@
    },
    {
     "source_type": "x",
+    "key": "x:saher_news_24_7",
+    "handle_or_id": "Saher_News_24_7",
+    "name": "כל החדשות בזמן אמת",
+    "url": "https://x.com/Saher_News_24_7",
+    "item_ids": [
+     "x_70819dbce9a7c51b",
+     "x_d6ab64430abae661",
+     "x_dcc13d7c0e9998c9",
+     "x_78c20824322590d9",
+     "x_e3094764bd8e397e",
+     "x_cf208fcdd947d663",
+     "x_ab6a8a31fec208bf"
+    ],
+    "item_id_hashes": [
+     "f2d25931a4500aea",
+     "b48a707ef5445014",
+     "cf42aaa827bfad98",
+     "678cfa8d0253b31f",
+     "126dc27f5eb31d81",
+     "385f432873d205e4",
+     "9bcdaf2d4a1c5868"
+    ],
+    "count": 7,
+    "critical_count": 4,
+    "high_count": 3,
+    "categories": {
+     "iran": 2,
+     "resistance": 5
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-31T17:17:08+00:00",
+    "sample_title_fa": "עבדאללהי מפקד המטה הכללי של הכוחות של איראן מאיים בנקמה על חיסולו של חמינאי",
+    "sample_url": "https://x.com/Saher_News_24_7/status/2138630463904227667",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:yosishahbar",
     "handle_or_id": "yosishahbar",
     "name": "יוסי שחבר",
@@ -729,42 +769,6 @@
     "last_seen_at": "2026-12-30T14:44:04+00:00",
     "sample_title_fa": "یک حمله غیرعادی",
     "sample_url": "https://x.com/yosishahbar/status/2138284322138296382",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:saher_news_24_7",
-    "handle_or_id": "Saher_News_24_7",
-    "name": "כל החדשות בזמן אמת",
-    "url": "https://x.com/Saher_News_24_7",
-    "item_ids": [
-     "x_70819dbce9a7c51b",
-     "x_d6ab64430abae661",
-     "x_dcc13d7c0e9998c9",
-     "x_78c20824322590d9",
-     "x_e3094764bd8e397e",
-     "x_cf208fcdd947d663"
-    ],
-    "item_id_hashes": [
-     "f2d25931a4500aea",
-     "b48a707ef5445014",
-     "cf42aaa827bfad98",
-     "678cfa8d0253b31f",
-     "126dc27f5eb31d81",
-     "385f432873d205e4"
-    ],
-    "count": 6,
-    "critical_count": 4,
-    "high_count": 2,
-    "categories": {
-     "iran": 2,
-     "resistance": 4
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-31T14:24:47+00:00",
-    "sample_title_fa": "עבדאללהי מפקד המטה הכללי של הכוחות של איראן מאיים בנקמה על חיסולו של חמינאי",
-    "sample_url": "https://x.com/Saher_News_24_7/status/2138630463904227667",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -1160,6 +1164,45 @@
    },
    {
     "source_type": "x",
+    "key": "x:liorharari100",
+    "handle_or_id": "liorharari100",
+    "name": "ליאור הררי - Lior harari 🐼",
+    "url": "https://x.com/liorharari100",
+    "item_ids": [
+     "x_a8a111afb256d44c",
+     "x_f7a6222aded05ad3",
+     "x_9d1899af5722e1ae",
+     "x_bbf886800e61ed1c",
+     "x_f2c8b065e414b105",
+     "x_d8e64b790a866e85",
+     "x_3bb1546eb22cb511",
+     "x_fe6dba48944a9047"
+    ],
+    "item_id_hashes": [
+     "be9bf3a11e47a8f4",
+     "b50f1993845a2126",
+     "7db70974027cd78d",
+     "199d2909d8e7e89f",
+     "c6d8d65368f7be18",
+     "91fe67702c05fa7a",
+     "48a4e5127edaa2ea",
+     "bd2a92022cde12ad"
+    ],
+    "count": 8,
+    "critical_count": 2,
+    "high_count": 6,
+    "categories": {
+     "internal": 8
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-31T17:17:08+00:00",
+    "sample_title_fa": "لیکود:",
+    "sample_url": "https://x.com/liorharari100/status/2138684743323374065",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:baruchsharon1",
     "handle_or_id": "BaruchSharon1",
     "name": "Baruch Sharon",
@@ -1526,43 +1569,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:liorharari100",
-    "handle_or_id": "liorharari100",
-    "name": "ליאור הררי - Lior harari 🐼",
-    "url": "https://x.com/liorharari100",
-    "item_ids": [
-     "x_a8a111afb256d44c",
-     "x_f7a6222aded05ad3",
-     "x_9d1899af5722e1ae",
-     "x_bbf886800e61ed1c",
-     "x_f2c8b065e414b105",
-     "x_d8e64b790a866e85",
-     "x_3bb1546eb22cb511"
-    ],
-    "item_id_hashes": [
-     "be9bf3a11e47a8f4",
-     "b50f1993845a2126",
-     "7db70974027cd78d",
-     "199d2909d8e7e89f",
-     "c6d8d65368f7be18",
-     "91fe67702c05fa7a",
-     "48a4e5127edaa2ea"
-    ],
-    "count": 7,
-    "critical_count": 1,
-    "high_count": 6,
-    "categories": {
-     "internal": 7
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-31T11:11:20+00:00",
-    "sample_title_fa": "لیکود در واکنش به انتشار گفتگوی مستقیم بین سوریه و اسرائیل:",
-    "sample_url": "https://x.com/liorharari100/status/2137611339023425688",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
     "key": "x:romanohoring",
     "handle_or_id": "RomanoHoring",
     "name": "Shoula Romano-Horing🇮🇱🇺🇸🇮🇱",
@@ -1628,6 +1634,39 @@
     "last_seen_at": "2026-12-30T19:43:17+00:00",
     "sample_title_fa": "که داری یک فنجان قهوه به سمت اسب تورانی دست و پا میزنی و در ملاء عام میگویی",
     "sample_url": "https://x.com/shanie330031/status/2137918314168914164",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:new_dichotomy",
+    "handle_or_id": "New_Dichotomy",
+    "name": "The New Dichotomy",
+    "url": "https://x.com/New_Dichotomy",
+    "item_ids": [
+     "x_638729d80e31bb7f",
+     "x_291509bbeaac5202",
+     "x_08b5ec7b597b576f",
+     "x_a3d108bcc1d212aa"
+    ],
+    "item_id_hashes": [
+     "e53435041d940314",
+     "46e96d931d45309c",
+     "fa5b9b7e8a082942",
+     "684ba0115cb5c196"
+    ],
+    "count": 4,
+    "critical_count": 1,
+    "high_count": 3,
+    "categories": {
+     "intel": 1,
+     "internal": 2,
+     "conflict": 1
+    },
+    "first_seen_at": "2026-12-29T18:40:17+00:00",
+    "last_seen_at": "2026-12-31T17:17:08+00:00",
+    "sample_title_fa": "چگونه مقر خانواده های ربوده شده را متلاشی کردند 😡",
+    "sample_url": "https://x.com/New_Dichotomy/status/2137858670473941045",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -1911,37 +1950,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:new_dichotomy",
-    "handle_or_id": "New_Dichotomy",
-    "name": "The New Dichotomy",
-    "url": "https://x.com/New_Dichotomy",
-    "item_ids": [
-     "x_638729d80e31bb7f",
-     "x_291509bbeaac5202",
-     "x_08b5ec7b597b576f"
-    ],
-    "item_id_hashes": [
-     "e53435041d940314",
-     "46e96d931d45309c",
-     "fa5b9b7e8a082942"
-    ],
-    "count": 3,
-    "critical_count": 1,
-    "high_count": 2,
-    "categories": {
-     "intel": 1,
-     "internal": 1,
-     "conflict": 1
-    },
-    "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-29T18:40:17+00:00",
-    "sample_title_fa": "چگونه مقر خانواده های ربوده شده را متلاشی کردند 😡",
-    "sample_url": "https://x.com/New_Dichotomy/status/2137858670473941045",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
     "key": "x:yoramcohen123",
     "handle_or_id": "yoramcohen123",
     "name": "יוֹרָם כהן 🎗️",
@@ -2035,6 +2043,36 @@
     "last_seen_at": "2026-12-29T20:35:40+00:00",
     "sample_title_fa": "ده ها نفر امروز عصر بیرون خانه رفیع بن شطریت، معاون رئیس کنست در بیت شین آمدند تا از او و دولت آیزنکوت که به احزاب عرب متکی است، حمایت کنند. او خطاب به مخالفان حکومت گفت: «هرچه بر تحریک، نفرت و خشونت بیشتر شود، من در مواضع و رسالت عمومی خود",
     "sample_url": "https://x.com/HezkeiB/status/2138002151356125495",
+    "sample_priority": "high",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:dudiamsalem",
+    "handle_or_id": "dudiamsalem",
+    "name": "דודי אמסלם 🇮🇱",
+    "url": "https://x.com/dudiamsalem",
+    "item_ids": [
+     "x_b574c5dd8e1e890f",
+     "x_af7c6f1cc91c2c1d",
+     "x_356f479fbca16dbe"
+    ],
+    "item_id_hashes": [
+     "f69d4882988f0325",
+     "b45d947a685fc750",
+     "db44f7def30dbdcb"
+    ],
+    "count": 3,
+    "critical_count": 0,
+    "high_count": 3,
+    "categories": {
+     "internal": 2,
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-31T17:17:08+00:00",
+    "sample_title_fa": "دنی لوی، من شما را از جلسات کابینه می شناسم.",
+    "sample_url": "https://x.com/dudiamsalem/status/2138675938522996747",
     "sample_priority": "high",
     "status": "recommended"
    },
@@ -2457,6 +2495,33 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "🔴 حضور فرمانده نیروی قدس سپاه پاسداران انقلاب اسلامی در راهپیمایی شبانه در تهران",
     "sample_url": "https://x.com/presstvhebrew/status/2136540061415932238",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yairgoldblat",
+    "handle_or_id": "yairgoldblat",
+    "name": "יאיר גולדבלט - ביטחון ומזרח תיכון",
+    "url": "https://x.com/yairgoldblat",
+    "item_ids": [
+     "x_0b0be39f386435b1",
+     "x_9d3cf8dc178b0508"
+    ],
+    "item_id_hashes": [
+     "23b9c59705023335",
+     "d0a21b3fc6fe11f5"
+    ],
+    "count": 2,
+    "critical_count": 1,
+    "high_count": 1,
+    "categories": {
+     "conflict": 2
+    },
+    "first_seen_at": "2026-12-30T15:40:36+00:00",
+    "last_seen_at": "2026-12-31T17:17:08+00:00",
+    "sample_title_fa": "حمله در طرابلس: ابتدا یک گلوله هشدار دهنده از یک پهپاد به سمت جاده ای که اتوبوس در آن حرکت می کرد شلیک شد (مستند شده توسط دوربین های امنیتی) و سپس اتوبوس مورد حمله قرار گرفت.",
+    "sample_url": "https://x.com/yairgoldblat/status/2138291759717257260",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -3058,6 +3123,81 @@
     "last_seen_at": "2026-12-29T18:40:17+00:00",
     "sample_title_fa": "از ولید، رئیس کنست پرسیده شد: \"آیا شما اینجا روی یک صندلی مهم نشسته اید و کنست را اداره می کنید؟\"",
     "sample_url": "https://x.com/73584DKL/status/2137814515873923513",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:avidabush",
+    "handle_or_id": "avidabush",
+    "name": "אבי דבוש",
+    "url": "https://x.com/avidabush",
+    "item_ids": [
+     "x_2a5ce5aaa89bdc45"
+    ],
+    "item_id_hashes": [
+     "be670b698375e987"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-31T17:17:08+00:00",
+    "last_seen_at": "2026-12-31T17:17:08+00:00",
+    "sample_title_fa": "استقرار نتانیاهو مایه شرمساری نیست. او خجالت نمی کشد. این یک حکایت سرگرم کننده نیست که مانند آتش سوزی در سراسر جهان پخش شود.",
+    "sample_url": "https://x.com/avidabush/status/2138682195367612892",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:danielpet4",
+    "handle_or_id": "danielpet4",
+    "name": "🇮🇱Daniel Petel🇮🇱",
+    "url": "https://x.com/danielpet4",
+    "item_ids": [
+     "x_e3d919192a7b52a7"
+    ],
+    "item_id_hashes": [
+     "2059d687ba0b227f"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-31T17:17:08+00:00",
+    "last_seen_at": "2026-12-31T17:17:08+00:00",
+    "sample_title_fa": "🤣🤣🤣 🤣 🤣 🤣",
+    "sample_url": "https://x.com/danielpet4/status/2138682262182887678",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:tomer_balan",
+    "handle_or_id": "tomer_balan",
+    "name": "Tomer Balan",
+    "url": "https://x.com/tomer_balan",
+    "item_ids": [
+     "x_94c3edb80a0e8499"
+    ],
+    "item_id_hashes": [
+     "aab64cd762260412"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-31T17:17:08+00:00",
+    "last_seen_at": "2026-12-31T17:17:08+00:00",
+    "sample_title_fa": "ارتش اسرائیل و وزارت دفاع مقصر شب 7 اکتبر هستند.",
+    "sample_url": "https://x.com/tomer_balan/status/2138681983752388967",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -3783,31 +3923,6 @@
     "last_seen_at": "2026-12-30T15:40:36+00:00",
     "sample_title_fa": "گزارش‌ها از حمله غیرعادی در عمق لبنان: رسانه‌های این کشور از حمله یک دستگاه پهپاد به اتوبوس در جاده البداوی به سمت بندر طرابلس در شمال لبنان خبر می‌دهند و آتش گرفته است. تیم های آتش نشانی به محل اعزام شدند. ارتش اسرائیل تایید کرد که به یک م",
     "sample_url": "https://x.com/shiraharish/status/2138286971000893905",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:yairgoldblat",
-    "handle_or_id": "yairgoldblat",
-    "name": "יאיר גולדבלט - ביטחון ומזרח תיכון",
-    "url": "https://x.com/yairgoldblat",
-    "item_ids": [
-     "x_0b0be39f386435b1"
-    ],
-    "item_id_hashes": [
-     "23b9c59705023335"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "conflict": 1
-    },
-    "first_seen_at": "2026-12-30T15:40:36+00:00",
-    "last_seen_at": "2026-12-30T15:40:36+00:00",
-    "sample_title_fa": "حمله در طرابلس: ابتدا یک گلوله هشدار دهنده از یک پهپاد به سمت جاده ای که اتوبوس در آن حرکت می کرد شلیک شد (مستند شده توسط دوربین های امنیتی) و سپس اتوبوس مورد حمله قرار گرفت.",
-    "sample_url": "https://x.com/yairgoldblat/status/2138291759717257260",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -5163,6 +5278,61 @@
    },
    {
     "source_type": "x",
+    "key": "x:ayeletlash9",
+    "handle_or_id": "ayeletlash9",
+    "name": "איילת לאש",
+    "url": "https://x.com/ayeletlash9",
+    "item_ids": [
+     "x_9f83234aef085c72",
+     "x_832d59b1a4437d91"
+    ],
+    "item_id_hashes": [
+     "563c05c5485318bb",
+     "f5bfe0713c6d48e3"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "resistance": 1,
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-31T16:14:33+00:00",
+    "last_seen_at": "2026-12-31T17:17:08+00:00",
+    "sample_title_fa": "فرآیندهای شناسایی پلیس:",
+    "sample_url": "https://x.com/ayeletlash9/status/2138679483360018683",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:bash_racheli",
+    "handle_or_id": "bash_racheli",
+    "name": "Racheli bash",
+    "url": "https://x.com/bash_racheli",
+    "item_ids": [
+     "x_40c2cb9b7b24b2f9",
+     "x_272f995286224682"
+    ],
+    "item_id_hashes": [
+     "fbd53ecf73339218",
+     "364b59e39e641aa7"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2026-12-31T17:17:08+00:00",
+    "last_seen_at": "2026-12-31T17:17:08+00:00",
+    "sample_title_fa": "این پایان هر دیکتاتوری است",
+    "sample_url": "https://x.com/bash_racheli/status/2138677717776441512",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:harabaleben50",
     "handle_or_id": "harabaleben50",
     "name": "harabaleben",
@@ -5760,34 +5930,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:dudiamsalem",
-    "handle_or_id": "dudiamsalem",
-    "name": "דודי אמסלם 🇮🇱",
-    "url": "https://x.com/dudiamsalem",
-    "item_ids": [
-     "x_b574c5dd8e1e890f",
-     "x_af7c6f1cc91c2c1d"
-    ],
-    "item_id_hashes": [
-     "f69d4882988f0325",
-     "b45d947a685fc750"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "internal": 1,
-     "intel": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T10:44:13+00:00",
-    "sample_title_fa": "ولید طه، من و شما سالها در کنست خدمت کرده ایم. هیچ وقت ندیدم بی جواب بمونی",
-    "sample_url": "https://x.com/dudiamsalem/status/2137850514683339049",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:beebeepm",
     "handle_or_id": "BeeBeePm",
     "name": "𝓐𝓵𝓮𝔁𝓪 🐝🐝👑🇮🇱 🇺🇸",
@@ -5871,65 +6013,15 @@
    },
    {
     "source_type": "x",
-    "key": "x:alonasagi",
-    "handle_or_id": "alonasagi",
-    "name": "✨ Alona ✨",
-    "url": "https://x.com/alonasagi",
+    "key": "x:adirb2003",
+    "handle_or_id": "adirb2003",
+    "name": "ador 📟🍌",
+    "url": "https://x.com/adirb2003",
     "item_ids": [
-     "x_d1ff1a6f66ee37d4"
+     "x_30310a21a3635e84"
     ],
     "item_id_hashes": [
-     "e5a6f633cf814d18"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-31T16:14:33+00:00",
-    "last_seen_at": "2026-12-31T16:14:33+00:00",
-    "sample_title_fa": "مرد دیگر قادر نیست کلمات را در جملات کنار هم قرار دهد، اما آیزنکوت آب نوشید...",
-    "sample_url": "https://x.com/alonasagi/status/2138498248126222804",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:ariel__danino",
-    "handle_or_id": "ariel__danino",
-    "name": "אריאל דנינו Ariel Danino",
-    "url": "https://x.com/ariel__danino",
-    "item_ids": [
-     "x_2e70c20e31800bf1"
-    ],
-    "item_id_hashes": [
-     "e1b46e83e2047c3b"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-31T16:14:33+00:00",
-    "last_seen_at": "2026-12-31T16:14:33+00:00",
-    "sample_title_fa": "همین الان در مسیر 505، در جریان اعتراضی که پس از تخلیه گیوات تلاتالپیوت، یک افسر پلیس در حال کشیدن موهای یک بازداشتی 15 ساله (!) بود، عکس گرفتم.",
-    "sample_url": "https://x.com/ariel__danino/status/2138658570035925098",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:ayeletlash9",
-    "handle_or_id": "ayeletlash9",
-    "name": "איילת לאש",
-    "url": "https://x.com/ayeletlash9",
-    "item_ids": [
-     "x_9f83234aef085c72"
-    ],
-    "item_id_hashes": [
-     "563c05c5485318bb"
+     "f1a5f083a6c9c374"
     ],
     "count": 1,
     "critical_count": 0,
@@ -5937,24 +6029,24 @@
     "categories": {
      "resistance": 1
     },
-    "first_seen_at": "2026-12-31T16:14:33+00:00",
-    "last_seen_at": "2026-12-31T16:14:33+00:00",
-    "sample_title_fa": "مصعب حسن یوسف در زوی یحزکالی.",
-    "sample_url": "https://x.com/ayeletlash9/status/2138325174244004274",
+    "first_seen_at": "2026-12-31T17:17:08+00:00",
+    "last_seen_at": "2026-12-31T17:17:08+00:00",
+    "sample_title_fa": "یایر گولان (زمانی که در دولت وزیر بود): حماس شریک است.",
+    "sample_url": "https://x.com/adirb2003/status/2138621966600843403",
     "sample_priority": "high",
     "status": "watching"
    },
    {
     "source_type": "x",
-    "key": "x:bekitzer_news",
-    "handle_or_id": "bekitzer_news",
-    "name": "בקיצור",
-    "url": "https://x.com/bekitzer_news",
+    "key": "x:adkanorg",
+    "handle_or_id": "adkanorg",
+    "name": "עד כאן - Ad Kan",
+    "url": "https://x.com/adkanorg",
     "item_ids": [
-     "x_2c60e39af739944d"
+     "x_d9e237aaa46f3475"
     ],
     "item_id_hashes": [
-     "876931fc9a48dead"
+     "605daa35220485b7"
     ],
     "count": 1,
     "critical_count": 0,
@@ -5962,89 +6054,14 @@
     "categories": {
      "resistance": 1
     },
-    "first_seen_at": "2026-12-31T16:14:33+00:00",
-    "last_seen_at": "2026-12-31T16:14:33+00:00",
-    "sample_title_fa": "دولت اسرائیل به پایگاهی در طرابالی لبنان حمله کرد.",
-    "sample_url": "https://x.com/bekitzer_news/status/2138493335601922453",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:bombom728859549",
-    "handle_or_id": "Bombom728859549",
-    "name": "Bombom",
-    "url": "https://x.com/Bombom728859549",
-    "item_ids": [
-     "x_0f9fddd19444faf2"
-    ],
-    "item_id_hashes": [
-     "3e3880f6faa261a1"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-31T16:14:33+00:00",
-    "last_seen_at": "2026-12-31T16:14:33+00:00",
-    "sample_title_fa": "چگونه می توانید با چنین تجربه اثبات شده ای بحث کنید",
-    "sample_url": "https://x.com/Bombom728859549/status/2138505799873769594",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:c_shlomit",
-    "handle_or_id": "c_shlomit",
-    "name": "shlomit cohen",
-    "url": "https://x.com/c_shlomit",
-    "item_ids": [
-     "x_c28a6c9589141d78"
-    ],
-    "item_id_hashes": [
-     "4481546b3d14caa3"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-31T16:14:33+00:00",
-    "last_seen_at": "2026-12-31T16:14:33+00:00",
-    "sample_title_fa": "غول! 🤣 نتانیاهو نیش می زند: \"یادداشت دارم، لغزش دارم، به من می گویند چطور بنویسم... چه، خودم می دانم چطور بنویسم؟\"",
-    "sample_url": "https://x.com/c_shlomit/status/2138339454876336580",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:dotanfux",
-    "handle_or_id": "DotanFux",
-    "name": "Dotfox",
-    "url": "https://x.com/DotanFux",
-    "item_ids": [
-     "x_129545b6daf2e64e"
-    ],
-    "item_id_hashes": [
-     "1165c4ae9b8efb7b"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-31T16:14:33+00:00",
-    "last_seen_at": "2026-12-31T16:14:33+00:00",
-    "sample_title_fa": "خانه خانواده نتانیاهو در لیک",
-    "sample_url": "https://x.com/DotanFux/status/2138604053802176920",
+    "first_seen_at": "2026-12-31T17:17:08+00:00",
+    "last_seen_at": "2026-12-31T17:17:08+00:00",
+    "sample_title_fa": "آیا می خواهید حقیقت را در مورد متنفران از اسرائیل فاش کنید؟ اکنون برای همیشه اینجا اهدا کنید!",
+    "sample_url": "https://x.com/adkanorg/status/2138348352416747972",
     "sample_priority": "high",
     "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-31T16:14:33+00:00"
+ "candidate_sources_updated_utc": "2026-12-31T17:17:08+00:00"
 }

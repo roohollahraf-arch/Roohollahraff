@@ -796,25 +796,6 @@ async def _search_by_raw_query(client: Any, query: str, count: int) -> Tuple[Lis
     diag = raw_diag + (f" nodes={len(nodes)} parse_errors={parse_errors} first_err=[{first_err}]" if not out else "")
     if not out and nodes:
         diag += _node_diag(nodes)
-    # TEMP-DIAG: sanitized (keys/counts only, no text/cookies)
-    try:
-        if out:
-            vids = 0
-            mtypes: Dict[str, int] = {}
-            for tw in out:
-                hv, _, _ = _extract_media(tw)
-                if hv:
-                    vids += 1
-                for m in ((getattr(tw, "_legacy", None) or {}).get("entities", {}) or {}).get("media") or []:
-                    mt = str(m.get("type")) if isinstance(m, dict) else "?"
-                    mtypes[mt] = mtypes.get(mt, 0) + 1
-            print(f"[twk-dbg] rawq out={len(out)} nodes={len(nodes)} videos={vids} mtypes={mtypes} raw={_short(raw_diag, 220)}", flush=True)
-            if not vids and nodes:
-                print("[twk-dbg] node0 " + _dbg_node(nodes[0])[:1400], flush=True)
-        else:
-            print(f"[twk-dbg] rawq EMPTY nodes={len(nodes)} diag={_short(diag, 500)}", flush=True)
-    except Exception as dbg_exc:  # noqa: BLE001
-        print(f"[twk-dbg] dbg_err={type(dbg_exc).__name__}", flush=True)
     return out, (diag if not out else "")
 
 
@@ -942,35 +923,6 @@ def _node_diag(nodes: List[Any]) -> str:
         return ""
 
 
-def _dbg_node(node: Any) -> str:
-    """TEMP-DIAG: key/type summary of a tweet node (no text, no identifiers)."""
-    try:
-        r = node.get("result") if isinstance(node, dict) else None
-        if not isinstance(r, dict):
-            return "no_result"
-        if isinstance(r.get("tweet"), dict):
-            r = r["tweet"]
-        out: Dict[str, Any] = {"keys": list(r.keys())[:30]}
-        lg = r.get("legacy") if isinstance(r.get("legacy"), dict) else {}
-        out["legacy_keys"] = list(lg.keys())[:30]
-        det = r.get("details") if isinstance(r.get("details"), dict) else {}
-        out["details_keys"] = list(det.keys())[:30]
-        for k in ("media_entities2", "media_entities", "media", "extended_entities"):
-            v = r.get(k)
-            if isinstance(v, list):
-                it0 = v[0] if v and isinstance(v[0], dict) else {}
-                out[k] = {"n": len(v), "item0_keys": list(it0.keys())[:30], "item0_type": it0.get("type")}
-        ents = lg.get("entities") if isinstance(lg.get("entities"), dict) else {}
-        out["legacy_entity_keys"] = list(ents.keys())[:20]
-        em = ents.get("media")
-        if isinstance(em, list) and em:
-            m0 = em[0] if isinstance(em[0], dict) else {}
-            out["legacy_media"] = {"n": len(em), "item0_keys": list(m0.keys())[:30], "item0_type": m0.get("type")}
-        return json.dumps(out, ensure_ascii=False)
-    except Exception:  # noqa: BLE001
-        return "dbg_node_error"
-
-
 def _extract_tweet_nodes(node: Any, out: List[Any], depth: int = 0) -> None:
     """Collect every `tweet_results` payload (plus `result`) from a timeline."""
     if depth > 16 or len(out) >= 200:
@@ -1030,29 +982,42 @@ def _schema_lines(obj: Any, prefix: str = "", depth: int = 0, out: Optional[List
 
 
 async def _twikit_query(client: Any, query: str, count: int) -> Tuple[List[Any], Optional[str]]:
-    """Run one search query with twikit, retrying via SearchByRawQuery on 404."""
+    """Run one search query, preferring x.com's current SearchByRawQuery operation.
+
+    Why raw-query first (bug fixed 2026-12-31):
+      * twikit 2.3.3's `Client.search_tweet` calls the stale 2025 SearchTimeline
+        query id, which used to answer HTTP 404 (so the old code fell back to
+        SearchByRawQuery on NotFound).
+      * On 2026-12-31 03:45–04:47 UTC, X started answering SearchTimeline with
+        HTTP 200 in the new (entryId-less) timeline shape.  twikit then finds no
+        `entries` and SILENTLY returns an empty Result — no exception, so the
+        fallback never ran and every query "succeeded" with 0 tweets
+        (status=ok, items=0, errors=[]).
+      * We therefore call SearchByRawQuery directly, with our own 2026 payload
+        parser, and only use twikit's `search_tweet` as a fallback when the
+        raw-query call itself fails (non-429).
+
+    Returns (tweets, sanitized note for empty results).
+    """
+    raw_error: Optional[BaseException] = None
     try:
-        res = await client.search_tweet(query, "Latest", count=count)
-        lst = list(res) if res is not None else []
-        print(f"[twk-dbg] branch=search_tweet n={len(lst)}", flush=True)
-        return lst, None
+        tweets, rq_diag = await _search_by_raw_query(client, query, count)
+        return tweets, rq_diag
     except Exception as exc:  # noqa: BLE001
         if _is_rate_limit_error(exc):
             raise _RateLimitHit(f"{type(exc).__name__}: {_short(exc, 160)}") from exc
-        if type(exc).__name__ != "NotFound":
-            raise
-        # twikit 2.3.3 uses the stale 2025 SearchTimeline operation id.
-        # Retry with x.com's current SearchByRawQuery operation.
-        print(f"[twk-dbg] branch=raw_query after {type(exc).__name__}", flush=True)
-        try:
-            tweets, rq_diag = await _search_by_raw_query(client, query, count)
-            return tweets, rq_diag
-        except Exception as exc2:  # noqa: BLE001
-            if _is_rate_limit_error(exc2):
-                raise _RateLimitHit(f"{type(exc2).__name__}: {_short(exc2, 160)}") from exc2
-            raise RuntimeError(
-                f"legacy={type(exc).__name__} 404; raw_query={type(exc2).__name__}: {_short(exc2, 180)}"
-            ) from exc2
+        raw_error = exc
+
+    try:
+        res = await client.search_tweet(query, "Latest", count=count)
+        return (list(res) if res is not None else []), None
+    except Exception as exc:  # noqa: BLE001
+        if _is_rate_limit_error(exc):
+            raise _RateLimitHit(f"{type(exc).__name__}: {_short(exc, 160)}") from exc
+        raise RuntimeError(
+            f"raw_query={type(raw_error).__name__}: {_short(raw_error, 160)}; "
+            f"legacy={type(exc).__name__}: {_short(exc, 160)}"
+        ) from exc
 
 
 async def _search_all(
@@ -1128,7 +1093,6 @@ async def _search_all(
             await asyncio.sleep(min(sleep_s, 1.0))
             continue
 
-        kept_n = 0
         for tw in tweets[: count * 2]:
             try:
                 tw_id = str(getattr(tw, "id", "") or "")
@@ -1165,10 +1129,8 @@ async def _search_all(
                     item["_source_tier"] = qcfg.get("priority_tier")  # 1 | 2 | None (broad)
                     items.append(item)
                     seen_ids.add(tw_id)
-                    kept_n += 1
             except Exception:  # noqa: BLE001
                 continue
-        print(f"[twk-dbg] qid={qid} tweets={len(tweets)} videos_kept={kept_n}", flush=True)
         completed[group].append(str(qid))
         if group == "from_tier2":
             tier2_consumed += 1

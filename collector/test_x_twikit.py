@@ -329,5 +329,183 @@ class XTwikitTwoTierTests(unittest.TestCase):
         self.assertEqual(loaded["sequence"], 0)
 
 
+class RawQueryClient:
+    """Fake twikit Client for _twikit_query: gql_get (SearchByRawQuery) + search_tweet."""
+
+    def __init__(self, gql_response=None, gql_error=None, search_result=None, search_error=None):
+        self.gql_calls = []
+        self.search_calls = []
+        self.gql_response = gql_response
+        self.gql_error = gql_error
+        self.search_result = search_result if search_result is not None else []
+        self.search_error = search_error
+        outer = self
+
+        class FakeGQL:
+            async def gql_get(self, url, variables, features):
+                outer.gql_calls.append((url, variables))
+                if outer.gql_error is not None:
+                    raise outer.gql_error
+                return outer.gql_response, None
+
+        self.gql = FakeGQL()
+
+    async def search_tweet(self, query, product, count=20):
+        self.search_calls.append(query)
+        if self.search_error is not None:
+            raise self.search_error
+        return list(self.search_result)
+
+
+def _find_dict(obj, key, find_one=False):
+    found = []
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k == key:
+                found.append(v)
+            if isinstance(v, (dict, list)):
+                found.extend(_find_dict(v, key, find_one))
+                if find_one and found:
+                    return found[:1]
+    elif isinstance(obj, list):
+        for x in obj:
+            if isinstance(x, (dict, list)):
+                found.extend(_find_dict(x, key, find_one))
+                if find_one and found:
+                    return found[:1]
+    return found[:1] if find_one else found
+
+
+def _search_raw_response(tweet_id="1234567890", video=True):
+    media = ([{"type": "video", "media_url_https": "https://pbs.twimg.com/x.jpg",
+               "video_info": {"duration_millis": 65000}}] if video else [])
+    node = {"result": {
+        "rest_id": tweet_id,
+        "id": "VHdlZXQ6MTIzNDU2Nzg5MA==",
+        "details": {"full_text": "כותרת\nגוף", "created_at_ms": 1767170000000},
+        "legacy": {"lang": "he", "entities": {"media": []}},
+        "media_entities2": media,
+        "core": {"user_results": {"result": {"core": {"screen_name": "test_user", "name": "Test User"}}}},
+    }}
+    return {"data": {"search_by_raw_query": {"search_timeline": {"timeline": {"instructions": [
+        {"type": "TimelineAddEntries", "entries": [
+            {"entryId": "tweet-1", "content": {"itemContent": {"tweet_results": node}}}
+        ]}
+    ]}}}}}
+
+
+def _install_fake_twikit_submodules():
+    """Provide twikit.constants/utils/tweet submodules for _search_by_raw_query."""
+    pkg = sys.modules.get("twikit")
+    if pkg is None:
+        pkg = types.ModuleType("twikit")
+        sys.modules["twikit"] = pkg
+    constants = types.ModuleType("twikit.constants")
+    constants.FEATURES = {}
+    utils = types.ModuleType("twikit.utils")
+    utils.find_dict = _find_dict
+    tweet = types.ModuleType("twikit.tweet")
+
+    def _tweet_from_data(client, data):
+        raise ValueError("not used by test")
+
+    tweet.tweet_from_data = _tweet_from_data
+    pkg.constants, pkg.utils, pkg.tweet = constants, utils, tweet
+    sys.modules["twikit.constants"] = constants
+    sys.modules["twikit.utils"] = utils
+    sys.modules["twikit.tweet"] = tweet
+
+
+class XTwikitRawQueryTests(unittest.TestCase):
+    """Regression tests for 2026-12-31 silent-zero bug.
+
+    twikit's search_tweet started returning an empty Result with no exception
+    (SearchTimeline HTTP 200, entryId-less new shape), so the old
+    NotFound-only fallback to SearchByRawQuery never ran and every query
+    reported status=ok with 0 tweets.  _twikit_query must now use
+    SearchByRawQuery first and only fall back to search_tweet if it fails.
+    """
+
+    def setUp(self):
+        self._orig_twikit = sys.modules.get("twikit")
+        self._orig_sub = {k: sys.modules.get(k) for k in
+                          ("twikit.constants", "twikit.utils", "twikit.tweet")}
+        _install_fake_twikit_submodules()
+
+    def tearDown(self):
+        for k, v in self._orig_sub.items():
+            if v is None:
+                sys.modules.pop(k, None)
+            else:
+                sys.modules[k] = v
+        if self._orig_twikit is None:
+            sys.modules.pop("twikit", None)
+        else:
+            sys.modules["twikit"] = self._orig_twikit
+
+    def test_raw_query_used_first_and_returns_tweets(self):
+        import asyncio
+        client = RawQueryClient(gql_response=_search_raw_response("987654321"))
+        tweets, diag = asyncio.run(x_twikit._twikit_query(client, "(from:a OR from:b) filter:videos", 20))
+        self.assertEqual([t.id for t in tweets], ["987654321"])
+        self.assertEqual(diag, "")
+        self.assertEqual(len(client.gql_calls), 1)
+        self.assertIn("SearchByRawQuery", client.gql_calls[0][0])
+        self.assertEqual(client.search_calls, [])  # twikit search_tweet not called
+        hv, thumb, dur = x_twikit._extract_media(tweets[0])
+        self.assertTrue(hv)
+        self.assertEqual(dur, "1:05")
+
+    def test_silent_empty_search_tweet_cannot_hide_results(self):
+        # The old path: search_tweet returns [] with no error; raw query has data.
+        import asyncio
+        client = RawQueryClient(gql_response=_search_raw_response("111"), search_result=[])
+        tweets, diag = asyncio.run(x_twikit._twikit_query(client, "q filter:videos", 20))
+        self.assertEqual(len(tweets), 1)
+        self.assertEqual(diag, "")
+
+    def test_falls_back_to_search_tweet_when_raw_query_fails(self):
+        import asyncio
+
+        class NotFound(Exception):
+            pass
+
+        class Tw:
+            id = "555"
+            text = "x"
+            lang = "he"
+            user = None
+            created_at = None
+            _legacy = {}
+            media = []
+
+        tw = Tw()
+        client = RawQueryClient(gql_error=NotFound("404"), search_result=[tw])
+        tweets, diag = asyncio.run(x_twikit._twikit_query(client, "q", 20))
+        self.assertEqual([t.id for t in tweets], ["555"])
+        self.assertEqual(len(client.search_calls), 1)
+
+    def test_429_from_raw_query_raises_rate_limit_hit(self):
+        import asyncio
+
+        class TooManyRequests(Exception):
+            pass
+
+        client = RawQueryClient(gql_error=TooManyRequests("429 Too Many Requests"))
+        with self.assertRaises(x_twikit._RateLimitHit):
+            asyncio.run(x_twikit._twikit_query(client, "q", 20))
+        self.assertEqual(client.search_calls, [])
+
+    def test_empty_raw_query_result_returns_diagnostic_note(self):
+        import asyncio
+        empty = {"data": {"search_by_raw_query": {"search_timeline": {"timeline": {"instructions": [
+            {"type": "TimelineAddEntries", "entries": []}
+        ]}}}}}
+        client = RawQueryClient(gql_response=empty)
+        tweets, diag = asyncio.run(x_twikit._twikit_query(client, "q", 20))
+        self.assertEqual(tweets, [])
+        self.assertTrue(diag and "nodes=0" in diag, diag)  # never silent again
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

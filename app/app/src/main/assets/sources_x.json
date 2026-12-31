@@ -22,7 +22,12 @@
    "category": "iran",
    "search_url_x": "https://x.com/search?q=from%3Akann_news%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "تلویزیون و شبکه‌های خبری"
+   "sub_category": "تلویزیون و شبکه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "kann",
@@ -38,7 +43,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Akann%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "تلویزیون و شبکه‌های خبری"
+   "sub_category": "تلویزیون و شبکه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "N12News",
@@ -54,7 +64,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AN12News%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "تلویزیون و شبکه‌های خبری"
+   "sub_category": "تلویزیون و شبکه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "newsisrael13",
@@ -70,7 +85,12 @@
    "category": "resistance",
    "search_url_x": "https://x.com/search?q=from%3Anewsisrael13%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "تلویزیون و شبکه‌های خبری"
+   "sub_category": "تلویزیون و شبکه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "channel13il",
@@ -86,7 +106,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Achannel13il%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "تلویزیون و شبکه‌های خبری"
+   "sub_category": "تلویزیون و شبکه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "C14_news",
@@ -102,7 +127,12 @@
    "category": "conflict",
    "search_url_x": "https://x.com/search?q=from%3AC14_news%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "تلویزیون و شبکه‌های خبری"
+   "sub_category": "تلویزیون و شبکه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Now14Israel",
@@ -118,7 +148,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ANow14Israel%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "تلویزیون و شبکه‌های خبری"
+   "sub_category": "تلویزیون و شبکه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "i24NEWS_HE",
@@ -134,7 +169,12 @@
    "category": "iran",
    "search_url_x": "https://x.com/search?q=from%3Ai24NEWS_HE%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "تلویزیون و شبکه‌های خبری"
+   "sub_category": "تلویزیون و شبکه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Knesset99",
@@ -150,7 +190,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AKnesset99%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "تلویزیون و شبکه‌های خبری"
+   "sub_category": "تلویزیون و شبکه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "tv10israel",
@@ -166,7 +211,12 @@
    "category": "cyber",
    "search_url_x": "https://x.com/search?q=from%3Atv10israel%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "تلویزیون و شبکه‌های خبری"
+   "sub_category": "تلویزیون و شبکه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "ynet",
@@ -182,7 +232,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aynet%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "ynetalerts",
@@ -198,7 +253,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aynetalerts%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "YediotAhronot",
@@ -214,7 +274,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AYediotAhronot%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "IsraelHayomHeb",
@@ -230,7 +295,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AIsraelHayomHeb%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Haaretz",
@@ -246,7 +316,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AHaaretz%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "MaarivOnline",
@@ -262,7 +337,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AMaarivOnline%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "WallaNews",
@@ -278,7 +358,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AWallaNews%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "mako_feed",
@@ -294,7 +379,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Amako_feed%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "calcalist",
@@ -310,7 +400,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Acalcalist%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "globesnews",
@@ -326,7 +421,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aglobesnews%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "TheMarker",
@@ -342,7 +442,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ATheMarker%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "MakorRishon",
@@ -358,7 +463,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AMakorRishon%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "davarnews",
@@ -374,7 +484,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Adavarnews%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "SrugimNews",
@@ -390,7 +505,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ASrugimNews%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "kikarhashabat",
@@ -406,7 +526,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Akikarhashabat%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "behadrei_bhol",
@@ -422,7 +547,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Abehadrei_bhol%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "arutz7heb",
@@ -438,7 +568,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aarutz7heb%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "HaredimNewsIL",
@@ -454,7 +589,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AHaredimNewsIL%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Mishpacha_M",
@@ -470,7 +610,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AMishpacha_M%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "the7i",
@@ -486,7 +631,12 @@
    "category": "expose",
    "search_url_x": "https://x.com/search?q=from%3Athe7i%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "ha_makom",
@@ -502,7 +652,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aha_makom%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "ZmanIsrael",
@@ -518,7 +673,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AZmanIsrael%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "ice_co_il",
@@ -534,7 +694,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aice_co_il%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "روزنامه‌ها و پایگاه‌های خبری"
+   "sub_category": "روزنامه‌ها و پایگاه‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "GLZRadio",
@@ -550,7 +715,12 @@
    "category": "conflict",
    "search_url_x": "https://x.com/search?q=from%3AGLZRadio%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "رادیو و پادکست‌های خبری"
+   "sub_category": "رادیو و پادکست‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Galgalatz",
@@ -566,7 +736,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AGalgalatz%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "رادیو و پادکست‌های خبری"
+   "sub_category": "رادیو و پادکست‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "ReshetBet",
@@ -582,7 +757,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AReshetBet%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "رادیو و پادکست‌های خبری"
+   "sub_category": "رادیو و پادکست‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "radio103fm",
@@ -598,7 +778,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aradio103fm%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "رادیو و پادکست‌های خبری"
+   "sub_category": "رادیو و پادکست‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "newskolhai",
@@ -614,7 +799,12 @@
    "category": "iran",
    "search_url_x": "https://x.com/search?q=from%3Anewskolhai%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "رادیو و پادکست‌های خبری"
+   "sub_category": "رادیو و پادکست‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "KolBarama",
@@ -630,7 +820,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AKolBarama%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "رادیو و پادکست‌های خبری"
+   "sub_category": "رادیو و پادکست‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "IsraelGaley",
@@ -646,7 +841,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AIsraelGaley%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "رادیو و پادکست‌های خبری"
+   "sub_category": "رادیو و پادکست‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "TLV102FM",
@@ -662,7 +862,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ATLV102FM%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "رادیو و پادکست‌های خبری"
+   "sub_category": "رادیو و پادکست‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "radio1045fm",
@@ -678,7 +883,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aradio1045fm%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "رادیو و پادکست‌های خبری"
+   "sub_category": "رادیو و پادکست‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "radiodarom97",
@@ -694,7 +904,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aradiodarom97%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "رادیو و پادکست‌های خبری"
+   "sub_category": "رادیو و پادکست‌های خبری",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "idfonline",
@@ -710,7 +925,12 @@
    "category": "conflict",
    "search_url_x": "https://x.com/search?q=from%3Aidfonline%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست"
+   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "IDFSpokesperson",
@@ -726,7 +946,12 @@
    "category": "conflict",
    "search_url_x": "https://x.com/search?q=from%3AIDFSpokesperson%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست"
+   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "IAFsite",
@@ -742,7 +967,12 @@
    "category": "conflict",
    "search_url_x": "https://x.com/search?q=from%3AIAFsite%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست"
+   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Israel_MOD",
@@ -758,7 +988,12 @@
    "category": "conflict",
    "search_url_x": "https://x.com/search?q=from%3AIsrael_MOD%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست"
+   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "IsraelHebrew",
@@ -774,7 +1009,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AIsraelHebrew%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست"
+   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "IsraeliPM_heb",
@@ -790,7 +1030,12 @@
    "category": "intel",
    "search_url_x": "https://x.com/search?q=from%3AIsraeliPM_heb%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست"
+   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Israelgov",
@@ -806,7 +1051,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AIsraelgov%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست"
+   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "KnessetIL",
@@ -822,7 +1072,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AKnessetIL%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست"
+   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "PikudHaoref1",
@@ -838,7 +1093,12 @@
    "category": "conflict",
    "search_url_x": "https://x.com/search?q=from%3APikudHaoref1%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست"
+   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "IL_police",
@@ -854,7 +1114,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AIL_police%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست"
+   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "mdais",
@@ -870,7 +1135,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Amdais%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست"
+   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "102_IL",
@@ -886,7 +1156,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3A102_IL%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست"
+   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "GPOIsrael",
@@ -902,7 +1177,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AGPOIsrael%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست"
+   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "mossad_career",
@@ -918,7 +1198,12 @@
    "category": "intel",
    "search_url_x": "https://x.com/search?q=from%3Amossad_career%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 1,
-   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست"
+   "sub_category": "نهادهای رسمی، نظامی، امنیتی و کنست",
+   "lifecycle_status": "OFF",
+   "off_locked": true,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "bencaspit",
@@ -934,7 +1219,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Abencaspit%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Nadav_Eyal",
@@ -950,7 +1240,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ANadav_Eyal%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "RavivDrucker",
@@ -966,7 +1261,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ARavivDrucker%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "danawt",
@@ -982,7 +1282,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Adanawt%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "BarakRavid",
@@ -998,7 +1303,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ABarakRavid%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "amit_segal",
@@ -1014,7 +1324,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aamit_segal%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "tuchfeld",
@@ -1030,7 +1345,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Atuchfeld%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "YinonMagal",
@@ -1046,7 +1366,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AYinonMagal%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Riklin10",
@@ -1062,7 +1387,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ARiklin10%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "bardugojacob",
@@ -1078,7 +1408,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Abardugojacob%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "bar_peleg",
@@ -1094,7 +1429,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Abar_peleg%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "KalmanLiebskind",
@@ -1110,7 +1450,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AKalmanLiebskind%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "ErelSegal",
@@ -1126,7 +1471,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AErelSegal%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "talschneider",
@@ -1142,7 +1492,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Atalschneider%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "DaphnaLiel",
@@ -1158,7 +1513,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ADaphnaLiel%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "yaronavraham",
@@ -1174,7 +1534,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Ayaronavraham%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "shemeshmicha",
@@ -1190,7 +1555,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Ashemeshmicha%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "SuleimanMas1",
@@ -1206,7 +1576,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ASuleimanMas1%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "yoeli_brim",
@@ -1222,7 +1597,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Ayoeli_brim%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "sefiova",
@@ -1238,7 +1618,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Asefiova%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "amirettin",
@@ -1254,7 +1639,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aamirettin%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "MoriahAsraf",
@@ -1270,7 +1660,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AMoriahAsraf%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "gilicohen10",
@@ -1286,7 +1681,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Agilicohen10%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "AyalaHasson",
@@ -1302,7 +1702,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AAyalaHasson%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "ReshefRafi",
@@ -1318,7 +1723,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AReshefRafi%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "sharongal",
@@ -1334,7 +1744,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Asharongal%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "nissim_mishal",
@@ -1350,7 +1765,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Anissim_mishal%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "RinoZror",
@@ -1366,7 +1786,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ARinoZror%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "JacobEilon",
@@ -1382,7 +1807,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AJacobEilon%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "BDYemini",
@@ -1398,7 +1828,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ABDYemini%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "nivraskin",
@@ -1414,7 +1849,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Anivraskin%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "WATCH",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "rmatsliah",
@@ -1430,7 +1870,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Armatsliah%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "ilanadayan1",
@@ -1446,7 +1891,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Ailanadayan1%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "OFF",
+   "off_locked": true,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "LeviYonit",
@@ -1462,7 +1912,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ALeviYonit%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "DanyCushmaro",
@@ -1478,7 +1933,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ADanyCushmaro%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "SivanRahav",
@@ -1494,7 +1954,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ASivanRahav%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "avishaigrinzaig",
@@ -1510,7 +1975,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aavishaigrinzaig%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "orenfu",
@@ -1526,7 +1996,12 @@
    "category": "cyber",
    "search_url_x": "https://x.com/search?q=from%3Aorenfu%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی"
+   "sub_category": "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "ItayBlumental",
@@ -1542,7 +2017,12 @@
    "category": "resistance",
    "search_url_x": "https://x.com/search?q=from%3AItayBlumental%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی"
+   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "ndvori",
@@ -1558,7 +2038,12 @@
    "category": "conflict",
    "search_url_x": "https://x.com/search?q=from%3Andvori%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی"
+   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "yoavzitun",
@@ -1574,7 +2059,12 @@
    "category": "conflict",
    "search_url_x": "https://x.com/search?q=from%3Ayoavzitun%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی"
+   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "LimorYoav",
@@ -1590,7 +2080,12 @@
    "category": "conflict",
    "search_url_x": "https://x.com/search?q=from%3ALimorYoav%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی"
+   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "alonbd",
@@ -1606,7 +2101,12 @@
    "category": "conflict",
    "search_url_x": "https://x.com/search?q=from%3Aalonbd%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی"
+   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "bokeralmog",
@@ -1622,7 +2122,12 @@
    "category": "intel",
    "search_url_x": "https://x.com/search?q=from%3Abokeralmog%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی"
+   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Doron_Kadosh",
@@ -1638,7 +2143,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ADoron_Kadosh%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی"
+   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "OrHeller",
@@ -1654,7 +2164,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AOrHeller%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی"
+   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "BittonRosen",
@@ -1670,7 +2185,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ABittonRosen%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی"
+   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "ela1949",
@@ -1686,7 +2206,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aela1949%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی"
+   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "yossi_melman",
@@ -1702,7 +2227,12 @@
    "category": "intel",
    "search_url_x": "https://x.com/search?q=from%3Ayossi_melman%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی"
+   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "ronenbergman",
@@ -1718,7 +2248,12 @@
    "category": "intel",
    "search_url_x": "https://x.com/search?q=from%3Aronenbergman%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی"
+   "sub_category": "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "kaisos1987",
@@ -1734,7 +2269,12 @@
    "category": "resistance",
    "search_url_x": "https://x.com/search?q=from%3Akaisos1987%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل"
+   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Liorbenari1",
@@ -1750,7 +2290,12 @@
    "category": "iran",
    "search_url_x": "https://x.com/search?q=from%3ALiorbenari1%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل"
+   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "sapirlipkin",
@@ -1766,7 +2311,12 @@
    "category": "resistance",
    "search_url_x": "https://x.com/search?q=from%3Asapirlipkin%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل"
+   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "ohadh1",
@@ -1782,7 +2332,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aohadh1%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل"
+   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "tzviyehezkely",
@@ -1798,7 +2353,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Atzviyehezkely%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل"
+   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "JackyHugi",
@@ -1814,7 +2374,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AJackyHugi%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل"
+   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "EhudYaariJLM",
@@ -1830,7 +2395,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AEhudYaariJLM%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل"
+   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل",
+   "lifecycle_status": "WATCH",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Yoav__Zehavi",
@@ -1846,7 +2416,12 @@
    "category": "iran",
    "search_url_x": "https://x.com/search?q=from%3AYoav__Zehavi%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل"
+   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "yosefyisrael25",
@@ -1862,7 +2437,12 @@
    "category": "resistance",
    "search_url_x": "https://x.com/search?q=from%3Ayosefyisrael25%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل"
+   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "RamEliBrandts",
@@ -1878,7 +2458,12 @@
    "category": "resistance",
    "search_url_x": "https://x.com/search?q=from%3ARamEliBrandts%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل"
+   "sub_category": "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "RZimmt",
@@ -1894,7 +2479,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ARZimmt%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر"
+   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "BeniSabti",
@@ -1910,7 +2500,12 @@
    "category": "iran",
    "search_url_x": "https://x.com/search?q=from%3ABeniSabti%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر"
+   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "citrinowicz",
@@ -1926,7 +2521,12 @@
    "category": "iran",
    "search_url_x": "https://x.com/search?q=from%3Acitrinowicz%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر"
+   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "MeirJa",
@@ -1942,7 +2542,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AMeirJa%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر"
+   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "SharonaMazalian",
@@ -1958,7 +2563,12 @@
    "category": "iran",
    "search_url_x": "https://x.com/search?q=from%3ASharonaMazalian%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر"
+   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "thmr",
@@ -1974,7 +2584,12 @@
    "category": "iran",
    "search_url_x": "https://x.com/search?q=from%3Athmr%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر"
+   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "HaymanTamir",
@@ -1990,7 +2605,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AHaymanTamir%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر"
+   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "YadlinAmos",
@@ -2006,7 +2626,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AYadlinAmos%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر"
+   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "shaulari",
@@ -2022,7 +2647,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Ashaulari%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر"
+   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "OferShelah",
@@ -2038,7 +2668,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AOferShelah%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر"
+   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر",
+   "lifecycle_status": "WATCH",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "OmriBarak",
@@ -2054,7 +2689,12 @@
    "category": "cyber",
    "search_url_x": "https://x.com/search?q=from%3AOmriBarak%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر"
+   "sub_category": "تحلیلگران و کارشناسان سیاست، امنیت و سایبر",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "gadi_eisenkot",
@@ -2070,7 +2710,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Agadi_eisenkot%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "netanyahu",
@@ -2086,7 +2731,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Anetanyahu%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "yairlapid",
@@ -2102,7 +2752,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Ayairlapid%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "AvigdorLiberman",
@@ -2118,7 +2773,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AAvigdorLiberman%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "YairGolan1",
@@ -2134,7 +2794,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AYairGolan1%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Isaac_Herzog",
@@ -2150,7 +2815,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AIsaac_Herzog%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "YoramCohen_",
@@ -2166,7 +2836,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AYoramCohen_%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "oded_forer",
@@ -2182,7 +2857,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aoded_forer%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "DemocratsIL",
@@ -2198,7 +2878,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3ADemocratsIL%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "mnsorabbas",
@@ -2214,7 +2899,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Amnsorabbas%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "itamarbengvir",
@@ -2230,7 +2920,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aitamarbengvir%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "bezalelsm",
@@ -2246,7 +2941,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Abezalelsm%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "yoavgallant",
@@ -2262,7 +2962,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Ayoavgallant%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "gidonsaar",
@@ -2278,7 +2983,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Agidonsaar%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "gantzbe",
@@ -2294,7 +3004,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Agantzbe%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "naftalibennett",
@@ -2310,7 +3025,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Anaftalibennett%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "ariyederi",
@@ -2326,7 +3046,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aariyederi%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "shas_party",
@@ -2342,7 +3067,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Ashas_party%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "AmirOhana",
@@ -2358,7 +3088,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AAmirOhana%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Israel_katz",
@@ -2374,7 +3109,12 @@
    "category": "intel",
    "search_url_x": "https://x.com/search?q=from%3AIsrael_katz%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "regev_miri",
@@ -2390,7 +3130,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aregev_miri%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "rothmar",
@@ -2406,7 +3151,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Arothmar%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "AmbDermer",
@@ -2422,7 +3172,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AAmbDermer%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "elicoh1",
@@ -2438,7 +3193,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Aelicoh1%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "dannydanon",
@@ -2454,7 +3214,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Adannydanon%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "cohen_meirav",
@@ -2470,7 +3235,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Acohen_meirav%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "YuliEdelstein",
@@ -2486,7 +3256,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3AYuliEdelstein%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)"
+   "sub_category": "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Abualiexpress",
@@ -2502,7 +3277,12 @@
    "category": "resistance",
    "search_url_x": "https://x.com/search?q=from%3AAbualiexpress%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "بلاگران و مفسران عبری‌زبان"
+   "sub_category": "بلاگران و مفسران عبری‌زبان",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "MeirLayosh",
@@ -2518,7 +3298,12 @@
    "category": "intel",
    "search_url_x": "https://x.com/search?q=from%3AMeirLayosh%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "بلاگران و مفسران عبری‌زبان"
+   "sub_category": "بلاگران و مفسران عبری‌زبان",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "BenTzionMacales",
@@ -2534,7 +3319,12 @@
    "category": "intel",
    "search_url_x": "https://x.com/search?q=from%3ABenTzionMacales%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "بلاگران و مفسران عبری‌زبان"
+   "sub_category": "بلاگران و مفسران عبری‌زبان",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "orfialkov",
@@ -2550,7 +3340,12 @@
    "category": "resistance",
    "search_url_x": "https://x.com/search?q=from%3Aorfialkov%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "بلاگران و مفسران عبری‌زبان"
+   "sub_category": "بلاگران و مفسران عبری‌زبان",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "Refael__Hayun",
@@ -2566,7 +3361,12 @@
    "category": "iran",
    "search_url_x": "https://x.com/search?q=from%3ARefael__Hayun%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "بلاگران و مفسران عبری‌زبان"
+   "sub_category": "بلاگران و مفسران عبری‌زبان",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "danielamram3",
@@ -2582,7 +3382,12 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3Adanielamram3%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "بلاگران و مفسران عبری‌زبان"
+   "sub_category": "بلاگران و مفسران عبری‌زبان",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "EranEBistritzer",
@@ -2598,7 +3403,12 @@
    "category": "conflict",
    "search_url_x": "https://x.com/search?q=from%3AEranEBistritzer%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "بلاگران و مفسران عبری‌زبان"
+   "sub_category": "بلاگران و مفسران عبری‌زبان",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   },
   {
    "handle": "PelegPriel",
@@ -2614,7 +3424,15 @@
    "category": "internal",
    "search_url_x": "https://x.com/search?q=from%3APelegPriel%20filter%3Avideos&src=typed_query&f=live",
    "priority_tier": 2,
-   "sub_category": "بلاگران و مفسران عبری‌زبان"
+   "sub_category": "بلاگران و مفسران عبری‌زبان",
+   "lifecycle_status": "ACTIVE",
+   "off_locked": false,
+   "user_id_str": null,
+   "lifecycle_updated_at": "2026-12-31",
+   "lifecycle_note_fa": "وضعیت چرخهٔ عمر منبع از collector/editorial.py مدیریت می‌شود؛ OFF قفل است و هرگز خودکار فعال نمی‌شود."
   }
- ]
+ ],
+ "lifecycle_schema": 1,
+ "lifecycle_updated_at": "2026-12-31",
+ "lifecycle_note_fa": "هر ۱۶۳ حساب با فیلدهای اختیاری چرخهٔ عمر غنی شدند (lifecycle_status: ACTIVE/WATCH/REVIEW/PAUSED/OFF و off_locked). OFF دستی قفل است و خودکار فعال نمی‌شود. فیلدهای اصلی handle/tier دست‌نخورده‌اند؛ user_id_str فقط وقتی شناسهٔ رشته‌ای واقعی موجود باشد پر می‌شود (فعلاً null)."
 }

@@ -47,6 +47,25 @@ def main() -> int:
             shutil.copyfile(src, DOCS_DATA / name)
             print(f"[copy] {src} -> {DOCS_DATA / name}")
 
+    # Editorial rollups mirror: data/editorial_metrics.json (canonical live copy is
+    # also embedded in data/stats.json -> editorial_metrics).
+    em = DATA / "editorial_metrics.json"
+    if em.exists():
+        shutil.copyfile(em, DOCS_DATA / "editorial_metrics.json")
+        print(f"[copy] {em} -> {DOCS_DATA / 'editorial_metrics.json'}")
+    else:
+        try:
+            st = json.loads((DATA / "stats.json").read_text(encoding="utf-8"))
+            if isinstance(st.get("editorial_metrics"), dict):
+                (DATA / "editorial_metrics.json").write_text(
+                    json.dumps(st["editorial_metrics"], ensure_ascii=False, indent=1) + "\n",
+                    encoding="utf-8",
+                )
+                shutil.copyfile(DATA / "editorial_metrics.json", DOCS_DATA / "editorial_metrics.json")
+                print("[write] data/editorial_metrics.json (from stats.json)")
+        except Exception as exc:  # noqa: BLE001
+            print(f"[warn] editorial_metrics mirror skipped: {exc}")
+
     feed = DATA / "feed.json"
     if feed.exists():
         shutil.copyfile(feed, ASSETS / "feed_snapshot.json")

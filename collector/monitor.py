@@ -1277,6 +1277,45 @@ def enrich(item: Dict[str, Any], clf: Classifier) -> Dict[str, Any]:
     return item
 
 
+def _apply_editorial_layer(items: List[Dict[str, Any]], sources_x: Dict[str, Any], now: datetime) -> Dict[str, Any]:
+    """Apply the free deterministic editorial engine to every feed item.
+
+    Adds the Master Prompt editorial fields without removing any existing field,
+    annotates evolution/duplicate labels, and returns rollup metrics.
+    """
+    try:
+        import editorial as ed  # run as script: python3 collector/monitor.py
+    except ImportError:
+        from . import editorial as ed  # imported as package collector.monitor
+    refs_doc = ed.load_refs()
+    known_handles = {
+        str(a.get("handle", "")).lower().lstrip("@")
+        for a in (sources_x.get("accounts") or [])
+        if isinstance(a, dict) and a.get("handle")
+    }
+    for it in items:
+        url = str(it.get("url") or "")
+        m = re.search(r"(?:x|twitter)\.com/([A-Za-z0-9_]{1,30})/status", url, re.I)
+        handle = m.group(1) if m else ""
+        meta = {
+            "category": it.get("category"),
+            "handle": handle,
+            "known_source": handle.lower() in known_handles if handle else False,
+            "has_media": bool(it.get("is_video")) or bool(it.get("thumbnail_url")),
+            "thread_partial": bool(it.get("thread_partial")),
+            "missing_context": it.get("missing_context") or [],
+        }
+        ed.apply_editorial(it, refs_doc=refs_doc, now=now, meta=meta)
+    ed.annotate_evolution(items)
+    metrics = ed.build_editorial_metrics(items, now)
+    print(
+        f"[editorial] active={metrics['active_count']} review={metrics['review_count']} "
+        f"archive={metrics['archive_count']} core_explore_100="
+        f"{metrics['core_explore_100']['core_pct']}%/{metrics['core_explore_100']['explore_pct']}%"
+    )
+    return metrics
+
+
 def run(args: argparse.Namespace) -> int:
     started = time.time()
     cfg = load_json(CONFIG_PATH, None)
@@ -1536,6 +1575,9 @@ def run(args: argparse.Namespace) -> int:
         translation_counts[src_used] = translation_counts.get(src_used, 0) + 1
         out_items.append(it)
 
+    # ---- editorial layer (free deterministic, Master Prompt §9/§10) ---- #
+    editorial_metrics = _apply_editorial_layer(out_items, sources_x, now)
+
     # prune seen ids
     if len(seen_ids) > max_seen:
         excess = len(seen_ids) - max_seen
@@ -1605,6 +1647,7 @@ def run(args: argparse.Namespace) -> int:
         "by_category": count_by("category", out_items),
         "by_priority": count_by("priority", out_items),
         "by_translation_source": translation_counts,
+        "editorial_metrics": editorial_metrics,
         "last_24h": {
             "total": len(last_24h),
             "by_priority": count_by("priority", last_24h),
@@ -1723,6 +1766,7 @@ def run(args: argparse.Namespace) -> int:
         "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
         "total_items": len(out_items),
         "new_items_this_run": new_count,
+        "editorial_version": editorial_metrics.get("editorial_version"),
         "categories": {cid: {"label_fa": CATEGORY_LABEL_FA.get(cid, cid), "label_he": CATEGORY_LABEL_HE.get(cid, cid)} for cid in cfg.get("categories", {})},
         "items": out_items,
     }
@@ -1738,6 +1782,7 @@ def run(args: argparse.Namespace) -> int:
 
     dump_json(DATA_DIR / "feed.json", feed)
     dump_json(DATA_DIR / "stats.json", stats)
+    dump_json(DATA_DIR / "editorial_metrics.json", editorial_metrics)
     dump_candidate_state(cand_update["state"], DATA_DIR / "candidate_sources.json")
     dump_json(DATA_DIR / "seen_ids.json", {"updated_at": iso_utc(now), "ids": seen_ids})
     if tr.dirty:

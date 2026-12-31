@@ -6068,5 +6068,80 @@
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-31T17:33:39+00:00"
+ "candidate_sources_updated_utc": "2026-12-31T17:33:39+00:00",
+ "editorial_metrics": {
+  "editorial_version": "1.2.0",
+  "generated_at_utc": "2026-12-31T17:59:49+00:00",
+  "total_items": 417,
+  "editorial_group_counts": {
+   "CORE": 394,
+   "EXPLORE": 23
+  },
+  "editorial_status_counts": {
+   "ACTIVE": 68,
+   "REVIEW": 224,
+   "ARCHIVE": 125
+  },
+  "active_count": 68,
+  "review_count": 224,
+  "archive_count": 125,
+  "by_angle": {
+   "contrast": 216,
+   "qa": 97,
+   "expose": 30,
+   "testimony": 25,
+   "conditional_forecast": 22,
+   "critique": 12,
+   "identity": 9,
+   "mechanism": 6
+  },
+  "by_core_family": {
+   "D": 194,
+   "E": 85,
+   "C": 53,
+   "A": 49,
+   "B": 8,
+   "F": 5
+  },
+  "by_urgency": {
+   "low": 363,
+   "medium": 54
+  },
+  "coverage_counts": {
+   "TEXT_ONLY": 417,
+   "MEDIA_UNAVAILABLE": 0,
+   "THREAD_PARTIAL": 0,
+   "INCONCLUSIVE": 0
+  },
+  "core_explore_100": {
+   "total": 55,
+   "core": 55,
+   "explore": 0,
+   "core_pct": 100.0,
+   "explore_pct": 0.0,
+   "target": {
+    "core_pct": 70,
+    "explore_pct": 30
+   },
+   "status_fa": "همهٔ موارد منتخب فعلی اصلی (CORE) هستند؛ سهم اکتشافی (EXPLORE) صفر است."
+  },
+  "core_explore_24h": {
+   "total": 35,
+   "core": 35,
+   "explore": 0,
+   "core_pct": 100.0,
+   "explore_pct": 0.0,
+   "target": {
+    "core_pct": 70,
+    "explore_pct": 30
+   },
+   "status_fa": "همهٔ موارد منتخب فعلی اصلی (CORE) هستند؛ سهم اکتشافی (EXPLORE) صفر است."
+  },
+  "ratio_target": {
+   "core_pct": 70,
+   "explore_pct": 30
+  },
+  "note_fa": "نسبت ۷۰/۳۰ روی آخرین ۱۰۰ گزارهٔ یکتای منتخب و پنجرهٔ ۲۴ ساعته محاسبه می‌شود و اصلاحیه، آزمون، گزارش سلامت، سرنخ تأییدنشده و نسخهٔ تکراری از مخرج حذف می‌شوند. این نسبت وزن متن در برابر ویدیو نیست. امتیاز نهایی از فرمول ۰٫۶۰×معنایی + شباهت به مرجع (۰..۲۵) + ۰٫۱۵×واژگانی (سقف ۹۹) می‌آید.",
+  "scoring_formula_fa": "final = round(0.60 * semantic + ref_match + 0.15 * lexical), max 99"
+ }
 }

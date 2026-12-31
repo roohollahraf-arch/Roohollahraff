@@ -136,8 +136,16 @@ _INACTIVE_STATUS_RE = re.compile(r"غیر\s*فعال")
 
 
 def is_active_account(acc: Any) -> bool:
-    """An account is polled via `from:` only when its status is not inactive."""
+    """An account is polled via `from:` only when its status is not inactive.
+
+    Also honors the lifecycle guard: a manually OFF account (off_locked or
+    lifecycle_status == "OFF") is never re-polled automatically.
+    """
     if not isinstance(acc, dict):
+        return False
+    if acc.get("off_locked") or str(acc.get("lifecycle_status") or "").upper() == "OFF":
+        return False
+    if str(acc.get("lifecycle_status") or "").upper() in ("PAUSED", "REVIEW"):
         return False
     status = str(acc.get("status") or "").strip()
     if not status:

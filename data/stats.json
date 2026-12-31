@@ -1,72 +1,72 @@
 {
- "last_run_utc": "2026-12-31T20:34:22+00:00",
- "last_run_tehran": "2027-01-01T00:04:22+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۱ ۰۰:۰۴",
- "last_successful_run_utc": "2026-12-31T20:34:22+00:00",
- "last_successful_run_tehran": "2027-01-01T00:04:22+03:30",
- "duration_seconds": 112.23,
+ "last_run_utc": "2026-12-31T21:05:25+00:00",
+ "last_run_tehran": "2027-01-01T00:35:25+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۱ ۰۰:۳۵",
+ "last_successful_run_utc": "2026-12-31T21:05:25+00:00",
+ "last_successful_run_tehran": "2027-01-01T00:35:25+03:30",
+ "duration_seconds": 111.12,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
  "total_items": 500,
- "new_items_this_run": 9,
- "fetched_items_this_run": 192,
+ "new_items_this_run": 14,
+ "fetched_items_this_run": 188,
  "by_source_type": {
   "x": 500
  },
  "by_category": {
-  "internal": 309,
-  "resistance": 84,
-  "iran": 44,
-  "conflict": 29,
+  "internal": 319,
+  "resistance": 79,
+  "iran": 46,
+  "conflict": 23,
   "intel": 17,
-  "expose": 15,
+  "expose": 14,
   "cyber": 2
  },
  "by_priority": {
-  "high": 265,
-  "critical": 167,
-  "supplemental": 68
+  "high": 272,
+  "critical": 161,
+  "supplemental": 67
  },
  "by_translation_source": {
-  "gemini": 10,
-  "google_free": 490
+  "gemini": 23,
+  "google_free": 477
  },
  "editorial_metrics": {
   "editorial_version": "1.2.0",
-  "generated_at_utc": "2026-12-31T20:34:22+00:00",
+  "generated_at_utc": "2026-12-31T21:05:25+00:00",
   "total_items": 500,
   "editorial_group_counts": {
    "CORE": 476,
    "EXPLORE": 24
   },
   "editorial_status_counts": {
-   "ACTIVE": 73,
-   "REVIEW": 279,
-   "ARCHIVE": 148
+   "ACTIVE": 71,
+   "REVIEW": 278,
+   "ARCHIVE": 151
   },
-  "active_count": 73,
-  "review_count": 279,
-  "archive_count": 148,
+  "active_count": 71,
+  "review_count": 278,
+  "archive_count": 151,
   "by_angle": {
-   "contrast": 275,
-   "qa": 106,
-   "expose": 36,
-   "testimony": 29,
-   "conditional_forecast": 24,
-   "critique": 15,
+   "contrast": 273,
+   "qa": 108,
+   "expose": 31,
+   "testimony": 30,
+   "conditional_forecast": 27,
+   "critique": 16,
    "identity": 9,
    "mechanism": 6
   },
   "by_core_family": {
-   "D": 232,
-   "E": 100,
-   "C": 64,
-   "A": 60,
+   "D": 241,
+   "E": 89,
+   "C": 65,
+   "A": 61,
    "B": 13,
    "F": 7
   },
   "by_urgency": {
-   "low": 435,
-   "medium": 65
+   "low": 433,
+   "medium": 67
   },
   "coverage_counts": {
    "TEXT_ONLY": 500,
@@ -75,8 +75,8 @@
    "INCONCLUSIVE": 0
   },
   "core_explore_100": {
-   "total": 58,
-   "core": 58,
+   "total": 56,
+   "core": 56,
    "explore": 0,
    "core_pct": 100.0,
    "explore_pct": 0.0,
@@ -87,8 +87,8 @@
    "status_fa": "همهٔ موارد منتخب فعلی اصلی (CORE) هستند؛ سهم اکتشافی (EXPLORE) صفر است."
   },
   "core_explore_24h": {
-   "total": 33,
-   "core": 33,
+   "total": 34,
+   "core": 34,
    "explore": 0,
    "core_pct": 100.0,
    "explore_pct": 0.0,
@@ -106,23 +106,23 @@
   "scoring_formula_fa": "final = round(0.60 * semantic + ref_match + 0.15 * lexical), max 99"
  },
  "last_24h": {
-  "total": 336,
+  "total": 339,
   "by_priority": {
-   "high": 177,
-   "critical": 115,
-   "supplemental": 44
+   "high": 178,
+   "critical": 118,
+   "supplemental": 43
   },
   "by_category": {
-   "internal": 212,
-   "resistance": 45,
-   "iran": 35,
+   "internal": 215,
+   "resistance": 44,
+   "iran": 37,
    "intel": 16,
-   "conflict": 15,
+   "conflict": 14,
    "expose": 12,
    "cyber": 1
   },
   "by_source_type": {
-   "x": 336
+   "x": 339
   }
  },
  "sources": {
@@ -145,20 +145,20 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 192,
+ "x_twikit_items": 188,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 2,
-  "tier2_cursor": 2,
+  "cursor": 0,
+  "tier2_cursor": 0,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 59,
-  "runs": 59,
+  "sequence": 60,
+  "runs": 60,
   "queries_per_run": 10,
   "handles_total": 161,
   "tier1_handles_total": 56,
@@ -167,9 +167,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_03",
+   "from_t2_04",
    "from_t2_05",
-   "from_t2_01",
-   "from_t2_02",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -179,9 +179,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_03",
+   "from_t2_04",
    "from_t2_05",
-   "from_t2_01",
-   "from_t2_02",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -193,14 +193,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_05",
-   "from_t2_01",
-   "from_t2_02"
+   "from_t2_03",
+   "from_t2_04",
+   "from_t2_05"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_05",
-   "from_t2_01",
-   "from_t2_02"
+   "from_t2_03",
+   "from_t2_04",
+   "from_t2_05"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -209,7 +209,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2026-12-31T20:34:22.207549+00:00",
+  "last_run_utc": "2026-12-31T21:05:25.628281+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -252,16 +252,18 @@
    "translate_google_dict_single",
    "mymemory"
   ],
-  "providers_used_this_run": {},
-  "http_requests_this_run": 0,
-  "cache_entries": 3508,
-  "translated_this_run": 19,
-  "ai_items_this_run": 10,
-  "free_calls_this_run": 0,
+  "providers_used_this_run": {
+   "google_gtx_batch": 1
+  },
+  "http_requests_this_run": 1,
+  "cache_entries": 3527,
+  "translated_this_run": 28,
+  "ai_items_this_run": 14,
+  "free_calls_this_run": 1,
   "failed_this_run": 0,
   "by_source_in_feed": {
-   "gemini": 10,
-   "google_free": 490
+   "gemini": 23,
+   "google_free": 477
   },
   "untranslated_items": 0,
   "items_with_untranslated_fields": 0,
@@ -283,15 +285,15 @@
   "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، GEMINI_API_KEY یا GROQ_API_KEY رایگان را در GitHub Secrets بگذارید.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 4364,
+ "seen_ids_total": 4390,
  "dedup": {
-  "input_items": 529,
-  "output_items": 517,
-  "removed_this_run": 12,
-  "clusters_merged": 9,
+  "input_items": 535,
+  "output_items": 519,
+  "removed_this_run": 16,
+  "clusters_merged": 12,
   "cross_platform_clusters": 0,
   "removed_by_source_type": {
-   "x": 12
+   "x": 16
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
@@ -374,6 +376,20 @@
    },
    {
     "source_type": "x",
+    "key": "x:hamtzuda_likud",
+    "handle_or_id": "hamtzuda_likud",
+    "name": "המצודה",
+    "url": "https://x.com/hamtzuda_likud",
+    "status": "recommended",
+    "count": 18,
+    "critical_count": 5,
+    "high_count": 13,
+    "sample_title_fa": "ویدیویی از لحظه برخاستن بنیامین نتانیاهو از صندلی و ایستادن او در میانه یک مصاحبه تلویزیونی، همراه با نقل‌قولی از او منتشر شده است.",
+    "sample_url": "https://x.com/hamtzuda_likud/status/2138742253371748673",
+    "last_seen_at": "2026-12-31T21:05:25+00:00"
+   },
+   {
+    "source_type": "x",
     "key": "x:bibi_the_liar",
     "handle_or_id": "Bibi_the_Liar",
     "name": "ביבי השקרן",
@@ -398,20 +414,6 @@
     "high_count": 7,
     "sample_title_fa": "تصاویر منتشرشده از شب گذشته، جابه‌جایی موشک‌های «خیبر» را بر روی یک دستگاه تریلی در بزرگراه رسالت تهران نشان می‌دهد که توسط خودرویی متعلق به سپاه پاسداران اسکورت می‌شود.",
     "sample_url": "https://x.com/hamoked_il/status/2138735136074035213",
-    "last_seen_at": "2026-12-31T20:34:22+00:00"
-   },
-   {
-    "source_type": "x",
-    "key": "x:hamtzuda_likud",
-    "handle_or_id": "hamtzuda_likud",
-    "name": "המצודה",
-    "url": "https://x.com/hamtzuda_likud",
-    "status": "recommended",
-    "count": 17,
-    "critical_count": 4,
-    "high_count": 13,
-    "sample_title_fa": "«نقشه ای آماده وجود دارد» • نتانیاهو گفتگو با ترامپ را فاش کرد: «سرنگونی رژیم تنها راه برای از بین بردن تهدید ایران است»",
-    "sample_url": "https://x.com/hamtzuda_likud/status/2138730318324518920",
     "last_seen_at": "2026-12-31T20:34:22+00:00"
    },
    {
@@ -516,8 +518,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 72,
-  "updated_at_utc": "2026-12-31T20:34:22+00:00",
+  "sequence": 73,
+  "updated_at_utc": "2026-12-31T21:05:25+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -764,6 +766,66 @@
    },
    {
     "source_type": "x",
+    "key": "x:hamtzuda_likud",
+    "handle_or_id": "hamtzuda_likud",
+    "name": "המצודה",
+    "url": "https://x.com/hamtzuda_likud",
+    "item_ids": [
+     "x_ad68a9c2c1364609",
+     "x_f3bd0ac5a68233d6",
+     "x_9cd58ad425af8aec",
+     "x_95fe44b430a425c4",
+     "x_e53c442fd8d61028",
+     "x_79de7cca4d49e16f",
+     "x_7f12449725c7ec98",
+     "x_81716559da87c88a",
+     "x_94511363698d7377",
+     "x_1848f85a36b3a476",
+     "x_7102c61a619725cf",
+     "x_907105614250db62",
+     "x_2528ad03c177ea48",
+     "x_e3ec7573ed73652c",
+     "x_cac3f880a04112bc",
+     "x_8b9e310bd12ea21f",
+     "x_cb2d4c656852e164",
+     "x_146d0b1cf91c42b1"
+    ],
+    "item_id_hashes": [
+     "2a64879ec643bb89",
+     "0b70f4c7c8bfcceb",
+     "7a03f1de26d4eff4",
+     "13cf7fec82ccccfe",
+     "eeb7bbf6b92676ea",
+     "5902ef5ba7a1a981",
+     "befcdefc97a06e92",
+     "1dd8be9126112c67",
+     "4a3b8f4960739e42",
+     "8b98d4f6d956178f",
+     "ca2f5853404501fe",
+     "edf00bf9f3996e2e",
+     "3a7d4538c3b655fd",
+     "d8d5ae1707001e48",
+     "0105d52831c49044",
+     "a92bd5d9f77704aa",
+     "ec7ceb87a1e865ff",
+     "61d04f8701a4873d"
+    ],
+    "count": 18,
+    "critical_count": 5,
+    "high_count": 13,
+    "categories": {
+     "internal": 17,
+     "iran": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
+    "sample_title_fa": "ویدیویی از لحظه برخاستن بنیامین نتانیاهو از صندلی و ایستادن او در میانه یک مصاحبه تلویزیونی، همراه با نقل‌قولی از او منتشر شده است.",
+    "sample_url": "https://x.com/hamtzuda_likud/status/2138742253371748673",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:bibi_the_liar",
     "handle_or_id": "Bibi_the_Liar",
     "name": "ביבי השקרן",
@@ -861,64 +923,6 @@
     "last_seen_at": "2026-12-31T20:34:22+00:00",
     "sample_title_fa": "تصاویر منتشرشده از شب گذشته، جابه‌جایی موشک‌های «خیبر» را بر روی یک دستگاه تریلی در بزرگراه رسالت تهران نشان می‌دهد که توسط خودرویی متعلق به سپاه پاسداران اسکورت می‌شود.",
     "sample_url": "https://x.com/hamoked_il/status/2138735136074035213",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:hamtzuda_likud",
-    "handle_or_id": "hamtzuda_likud",
-    "name": "המצודה",
-    "url": "https://x.com/hamtzuda_likud",
-    "item_ids": [
-     "x_ad68a9c2c1364609",
-     "x_f3bd0ac5a68233d6",
-     "x_9cd58ad425af8aec",
-     "x_95fe44b430a425c4",
-     "x_e53c442fd8d61028",
-     "x_79de7cca4d49e16f",
-     "x_7f12449725c7ec98",
-     "x_81716559da87c88a",
-     "x_94511363698d7377",
-     "x_1848f85a36b3a476",
-     "x_7102c61a619725cf",
-     "x_907105614250db62",
-     "x_2528ad03c177ea48",
-     "x_e3ec7573ed73652c",
-     "x_cac3f880a04112bc",
-     "x_8b9e310bd12ea21f",
-     "x_cb2d4c656852e164"
-    ],
-    "item_id_hashes": [
-     "2a64879ec643bb89",
-     "0b70f4c7c8bfcceb",
-     "7a03f1de26d4eff4",
-     "13cf7fec82ccccfe",
-     "eeb7bbf6b92676ea",
-     "5902ef5ba7a1a981",
-     "befcdefc97a06e92",
-     "1dd8be9126112c67",
-     "4a3b8f4960739e42",
-     "8b98d4f6d956178f",
-     "ca2f5853404501fe",
-     "edf00bf9f3996e2e",
-     "3a7d4538c3b655fd",
-     "d8d5ae1707001e48",
-     "0105d52831c49044",
-     "a92bd5d9f77704aa",
-     "ec7ceb87a1e865ff"
-    ],
-    "count": 17,
-    "critical_count": 4,
-    "high_count": 13,
-    "categories": {
-     "internal": 16,
-     "iran": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-31T20:34:22+00:00",
-    "sample_title_fa": "«نقشه ای آماده وجود دارد» • نتانیاهو گفتگو با ترامپ را فاش کرد: «سرنگونی رژیم تنها راه برای از بین بردن تهدید ایران است»",
-    "sample_url": "https://x.com/hamtzuda_likud/status/2138730318324518920",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -1498,6 +1502,40 @@
    },
    {
     "source_type": "x",
+    "key": "x:tarelatv",
+    "handle_or_id": "TarelaTV",
+    "name": "תעמולה ותרעלה 12",
+    "url": "https://x.com/TarelaTV",
+    "item_ids": [
+     "x_f8557e6fd23b0b36",
+     "x_3116aaa498a2e101",
+     "x_d04ae0f5c8c7beee",
+     "x_5aeeb5b9a3a9a42e",
+     "x_a070c4f34f509e32"
+    ],
+    "item_id_hashes": [
+     "f9c6c5178ed2b9f7",
+     "feaeffd126a64144",
+     "c5ebc6ad0d092d2b",
+     "bfcc11ee5b470a83",
+     "073ef60eb9dc5c96"
+    ],
+    "count": 5,
+    "critical_count": 2,
+    "high_count": 3,
+    "categories": {
+     "internal": 4,
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
+    "sample_title_fa": "⚠️ مسمومیت 12 ⚠️",
+    "sample_url": "https://x.com/TarelaTV/status/2137624816723136821",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:baruchsharon1",
     "handle_or_id": "BaruchSharon1",
     "name": "Baruch Sharon",
@@ -1654,38 +1692,6 @@
     "last_seen_at": "2026-12-30T19:43:17+00:00",
     "sample_title_fa": "پیندروس درباره دولت نتانیاهو: ما خودمان را به مدت 4 سال فروختیم، حتی برای یک شاید. فقط به صورت رایگان\"",
     "sample_url": "https://x.com/YakiAdamker/status/2137661937013981291",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:tarelatv",
-    "handle_or_id": "TarelaTV",
-    "name": "תעמולה ותרעלה 12",
-    "url": "https://x.com/TarelaTV",
-    "item_ids": [
-     "x_f8557e6fd23b0b36",
-     "x_3116aaa498a2e101",
-     "x_d04ae0f5c8c7beee",
-     "x_5aeeb5b9a3a9a42e"
-    ],
-    "item_id_hashes": [
-     "f9c6c5178ed2b9f7",
-     "feaeffd126a64144",
-     "c5ebc6ad0d092d2b",
-     "bfcc11ee5b470a83"
-    ],
-    "count": 4,
-    "critical_count": 2,
-    "high_count": 2,
-    "categories": {
-     "internal": 3,
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-30T17:35:38+00:00",
-    "sample_title_fa": "⚠️ مسمومیت 12 ⚠️",
-    "sample_url": "https://x.com/TarelaTV/status/2137624816723136821",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -1930,23 +1936,25 @@
      "x_6703cfc0e5e4082f",
      "x_05c17039c5a08d01",
      "x_ffcb6879d2fd09d0",
-     "x_7fb4b16fa8aebd1b"
+     "x_7fb4b16fa8aebd1b",
+     "x_b59a7ff8b0eaa2c1"
     ],
     "item_id_hashes": [
      "0215161da8354e9e",
      "c26d0528816d699a",
      "c39fa47420c77cdb",
-     "2b9fc5a6c6238527"
+     "2b9fc5a6c6238527",
+     "ccc37ed70d0746db"
     ],
-    "count": 4,
+    "count": 5,
     "critical_count": 1,
-    "high_count": 3,
+    "high_count": 4,
     "categories": {
-     "internal": 3,
+     "internal": 4,
      "intel": 1
     },
     "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-31T20:34:22+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
     "sample_title_fa": "نخست وزیر آیزنکوت در بازدید از دفتر مرکزی شین بت: من به رئیس شین بت و سازمان به عنوان یک نهاد حرفه ای اعتماد دارم.",
     "sample_url": "https://x.com/News_Secrets_of/status/2137963156357972149",
     "sample_priority": "critical",
@@ -2626,6 +2634,34 @@
     "sample_url": "https://x.com/RotemCohen1985/status/2137998622926987584",
     "sample_priority": "high",
     "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:olam_katan",
+    "handle_or_id": "olam_katan",
+    "name": "עולם קטן",
+    "url": "https://x.com/olam_katan",
+    "item_ids": [
+     "x_b6ee7ae14633eae8",
+     "x_ad4fde901a860f67"
+    ],
+    "item_id_hashes": [
+     "ed6b46b8136c5a5b",
+     "3acc8070f2e34c1a"
+    ],
+    "count": 2,
+    "critical_count": 2,
+    "high_count": 0,
+    "categories": {
+     "internal": 1,
+     "iran": 1
+    },
+    "first_seen_at": "2026-12-31T08:01:25+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
+    "sample_title_fa": "نتانیاهو: از طریق سلاح شیمیایی، ایران به سلاح هسته‌ای خواهد رسید؛ ما در معرض تهدیدیم و چاره‌ای جز سرنگونی رژیم ایران نیست",
+    "sample_url": "https://x.com/olam_katan/status/2138742908320940268",
+    "sample_priority": "critical",
+    "status": "watching"
    },
    {
     "source_type": "x",
@@ -3477,6 +3513,31 @@
    },
    {
     "source_type": "x",
+    "key": "x:shmuelguigui",
+    "handle_or_id": "ShmuelGuigui",
+    "name": "שמואל גיגי | shmuel guigui",
+    "url": "https://x.com/ShmuelGuigui",
+    "item_ids": [
+     "x_82d07cbd1b706cda"
+    ],
+    "item_id_hashes": [
+     "1948782d929e98a5"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-31T21:05:25+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
+    "sample_title_fa": "بنیامین نتانیاهو در استودیوی برنامه «وطن‌پرستان» در پیامی به حسیدهای گور و حزب «یهودیت تورات» اظهار داشت که با تهدید نابودی اسرائیل، بقای جامعه مذهبی و موسسات تورات نیز در معرض خطر جدی است.",
+    "sample_url": "https://x.com/ShmuelGuigui/status/2138741233996505096",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:haimerez_",
     "handle_or_id": "HaimErez_",
     "name": "חיים ארז",
@@ -4022,31 +4083,6 @@
     "last_seen_at": "2026-12-31T08:01:25+00:00",
     "sample_title_fa": "تماشا کنید: اعتراضی علیه فرمان استخدام افراطی ارتدوکس اکنون در نزدیکی دفتر استخدام در تل هاشومر است. عکس: سخنگوی پلیس.",
     "sample_url": "https://x.com/hareimonline/status/2138541048326459625",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:olam_katan",
-    "handle_or_id": "olam_katan",
-    "name": "עולם קטן",
-    "url": "https://x.com/olam_katan",
-    "item_ids": [
-     "x_b6ee7ae14633eae8"
-    ],
-    "item_id_hashes": [
-     "ed6b46b8136c5a5b"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-31T08:01:25+00:00",
-    "last_seen_at": "2026-12-31T08:01:25+00:00",
-    "sample_title_fa": "زنگ بیدارباش برای رونن مانلیس: افسران ذخیره جنبش \"نسل پیروزی\" که در غزه، لبنان و سوریه می جنگیدند، صبح امروز در اعتراض به دولت و به گفته آنها نقض وعده ها به خادمان در خانه رئیس ستاد ایزنکوت حاضر شدند.",
-    "sample_url": "https://x.com/olam_katan/status/2138545067715449225",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -5960,15 +5996,15 @@
    },
    {
     "source_type": "x",
-    "key": "x:adirb2003",
-    "handle_or_id": "adirb2003",
-    "name": "ador 📟🍌",
-    "url": "https://x.com/adirb2003",
+    "key": "x:adi_l",
+    "handle_or_id": "adi_l",
+    "name": "Adi L",
+    "url": "https://x.com/adi_l",
     "item_ids": [
-     "x_30310a21a3635e84"
+     "x_2b5e3e09b9c89c73"
     ],
     "item_id_hashes": [
-     "f1a5f083a6c9c374"
+     "8a89f29990aedf11"
     ],
     "count": 1,
     "critical_count": 0,
@@ -5976,24 +6012,49 @@
     "categories": {
      "resistance": 1
     },
-    "first_seen_at": "2026-12-31T20:34:22+00:00",
-    "last_seen_at": "2026-12-31T20:34:22+00:00",
-    "sample_title_fa": "یایر گولان (زمانی که در دولت وزیر بود): حماس شریک است.",
-    "sample_url": "https://x.com/adirb2003/status/2138621966600843403",
+    "first_seen_at": "2026-12-31T21:05:25+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
+    "sample_title_fa": "طرح پرسش توهین‌آمیز و مناقشه‌برانگیز درباره هویت برخی چهره‌ها یا جریان‌ها",
+    "sample_url": "https://x.com/adi_l/status/2138740174464966790",
     "sample_priority": "high",
     "status": "watching"
    },
    {
     "source_type": "x",
-    "key": "x:adkanorg",
-    "handle_or_id": "adkanorg",
-    "name": "עד כאן - Ad Kan",
-    "url": "https://x.com/adkanorg",
+    "key": "x:alonasagi",
+    "handle_or_id": "alonasagi",
+    "name": "✨ Alona ✨",
+    "url": "https://x.com/alonasagi",
     "item_ids": [
-     "x_d9e237aaa46f3475"
+     "x_d1ff1a6f66ee37d4"
     ],
     "item_id_hashes": [
-     "605daa35220485b7"
+     "e5a6f633cf814d18"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-31T21:05:25+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
+    "sample_title_fa": "مرد دیگر قادر نیست کلمات را در جملات کنار هم قرار دهد، اما آیزنکوت آب نوشید...",
+    "sample_url": "https://x.com/alonasagi/status/2138498248126222804",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:amichaistein1",
+    "handle_or_id": "AmichaiStein1",
+    "name": "Amichai Stein",
+    "url": "https://x.com/AmichaiStein1",
+    "item_ids": [
+     "x_31d349344506433f"
+    ],
+    "item_id_hashes": [
+     "5c046d760676c642"
     ],
     "count": 1,
     "critical_count": 0,
@@ -6001,24 +6062,24 @@
     "categories": {
      "resistance": 1
     },
-    "first_seen_at": "2026-12-31T20:34:22+00:00",
-    "last_seen_at": "2026-12-31T20:34:22+00:00",
-    "sample_title_fa": "آیا می خواهید حقیقت را در مورد متنفران از اسرائیل فاش کنید؟ اکنون برای همیشه اینجا اهدا کنید!",
-    "sample_url": "https://x.com/adkanorg/status/2138348352416747972",
+    "first_seen_at": "2026-12-31T21:05:25+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
+    "sample_title_fa": "وزیر امور خارجه نپال و پیام رئیس جمهور سوریه",
+    "sample_url": "https://x.com/AmichaiStein1/status/2138723840301646144",
     "sample_priority": "high",
     "status": "watching"
    },
    {
     "source_type": "x",
-    "key": "x:dana12341080931",
-    "handle_or_id": "Dana12341080931",
-    "name": "Dana1234",
-    "url": "https://x.com/Dana12341080931",
+    "key": "x:ariel__danino",
+    "handle_or_id": "ariel__danino",
+    "name": "אריאל דנינו Ariel Danino",
+    "url": "https://x.com/ariel__danino",
     "item_ids": [
-     "x_d7fafd6e7ac180dc"
+     "x_2e70c20e31800bf1"
     ],
     "item_id_hashes": [
-     "29ba5c35fde19d12"
+     "e1b46e83e2047c3b"
     ],
     "count": 1,
     "critical_count": 0,
@@ -6026,24 +6087,24 @@
     "categories": {
      "internal": 1
     },
-    "first_seen_at": "2026-12-31T20:34:22+00:00",
-    "last_seen_at": "2026-12-31T20:34:22+00:00",
-    "sample_title_fa": "بیا!!!",
-    "sample_url": "https://x.com/Dana12341080931/status/2138691915042177321",
+    "first_seen_at": "2026-12-31T21:05:25+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
+    "sample_title_fa": "همین الان در مسیر 505، در جریان اعتراضی که پس از تخلیه گیوات تلاتالپیوت، یک افسر پلیس در حال کشیدن موهای یک بازداشتی 15 ساله (!) بود، عکس گرفتم.",
+    "sample_url": "https://x.com/ariel__danino/status/2138658570035925098",
     "sample_priority": "high",
     "status": "watching"
    },
    {
     "source_type": "x",
-    "key": "x:dvirluger",
-    "handle_or_id": "dvirluger",
-    "name": "דביר לוגר",
-    "url": "https://x.com/dvirluger",
+    "key": "x:barakseri",
+    "handle_or_id": "BarakSeri",
+    "name": "Barak Seri ברק סרי",
+    "url": "https://x.com/BarakSeri",
     "item_ids": [
-     "x_8598a26c15705f03"
+     "x_4f5290f360d4c78c"
     ],
     "item_id_hashes": [
-     "32de342dab5ef79c"
+     "e26be5dbb4da2076"
     ],
     "count": 1,
     "critical_count": 0,
@@ -6051,24 +6112,49 @@
     "categories": {
      "internal": 1
     },
-    "first_seen_at": "2026-12-31T20:34:22+00:00",
-    "last_seen_at": "2026-12-31T20:34:22+00:00",
-    "sample_title_fa": "شرکت پخش عمومی مطمئن می شود که یک بار دیگر مصاحبه های لیسیده با چپ ها و تبلیغات کثیف علیه نتانیاهو و راست ها را برای شما بیاورد.",
-    "sample_url": "https://x.com/dvirluger/status/2138690972712071358",
+    "first_seen_at": "2026-12-31T21:05:25+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
+    "sample_title_fa": "یوآو لیمور در مورد نتانیاهو که برای خداحافظی با دولت مشکل دارد",
+    "sample_url": "https://x.com/BarakSeri/status/2138588593396359483",
     "sample_priority": "high",
     "status": "watching"
    },
    {
     "source_type": "x",
-    "key": "x:gevabrin",
-    "handle_or_id": "GevaBrin",
-    "name": "גבע ברין Geva Brin",
-    "url": "https://x.com/GevaBrin",
+    "key": "x:bekitzer_news",
+    "handle_or_id": "bekitzer_news",
+    "name": "בקיצור",
+    "url": "https://x.com/bekitzer_news",
     "item_ids": [
-     "x_444411a91afc27ee"
+     "x_2c60e39af739944d"
     ],
     "item_id_hashes": [
-     "d5a8864231b049ec"
+     "876931fc9a48dead"
+    ],
+    "count": 1,
+    "critical_count": 0,
+    "high_count": 1,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-31T21:05:25+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
+    "sample_title_fa": "دولت اسرائیل به پایگاهی در طرابالی لبنان حمله کرد.",
+    "sample_url": "https://x.com/bekitzer_news/status/2138493335601922453",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:bombom728859549",
+    "handle_or_id": "Bombom728859549",
+    "name": "Bombom",
+    "url": "https://x.com/Bombom728859549",
+    "item_ids": [
+     "x_0f9fddd19444faf2"
+    ],
+    "item_id_hashes": [
+     "3e3880f6faa261a1"
     ],
     "count": 1,
     "critical_count": 0,
@@ -6076,24 +6162,24 @@
     "categories": {
      "internal": 1
     },
-    "first_seen_at": "2026-12-31T20:34:22+00:00",
-    "last_seen_at": "2026-12-31T20:34:22+00:00",
-    "sample_title_fa": "زمانی که اعتراض در مقابل MK ها مشروع تلقی می شد، امروز دیگر قانونی نیست. یا به قول سیون کوهن: \"برای قتل بعدی چه منتظریم؟\"",
-    "sample_url": "https://x.com/GevaBrin/status/2138590836984004690",
+    "first_seen_at": "2026-12-31T21:05:25+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
+    "sample_title_fa": "چگونه می توانید با چنین تجربه اثبات شده ای بحث کنید",
+    "sample_url": "https://x.com/Bombom728859549/status/2138505799873769594",
     "sample_priority": "high",
     "status": "watching"
    },
    {
     "source_type": "x",
-    "key": "x:gilad_x",
-    "handle_or_id": "Gilad_X",
-    "name": "גלעד",
-    "url": "https://x.com/Gilad_X",
+    "key": "x:c_shlomit",
+    "handle_or_id": "c_shlomit",
+    "name": "shlomit cohen",
+    "url": "https://x.com/c_shlomit",
     "item_ids": [
-     "x_ebf9bd4820a933a9"
+     "x_c28a6c9589141d78"
     ],
     "item_id_hashes": [
-     "73e4e714f44dd491"
+     "4481546b3d14caa3"
     ],
     "count": 1,
     "critical_count": 0,
@@ -6101,24 +6187,24 @@
     "categories": {
      "internal": 1
     },
-    "first_seen_at": "2026-12-31T20:34:22+00:00",
-    "last_seen_at": "2026-12-31T20:34:22+00:00",
-    "sample_title_fa": "نگاه کن",
-    "sample_url": "https://x.com/Gilad_X/status/2138697103027368094",
+    "first_seen_at": "2026-12-31T21:05:25+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
+    "sample_title_fa": "غول! 🤣 نتانیاهو نیش می زند: \"یادداشت دارم، لغزش دارم، به من می گویند چطور بنویسم... چه، خودم می دانم چطور بنویسم؟\"",
+    "sample_url": "https://x.com/c_shlomit/status/2138339454876336580",
     "sample_priority": "high",
     "status": "watching"
    },
    {
     "source_type": "x",
-    "key": "x:gotliebmtj",
-    "handle_or_id": "GotliebMtj",
-    "name": "Michal Gotlieb - מיכל גוטליב",
-    "url": "https://x.com/GotliebMtj",
+    "key": "x:danbodanbod",
+    "handle_or_id": "danbodanbod",
+    "name": "danbo",
+    "url": "https://x.com/danbodanbod",
     "item_ids": [
-     "x_c13f15d638fa3ce9"
+     "x_5398deef1e157629"
     ],
     "item_id_hashes": [
-     "e2ded64fb6c7f654"
+     "d866c62163e06663"
     ],
     "count": 1,
     "critical_count": 0,
@@ -6126,24 +6212,24 @@
     "categories": {
      "internal": 1
     },
-    "first_seen_at": "2026-12-31T20:34:22+00:00",
-    "last_seen_at": "2026-12-31T20:34:22+00:00",
-    "sample_title_fa": "گوش کن، او کاملاً ترسیده است!",
-    "sample_url": "https://x.com/GotliebMtj/status/2138607181092040707",
+    "first_seen_at": "2026-12-31T21:05:25+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
+    "sample_title_fa": "واکنش‌های انتقادی به نتانیاهو با اشاره به ۱۹ سال حضور وی در قدرت و تناقض آن با ادعاهای او مبنی بر حرکت اسرائیل به‌سوی دیکتاتوری منتشر شده است.",
+    "sample_url": "https://x.com/danbodanbod/status/2138737961063641451",
     "sample_priority": "high",
     "status": "watching"
    },
    {
     "source_type": "x",
-    "key": "x:gwsyael",
-    "handle_or_id": "gwsyael",
-    "name": "Yael",
-    "url": "https://x.com/gwsyael",
+    "key": "x:dotanfux",
+    "handle_or_id": "DotanFux",
+    "name": "Dotfox",
+    "url": "https://x.com/DotanFux",
     "item_ids": [
-     "x_aa57598e058b32ea"
+     "x_129545b6daf2e64e"
     ],
     "item_id_hashes": [
-     "31b76dfa5bcf864f"
+     "1165c4ae9b8efb7b"
     ],
     "count": 1,
     "critical_count": 0,
@@ -6151,24 +6237,24 @@
     "categories": {
      "internal": 1
     },
-    "first_seen_at": "2026-12-31T20:34:22+00:00",
-    "last_seen_at": "2026-12-31T20:34:22+00:00",
-    "sample_title_fa": "اورن لاهاو این روند را در TikTok ایجاد کرد و چرا شبیه یایر نتانیاهو است",
-    "sample_url": "https://x.com/gwsyael/status/2138669207906897956",
+    "first_seen_at": "2026-12-31T21:05:25+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
+    "sample_title_fa": "خانه خانواده نتانیاهو در لیک",
+    "sample_url": "https://x.com/DotanFux/status/2138604053802176920",
     "sample_priority": "high",
     "status": "watching"
    },
    {
     "source_type": "x",
-    "key": "x:hankschrader09",
-    "handle_or_id": "HankSchrader09",
-    "name": "Asaf",
-    "url": "https://x.com/HankSchrader09",
+    "key": "x:egozim1",
+    "handle_or_id": "egozim1",
+    "name": "🇮🇱דליה אגוז🇮🇱🇮🇱🇮🇱",
+    "url": "https://x.com/egozim1",
     "item_ids": [
-     "x_bf348f65b09baff7"
+     "x_22abcaa1d4ebf986"
     ],
     "item_id_hashes": [
-     "9e3aa82b1399c55a"
+     "1baeb1eeca309ba4"
     ],
     "count": 1,
     "critical_count": 0,
@@ -6176,89 +6262,14 @@
     "categories": {
      "internal": 1
     },
-    "first_seen_at": "2026-12-31T20:34:22+00:00",
-    "last_seen_at": "2026-12-31T20:34:22+00:00",
-    "sample_title_fa": "نتانیاهو 2026",
-    "sample_url": "https://x.com/HankSchrader09/status/2138581836205052209",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:i_odin70007",
-    "handle_or_id": "i_odin70007",
-    "name": "iODiN",
-    "url": "https://x.com/i_odin70007",
-    "item_ids": [
-     "x_de64e6be1ebbdbcf"
-    ],
-    "item_id_hashes": [
-     "b43e93b659cbae44"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-31T20:34:22+00:00",
-    "last_seen_at": "2026-12-31T20:34:22+00:00",
-    "sample_title_fa": "اسرائیلی ها، من یک عرب زبان بومی هستم.",
-    "sample_url": "https://x.com/i_odin70007/status/2138327700267794915",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:ishayhadas",
-    "handle_or_id": "ishayhadas",
-    "name": "ishay hadas ישי הדס crime minister",
-    "url": "https://x.com/ishayhadas",
-    "item_ids": [
-     "x_27c5856b6e39659a"
-    ],
-    "item_id_hashes": [
-     "86a600004cfc8161"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-31T20:34:22+00:00",
-    "last_seen_at": "2026-12-31T20:34:22+00:00",
-    "sample_title_fa": "داره نزدیک تر میشه",
-    "sample_url": "https://x.com/ishayhadas/status/2138632846801564102",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:israel_shamay",
-    "handle_or_id": "Israel_Shamay",
-    "name": "Israel Shamay 🗣️ ישראל שמאי",
-    "url": "https://x.com/Israel_Shamay",
-    "item_ids": [
-     "x_619001786721d32f"
-    ],
-    "item_id_hashes": [
-     "f9a078d1414815a7"
-    ],
-    "count": 1,
-    "critical_count": 0,
-    "high_count": 1,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-31T20:34:22+00:00",
-    "last_seen_at": "2026-12-31T20:34:22+00:00",
-    "sample_title_fa": "نتانیاهو دارد بایدن را انجام می دهد",
-    "sample_url": "https://x.com/Israel_Shamay/status/2138409806826233859",
+    "first_seen_at": "2026-12-31T21:05:25+00:00",
+    "last_seen_at": "2026-12-31T21:05:25+00:00",
+    "sample_title_fa": "شرورها می خواهند به ما بگویند که آیزنهارا می خواهد به این آپارتمان 80 متری نقل مکان کند و بنابراین نتانیاهو باید همین الان برود؟",
+    "sample_url": "https://x.com/egozim1/status/2138352815852437838",
     "sample_priority": "high",
     "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2026-12-31T20:34:22+00:00"
+ "candidate_sources_updated_utc": "2026-12-31T21:05:25+00:00"
 }

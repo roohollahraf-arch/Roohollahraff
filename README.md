@@ -61,7 +61,8 @@ Roohollahraff/
 
 - **کش:** `data/translations_cache.json` با کلید **SHA-256 متن نرمال‌شدهٔ عبری**. متن تکراری هرگز دوباره ترجمه نمی‌شود.
 - **لایهٔ ۱ — هوش مصنوعی (اختیاری، رایگان):** اگر `GEMINI_API_KEY` یا `GROQ_API_KEY` در GitHub Secrets باشد، ترجمهٔ خبری دقیق + `note_fa` + `claim_status_fa` با هوش مصنوعی ساخته می‌شود.
-- **لایهٔ ۲ — بدون هیچ کلیدی (پیش‌فرض فعال):** endpoint عمومی و رایگان Google Translate (`clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=he&tl=fa`) با درخواست‌های دسته‌ای؛ جایگزین‌ها: `translate.googleapis.com` و MyMemory.
+- **لایهٔ ۲ — بدون هیچ کلیدی (پیش‌فرض فعال):** نقطهٔ پایانی دسته‌ای و رایگان `translate.googleapis.com/translate_a/t?client=gtx` (چند متن در یک درخواست) به‌عنوان مسیر اول، سپس `clients5.google.com/translate_a/t?client=dict-chrome-ex`، سپس تک‌متن‌های `translate.googleapis.com/translate_a/single`، `clients5`، `translate.google.com` و در آخر MyMemory. روی ۴۲۹/۵xx عقب‌نشینی نمایی با jitter انجام می‌شود، ارائه‌دهنده چرخانده می‌شود و ارائه‌دهندهٔ ناموفق برای بقیهٔ اجرا cooldown می‌گیرد؛ خروجی نیمه‌ترجمه (عبری باقی‌مانده) رد می‌شود.
+- **جبران خودکار (backfill):** اگر در یک اجرا (مثلاً به‌دلیل ۴۲۹ روی IP مشترک GitHub Actions) آیتمی `untranslated` بماند، اجرای بعدی اول همان آیتم‌ها را از کش/شبکه جبران می‌کند؛ سقف پیش‌فرض هر اجرا ۳۰ آیتم است (`translation.backfill_max_items_per_run`) و آمار آن در `stats.json → translation.backfill` و `untranslated_items` ثبت می‌شود. اجرای دستی فقط برای جبران: `python3 collector/monitor.py --backfill-only`
 - **بدون هوش مصنوعی:** `note_fa` و `claim_status_fa` با قواعد صادقانه از روی محور، کلیدواژه‌های تطبیق‌یافته (با معادل فارسی) و سطح اولویت ساخته می‌شوند.
 
 ---
@@ -159,7 +160,7 @@ Roohollahraff/
 - **فقط ایکس:** هیچ RSS خبری، Google News یا تلگرامی در کد، پیکربندی، داده یا اپ نیست. در `Repository.parseFeed` هر آیتمی که `source_type` آن `x` نباشد دور ریخته می‌شود.
 - **ایکس بدون توکن/کوکی:** لایهٔ موتور جست‌وجوی رایگان (DuckDuckGo HTML/Bing RSS) خطاپذیر است، نمایهٔ ناقص و تأخیری دارد و ممکن است مسدود شود؛ نتیجهٔ واقعی هر تلاش در `stats.json` ثبت می‌شود.
 - **بدون تماشای ویدئو:** جمع‌آور ویدئوها را تماشا/رونویسی نمی‌کند؛ عنوان و توضیحات را ترجمه و خلاصه می‌کند و `review_status_fa` صادقانه «بررسی براساس توضیحات و عنوان ویدئو» است.
-- **ترجمهٔ رایگان Google** ممکن است از برخی IPها با 429 محدود شود؛ به همین دلیل `clients5.google.com` مسیر اول و دو جایگزین دیگر پیاده شده و همه نتایج کش می‌شوند.
+- **ترجمهٔ رایگان Google** ممکن است از برخی IPها با 429 محدود شود؛ به همین دلیل درخواست‌های دسته‌ای، عقب‌نشینی نمایی + jitter، چرخش چند ارائه‌دهنده، cooldown و جبران خودکار آیتم‌های `untranslated` در اجرای بعدی پیاده شده و همه نتایج کش می‌شوند.
 - **APK:** با JDK 17 + Gradle 8.7 + Android SDK 34 ساخته شد (`BUILD SUCCESSFUL`) و با `aapt2` بررسی شد (`application-label: رصد عبری · ایکس`). اجرای لمسی روی گوشی/امولاتور انجام نشده است.
 - **نسخهٔ ویندوز:** فایل HTML با بررسی نحو JS و اجرای DOM روی فید زندهٔ X-only آزمایش شد؛ رندر پیکسلی روی ویندوز واقعی تست نشده است.
 
@@ -171,7 +172,7 @@ Roohollahraff/
 | --- | --- |
 | `Permission denied` روی push در Actions | `Settings → Actions → General → Workflow permissions → Read and write` |
 | اپ خطای `HTTP 404` | نام شاخه (`main` یا `master`) یا لینک کامل Raw را چک کنید؛ یک بار `monitor.yml` را دستی اجرا کنید |
-| ترجمه‌ها انگلیسی/عبری مانده‌اند | `stats.json` → `translation.errors` را ببینید؛ یک بار دیگر workflow را اجرا کنید (کش باعث می‌شود فقط متن‌های باقی‌مانده ترجمه شوند) |
+| ترجمه‌ها انگلیسی/عبری مانده‌اند | `stats.json → translation.errors` و `translation.untranslated_items` را ببینید؛ اجرای بعدی به‌طور خودکار (تا سقف ۳۰ آیتم) جبران می‌کند یا دستی `python3 collector/monitor.py --backfill-only` را اجرا کنید (کش باعث می‌شود فقط متن‌های باقی‌مانده ترجمه شوند) |
 | ایکس خالی است | با `X_BEARER_TOKEN` یا `X_COOKIES_JSON` (twikit) فعال کنید یا از تب «حساب‌های ایکس» در اپ دستی باز کنید؛ لایهٔ رایگان موتور جست‌وجو تضمینی نیست |
 | متن عبری در کارت‌ها می‌بینید | «نمایش متن اصلی عبری» را باز کنید؛ اگر `translation_source` برابر `untranslated` بود، `translation.errors` را ببینید |
 | اعلان 🔴 نمی‌آید | اجازهٔ Notification اپ و خروج از بهینه‌سازی باتری |

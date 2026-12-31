@@ -943,16 +943,26 @@
    "batch_size": 15
   },
   "tier2": {
-   "note_fa": "بدون هیچ کلیدی: ترجمهٔ رایگان Google Translate (endpoint عمومی clients5) با کش SHA-256 و جایگزین‌های translate.googleapis.com و MyMemory.",
+   "note_fa": "بدون هیچ کلیدی: ترجمهٔ رایگان Google Translate با نقطهٔ پایانی دسته‌ای translate.googleapis.com (client=gtx) و clients5.google.com و translate.google.com و پشتیبان MyMemory؛ با کش SHA-256، تأخیر مؤدبانه، عقب‌نشینی نمایی + jitter روی ۴۲۹ و ۵xx، چرخش ارائه‌دهنده و cooldown.",
    "batch_max_items": 10,
    "batch_max_chars": 1500,
    "sleep_seconds": 0.3,
+   "single_max_chars": 900,
+   "backoff_base_seconds": 1.5,
+   "backoff_max_seconds": 12,
+   "backoff_jitter_seconds": 0.6,
+   "max_retries_per_provider": 2,
+   "provider_cooldown_seconds": 300,
    "endpoints": [
-    "clients5_google",
-    "google_gtx",
+    "google_gtx_batch",
+    "clients5_batch",
+    "google_gtx_single",
+    "clients5_single",
+    "translate_google_dict_single",
     "mymemory"
    ]
   },
+  "backfill_max_items_per_run": 30,
   "max_new_translations_per_run": 900
  },
  "claim_status_rules_fa": {

@@ -32,6 +32,7 @@ import hashlib
 import html
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -983,6 +984,58 @@ def prepare_text(text: str) -> str:
     return s.strip()
 
 
+HEBREW_RE = re.compile(r"[\u0590-\u05FF]")
+
+
+def hebrew_char_count(text: Any) -> int:
+    return len(HEBREW_RE.findall(str(text or "")))
+
+
+def translation_output_ok(src: str, out: Any) -> bool:
+    """Reject empty output, unchanged Hebrew, or partially untranslated text."""
+    src = str(src or "")
+    out = str(out or "")
+    if not out.strip():
+        return False
+    if not src.strip():
+        return True
+    src_he = hebrew_char_count(src)
+    if src_he == 0:
+        # nothing translatable (emoji/link/mention only): the original text is fine
+        return True
+    if normalize(out) == normalize(src):
+        return False
+    out_he = hebrew_char_count(out)
+    # allow only a tiny quoted Hebrew proper noun, never a half-translated text
+    return out_he == 0 or (out_he <= 6 and out_he * 10 <= src_he)
+
+
+def field_requires_translation(src: Any) -> bool:
+    """True when the prepared text of a field contains Hebrew characters to translate."""
+    return hebrew_char_count(prepare_text(str(src or ""))) > 0
+
+
+def translation_fields_untranslated(item: Dict[str, Any]) -> bool:
+    """True when a feed item's Persian fields are missing or still contain untranslated Hebrew."""
+    if not isinstance(item, dict):
+        return False
+    t = item.get("title") or ""
+    s = item.get("summary") or ""
+    tfa = item.get("title_fa") or ""
+    sfa = item.get("summary_fa") or ""
+    t_needs = field_requires_translation(t)
+    s_needs = field_requires_translation(s)
+    if not t_needs and not s_needs:
+        return False
+    if item.get("translation_source") == "untranslated":
+        return True
+    if t_needs and not translation_output_ok(prepare_text(t), tfa):
+        return True
+    if s_needs and not translation_output_ok(prepare_text(s), sfa):
+        return True
+    return False
+
+
 def rule_based_note(item: Dict[str, Any]) -> str:
     cat = item.get("category", "internal")
     prio = item.get("priority", "supplemental")
@@ -1018,6 +1071,39 @@ def rule_based_claim_status(item: Dict[str, Any], rules: Dict[str, str]) -> str:
     return rules.get("default_x", "گزارش رسانه‌ای")
 
 
+_BATCH_PROVIDERS = {"google_gtx_batch", "clients5_batch", "translate_google_dict_batch"}
+_SINGLE_PROVIDERS = {"google_gtx_single", "clients5_single", "translate_google_dict_single", "mymemory"}
+_PROVIDER_ALIASES = {
+    "clients5_google": ("clients5_batch", "clients5_single"),
+    "google_gtx": ("google_gtx_batch", "google_gtx_single"),
+    "google_gtx_batch": ("google_gtx_batch",),
+    "google_gtx_single": ("google_gtx_single",),
+    "clients5_batch": ("clients5_batch",),
+    "clients5_single": ("clients5_single",),
+    "translate_google_dict": ("translate_google_dict_batch", "translate_google_dict_single"),
+    "translate_google_dict_batch": ("translate_google_dict_batch",),
+    "translate_google_dict_single": ("translate_google_dict_single",),
+    "mymemory": ("mymemory",),
+}
+_DEFAULT_ENDPOINTS = (
+    "google_gtx_batch",
+    "clients5_batch",
+    "google_gtx_single",
+    "clients5_single",
+    "translate_google_dict_single",
+    "mymemory",
+)
+_PROVIDER_METHODS = {
+    "google_gtx_batch": "_prov_google_gtx_batch",
+    "clients5_batch": "_prov_clients5_batch",
+    "translate_google_dict_batch": "_prov_translate_google_dict_batch",
+    "google_gtx_single": "_prov_google_gtx_single",
+    "clients5_single": "_prov_clients5_single",
+    "translate_google_dict_single": "_prov_translate_google_dict_single",
+    "mymemory": "_prov_mymemory_single",
+}
+
+
 class Translator:
     """Two-tier Hebrew->Persian translator with persistent SHA-256 cache.
 
@@ -1044,6 +1130,35 @@ class Translator:
         self.ai_used_this_run = 0
         self.free_used_this_run = 0
         self._ai_failed = False
+        # ---- Tier 2 resilience (backoff/jitter, rotation, cooldown) ---- #
+        tier2_cfg = self.tcfg.get("tier2", {})
+        if not isinstance(tier2_cfg, dict):
+            tier2_cfg = {}
+        self.tier2 = tier2_cfg
+        self._providers = self._resolve_providers(tier2_cfg.get("endpoints"))
+        self._provider_state: Dict[str, Dict[str, Any]] = {}
+        self.provider_used_this_run: Dict[str, int] = {}
+        self.http_calls_this_run = 0
+        self._max_errors = 40
+        self._backoff_base = max(0.0, float(tier2_cfg.get("backoff_base_seconds", 1.5)))
+        self._backoff_max = max(0.0, float(tier2_cfg.get("backoff_max_seconds", 12.0)))
+        self._backoff_jitter = max(0.0, float(tier2_cfg.get("backoff_jitter_seconds", 0.6)))
+        self._max_retries = max(0, int(tier2_cfg.get("max_retries_per_provider", 2)))
+        self._cooldown = max(0.0, float(tier2_cfg.get("provider_cooldown_seconds", 300.0)))
+        self._single_max_chars = max(100, int(tier2_cfg.get("single_max_chars", 900)))
+        self._rng = random.Random()
+
+    @classmethod
+    def _resolve_providers(cls, endpoints: Any) -> List[str]:
+        out: List[str] = []
+        items = endpoints if isinstance(endpoints, (list, tuple)) else []
+        for name in items:
+            for expanded in _PROVIDER_ALIASES.get(str(name), ()):
+                if expanded not in out:
+                    out.append(expanded)
+        if not out:
+            out = list(_DEFAULT_ENDPOINTS)
+        return out
 
     def text_key(self, text: str) -> str:
         return hashlib.sha256(normalize(text).encode("utf-8", "ignore")).hexdigest()
@@ -1126,59 +1241,239 @@ class Translator:
         return None
 
     # ---- Tier 2: free endpoints ----------------------------------------- #
+    # Providers are tried in the configured order.  Batch-capable providers are
+    # used first (fewer requests => fewer 429s on shared GitHub Actions IPs),
+    # with per-item providers as the last resort.  Every provider call gets
+    # exponential backoff + jitter on 429/5xx, and a provider that still fails
+    # goes into cooldown so the rest of the run does not keep hammering it.
     def _sleep(self) -> None:
-        gap = float(self.tcfg.get("tier2", {}).get("sleep_seconds", 0.35))
+        gap = float(self.tier2.get("sleep_seconds", 0.35))
         dt = time.time() - self._last_free_call
         if dt < gap:
             time.sleep(gap - dt)
         self._last_free_call = time.time()
 
-    def _free_one(self, text: str) -> Optional[str]:
-        # A) clients5.google.com (works without key; supports batch, but single here for fallback)
-        try:
-            params = [("client", "dict-chrome-ex"), ("sl", self.sl), ("tl", self.tl), ("q", text)]
-            url = "https://clients5.google.com/translate_a/t?" + urllib.parse.urlencode(params)
-            d = json.loads(http_get(url, self.timeout, self.ua).decode("utf-8", "ignore"))
-            if isinstance(d, list) and d:
-                if isinstance(d[0], str) and d[0].strip():
-                    return d[0].strip()
-                if isinstance(d[0], list):
-                    seg = d[0]
-                    if seg and isinstance(seg[0], str):
-                        return seg[0].strip()
-        except Exception as exc:  # noqa: BLE001
-            self.last_errors.append(f"clients5: {type(exc).__name__}: {str(exc)[:100]}")
-        self._sleep()
-        # B) translate.googleapis.com gtx
-        try:
-            url = "https://translate.googleapis.com/translate_a/single?" + urllib.parse.urlencode(
-                {"client": "gtx", "sl": self.sl, "tl": self.tl, "dt": "t", "q": text})
-            d = json.loads(http_get(url, self.timeout, self.ua).decode("utf-8", "ignore"))
-            segs = d[0] if isinstance(d, list) and d else []
-            out = "".join(s[0] for s in segs if isinstance(s, list) and s and isinstance(s[0], str))
-            if out.strip():
-                return out.strip()
-        except Exception as exc:  # noqa: BLE001
-            self.last_errors.append(f"google_gtx: {type(exc).__name__}: {str(exc)[:100]}")
-        self._sleep()
-        # C) MyMemory (limit ~500 chars per request)
-        try:
-            url = "https://api.mymemory.translated.net/get?" + urllib.parse.urlencode({"q": text[:480], "langpair": f"{self.sl}|{self.tl}"})
-            d = json.loads(http_get(url, self.timeout, self.ua).decode("utf-8", "ignore"))
-            out = ((d.get("responseData") or {}).get("translatedText") or "").strip()
-            if out and "MYMEMORY WARNING" not in out.upper():
-                return out
-        except Exception as exc:  # noqa: BLE001
-            self.last_errors.append(f"mymemory: {type(exc).__name__}: {str(exc)[:100]}")
+    def _err(self, msg: str) -> None:
+        self.last_errors.append(msg)
+        if len(self.last_errors) > self._max_errors:
+            del self.last_errors[:-self._max_errors]
+
+    @staticmethod
+    def _http_status(exc: BaseException) -> Optional[int]:
+        code = getattr(exc, "code", None)
+        return code if isinstance(code, int) else None
+
+    @classmethod
+    def _is_retryable(cls, exc: BaseException) -> bool:
+        code = cls._http_status(exc)
+        if code in (408, 425, 429, 500, 502, 503, 504):
+            return True
+        if isinstance(exc, TimeoutError):
+            return True
+        if isinstance(exc, urllib.error.URLError) and not isinstance(exc, urllib.error.HTTPError):
+            return True
+        return False
+
+    def _provider_available(self, name: str) -> bool:
+        st = self._provider_state.get(name)
+        if not st:
+            return True
+        return time.time() >= float(st.get("cooldown_until", 0.0))
+
+    def _call_provider(self, name: str, fn, *args) -> Any:
+        """Call one free provider with backoff+jitter on 429/5xx and cooldown on failure."""
+        if not self._provider_available(name):
+            return None
+        attempts = self._max_retries + 1
+        for attempt in range(attempts):
+            self._sleep()
+            self.http_calls_this_run += 1
+            try:
+                res = fn(*args)
+            except Exception as exc:  # noqa: BLE001
+                self._err(f"{name}: {type(exc).__name__}: {str(exc)[:100]}")
+                if not self._is_retryable(exc):
+                    return None
+                if attempt < attempts - 1:
+                    delay = min(self._backoff_max, self._backoff_base * (2 ** attempt))
+                    if self._backoff_jitter > 0:
+                        delay += self._rng.uniform(0.0, self._backoff_jitter)
+                    if delay > 0:
+                        time.sleep(delay)
+                    continue
+                st = self._provider_state.setdefault(name, {"failures": 0, "cooldown_until": 0.0})
+                st["failures"] = int(st.get("failures", 0)) + 1
+                st["cooldown_until"] = time.time() + self._cooldown
+                return None
+            if res is None:
+                return None
+            st = self._provider_state.setdefault(name, {"failures": 0, "cooldown_until": 0.0})
+            st["failures"] = 0
+            return res
         return None
 
+    def _note_provider_used(self, name: str) -> None:
+        self.provider_used_this_run[name] = self.provider_used_this_run.get(name, 0) + 1
+
+    def _run_provider(self, name: str, arg: Any) -> Any:
+        method_name = _PROVIDER_METHODS.get(name)
+        if not method_name:
+            return None
+        fn = getattr(self, method_name)
+        return self._call_provider(name, fn, arg)
+
+    def _batch_providers(self) -> List[str]:
+        return [p for p in self._providers if p in _BATCH_PROVIDERS]
+
+    def _single_providers(self) -> List[str]:
+        return [p for p in self._providers if p in _SINGLE_PROVIDERS]
+
+    # -- raw provider calls (raise on HTTP errors; return parsed text/None) -- #
+    def _prov_google_gtx_batch(self, texts: List[str]) -> Optional[List[Optional[str]]]:
+        params = [("client", "gtx"), ("sl", self.sl), ("tl", self.tl)] + [("q", t) for t in texts]
+        url = "https://translate.googleapis.com/translate_a/t?" + urllib.parse.urlencode(params)
+        d = json.loads(http_get(url, self.timeout, self.ua).decode("utf-8", "ignore"))
+        return self._parse_batch(d, len(texts))
+
+    def _prov_clients5_batch(self, texts: List[str]) -> Optional[List[Optional[str]]]:
+        params = [("client", "dict-chrome-ex"), ("sl", self.sl), ("tl", self.tl)] + [("q", t) for t in texts]
+        url = "https://clients5.google.com/translate_a/t?" + urllib.parse.urlencode(params)
+        d = json.loads(http_get(url, self.timeout, self.ua).decode("utf-8", "ignore"))
+        return self._parse_batch(d, len(texts))
+
+    def _prov_translate_google_dict_batch(self, texts: List[str]) -> Optional[List[Optional[str]]]:
+        params = [("client", "dict-chrome-ex"), ("sl", self.sl), ("tl", self.tl)] + [("q", t) for t in texts]
+        url = "https://translate.google.com/translate_a/t?" + urllib.parse.urlencode(params)
+        d = json.loads(http_get(url, self.timeout, self.ua).decode("utf-8", "ignore"))
+        return self._parse_batch(d, len(texts))
+
+    @staticmethod
+    def _parse_batch(d: Any, n: int) -> Optional[List[Optional[str]]]:
+        out: List[Optional[str]] = [None] * n
+        if not isinstance(d, list) or not d:
+            return None
+        if n == 1:
+            first = d[0]
+            if isinstance(first, str) and first.strip():
+                out[0] = first.strip()
+                return out
+            if isinstance(first, list) and first:
+                if isinstance(first[0], str) and first[0].strip():
+                    out[0] = first[0].strip()
+                    return out
+                # translate_a/single style: [[[text, orig, ...], ...]]
+                txt = "".join(s[0] for s in first if isinstance(s, list) and s and isinstance(s[0], str))
+                if txt.strip():
+                    out[0] = txt.strip()
+                    return out
+            return None
+        if len(d) == n:
+            got = False
+            for i, x in enumerate(d):
+                if isinstance(x, str):
+                    out[i] = x.strip() or None
+                elif isinstance(x, list) and x and isinstance(x[0], str):
+                    out[i] = x[0].strip() or None
+                if out[i]:
+                    got = True
+            return out if got else None
+        return None
+
+    def _prov_google_gtx_single(self, text: str) -> Optional[str]:
+        url = "https://translate.googleapis.com/translate_a/single?" + urllib.parse.urlencode(
+            {"client": "gtx", "sl": self.sl, "tl": self.tl, "dt": "t", "q": text})
+        d = json.loads(http_get(url, self.timeout, self.ua).decode("utf-8", "ignore"))
+        segs = d[0] if isinstance(d, list) and d else []
+        out = "".join(s[0] for s in segs if isinstance(s, list) and s and isinstance(s[0], str))
+        return out.strip() or None
+
+    def _prov_clients5_single(self, text: str) -> Optional[str]:
+        params = [("client", "dict-chrome-ex"), ("sl", self.sl), ("tl", self.tl), ("q", text)]
+        url = "https://clients5.google.com/translate_a/t?" + urllib.parse.urlencode(params)
+        d = json.loads(http_get(url, self.timeout, self.ua).decode("utf-8", "ignore"))
+        res = self._parse_batch(d, 1)
+        return res[0] if res else None
+
+    def _prov_translate_google_dict_single(self, text: str) -> Optional[str]:
+        params = [("client", "dict-chrome-ex"), ("sl", self.sl), ("tl", self.tl), ("q", text)]
+        url = "https://translate.google.com/translate_a/t?" + urllib.parse.urlencode(params)
+        d = json.loads(http_get(url, self.timeout, self.ua).decode("utf-8", "ignore"))
+        res = self._parse_batch(d, 1)
+        return res[0] if res else None
+
+    def _prov_mymemory_single(self, text: str) -> Optional[str]:
+        url = "https://api.mymemory.translated.net/get?" + urllib.parse.urlencode(
+            {"q": text[:480], "langpair": f"{self.sl}|{self.tl}"})
+        d = json.loads(http_get(url, self.timeout, self.ua).decode("utf-8", "ignore"))
+        out = ((d.get("responseData") or {}).get("translatedText") or "").strip()
+        if out and "MYMEMORY WARNING" not in out.upper():
+            return out
+        return None
+
+    # -- orchestration -- #
+    @staticmethod
+    def _split_text(text: str, limit: int) -> List[str]:
+        if len(text) <= limit:
+            return [text]
+        pieces: List[str] = []
+        cur: List[str] = []
+        cur_len = 0
+        for w in text.split():
+            if cur and cur_len + len(w) + 1 > limit:
+                pieces.append(" ".join(cur))
+                cur, cur_len = [], 0
+            cur.append(w)
+            cur_len += len(w) + 1
+        if cur:
+            pieces.append(" ".join(cur))
+        return pieces
+
+    def _translate_single_provider(self, text: str) -> Optional[str]:
+        if not text or not text.strip():
+            return None
+        if len(text) > self._single_max_chars:
+            parts = self._split_text(text, self._single_max_chars)
+            if len(parts) > 1:
+                outs = [self._translate_single_provider(p) for p in parts]
+                if all(outs):
+                    return " ".join(o.strip() for o in outs if o)
+                return None
+        for name in self._single_providers():
+            res = self._run_provider(name, text)
+            if res and translation_output_ok(text, res):
+                self._note_provider_used(name)
+                return res.strip()
+        return None
+
+    def _translate_batch_chunk(self, chunk_texts: List[str]) -> List[Optional[str]]:
+        n = len(chunk_texts)
+        best: List[Optional[str]] = [None] * n
+        for name in self._batch_providers():
+            unresolved = [i for i in range(n) if best[i] is None]
+            if not unresolved:
+                break
+            sub = [chunk_texts[i] for i in unresolved]
+            res = self._run_provider(name, sub)
+            if not res:
+                continue
+            for j, i in enumerate(unresolved):
+                cand = res[j] if j < len(res) else None
+                if cand and translation_output_ok(chunk_texts[i], cand):
+                    best[i] = cand.strip()
+                    self._note_provider_used(name)
+        for i, src in enumerate(chunk_texts):
+            if best[i] is None:
+                best[i] = self._translate_single_provider(src)
+        return best
+
+    def _free_one(self, text: str) -> Optional[str]:
+        return self._translate_single_provider(text)
+
     def _free_batch(self, texts: List[str]) -> List[Optional[str]]:
-        """Translate a batch with the clients5 batch endpoint, falling back per item."""
-        t2 = self.tcfg.get("tier2", {})
-        max_items = int(t2.get("batch_max_items", 8))
-        max_chars = int(t2.get("batch_max_chars", 1200))
+        """Translate texts in polite batches, rotating providers with backoff."""
+        max_items = int(self.tier2.get("batch_max_items", 10))
+        max_chars = int(self.tier2.get("batch_max_chars", 1500))
         out: List[Optional[str]] = [None] * len(texts)
-        # split into chunks
         chunks: List[List[int]] = []
         cur: List[int] = []
         cur_chars = 0
@@ -1190,50 +1485,58 @@ class Translator:
             cur_chars += len(t) + 4
         if cur:
             chunks.append(cur)
-
         for chunk in chunks:
             chunk_texts = [texts[i] for i in chunk]
-            translated = False
-            self._sleep()
-            try:
-                params = [("client", "dict-chrome-ex"), ("sl", self.sl), ("tl", self.tl)] + [("q", t) for t in chunk_texts]
-                url = "https://clients5.google.com/translate_a/t?" + urllib.parse.urlencode(params)
-                d = json.loads(http_get(url, self.timeout, self.ua).decode("utf-8", "ignore"))
-                if isinstance(d, list):
-                    if len(chunk_texts) == 1 and d and isinstance(d[0], str):
-                        out[chunk[0]] = d[0].strip() or None
-                        translated = True
-                    elif len(d) == len(chunk_texts) and all(isinstance(x, str) for x in d):
-                        for j, i in enumerate(chunk):
-                            out[i] = d[j].strip() or None
-                        translated = True
-            except Exception as exc:  # noqa: BLE001
-                self.last_errors.append(f"clients5 batch: {type(exc).__name__}: {str(exc)[:100]}")
-            if not translated:
-                for i in chunk:
-                    out[i] = self._free_one(texts[i])
-                    self._sleep()
-            else:
-                self.free_used_this_run += sum(1 for i in chunk if out[i])
+            res = self._translate_batch_chunk(chunk_texts)
+            for j, i in enumerate(chunk):
+                out[i] = res[j] if j < len(res) else None
+                if out[i]:
+                    self.free_used_this_run += 1
         return out
 
-    def translate_missing(self, missing_texts: List[str]) -> None:
-        """Translate every text not in cache (tier 1 then tier 2) and store in cache."""
+    def lookup_valid(self, text: str) -> Optional[Dict[str, Any]]:
+        """Cache lookup that rejects empty or partially untranslated (Hebrew-left) entries."""
+        e = self.lookup(text)
+        if not e:
+            return None
+        src = str(e.get("src", ""))
+        if src.startswith("gemini") or src.startswith("groq"):
+            return e
+        return e if translation_output_ok(text, e.get("fa", "")) else None
+
+    def cached_is_weak(self, text: str) -> bool:
+        """True when the cached translation exists but is unusable (e.g. Hebrew left in)."""
+        e = self.lookup(text)
+        if not e:
+            return False
+        if hebrew_char_count(text) == 0:
+            return False
+        src = str(e.get("src", ""))
+        if src.startswith("gemini") or src.startswith("groq"):
+            return False
+        return not translation_output_ok(text, e.get("fa", ""))
+
+    def translate_missing(self, missing_texts: List[str], force_texts: Optional[Iterable[str]] = None) -> None:
+        """Translate every text not in cache (tier 2) and store in cache.
+
+        `force_texts` are retranslated even if a (weak/unusable) cached entry exists.
+        """
         if not missing_texts:
             return
         max_new = int(self.tcfg.get("max_new_translations_per_run", 260))
+        force = set(force_texts or [])
         todo = missing_texts[:max_new]
         # Tier 1 (AI) — needs paired items; handled by translate_items_with_ai()
         # Tier 2 (free)
-        remaining = [t for t in todo if not self.lookup(t)]
+        remaining = [t for t in todo if (t in force) or not self.lookup(t)]
         free_tr = self._free_batch(remaining) if remaining else []
         for t, fa in zip(remaining, free_tr):
-            if fa:
-                self.put(t, fa, "google_free")
+            if fa and translation_output_ok(t, fa):
+                self.put(t, fa.strip(), "google_free")
             else:
                 self.failed_this_run += 1
         if len(missing_texts) > max_new:
-            self.last_errors.append(f"translation cap reached: {len(missing_texts)} missing, {max_new} attempted this run")
+            self._err(f"translation cap reached: {len(missing_texts)} missing, {max_new} attempted this run")
 
 
 # --------------------------------------------------------------------------- #
@@ -1341,6 +1644,12 @@ def run(args: argparse.Namespace) -> int:
         keep_prev, _prev_reason = mission_filter_decision(dict(it))
         if keep_prev:
             prev_items[it["id"]] = it
+    # Remember which previously-published items still need translation (e.g. a
+    # run that hit 429 on every free endpoint) so the next run backfills them
+    # first, with a bounded per-run retry cap.
+    prev_untranslated_ids = {
+        it["id"] for it in prev_items.values() if translation_fields_untranslated(it)
+    }
     seen_ids: Dict[str, str] = dict(prev_seen.get("ids", {}))
     channel_names_fa: Dict[str, str] = {}
 
@@ -1463,30 +1772,69 @@ def run(args: argparse.Namespace) -> int:
 
     # items needing translation first: newest + highest priority
     kept_sorted_for_tr = sorted(kept, key=lambda it: (PRIORITY_RANK.get(it.get("priority", "supplemental"), 1), it.get("published_at") or ""), reverse=True)
-    missing_texts: List[str] = []
-    missing_set = set()
-    ai_rows: List[Dict[str, Any]] = []
-    ai_index: Dict[int, Dict[str, Any]] = {}
-
-    def add_missing(t: str) -> None:
-        if t and t not in missing_set and not tr.lookup(t):
-            missing_set.add(t)
-            missing_texts.append(t)
-
     for it in kept_sorted_for_tr:
-        title_clean = prepare_text(it.get("title", ""))
-        summary_clean = prepare_text(it.get("summary", ""))
-        it["_title_clean"] = title_clean
-        it["_summary_clean"] = summary_clean
-        add_missing(title_clean)
-        add_missing(summary_clean)
-        src_name = it.get("source_name", "")
+        it["_title_clean"] = prepare_text(it.get("title", ""))
+        it["_summary_clean"] = prepare_text(it.get("summary", ""))
+
+    # ---- automatic backfill of previously untranslated items ---- #
+    # Cached (valid) entries resolve immediately without a network request; only
+    # items whose Persian text is still missing go through the network, capped
+    # per run so a 429-heavy runner is not hammered further.
+    tcfg_all = cfg.get("translation", {}) if isinstance(cfg.get("translation", {}), dict) else {}
+    backfill_cap = max(0, int(tcfg_all.get("backfill_max_items_per_run", 30)))
+    backfill_candidates = [it for it in kept_sorted_for_tr if it.get("id") in prev_untranslated_ids]
+    backfill_selected_ids: set = set()
+    backfill_deferred_ids: set = set()
+    backfill_force: set = set()
+    backfill_prior_texts: List[str] = []
+    backfill_seen: set = set()
+    backfill_stats: Dict[str, Any] = {
+        "candidates": len(backfill_candidates),
+        "cap_this_run": backfill_cap,
+        "resolved_from_cache": 0,
+        "selected_for_retry": 0,
+        "deferred": 0,
+        "translated_this_run": 0,
+        "remaining_after": 0,
+    }
+    for it in backfill_candidates:
+        fields = [it.get("_title_clean", ""), it.get("_summary_clean", "")]
+        needs = [t for t in fields if t and hebrew_char_count(t) > 0 and (not tr.lookup(t) or tr.cached_is_weak(t))]
+        if not needs:
+            backfill_stats["resolved_from_cache"] += 1
+            continue
+        if len(backfill_selected_ids) >= backfill_cap:
+            backfill_deferred_ids.add(it.get("id"))
+            continue
+        backfill_selected_ids.add(it.get("id"))
+        for t in needs:
+            if t not in backfill_seen:
+                backfill_seen.add(t)
+                backfill_prior_texts.append(t)
+            if tr.lookup(t):
+                backfill_force.add(t)
+    backfill_stats["selected_for_retry"] = len(backfill_selected_ids)
+    backfill_stats["deferred"] = len(backfill_deferred_ids)
+
+    missing_texts: List[str] = list(backfill_prior_texts)
+    missing_set: set = set(missing_texts)
+    for it in kept_sorted_for_tr:
+        if it.get("id") in backfill_deferred_ids:
+            continue
+        for t in (it.get("_title_clean", ""), it.get("_summary_clean", "")):
+            if not t or t in missing_set or hebrew_char_count(t) == 0:
+                continue
+            if not tr.lookup(t) or tr.cached_is_weak(t):
+                missing_set.add(t)
+                missing_texts.append(t)
+                if tr.lookup(t):
+                    backfill_force.add(t)
 
     # Tier 1: AI for paired items (batch)
     if tr.ai_source and missing_texts:
         t1 = cfg.get("translation", {}).get("tier1", {})
         batch_size = int(t1.get("batch_size", 15))
-        candidates = [it for it in kept_sorted_for_tr if not tr.lookup(it.get("_title_clean", ""))][: int(cfg.get("translation", {}).get("max_new_translations_per_run", 260))]
+        candidates = [it for it in kept_sorted_for_tr if it.get("id") not in backfill_deferred_ids and not tr.lookup(it.get("_title_clean", ""))][: int(cfg.get("translation", {}).get("max_new_translations_per_run", 260))]
         for start_i in range(0, len(candidates), batch_size):
             chunk = candidates[start_i:start_i + batch_size]
             rows = []
@@ -1523,21 +1871,31 @@ def run(args: argparse.Namespace) -> int:
                 tr.ai_used_this_run += 1
 
     # Tier 2: free endpoints for whatever is still missing
-    remaining = [t for t in missing_texts if not tr.lookup(t)]
+    remaining = [t for t in missing_texts if (t in backfill_force) or not tr.lookup(t)]
     if remaining:
-        tr.translate_missing(remaining)
+        tr.translate_missing(remaining, force_texts=backfill_force)
 
     # ---- finalize items ---- #
     out_items: List[Dict[str, Any]] = []
     translation_counts: Dict[str, int] = {}
+    untranslated_items_count = 0
+    items_with_untranslated_fields = 0
+    id_translation_ok: Dict[str, bool] = {}
     for it in kept:
         title_clean = it.pop("_title_clean", None) or prepare_text(it.get("title", ""))
         summary_clean = it.pop("_summary_clean", None) or prepare_text(it.get("summary", ""))
-        te = tr.lookup(title_clean)
-        se = tr.lookup(summary_clean)
+        te = tr.lookup_valid(title_clean)
+        se = tr.lookup_valid(summary_clean)
         title_fa = te["fa"] if te else it.get("title", "")
         summary_fa = se["fa"] if se else it.get("summary", "")
         src_used = (te or {}).get("src") or (se or {}).get("src") or "untranslated"
+        title_bad = field_requires_translation(it.get("title", "")) and te is None
+        summary_bad = field_requires_translation(it.get("summary", "")) and se is None
+        if title_bad:
+            untranslated_items_count += 1
+        if title_bad or summary_bad:
+            items_with_untranslated_fields += 1
+        id_translation_ok[str(it.get("id"))] = not (title_bad or summary_bad)
         it["title"] = it.get("title", "")
         it["title_fa"] = title_fa
         it["summary"] = it.get("summary", "")
@@ -1574,6 +1932,9 @@ def run(args: argparse.Namespace) -> int:
         it.pop("_is_new", None)
         translation_counts[src_used] = translation_counts.get(src_used, 0) + 1
         out_items.append(it)
+
+    backfill_stats["translated_this_run"] = sum(1 for i in backfill_selected_ids if id_translation_ok.get(str(i)))
+    backfill_stats["remaining_after"] = sum(1 for it in backfill_candidates if not id_translation_ok.get(str(it.get("id"))))
 
     # ---- editorial layer (free deterministic, Master Prompt §9/§10) ---- #
     editorial_metrics = _apply_editorial_layer(out_items, sources_x, now)
@@ -1722,13 +2083,19 @@ def run(args: argparse.Namespace) -> int:
         "translation": {
             "tier1_configured": bool(tr.ai_source),
             "tier1_provider": tr.ai_source,
-            "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
+            "tier2_free_fallback": "translate.googleapis.com gtx (batch) + clients5.google.com + translate.google.com dict-chrome-ex + MyMemory (exponential backoff + jitter, provider rotation, cooldown)",
+            "tier2_endpoints": list(tr._providers),
+            "providers_used_this_run": dict(tr.provider_used_this_run),
+            "http_requests_this_run": tr.http_calls_this_run,
             "cache_entries": len(tr.cache),
             "translated_this_run": tr.new_count,
             "ai_items_this_run": tr.ai_used_this_run,
             "free_calls_this_run": tr.free_used_this_run,
             "failed_this_run": tr.failed_this_run,
             "by_source_in_feed": translation_counts,
+            "untranslated_items": untranslated_items_count,
+            "items_with_untranslated_fields": items_with_untranslated_fields,
+            "backfill": backfill_stats,
             "errors": tr.last_errors[:10],
         },
         "honesty_notes_fa": [
@@ -1800,16 +2167,154 @@ def run(args: argparse.Namespace) -> int:
     return 0
 
 
+def run_backfill_only(args: argparse.Namespace) -> int:
+    """Translate previously-untranslated items in data/feed.json without fetching new items.
+
+    Uses the same Translator hardening and the same bounded per-run backfill cap as a live run.
+    """
+    cfg = load_json(CONFIG_PATH, None)
+    if not cfg:
+        print(f"[fatal] cannot read config: {CONFIG_PATH}", file=sys.stderr)
+        return 2
+    feed_path = DATA_DIR / "feed.json"
+    feed = load_json(feed_path, None)
+    if not isinstance(feed, dict) or not isinstance(feed.get("items"), list):
+        print(f"[fatal] feed not found or invalid: {feed_path}", file=sys.stderr)
+        return 2
+    stats = load_json(DATA_DIR / "stats.json", {})
+    if not isinstance(stats, dict):
+        stats = {}
+    cache = load_json(DATA_DIR / "translations_cache.json", {"schema": 1, "entries": {}})
+    if not isinstance(cache, dict):
+        cache = {"schema": 1, "entries": {}}
+    tr = Translator(cfg, cache)
+    tcfg_all = cfg.get("translation", {}) if isinstance(cfg.get("translation", {}), dict) else {}
+    cap = max(0, int(tcfg_all.get("backfill_max_items_per_run", 30)))
+    now = now_utc()
+    items = [it for it in feed["items"] if isinstance(it, dict)]
+    candidates = [it for it in items if translation_fields_untranslated(it)]
+    candidates_sorted = sorted(
+        candidates,
+        key=lambda it: (PRIORITY_RANK.get(it.get("priority", "supplemental"), 1), it.get("published_at") or ""),
+        reverse=True,
+    )
+    candidate_ids = {str(it.get("id")) for it in candidates_sorted}
+    selected_ids: set = set()
+    force: set = set()
+    queue: List[str] = []
+    seen: set = set()
+    clean_by_id: Dict[str, Tuple[str, str]] = {}
+    resolved_from_cache = 0
+    deferred = 0
+    for it in candidates_sorted:
+        sid = str(it.get("id"))
+        tc = prepare_text(it.get("title", ""))
+        sc = prepare_text(it.get("summary", ""))
+        clean_by_id[sid] = (tc, sc)
+        needs = [t for t in (tc, sc) if t and hebrew_char_count(t) > 0 and (not tr.lookup(t) or tr.cached_is_weak(t))]
+        if not needs:
+            resolved_from_cache += 1
+            continue
+        if len(selected_ids) >= cap:
+            deferred += 1
+            continue
+        selected_ids.add(sid)
+        for t in needs:
+            if t not in seen:
+                seen.add(t)
+                queue.append(t)
+            if tr.lookup(t):
+                force.add(t)
+    if queue:
+        tr.translate_missing(queue, force_texts=force)
+
+    translation_counts: Dict[str, int] = {}
+    untranslated_items_count = 0
+    items_with_untranslated_fields = 0
+    ok_by_id: Dict[str, bool] = {}
+    for it in items:
+        sid = str(it.get("id"))
+        if sid in candidate_ids:
+            tc, sc = clean_by_id.get(sid, (prepare_text(it.get("title", "")), prepare_text(it.get("summary", ""))))
+            te = tr.lookup_valid(tc)
+            se = tr.lookup_valid(sc)
+            it["title_fa"] = te["fa"] if te else it.get("title", "")
+            it["summary_fa"] = se["fa"] if se else it.get("summary", "")
+            it["translation_source"] = (te or {}).get("src") or (se or {}).get("src") or "untranslated"
+        title_bad = field_requires_translation(it.get("title", "")) and not translation_output_ok(prepare_text(it.get("title", "")), it.get("title_fa", ""))
+        summary_bad = field_requires_translation(it.get("summary", "")) and not translation_output_ok(prepare_text(it.get("summary", "")), it.get("summary_fa", ""))
+        if title_bad:
+            untranslated_items_count += 1
+        if title_bad or summary_bad:
+            items_with_untranslated_fields += 1
+        ok_by_id[sid] = not (title_bad or summary_bad)
+        src = str(it.get("translation_source") or "untranslated")
+        translation_counts[src] = translation_counts.get(src, 0) + 1
+
+    backfill_stats = {
+        "candidates": len(candidates_sorted),
+        "cap_this_run": cap,
+        "resolved_from_cache": resolved_from_cache,
+        "selected_for_retry": len(selected_ids),
+        "deferred": deferred,
+        "translated_this_run": sum(1 for sid in selected_ids if ok_by_id.get(sid)),
+        "remaining_after": sum(1 for it in candidates_sorted if not ok_by_id.get(str(it.get("id")))),
+    }
+
+    feed["total_items"] = len(items)
+    dump_json(feed_path, feed)
+    stats["total_items"] = len(items)
+    stats["by_translation_source"] = translation_counts
+    tstat = stats.get("translation") if isinstance(stats.get("translation"), dict) else {}
+    tstat.update({
+        "tier1_configured": bool(tr.ai_source),
+        "tier1_provider": tr.ai_source,
+        "tier2_free_fallback": "translate.googleapis.com gtx (batch) + clients5.google.com + translate.google.com dict-chrome-ex + MyMemory (exponential backoff + jitter, provider rotation, cooldown)",
+        "tier2_endpoints": list(tr._providers),
+        "providers_used_this_run": dict(tr.provider_used_this_run),
+        "http_requests_this_run": tr.http_calls_this_run,
+        "cache_entries": len(tr.cache),
+        "translated_this_run": tr.new_count,
+        "failed_this_run": tr.failed_this_run,
+        "free_calls_this_run": tr.free_used_this_run,
+        "by_source_in_feed": translation_counts,
+        "untranslated_items": untranslated_items_count,
+        "items_with_untranslated_fields": items_with_untranslated_fields,
+        "backfill": backfill_stats,
+        "errors": tr.last_errors[:10],
+        "backfill_only_at_utc": iso_utc(now),
+    })
+    stats["translation"] = tstat
+    dump_json(DATA_DIR / "stats.json", stats)
+    # keep the standalone editorial metrics mirror in sync with the live run's stats
+    if isinstance(stats.get("editorial_metrics"), dict):
+        dump_json(DATA_DIR / "editorial_metrics.json", stats["editorial_metrics"])
+    if tr.dirty:
+        cache["schema"] = 1
+        cache["updated_at"] = iso_utc(now)
+        cache["note_fa"] = "کش ترجمهٔ عبری‌فارسی با کلید SHA-256 متن نرمال‌شده؛ برای جلوگیری از تکرار درخواست به سرویس‌های ترجمه."
+        dump_json(DATA_DIR / "translations_cache.json", cache)
+    print(
+        f"[backfill] candidates={backfill_stats['candidates']} selected={backfill_stats['selected_for_retry']} "
+        f"resolved_from_cache={resolved_from_cache} deferred={deferred} translated={backfill_stats['translated_this_run']} "
+        f"remaining={backfill_stats['remaining_after']} failed={tr.failed_this_run} requests={tr.http_calls_this_run}"
+    )
+    print(f"[backfill] untranslated_items={untranslated_items_count} items_with_untranslated_fields={items_with_untranslated_fields}")
+    return 0
+
+
 def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Hebrew OSINT Monitor collector (X only)")
     p.add_argument("--dry-run", action="store_true", help="fetch and print summary without writing data files")
     p.add_argument("--max-age-hours", type=int, default=None, help="override max item age in hours")
+    p.add_argument("--backfill-only", action="store_true", help="only translate previously-untranslated items in data/feed.json (no fetch)")
     return p.parse_args(argv)
 
 
 if __name__ == "__main__":
     try:
-        sys.exit(run(parse_args()))
+        _args = parse_args()
+        sys.exit(run_backfill_only(_args) if _args.backfill_only else run(_args))
     except KeyboardInterrupt:
         sys.exit(130)
     except Exception:  # noqa: BLE001

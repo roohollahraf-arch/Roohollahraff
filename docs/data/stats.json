@@ -27,8 +27,7 @@
   "supplemental": 68
  },
  "by_translation_source": {
-  "untranslated": 27,
-  "google_free": 436
+  "google_free": 463
  },
  "editorial_metrics": {
   "editorial_version": "1.2.0",
@@ -242,28 +241,40 @@
  "translation": {
   "tier1_configured": false,
   "tier1_provider": null,
-  "tier2_free_fallback": "clients5.google.com (Google Translate free) + google_gtx + MyMemory",
-  "cache_entries": 3389,
-  "translated_this_run": 0,
+  "tier2_free_fallback": "translate.googleapis.com gtx (batch) + clients5.google.com + translate.google.com dict-chrome-ex + MyMemory (exponential backoff + jitter, provider rotation, cooldown)",
+  "cache_entries": 3432,
+  "translated_this_run": 6,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 0,
-  "failed_this_run": 43,
+  "free_calls_this_run": 6,
+  "failed_this_run": 0,
   "by_source_in_feed": {
-   "untranslated": 27,
-   "google_free": 436
+   "google_free": 463
   },
-  "errors": [
-   "clients5 batch: HTTPError: HTTP Error 429: Too Many Requests",
-   "clients5: HTTPError: HTTP Error 429: Too Many Requests",
-   "google_gtx: HTTPError: HTTP Error 429: Too Many Requests",
-   "mymemory: HTTPError: HTTP Error 429: Too Many Requests",
-   "clients5: HTTPError: HTTP Error 429: Too Many Requests",
-   "google_gtx: HTTPError: HTTP Error 429: Too Many Requests",
-   "mymemory: HTTPError: HTTP Error 429: Too Many Requests",
-   "clients5: HTTPError: HTTP Error 429: Too Many Requests",
-   "google_gtx: HTTPError: HTTP Error 429: Too Many Requests",
-   "mymemory: HTTPError: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": [],
+  "tier2_endpoints": [
+   "google_gtx_batch",
+   "clients5_batch",
+   "google_gtx_single",
+   "clients5_single",
+   "translate_google_dict_single",
+   "mymemory"
+  ],
+  "providers_used_this_run": {
+   "google_gtx_batch": 6
+  },
+  "http_requests_this_run": 1,
+  "untranslated_items": 0,
+  "items_with_untranslated_fields": 0,
+  "backfill": {
+   "candidates": 9,
+   "cap_this_run": 30,
+   "resolved_from_cache": 5,
+   "selected_for_retry": 4,
+   "deferred": 0,
+   "translated_this_run": 4,
+   "remaining_after": 0
+  },
+  "backfill_only_at_utc": "2026-12-31T19:39:01+00:00"
  },
  "honesty_notes_fa": [
   "این پروژه فقط ایکس (X) را رصد می‌کند؛ هیچ RSS خبری، Google News یا تلگرامی وجود ندارد.",

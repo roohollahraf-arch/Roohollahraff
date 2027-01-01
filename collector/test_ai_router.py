@@ -129,7 +129,8 @@ class AIRouterConfigTests(unittest.TestCase):
         self.assertIn("gemini-3.8-flash", provs["gemini"]["models"])
         self.assertIn("gemini-3.6-flash", provs["gemini"]["models"])
         self.assertEqual(provs["openrouter"]["models"][0], "openrouter/free")
-        self.assertIn("llama-3.3-70b-versatile", provs["groq"]["models"])
+        self.assertEqual(provs["groq"]["models"], ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"])
+        self.assertEqual(cfg["translation"]["tier1"]["groq_model"], "openai/gpt-oss-120b")
         self.assertTrue(ar_cfg.get("note_fa", "").strip())
         # existing translation models stay untouched
         self.assertEqual(cfg["translation"]["tier1"]["gemini_model"], "gemini-3.8-flash")
@@ -261,7 +262,7 @@ class AIRouterWaterfallTests(unittest.TestCase):
         self.assertEqual([c["payload"]["model"] for c in gem_sambanova], ["Meta-Llama-3.3-70B-Instruct", "DeepSeek-V3.1"])
         groq_calls = [c for c in fake.calls if "api.groq.com" in c["url"]]
         self.assertEqual([c["payload"]["model"] for c in groq_calls],
-                         ["llama-3.3-70b-versatile", "openai/gpt-oss-120b", "openai/gpt-oss-20b"])
+                         ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"])
         self.assertEqual(groq_calls[0]["payload"].get("response_format"), {"type": "json_object"})
         self.assertEqual(groq_calls[0]["headers"].get("Authorization"), f"Bearer {ALL_KEYS['GROQ_API_KEY']}")
         openrouter_calls = [c for c in fake.calls if "openrouter.ai" in c["url"]]
@@ -283,7 +284,7 @@ class AIRouterWaterfallTests(unittest.TestCase):
         router, fake = make_router(env={"GEMINI_API_KEY": ALL_KEYS["GEMINI_API_KEY"], "GROQ_API_KEY": ALL_KEYS["GROQ_API_KEY"]}, handler=handler)
         r1 = router.generate_json("first")
         self.assertEqual(r1.provider, "groq")
-        self.assertEqual(r1.model, "llama-3.3-70b-versatile")
+        self.assertEqual(r1.model, "openai/gpt-oss-120b")
         self.assertEqual(sum(1 for u in fake.urls() if "generativelanguage" in u), 2)
         self.assertEqual(router.telemetry()["providers_cooled_down"], ["gemini"])
 
@@ -334,7 +335,7 @@ class AIRouterWaterfallTests(unittest.TestCase):
     def test_groq_model_decommissioned_400_tries_next_model(self):
         def handler(url, payload, timeout, headers):
             if "api.groq.com" in url:
-                if payload["model"] == "llama-3.3-70b-versatile":
+                if payload["model"] == "openai/gpt-oss-120b":
                     raise http_error(url, 400, '{"error":{"message":"model_decommissioned"}}')
                 return openai_ok({"ok": True})
             raise AssertionError("unexpected call: " + url)
@@ -342,7 +343,7 @@ class AIRouterWaterfallTests(unittest.TestCase):
         router, fake = make_router(env={"GROQ_API_KEY": ALL_KEYS["GROQ_API_KEY"]}, handler=handler)
         res = router.generate_json("hello")
         self.assertEqual(res.provider, "groq")
-        self.assertEqual(res.model, "openai/gpt-oss-120b")
+        self.assertEqual(res.model, "openai/gpt-oss-20b")
         self.assertEqual(len(fake.calls), 2)
 
     def test_404_without_remaining_model_stops_cleanly(self):
@@ -521,7 +522,7 @@ class MonitorIntegrationTests(unittest.TestCase):
 
         self.assertIsInstance(res, list)
         self.assertEqual(res[0]["title_fa"], "ترجمهٔ گروک")
-        self.assertEqual(tr.ai_model_used, "llama-3.3-70b-versatile")
+        self.assertEqual(tr.ai_model_used, "openai/gpt-oss-120b")
         self.assertEqual(tr.ai_provider_used, "groq")
         self.assertEqual(sum(1 for u, _, _ in calls if "generativelanguage" in u), 2)
         self.assertEqual(sum(1 for u, _, _ in calls if "api.groq.com" in u), 1)
@@ -603,7 +604,7 @@ class MonitorIntegrationTests(unittest.TestCase):
         self.assertEqual(rep["kept"], 1)
         self.assertEqual(rep["kept_fresh"], 1)
         self.assertEqual(rep["provider_used"], "groq")
-        self.assertEqual(rep["model_used"], "llama-3.3-70b-versatile")
+        self.assertEqual(rep["model_used"], "openai/gpt-oss-120b")
         self.assertEqual(rep["checked"], 2)
         self.assertEqual(sum(1 for u in calls if "generativelanguage" in u), 2)
         self.assertEqual(sum(1 for u in calls if "api.groq.com" in u), 1)
@@ -695,7 +696,7 @@ class MonitorIntegrationTests(unittest.TestCase):
         self.assertEqual(ar_stats["providers_cooled_down"], ["gemini"])
         self.assertEqual(ar_stats["calls_by_provider"], {"gemini": 2, "groq": 2})
         self.assertEqual(ar_stats["last_provider_used"], "groq")
-        self.assertEqual(ar_stats["last_model_used"], "llama-3.3-70b-versatile")
+        self.assertEqual(ar_stats["last_model_used"], "openai/gpt-oss-120b")
         self.assertTrue(any("HTTP 429" in e for e in ar_stats["errors"]))
         self.assertIn("gemini", ar_stats["providers_configured"])
         self.assertIn("groq", ar_stats["providers_configured"])
@@ -704,7 +705,7 @@ class MonitorIntegrationTests(unittest.TestCase):
         ft = stats["filter_telemetry"]
         self.assertEqual(ft["ai_rescue_kept"], 1)
         self.assertEqual(ft["ai_rescue_provider_used"], "groq")
-        self.assertEqual(ft["ai_rescue_model_used"], "llama-3.3-70b-versatile")
+        self.assertEqual(ft["ai_rescue_model_used"], "openai/gpt-oss-120b")
         self.assertEqual(stats["translation"]["tier1_configured"], True)
         self.assertEqual(stats["translation"]["tier1_provider_used"], "groq")
         self.assertEqual(stats["translation"]["untranslated_items"], 0)

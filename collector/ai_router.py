@@ -62,7 +62,7 @@ DEFAULT_PROVIDERS: Dict[str, Dict[str, Any]] = {
         "requires_key": True,
         "env_key": "GROQ_API_KEY",
         "endpoint": "https://api.groq.com/openai/v1/chat/completions",
-        "models": ["llama-3.3-70b-versatile", "openai/gpt-oss-120b", "openai/gpt-oss-20b"],
+        "models": ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"],
         "timeout_seconds": 60,
         "temperature": 0.2,
         "json_mode": True,

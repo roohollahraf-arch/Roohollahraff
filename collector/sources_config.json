@@ -944,7 +944,7 @@
    "gemini_fallback_model": "gemini-3.6-flash",
    "gemini_thinking_level": "LOW",
    "gemini_timeout_seconds": 90,
-   "groq_model": "llama-3.3-70b-versatile",
+   "groq_model": "openai/gpt-oss-120b",
    "batch_size": 15
   },
   "tier2": {
@@ -1001,9 +1001,9 @@
     "env_key": "GROQ_API_KEY",
     "endpoint": "https://api.groq.com/openai/v1/chat/completions",
     "models": [
-     "llama-3.3-70b-versatile",
      "openai/gpt-oss-120b",
-     "openai/gpt-oss-20b"
+     "openai/gpt-oss-20b",
+     "qwen/qwen3.8-27b"
     ],
     "timeout_seconds": 60,
     "temperature": 0.2,
@@ -1048,7 +1048,7 @@
     "max_prompt_chars": 12000
    }
   },
-  "note_fa": "زنجیرهٔ چندموتورهٔ هوش مصنوعی رایگان و بدون کارت بانکی (مستقل از اعتبار اپ): هر دو لایهٔ ترجمهٔ خبری سطح ۱ و طبقه‌بند دوم‌فرصت ai_rescue از این زنجیره استفاده می‌کنند و ترتیب تلاش این است: gemini (gemini-3.8-flash با پشتیبان gemini-3.6-flash) → groq (llama-3.3-70b-versatile با پشتیبان openai/gpt-oss-120b و openai/gpt-oss-20b) → openrouter (openrouter/free) → sambanova (Meta-Llama-3.3-70B-Instruct، DeepSeek-V3.1) → pollinations (بدون کلید و بدون ثبت‌نام، مدل openai-fast، فقط برای پرامپت‌های حداکثر ۱۲٬۰۰۰ نویسه). خطای ۴۰۱/۴۰۲/۴۰۳ موتور را تا پایان اجرا خاموش می‌کند؛ ۴۲۹/۵xx/تایم‌اوت/پاسخ خالی مدل را خاموش و به مدل بعدی و سپس موتور بعدی منتقل می‌شود؛ ۴۰۴ یا مدل بازنشسته فقط مدل بعدی همان موتور را امتحان می‌کند و در پایان متوقف می‌شود؛ ۴۱۳ یا پرامپت بلندتر از سقف هر موتور آن موتور را بی‌تلاش دوباره رد می‌کند. اگر هیچ کلید هوش مصنوعی تنظیم نشده باشد، لایهٔ هوش مصنوعی خاموش می‌ماند و ترجمهٔ رایگان Google Translate (بدون کلید) تضمین می‌کند هیچ آیتمی ترجمه‌نشده نماند. GitHub Models (بازنشسته از ۳۰ ژوئیه ۲۰۲۶) و Cerebras (نیازمند کارت بانکی از اکتبر ۲۰۲۶) عمداً اضافه نشده‌اند."
+  "note_fa": "زنجیرهٔ چندموتورهٔ هوش مصنوعی رایگان و بدون کارت بانکی (مستقل از اعتبار اپ): هر دو لایهٔ ترجمهٔ خبری سطح ۱ و طبقه‌بند دوم‌فرصت ai_rescue از این زنجیره استفاده می‌کنند و ترتیب تلاش این است: gemini (gemini-3.8-flash با پشتیبان gemini-3.6-flash) → groq (openai/gpt-oss-120b با پشتیبان openai/gpt-oss-20b و qwen/qwen3.8-27b) → openrouter (openrouter/free) → sambanova (Meta-Llama-3.3-70B-Instruct، DeepSeek-V3.1) → pollinations (بدون کلید و بدون ثبت‌نام، مدل openai-fast، فقط برای پرامپت‌های حداکثر ۱۲٬۰۰۰ نویسه). خطای ۴۰۱/۴۰۲/۴۰۳ موتور را تا پایان اجرا خاموش می‌کند؛ ۴۲۹/۵xx/تایم‌اوت/پاسخ خالی مدل را خاموش و به مدل بعدی و سپس موتور بعدی منتقل می‌شود؛ ۴۰۴ یا مدل بازنشسته فقط مدل بعدی همان موتور را امتحان می‌کند و در پایان متوقف می‌شود؛ ۴۱۳ یا پرامپت بلندتر از سقف هر موتور آن موتور را بی‌تلاش دوباره رد می‌کند. اگر هیچ کلید هوش مصنوعی تنظیم نشده باشد، لایهٔ هوش مصنوعی خاموش می‌ماند و ترجمهٔ رایگان Google Translate (بدون کلید) تضمین می‌کند هیچ آیتمی ترجمه‌نشده نماند. GitHub Models (بازنشسته از ۳۰ ژوئیه ۲۰۲۶) و Cerebras (نیازمند کارت بانکی از اکتبر ۲۰۲۶) عمداً اضافه نشده‌اند."
  },
  "ai_rescue": {
   "enabled": true,

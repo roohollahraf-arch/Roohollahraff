@@ -599,7 +599,7 @@ class GeminiTierTests(unittest.TestCase):
         with mock.patch.object(monitor, "http_post_json", side_effect=fake_post):
             self.assertIsNone(tr._ai_batch([{"id": 0, "title": "כותרת", "summary": "", "category": "", "source": ""}]))
         errs = " | ".join(tr.last_errors)
-        self.assertIn("AI tier (groq/llama-3.3-70b-versatile) failed", errs)
+        self.assertIn("AI tier (groq/openai/gpt-oss-120b) failed", errs)
         self.assertIn("model_decommissioned", errs)
         self.assertNotIn("gsk_abcdefgh12345678", errs)
 

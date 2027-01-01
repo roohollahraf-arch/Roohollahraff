@@ -370,14 +370,29 @@ def safe_str_id(value: Any) -> str:
     return str(value).strip()
 
 
+# Compiled-keyword cache: the same ~1k Hebrew keywords are tested against every
+# item, so compiling the pattern once (instead of letting re.search re-compile
+# it on cache eviction) turns the per-item keyword scan from seconds into ms.
+_KW_PATTERN_CACHE: Dict[str, Any] = {}
+_KW_PATTERN_CACHE_MAX = 20000
+
+
+def _kw_pattern(kw: str) -> Any:
+    pat = _KW_PATTERN_CACHE.get(kw)
+    if pat is None:
+        esc = re.escape(kw)
+        pat = re.compile(rf"(?<![^\W\d_])[הבולמשכה]{{0,3}}{esc}(?![^\W\d_])")
+        if len(_KW_PATTERN_CACHE) >= _KW_PATTERN_CACHE_MAX:
+            _KW_PATTERN_CACHE.clear()
+        _KW_PATTERN_CACHE[kw] = pat
+    return pat
+
+
 def keyword_present(kw: str, norm: str) -> bool:
     """Word-ish presence of a normalized Hebrew keyword (0-3 attached prefixes)."""
     if not kw or not norm:
         return False
-    refs = norm
-    esc = re.escape(kw)
-    pat = rf"(?<![^\W\d_])[הבולמשכה]{{0,3}}{esc}(?![^\W\d_])"
-    return re.search(pat, refs) is not None
+    return _kw_pattern(kw).search(norm) is not None
 
 
 def _distinct_hits(terms: Iterable[str], norm: str) -> List[str]:
@@ -1092,13 +1107,22 @@ def detect_evolution(item: Dict[str, Any], prior_items: Iterable[Dict[str, Any]]
         return {"evolution_label": EVOLUTION_LABELS["correction"], "related_claim_id": None, "duplicate": False}
     if not norm:
         return {"evolution_label": "", "related_claim_id": None, "duplicate": False}
+    toks_set = set(toks)
     for prior in prior_items or []:
         p_id = safe_str_id(prior.get("id"))
         if not p_id or p_id == item_id:
             continue
-        p_norm = normalize_hebrew_for_match(
-            str(prior.get("title") or "") + " " + str(prior.get("summary") or "")
-        )
+        # annotate_evolution() pre-computes these private caches per prior item
+        # (deleted again before serialization); fall back to computing on the fly
+        # for direct callers of detect_evolution().
+        p_norm = prior.get("_evo_norm")
+        if p_norm is None:
+            p_norm = normalize_hebrew_for_match(
+                str(prior.get("title") or "") + " " + str(prior.get("summary") or "")
+            )
+        p_toks = prior.get("_evo_toks")
+        if p_toks is None:
+            p_toks = set(_tokens(p_norm))
         p_url = safe_str_id(prior.get("url"))
         related = prior.get("claim_id") or p_id
         if p_url and p_url == url and p_id == item_id:
@@ -1114,7 +1138,10 @@ def detect_evolution(item: Dict[str, Any], prior_items: Iterable[Dict[str, Any]]
         if media and p_media and media == p_media:
             return {"evolution_label": EVOLUTION_LABELS["same_video_new_point"],
                     "related_claim_id": related, "duplicate": False}
-        sim = _jaccard(toks, _tokens(p_norm))
+        if not toks_set or not p_toks:
+            sim = 0.0
+        else:
+            sim = len(toks_set & p_toks) / float(len(toks_set | p_toks))
         if sim >= 0.62:
             has_new_digits = bool(_DIGIT_RE.search(norm)) and not bool(_DIGIT_RE.search(p_norm))
             if has_new_digits or sim < 0.9:
@@ -1135,6 +1162,12 @@ def annotate_evolution(items: List[Dict[str, Any]]) -> Dict[str, Any]:
     counts = {"duplicates": 0, "evolution_labels": 0}
     for it in ordered:
         ev = detect_evolution(it, seen)
+        # cache normalized text/tokens for the pairwise scan below (O(n^2) -> cheap)
+        _it_norm = normalize_hebrew_for_match(
+            str(it.get("title") or "") + " " + str(it.get("summary") or "")
+        )
+        it["_evo_norm"] = _it_norm
+        it["_evo_toks"] = set(_tokens(_it_norm))
         it["duplicate"] = bool(ev.get("duplicate"))
         it["duplicate_of"] = ev.get("related_claim_id") if ev.get("duplicate") else None
         label = ev.get("evolution_label") or ""
@@ -1149,6 +1182,9 @@ def annotate_evolution(items: List[Dict[str, Any]]) -> Dict[str, Any]:
         elif it.get("evolution_label"):
             counts["evolution_labels"] += 1
         seen.append(it)
+    for it in ordered:
+        it.pop("_evo_norm", None)
+        it.pop("_evo_toks", None)
     return counts
 
 

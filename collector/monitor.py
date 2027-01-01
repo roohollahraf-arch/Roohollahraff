@@ -1743,8 +1743,8 @@ def run(args: argparse.Namespace) -> int:
 
     timeout = int(cfg.get("request_timeout_seconds", 20))
     max_age_hours = args.max_age_hours if args.max_age_hours is not None else int(cfg.get("max_item_age_hours", 240))
-    max_items = int(cfg.get("max_feed_items", 500))
-    max_seen = int(cfg.get("max_seen_ids", 20000))
+    max_items = int(cfg.get("max_feed_items", 1500))
+    max_seen = int(cfg.get("max_seen_ids", 50000))
 
     prev_feed = load_json(DATA_DIR / "feed.json", {"items": []})
     prev_seen = load_json(DATA_DIR / "seen_ids.json", {"ids": {}})
@@ -1858,7 +1858,7 @@ def run(args: argparse.Namespace) -> int:
 
     # ---- duplicate / near-duplicate collapsing (X only) ---- #
     # Runs before truncation & translation so reposted clips/quotes do not eat
-    # top-500 slots or translation budget; the best representative is kept and
+    # feed slots (max_feed_items) or translation budget; the best representative is kept and
     # its dup_count/note_fa record how many other sources carried the story.
     try:
         from dedup import dedupe_items, apply_dup_note

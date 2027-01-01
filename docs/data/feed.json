@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T19:37:31+00:00",
- "generated_at_tehran": "2027-01-01T23:07:31+03:30",
- "generated_at_jalali_fa": "۱۴۰۵/۱۰/۱۱ ۲۳:۰۷",
+ "generated_at": "2027-01-01T20:29:44+00:00",
+ "generated_at_tehran": "2027-01-01T23:59:44+03:30",
+ "generated_at_jalali_fa": "۱۴۰۵/۱۰/۱۱ ۲۳:۵۹",
  "timezone": "Asia/Tehran",
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
- "total_items": 556,
- "new_items_this_run": 11,
+ "total_items": 564,
+ "new_items_this_run": 8,
  "editorial_version": "1.2.0",
  "categories": {
   "iran": {
@@ -38,6 +38,972 @@
   }
  },
  "items": [
+  {
+   "id": "x_6a5e030f588b1b35",
+   "title": "לזכר אור דמרי ה\"יד נפל בשאגת הארי בדרום לבנון ב-8/3/26.",
+   "summary": "לזכר אור דמרי ה\"יד נפל בשאגת הארי בדרום לבנון ב-8/3/26. יהי זכר הנופלים ברוך. https://t.co/aUHcr6y1xY",
+   "source_name": "Sigal BenHarush Shmueli",
+   "source_type": "x",
+   "published_at": "2027-01-01T20:27:58+00:00",
+   "url": "https://x.com/Shmueli_Sigal/status/2139096315430609265",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139096289295925248/img/QX0lXDcN5NJmIbmF.jpg",
+   "video_duration": "0:33",
+   "is_video": true,
+   "language": "iw",
+   "category": "resistance",
+   "category_label_fa": "محور مقاومت و جبهه‌های منطقه‌ای",
+   "category_label_he": "ציר ההתנגדות והזירות",
+   "priority": "critical",
+   "priority_label_fa": "🔴 فوق‌العاده مهم و فوری",
+   "priority_score": 6,
+   "matched_keywords": [
+    "דרום לבנון",
+    "לבנון"
+   ],
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T20:29:44+00:00",
+   "title_fa": "به یاد یا دماری، دست در غرش هاری در جنوب لبنان در 26/8/3 افتاد.",
+   "summary_fa": "به یاد یادماری دستی که در 26/8/3 در غرش هری در جنوب لبنان افتاد. یاد و خاطره درگذشتگان گرامی باد.",
+   "translation_source": "google_free",
+   "note_fa": "به محور مقاومت یا جبهه‌های منطقه‌ای (لبنان، غزه، یمن، سوریه، عراق) مربوط است؛ کلیدواژه‌ها: جنوب لبنان، لبنان؛ به‌دلیل کلیدواژه‌های حساس در سطح «فوق‌العاده مهم و فوری» قرار گرفته است.",
+   "claim_status_fa": "ادعای رسانه‌ای / پست ایکس (بررسی مستقل نشده)",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "Sigal BenHarush Shmueli",
+   "published_at_tehran": "2027-01-01T23:57:58+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۱ ۲۳:۵۷",
+   "priority_rank": 4,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "CORE",
+   "editorial_group_label_fa": "توان نظامی و تجربهٔ عینی تهدید",
+   "core_family": "E",
+   "core_family_label_fa": "توان نظامی و تجربهٔ عینی تهدید",
+   "narrative_angle": "contrast",
+   "narrative_angle_label_fa": "تضاد",
+   "final_score": 26,
+   "semantic_score": 39,
+   "lexical_score": 20,
+   "ref_match_score": 0,
+   "ref_id": 0,
+   "ref_title_fa": "",
+   "ref_diff_fa": "",
+   "rubric": [
+    5,
+    5,
+    5,
+    1,
+    1,
+    5,
+    7,
+    5,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 0,
+    "narrative_pts": 0,
+    "length_pts": 10,
+    "digit_pts": 10,
+    "packs_hit": [],
+    "word_count": 30
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "ARCHIVE",
+   "editorial_status": "ARCHIVE",
+   "editorial_status_label_fa": "آرشیو (ارزش تحریریه‌ای پایین)",
+   "confidence": "low",
+   "confidence_label_fa": "کم",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_c798769471b34429",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": true,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. حساب در بانک ۱۶۳ حساب تأییدشدهٔ ایکس نیست؛ اعتبار حساب مستقل تأیید نشده است. تناسب تحریریه‌ای زیر حد نصاب است.",
+   "attribution_fa": "سطح انتساب: «Sigal BenHarush Shmueli» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «Sigal BenHarush Shmueli» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «Sigal BenHarush Shmueli» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "fit_ge_10",
+    "semantic_ge_53"
+   ],
+   "ref_detail": {},
+   "duplicate_of": null
+  },
+  {
+   "id": "x_57d4e97d28b7d598",
+   "title": "הערבים מדווחים שמטוסי חיהא נצפו באזור קוניטרה ודרעא בדרום סוריה https://t.co/AZU148YT91",
+   "summary": "הערבים מדווחים שמטוסי חיהא נצפו באזור קוניטרה ודרעא בדרום סוריה https://t.co/AZU148YT91",
+   "source_name": "🟢or keren",
+   "source_type": "x",
+   "published_at": "2027-01-01T20:26:37+00:00",
+   "url": "https://x.com/Wq0oQJmUSfZunt5/status/2139095976602132657",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139095954380693504/img/80pPGdqCd-FkUE8j.jpg",
+   "video_duration": "0:27",
+   "is_video": true,
+   "language": "iw",
+   "category": "resistance",
+   "category_label_fa": "محور مقاومت و جبهه‌های منطقه‌ای",
+   "category_label_he": "ציר ההתנגדות והזירות",
+   "priority": "high",
+   "priority_label_fa": "🟠 بسیار مهم",
+   "priority_score": 4,
+   "matched_keywords": [
+    "סוריה",
+    "צפו"
+   ],
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T20:29:44+00:00",
+   "title_fa": "اعراب گزارش می دهند که جت های هایا در منطقه قنیطره و درعا در جنوب سوریه مشاهده شده است.",
+   "summary_fa": "اعراب گزارش می دهند که جت های هایا در منطقه قنیطره و درعا در جنوب سوریه مشاهده شده است.",
+   "translation_source": "google_free",
+   "note_fa": "به محور مقاومت یا جبهه‌های منطقه‌ای (لبنان، غزه، یمن، سوریه، عراق) مربوط است؛ کلیدواژه‌ها: سوریه؛ در سطح «بسیار مهم» قرار گرفته است.",
+   "claim_status_fa": "ادعای رسانه‌ای / پست ایکس (بررسی مستقل نشده)",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "🟢or keren",
+   "published_at_tehran": "2027-01-01T23:56:37+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۱ ۲۳:۵۶",
+   "priority_rank": 3,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "CORE",
+   "editorial_group_label_fa": "جامعه، هویت، منطقه و روایت رسانه‌ای",
+   "core_family": "F",
+   "core_family_label_fa": "جامعه، هویت، منطقه و روایت رسانه‌ای",
+   "narrative_angle": "contrast",
+   "narrative_angle_label_fa": "تضاد",
+   "final_score": 21,
+   "semantic_score": 32,
+   "lexical_score": 10,
+   "ref_match_score": 0,
+   "ref_id": 0,
+   "ref_title_fa": "",
+   "ref_diff_fa": "",
+   "rubric": [
+    5,
+    5,
+    2,
+    1,
+    1,
+    5,
+    3,
+    5,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 0,
+    "narrative_pts": 0,
+    "length_pts": 10,
+    "digit_pts": 0,
+    "packs_hit": [],
+    "word_count": 20
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "ARCHIVE",
+   "editorial_status": "ARCHIVE",
+   "editorial_status_label_fa": "آرشیو (ارزش تحریریه‌ای پایین)",
+   "confidence": "low",
+   "confidence_label_fa": "کم",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_4988ac05fd5cb613",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": true,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. حساب در بانک ۱۶۳ حساب تأییدشدهٔ ایکس نیست؛ اعتبار حساب مستقل تأیید نشده است. تناسب تحریریه‌ای زیر حد نصاب است.",
+   "attribution_fa": "سطح انتساب: «🟢or keren» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «🟢or keren» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «🟢or keren» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "fit_ge_10",
+    "quotable_ge_6",
+    "semantic_ge_53"
+   ],
+   "ref_detail": {},
+   "duplicate_of": null
+  },
+  {
+   "id": "x_d9e0eb585edf19dd",
+   "title": "דניאל זילברשטיין, כתב חדשות 13 שהותקף בהפגנת הימין, מספר על הבקשה החריגה מאשתו: \"אל תצא יותר לשטח, אני חוששת לחייך\"",
+   "summary": "דניאל זילברשטיין, כתב חדשות 13 שהותקף בהפגנת הימין, מספר על הבקשה החריגה מאשתו: \"אל תצא יותר לשטח, אני חוששת לחייך\" https://t.co/1aRJsVqZOe @danzilb https://t.co/o8m1IbLYLo",
+   "source_name": "חדשות 13",
+   "source_type": "x",
+   "published_at": "2027-01-01T20:20:23+00:00",
+   "url": "https://x.com/newsisrael13/status/2139094404145037347",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139092857268903936/img/jIgj8omQ0xQ6E_MV.jpg",
+   "video_duration": "1:40",
+   "is_video": true,
+   "language": "iw",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "category_label_he": "משבר פנימי בישראל",
+   "priority": "supplemental",
+   "priority_label_fa": "⚪ تکمیلی",
+   "priority_score": 0,
+   "matched_keywords": [],
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T20:29:44+00:00",
+   "title_fa": "دانیل زیلبرشتاین، خبرنگار نیوز 13 که در تظاهرات جناح راست مورد حمله قرار گرفت، درخواست غیرعادی همسرش را بازگو می کند: \"دیگر بیرون نرو، می ترسم لبخند بزنم.\"",
+   "summary_fa": "دانیل زیلبرشتاین، خبرنگار نیوز 13 که در تظاهرات جناح راست مورد حمله قرار گرفت، درخواست غیرعادی همسرش را بازگو می کند: \"دیگر بیرون نرو، می ترسم لبخند بزنم.\"",
+   "translation_source": "google_free",
+   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ بدون کلیدواژهٔ محور و در سطح «تکمیلی» ثبت شده است.",
+   "claim_status_fa": "ادعای رسانه‌ای / پست ایکس (بررسی مستقل نشده)",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "חדשות 13",
+   "published_at_tehran": "2027-01-01T23:50:23+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۱ ۲۳:۵۰",
+   "priority_rank": 1,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "EXPLORE",
+   "editorial_group_label_fa": "اکتشافی (EXPLORE)",
+   "core_family": null,
+   "core_family_label_fa": "",
+   "narrative_angle": "testimony",
+   "narrative_angle_label_fa": "شهادت",
+   "final_score": 45,
+   "semantic_score": 48,
+   "lexical_score": 20,
+   "ref_match_score": 13,
+   "ref_id": 37,
+   "ref_title_fa": "روایت‌های رقیب درباره کتاب موساد",
+   "ref_diff_fa": "تفاوت کلیدی با نمونهٔ 37 («روایت‌های رقیب درباره کتاب موساد»): شاهد این مورد متن پست است، در حالی که نمونهٔ مرجع با شاهد ویدیو ساخته شده؛ شباهت بیشتر ساختاری/موضوعی است نه شاهدی.",
+   "rubric": [
+    5,
+    5,
+    5,
+    10,
+    1,
+    2,
+    10,
+    5,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 0,
+    "narrative_pts": 0,
+    "length_pts": 10,
+    "digit_pts": 10,
+    "packs_hit": [],
+    "word_count": 41
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "REVIEW",
+   "editorial_status": "REVIEW",
+   "editorial_status_label_fa": "بازبینی سردبیر",
+   "confidence": "high",
+   "confidence_label_fa": "بالا",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_63ab82a65ba4cc57",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": false,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. تناسب تحریریه‌ای زیر حد نصاب است.",
+   "attribution_fa": "سطح انتساب: «חדשות 13» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «חדשות 13» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «חדשות 13» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "fit_ge_10",
+    "fa_value_ge_5",
+    "semantic_ge_53"
+   ],
+   "ref_detail": {
+    "topic_score": 4,
+    "structure_score": 7,
+    "evidence_score": 2,
+    "topic_hits": [
+     "ספר"
+    ],
+    "structure_hits": [
+     "ספר"
+    ]
+   },
+   "duplicate_of": null
+  },
+  {
+   "id": "x_c49c3ed14ca690b3",
+   "title": "לבנון: רחפן נפץ משמיד תשתיות תקשורת/ תצפית על גג (זה הבית השלישי) בכפרים שוקין ומפדון, בדרום לבנון... https://t.co/omtIhv64Ub",
+   "summary": "לבנון: רחפן נפץ משמיד תשתיות תקשורת/ תצפית על גג (זה הבית השלישי) בכפרים שוקין ומפדון, בדרום לבנון... https://t.co/omtIhv64Ub",
+   "source_name": "Presamiga",
+   "source_type": "x",
+   "published_at": "2027-01-01T20:19:42+00:00",
+   "url": "https://x.com/presamiga/status/2139094235429380480",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139003893711351808/img/f3zhygS_mddg1wnz.jpg",
+   "video_duration": "0:19",
+   "is_video": true,
+   "language": "iw",
+   "category": "resistance",
+   "category_label_fa": "محور مقاومت و جبهه‌های منطقه‌ای",
+   "category_label_he": "ציר ההתנגדות והזירות",
+   "priority": "critical",
+   "priority_label_fa": "🔴 فوق‌العاده مهم و فوری",
+   "priority_score": 6,
+   "matched_keywords": [
+    "דרום לבנון",
+    "לבנון"
+   ],
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T20:29:44+00:00",
+   "title_fa": "لبنان: یک پهپاد انفجاری زیرساخت‌های ارتباطی/رصدی را بر روی پشت بام (این سومین خانه است) در روستاهای شوکین و مدون در جنوب لبنان نابود کرد...",
+   "summary_fa": "لبنان: یک پهپاد انفجاری زیرساخت‌های ارتباطی/رصدی را بر روی پشت بام (این سومین خانه است) در روستاهای شوکین و مدون در جنوب لبنان نابود کرد...",
+   "translation_source": "google_free",
+   "note_fa": "به محور مقاومت یا جبهه‌های منطقه‌ای (لبنان، غزه، یمن، سوریه، عراق) مربوط است؛ کلیدواژه‌ها: جنوب لبنان، لبنان؛ به‌دلیل کلیدواژه‌های حساس در سطح «فوق‌العاده مهم و فوری» قرار گرفته است.",
+   "claim_status_fa": "ادعای رسانه‌ای / پست ایکس (بررسی مستقل نشده)",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "Presamiga",
+   "published_at_tehran": "2027-01-01T23:49:42+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۱ ۲۳:۴۹",
+   "priority_rank": 4,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "CORE",
+   "editorial_group_label_fa": "توان نظامی و تجربهٔ عینی تهدید",
+   "core_family": "E",
+   "core_family_label_fa": "توان نظامی و تجربهٔ عینی تهدید",
+   "narrative_angle": "contrast",
+   "narrative_angle_label_fa": "تضاد",
+   "final_score": 33,
+   "semantic_score": 31,
+   "lexical_score": 10,
+   "ref_match_score": 13,
+   "ref_id": 49,
+   "ref_title_fa": "تفاوت دستور پلیس با اجرا در اعتراض",
+   "ref_diff_fa": "تفاوت کلیدی با نمونهٔ 49 («تفاوت دستور پلیس با اجرا در اعتراض»): شاهد این مورد متن پست است، در حالی که نمونهٔ مرجع با شاهد ویدیو ساخته شده؛ شباهت بیشتر ساختاری/موضوعی است نه شاهدی.",
+   "rubric": [
+    5,
+    5,
+    2,
+    1,
+    1,
+    5,
+    2,
+    5,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 0,
+    "narrative_pts": 0,
+    "length_pts": 10,
+    "digit_pts": 0,
+    "packs_hit": [],
+    "word_count": 34
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "ARCHIVE",
+   "editorial_status": "ARCHIVE",
+   "editorial_status_label_fa": "آرشیو (ارزش تحریریه‌ای پایین)",
+   "confidence": "low",
+   "confidence_label_fa": "کم",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_130284a5e1fceb5b",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": true,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. حساب در بانک ۱۶۳ حساب تأییدشدهٔ ایکس نیست؛ اعتبار حساب مستقل تأیید نشده است. تناسب تحریریه‌ای زیر حد نصاب است.",
+   "attribution_fa": "سطح انتساب: «Presamiga» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «Presamiga» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «Presamiga» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "fit_ge_10",
+    "quotable_ge_6",
+    "semantic_ge_53"
+   ],
+   "ref_detail": {
+    "topic_score": 4,
+    "structure_score": 7,
+    "evidence_score": 2,
+    "topic_hits": [
+     "רחפן"
+    ],
+    "structure_hits": [
+     "רחפן"
+    ]
+   },
+   "duplicate_of": null
+  },
+  {
+   "id": "x_4abe432762b06b9b",
+   "title": "חברי קואליציה, בהם ח\"כים מיהדות התורה, מתנגדים לחוק ההסדרים: \"נילחם ברפורמה בחקלאות\"",
+   "summary": "חברי קואליציה, בהם ח\"כים מיהדות התורה, מתנגדים לחוק ההסדרים: \"נילחם ברפורמה בחקלאות\" https://t.co/1OenEZNcvy @Segev_Yuval https://t.co/7cuu9jagyf",
+   "source_name": "חדשות 13",
+   "source_type": "x",
+   "published_at": "2027-01-01T20:06:01+00:00",
+   "url": "https://x.com/newsisrael13/status/2139090790286790899",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139090389353082881/img/nidxOTC60PMgnR3h.jpg",
+   "video_duration": "1:23",
+   "is_video": true,
+   "language": "iw",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "category_label_he": "משבר פנימי בישראל",
+   "priority": "supplemental",
+   "priority_label_fa": "⚪ تکمیلی",
+   "priority_score": 0,
+   "matched_keywords": [
+    "קואליציה"
+   ],
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T20:29:44+00:00",
+   "title_fa": "اعضای یک ائتلاف، از جمله MKs از یهودیت تورات، مخالف قانون شهرک سازی هستند: \"ما با اصلاحات کشاورزی مبارزه خواهیم کرد\".",
+   "summary_fa": "اعضای یک ائتلاف، از جمله MKs از یهودیت تورات، مخالف قانون شهرک سازی هستند: \"ما با اصلاحات کشاورزی مبارزه خواهیم کرد\".",
+   "translation_source": "google_free",
+   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ بدون کلیدواژهٔ محور و در سطح «تکمیلی» ثبت شده است.",
+   "claim_status_fa": "ادعای رسانه‌ای / پست ایکس (بررسی مستقل نشده)",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "חדשות 13",
+   "published_at_tehran": "2027-01-01T23:36:01+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۱ ۲۳:۳۶",
+   "priority_rank": 1,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "CORE",
+   "editorial_group_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
+   "core_family": "D",
+   "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
+   "narrative_angle": "contrast",
+   "narrative_angle_label_fa": "تضاد",
+   "final_score": 38,
+   "semantic_score": 40,
+   "lexical_score": 30,
+   "ref_match_score": 9,
+   "ref_id": 14,
+   "ref_title_fa": "شعار علیه نخست‌وزیر در رادیو",
+   "ref_diff_fa": "تفاوت کلیدی با نمونهٔ 14 («شعار علیه نخست‌وزیر در رادیو»): شاهد این مورد متن پست است، در حالی که نمونهٔ مرجع با شاهد صوت/ضبط ساخته شده؛ شباهت بیشتر ساختاری/موضوعی است نه شاهدی.",
+   "rubric": [
+    13,
+    2,
+    3,
+    3,
+    1,
+    2,
+    6,
+    5,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 20,
+    "narrative_pts": 0,
+    "length_pts": 10,
+    "digit_pts": 0,
+    "packs_hit": [
+     "politics_leadership"
+    ],
+    "word_count": 26
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "REVIEW",
+   "editorial_status": "REVIEW",
+   "editorial_status_label_fa": "بازبینی سردبیر",
+   "confidence": "medium",
+   "confidence_label_fa": "متوسط",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_01f3ff8b44cdc522",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": false,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. امتیاز نهایی زیر آستانهٔ ارسال است.",
+   "attribution_fa": "سطح انتساب: «חדשות 13» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «חדשות 13» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «חדשות 13» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "fa_value_ge_5",
+    "semantic_ge_53"
+   ],
+   "ref_detail": {
+    "topic_score": 7,
+    "structure_score": 0,
+    "evidence_score": 2,
+    "topic_hits": [
+     "חוק",
+     "קואליציה"
+    ],
+    "structure_hits": []
+   },
+   "duplicate_of": null
+  },
+  {
+   "id": "x_a586478e3cc19615",
+   "title": "\"מתייחסים אליי כאילו אני מנסה להוציא כסף מהמדינה\": שרגא צייגר, שביתו עדיין הרוס ולא שוקם מטיל איראני, טוען שהמדינה הפסיקה לעזור. לדבריו הודיעו לו כי הפיצוי שיקבל מוגבל ל-49 אלף שקלים בלבד",
+   "summary": "\"מתייחסים אליי כאילו אני מנסה להוציא כסף מהמדינה\": שרגא צייגר, שביתו עדיין הרוס ולא שוקם מטיל איראני, טוען שהמדינה הפסיקה לעזור. לדבריו הודיעו לו כי הפיצוי שיקבל מוגבל ל-49 אלף שקלים בלבד #גליקותמר בשישי | @ifatglick @almog_tamar https://t.co/Ia5kuFtjrr",
+   "source_name": "כאן חדשות",
+   "source_type": "x",
+   "published_at": "2027-01-01T20:01:16+00:00",
+   "url": "https://x.com/kann_news/status/2139089594360406385",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139088628504522752/img/j2Ez_nUDhbQfK6W5.jpg",
+   "video_duration": "6:45",
+   "is_video": true,
+   "language": "iw",
+   "category": "iran",
+   "category_label_fa": "ایران و تحولات مرتبط",
+   "category_label_he": "איראן ומערכה צבאית",
+   "priority": "high",
+   "priority_label_fa": "🟠 بسیار مهم",
+   "priority_score": 5,
+   "matched_keywords": [
+    "איראני",
+    "טיל"
+   ],
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T20:29:44+00:00",
+   "title_fa": "«آن‌ها با من طوری رفتار می‌کنند که انگار می‌خواهم پول را از دولت خارج کنم»: شراگا زیگر، که خانه‌اش هنوز ویران شده و توسط موشک ایرانی بازسازی نشده است، ادعا می‌کند که دولت کمک‌هایش را متوقف کرده است. به گفته وی، به وی اطلاع داده شده که غرامتی که دریافت خواهد کرد تنها به 49 هزار مثقال محدود شده است",
+   "summary_fa": "«آن‌ها با من طوری رفتار می‌کنند که انگار می‌خواهم پول را از دولت خارج کنم»: شراگا زیگر، که خانه‌اش هنوز ویران شده و توسط موشک ایرانی بازسازی نشده است، ادعا می‌کند که دولت کمک‌هایش را متوقف کرده است. به گفته وی، به وی اطلاع داده شده است که غرامتی که دریافت خواهد کرد تنها به 49 هزار مثقال در روز جمعه محدود شده است.",
+   "translation_source": "google_free",
+   "note_fa": "مستقیماً به ایران، توان نظامی/هسته‌ای یا رهبری آن مربوط است؛ کلیدواژه‌ها: ایرانی؛ در سطح «بسیار مهم» قرار گرفته است.",
+   "claim_status_fa": "ادعای رسانه‌ای / پست ایکس (بررسی مستقل نشده)",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "כאן חדשות",
+   "published_at_tehran": "2027-01-01T23:31:16+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۱ ۲۳:۳۱",
+   "priority_rank": 3,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "EXPLORE",
+   "editorial_group_label_fa": "اکتشافی (EXPLORE)",
+   "core_family": null,
+   "core_family_label_fa": "",
+   "narrative_angle": "testimony",
+   "narrative_angle_label_fa": "شهادت",
+   "final_score": 40,
+   "semantic_score": 46,
+   "lexical_score": 20,
+   "ref_match_score": 9,
+   "ref_id": 43,
+   "ref_title_fa": "مشروعیت جنگ",
+   "ref_diff_fa": "تفاوت کلیدی با نمونهٔ 43 («مشروعیت جنگ»): شاهد این مورد متن پست است، در حالی که نمونهٔ مرجع با شاهد صوت/ضبط ساخته شده؛ شباهت بیشتر ساختاری/موضوعی است نه شاهدی.",
+   "rubric": [
+    5,
+    5,
+    5,
+    6,
+    1,
+    5,
+    9,
+    5,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 0,
+    "narrative_pts": 0,
+    "length_pts": 10,
+    "digit_pts": 10,
+    "packs_hit": [],
+    "word_count": 71
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "REVIEW",
+   "editorial_status": "REVIEW",
+   "editorial_status_label_fa": "بازبینی سردبیر",
+   "confidence": "medium",
+   "confidence_label_fa": "متوسط",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_c23f4624853d0b05",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": false,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. تناسب تحریریه‌ای زیر حد نصاب است. امتیاز نهایی زیر آستانهٔ ارسال است.",
+   "attribution_fa": "سطح انتساب: «כאן חדשות» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «כאן חדשות» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «כאן חדשות» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "fit_ge_10",
+    "semantic_ge_53"
+   ],
+   "ref_detail": {
+    "topic_score": 0,
+    "structure_score": 7,
+    "evidence_score": 2,
+    "topic_hits": [],
+    "structure_hits": [
+     "אילו"
+    ]
+   },
+   "duplicate_of": null
+  },
+  {
+   "id": "x_c3178b956e31446c",
+   "title": "ראש האופוזיציה וראש הממשלה הבא, בנימין נתניהו: פעלתי למען נצח ישראל. מסביר בקצרה על הצעתו לאייזנקוט לפני שזה הרכיב ממשלת שמאל שקרנים אנטי ציוניים שכולנו בסיוט מתמשך בגללם. https://t.co/xkTgmt8vY5",
+   "summary": "ראש האופוזיציה וראש הממשלה הבא, בנימין נתניהו: פעלתי למען נצח ישראל. מסביר בקצרה על הצעתו לאייזנקוט לפני שזה הרכיב ממשלת שמאל שקרנים אנטי ציוניים שכולנו בסיוט מתמשך בגללם. https://t.co/xkTgmt8vY5",
+   "source_name": "ליאור הררי - Lior harari 🐼",
+   "source_type": "x",
+   "published_at": "2027-01-01T19:52:25+00:00",
+   "url": "https://x.com/liorharari100/status/2139087367906684971",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139087301342842880/img/vcmAYvRdl3jj4Khv.jpg",
+   "video_duration": "1:05",
+   "is_video": true,
+   "language": "iw",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "category_label_he": "משבר פנימי בישראל",
+   "priority": "high",
+   "priority_label_fa": "🟠 بسیار مهم",
+   "priority_score": 4,
+   "matched_keywords": [
+    "נתניהו",
+    "אופוזיציה",
+    "ישראל",
+    "ממשלה"
+   ],
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T20:29:44+00:00",
+   "title_fa": "بنیامین نتانیاهو، رهبر مخالفان و نخست وزیر بعدی: من برای اسرائیل ابدی کار کردم. پیشنهاد خود را به آیزنکوت قبل از تشکیل یک دولت چپگرا از دروغگویان ضدصهیونیستی که همه ما به دلیل آن در یک کابوس دائمی هستیم به اختصار توضیح می دهد.",
+   "summary_fa": "بنیامین نتانیاهو، رهبر مخالفان و نخست وزیر بعدی: من برای اسرائیل ابدی کار کردم. پیشنهاد خود را به آیزنکوت قبل از تشکیل یک دولت چپگرا از دروغگویان ضدصهیونیستی که همه ما به دلیل آن در یک کابوس دائمی هستیم به اختصار توضیح می دهد.",
+   "translation_source": "google_free",
+   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ کلیدواژه‌ها: نتانیاهو، دولت؛ در سطح «بسیار مهم» قرار گرفته است.",
+   "claim_status_fa": "تحلیل کارشناسی",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "ליאור הררי - Lior harari 🐼",
+   "published_at_tehran": "2027-01-01T23:22:25+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۱ ۲۳:۲۲",
+   "priority_rank": 3,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "CORE",
+   "editorial_group_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
+   "core_family": "D",
+   "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
+   "narrative_angle": "contrast",
+   "narrative_angle_label_fa": "تضاد",
+   "final_score": 50,
+   "semantic_score": 56,
+   "lexical_score": 30,
+   "ref_match_score": 12,
+   "ref_id": 14,
+   "ref_title_fa": "شعار علیه نخست‌وزیر در رادیو",
+   "ref_diff_fa": "تفاوت کلیدی با نمونهٔ 14 («شعار علیه نخست‌وزیر در رادیو»): شاهد این مورد متن پست است، در حالی که نمونهٔ مرجع با شاهد صوت/ضبط ساخته شده؛ شباهت بیشتر ساختاری/موضوعی است نه شاهدی.",
+   "rubric": [
+    13,
+    14,
+    2,
+    5,
+    1,
+    8,
+    3,
+    5,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 20,
+    "narrative_pts": 0,
+    "length_pts": 10,
+    "digit_pts": 0,
+    "packs_hit": [
+     "politics_leadership"
+    ],
+    "word_count": 56
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "REVIEW",
+   "editorial_status": "REVIEW",
+   "editorial_status_label_fa": "بازبینی سردبیر",
+   "confidence": "low",
+   "confidence_label_fa": "کم",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_6955b1760cf50dfd",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": true,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. حساب در بانک ۱۶۳ حساب تأییدشدهٔ ایکس نیست؛ اعتبار حساب مستقل تأیید نشده است.",
+   "attribution_fa": "سطح انتساب: «ליאור הררי - Lior harari 🐼» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «ליאור הררי - Lior harari 🐼» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «ליאור הררי - Lior harari 🐼» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "quotable_ge_6"
+   ],
+   "ref_detail": {
+    "topic_score": 10,
+    "structure_score": 0,
+    "evidence_score": 2,
+    "topic_hits": [
+     "אופוזיציה",
+     "ממשלה",
+     "נתניהו",
+     "ראש הממשלה"
+    ],
+    "structure_hits": []
+   },
+   "duplicate_of": null
+  },
+  {
+   "id": "x_923fef289f5d1ae2",
+   "title": "@Isaac_Herzog אתה לא הנשיא שלי, ישמעאלי!",
+   "summary": "@Isaac_Herzog אתה לא הנשיא שלי, ישמעאלי! הטלת על איזנקוט להקים ממשלת מיעוט, ממשלת ג'האד וטרור ערבי שנשענת על אויבי ישראל הממשלה הפוסט ציונית הראשונה ממשלת בוגדים https://t.co/T57avDOG5M",
+   "source_name": "Moran T 𓂆 موران ت",
+   "source_type": "x",
+   "published_at": "2027-01-01T19:48:46+00:00",
+   "url": "https://x.com/MoranT555/status/2139086448712151373",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133921090141392896/img/Kz-tM9PBjzJDk8En.jpg",
+   "video_duration": "0:50",
+   "is_video": true,
+   "language": "iw",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "category_label_he": "משבר פנימי בישראל",
+   "priority": "high",
+   "priority_label_fa": "🟠 بسیار مهم",
+   "priority_score": 4,
+   "matched_keywords": [
+    "איזנקוט",
+    "ישראל",
+    "ממשלה"
+   ],
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T20:29:44+00:00",
+   "title_fa": "تو رئیس جمهور من نیستی اسماعیلی!",
+   "summary_fa": "تو رئیس جمهور من نیستی اسماعیلی! شما بر ایزنکوت تحمیل کردید تا یک دولت اقلیت، یک دولت جهاد و تروریسم عربی که متکی بر دشمنان اسرائیل، اولین دولت پسا صهیونیستی، دولت خائنان است، ایجاد کند.",
+   "translation_source": "google_free",
+   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ کلیدواژه‌ها: آیزنکוט، دولت؛ در سطح «بسیار مهم» قرار گرفته است.",
+   "claim_status_fa": "ادعای رسانه‌ای / پست ایکس (بررسی مستقل نشده)",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "Moran T 𓂆 موران ت",
+   "published_at_tehran": "2027-01-01T23:18:46+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۱ ۲۳:۱۸",
+   "priority_rank": 3,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "CORE",
+   "editorial_group_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
+   "core_family": "D",
+   "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
+   "narrative_angle": "contrast",
+   "narrative_angle_label_fa": "تضاد",
+   "final_score": 39,
+   "semantic_score": 44,
+   "lexical_score": 10,
+   "ref_match_score": 11,
+   "ref_id": 26,
+   "ref_title_fa": "ارزیابی روحیه طرف مقابل",
+   "ref_diff_fa": "تفاوت کلیدی با نمونهٔ 26 («ارزیابی روحیه طرف مقابل»): شاهد این مورد متن پست است، در حالی که نمونهٔ مرجع با شاهد صوت/ضبط ساخته شده؛ شباهت بیشتر ساختاری/موضوعی است نه شاهدی.",
+   "rubric": [
+    5,
+    11,
+    2,
+    5,
+    2,
+    5,
+    4,
+    5,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 0,
+    "narrative_pts": 0,
+    "length_pts": 10,
+    "digit_pts": 0,
+    "packs_hit": [],
+    "word_count": 34
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "REVIEW",
+   "editorial_status": "REVIEW",
+   "editorial_status_label_fa": "بازبینی سردبیر",
+   "confidence": "low",
+   "confidence_label_fa": "کم",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_2b2cc7e3b7da65dc",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": true,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. حساب در بانک ۱۶۳ حساب تأییدشدهٔ ایکس نیست؛ اعتبار حساب مستقل تأیید نشده است. تناسب تحریریه‌ای زیر حد نصاب است.",
+   "attribution_fa": "سطح انتساب: «Moran T 𓂆 موران ت» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «Moran T 𓂆 موران ت» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «Moran T 𓂆 موران ت» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "fit_ge_10",
+    "quotable_ge_6",
+    "semantic_ge_53"
+   ],
+   "ref_detail": {
+    "topic_score": 4,
+    "structure_score": 5,
+    "evidence_score": 2,
+    "topic_hits": [
+     "ישראל"
+    ],
+    "structure_hits": []
+   },
+   "duplicate_of": null
+  },
   {
    "id": "x_aa3f457917e8e0c2",
    "title": "איך עובדת ההסתה של נתניהו?",
@@ -6511,8 +7477,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "qa",
    "narrative_angle_label_fa": "پرسش‌وپاسخ",
-   "final_score": 44,
-   "semantic_score": 50,
+   "final_score": 43,
+   "semantic_score": 49,
    "lexical_score": 30,
    "ref_match_score": 9,
    "ref_id": 54,
@@ -6527,7 +7493,7 @@
     5,
     5,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -6640,7 +7606,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 39,
-   "semantic_score": 41,
+   "semantic_score": 40,
    "lexical_score": 10,
    "ref_match_score": 13,
    "ref_id": 49,
@@ -6655,7 +7621,7 @@
     5,
     2,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -6763,8 +7729,8 @@
    "core_family_label_fa": "توان نظامی و تجربهٔ عینی تهدید",
    "narrative_angle": "expose",
    "narrative_angle_label_fa": "افشا",
-   "final_score": 46,
-   "semantic_score": 53,
+   "final_score": 45,
+   "semantic_score": 52,
    "lexical_score": 35,
    "ref_match_score": 9,
    "ref_id": 44,
@@ -6779,7 +7745,7 @@
     8,
     9,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -6827,7 +7793,8 @@
    "origin": "x_twikit",
    "missing_context": [],
    "gate_failures": [
-    "fit_ge_10"
+    "fit_ge_10",
+    "semantic_ge_53"
    ],
    "ref_detail": {
     "topic_score": 4,
@@ -6884,8 +7851,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 46,
-   "semantic_score": 50,
+   "final_score": 45,
+   "semantic_score": 49,
    "lexical_score": 30,
    "ref_match_score": 11,
    "ref_id": 26,
@@ -6900,7 +7867,7 @@
     9,
     5,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -7010,7 +7977,7 @@
    "narrative_angle": "qa",
    "narrative_angle_label_fa": "پرسش‌وپاسخ",
    "final_score": 62,
-   "semantic_score": 69,
+   "semantic_score": 68,
    "lexical_score": 80,
    "ref_match_score": 9,
    "ref_id": 22,
@@ -7025,7 +7992,7 @@
     8,
     7,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -7131,7 +8098,7 @@
    "narrative_angle": "testimony",
    "narrative_angle_label_fa": "شهادت",
    "final_score": 55,
-   "semantic_score": 59,
+   "semantic_score": 58,
    "lexical_score": 60,
    "ref_match_score": 11,
    "ref_id": 48,
@@ -7146,7 +8113,7 @@
     8,
     7,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -7251,7 +8218,7 @@
    "narrative_angle": "qa",
    "narrative_angle_label_fa": "پرسش‌وپاسخ",
    "final_score": 57,
-   "semantic_score": 51,
+   "semantic_score": 50,
    "lexical_score": 70,
    "ref_match_score": 16,
    "ref_id": 17,
@@ -7266,7 +8233,7 @@
     5,
     9,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -7375,7 +8342,7 @@
    "narrative_angle": "testimony",
    "narrative_angle_label_fa": "شهادت",
    "final_score": 37,
-   "semantic_score": 39,
+   "semantic_score": 38,
    "lexical_score": 20,
    "ref_match_score": 11,
    "ref_id": 14,
@@ -7390,7 +8357,7 @@
     5,
     6,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -7497,7 +8464,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 25,
-   "semantic_score": 37,
+   "semantic_score": 36,
    "lexical_score": 20,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -7512,7 +8479,7 @@
     5,
     4,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -28720,8 +29687,8 @@
    "core_family_label_fa": "اعتراض، شکاف اجتماعی و پلیس",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 34,
-   "semantic_score": 44,
+   "final_score": 33,
+   "semantic_score": 42,
    "lexical_score": 50,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -28736,7 +29703,7 @@
     5,
     3,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -28843,8 +29810,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "critique",
    "narrative_angle_label_fa": "نقد",
-   "final_score": 66,
-   "semantic_score": 59,
+   "final_score": 65,
+   "semantic_score": 57,
    "lexical_score": 60,
    "ref_match_score": 22,
    "ref_id": 47,
@@ -28859,7 +29826,7 @@
     10,
     5,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -28976,8 +29943,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "qa",
    "narrative_angle_label_fa": "پرسش‌وپاسخ",
-   "final_score": 54,
-   "semantic_score": 63,
+   "final_score": 53,
+   "semantic_score": 61,
    "lexical_score": 30,
    "ref_match_score": 12,
    "ref_id": 14,
@@ -28992,7 +29959,7 @@
     8,
     6,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -29097,8 +30064,8 @@
    "core_family_label_fa": "اعتراض، شکاف اجتماعی و پلیس",
    "narrative_angle": "critique",
    "narrative_angle_label_fa": "نقد",
-   "final_score": 49,
-   "semantic_score": 46,
+   "final_score": 48,
+   "semantic_score": 44,
    "lexical_score": 65,
    "ref_match_score": 12,
    "ref_id": 30,
@@ -29113,7 +30080,7 @@
     5,
     5,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -29220,8 +30187,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "testimony",
    "narrative_angle_label_fa": "شهادت",
-   "final_score": 46,
-   "semantic_score": 46,
+   "final_score": 45,
+   "semantic_score": 44,
    "lexical_score": 30,
    "ref_match_score": 14,
    "ref_id": 14,
@@ -29236,7 +30203,7 @@
     5,
     7,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -29340,8 +30307,8 @@
    "core_family_label_fa": "اعتراض، شکاف اجتماعی و پلیس",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 23,
-   "semantic_score": 33,
+   "final_score": 22,
+   "semantic_score": 31,
    "lexical_score": 20,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -29356,7 +30323,7 @@
     2,
     4,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -29454,8 +30421,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "qa",
    "narrative_angle_label_fa": "پرسش‌وپاسخ",
-   "final_score": 30,
-   "semantic_score": 43,
+   "final_score": 29,
+   "semantic_score": 41,
    "lexical_score": 30,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -29470,7 +30437,7 @@
     5,
     6,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -29567,8 +30534,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "qa",
    "narrative_angle_label_fa": "پرسش‌وپاسخ",
-   "final_score": 43,
-   "semantic_score": 45,
+   "final_score": 42,
+   "semantic_score": 43,
    "lexical_score": 45,
    "ref_match_score": 9,
    "ref_id": 27,
@@ -29583,7 +30550,7 @@
     5,
     6,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -29691,8 +30658,8 @@
    "core_family_label_fa": "نفوذ، جاسوسی و امنیت داخلی",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 44,
-   "semantic_score": 61,
+   "final_score": 43,
+   "semantic_score": 59,
    "lexical_score": 50,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -29707,7 +30674,7 @@
     10,
     3,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -29807,8 +30774,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 48,
-   "semantic_score": 47,
+   "final_score": 47,
+   "semantic_score": 45,
    "lexical_score": 50,
    "ref_match_score": 12,
    "ref_id": 46,
@@ -29823,7 +30790,7 @@
     5,
     4,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -29942,8 +30909,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 61,
-   "semantic_score": 66,
+   "final_score": 60,
+   "semantic_score": 64,
    "lexical_score": 50,
    "ref_match_score": 14,
    "ref_id": 11,
@@ -29958,7 +30925,7 @@
     10,
     5,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -30065,8 +31032,8 @@
    "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 58,
-   "semantic_score": 57,
+   "final_score": 57,
+   "semantic_score": 55,
    "lexical_score": 50,
    "ref_match_score": 16,
    "ref_id": 43,
@@ -30081,7 +31048,7 @@
     10,
     7,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -30194,8 +31161,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 52,
-   "semantic_score": 57,
+   "final_score": 51,
+   "semantic_score": 55,
    "lexical_score": 40,
    "ref_match_score": 12,
    "ref_id": 14,
@@ -30210,7 +31177,7 @@
     8,
     3,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -30321,8 +31288,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "qa",
    "narrative_angle_label_fa": "پرسش‌وپاسخ",
-   "final_score": 46,
-   "semantic_score": 47,
+   "final_score": 45,
+   "semantic_score": 45,
    "lexical_score": 30,
    "ref_match_score": 13,
    "ref_id": 14,
@@ -30337,7 +31304,7 @@
     5,
     8,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -30446,8 +31413,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 50,
-   "semantic_score": 52,
+   "final_score": 49,
+   "semantic_score": 50,
    "lexical_score": 50,
    "ref_match_score": 11,
    "ref_id": 11,
@@ -30462,7 +31429,7 @@
     8,
     3,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -30569,8 +31536,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 41,
-   "semantic_score": 39,
+   "final_score": 40,
+   "semantic_score": 37,
    "lexical_score": 30,
    "ref_match_score": 13,
    "ref_id": 34,
@@ -30585,7 +31552,7 @@
     5,
     3,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -30698,8 +31665,8 @@
    "core_family_label_fa": "توان نظامی و تجربهٔ عینی تهدید",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 43,
-   "semantic_score": 47,
+   "final_score": 42,
+   "semantic_score": 45,
    "lexical_score": 10,
    "ref_match_score": 13,
    "ref_id": 59,
@@ -30714,7 +31681,7 @@
     10,
     3,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -30823,8 +31790,8 @@
    "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
    "narrative_angle": "expose",
    "narrative_angle_label_fa": "افشا",
-   "final_score": 53,
-   "semantic_score": 49,
+   "final_score": 52,
+   "semantic_score": 47,
    "lexical_score": 50,
    "ref_match_score": 16,
    "ref_id": 55,
@@ -30839,7 +31806,7 @@
     8,
     2,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -30949,8 +31916,8 @@
    "core_family_label_fa": "",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 23,
-   "semantic_score": 36,
+   "final_score": 22,
+   "semantic_score": 34,
    "lexical_score": 10,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -30965,7 +31932,7 @@
     2,
     6,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -31064,8 +32031,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 53,
-   "semantic_score": 52,
+   "final_score": 52,
+   "semantic_score": 50,
    "lexical_score": 50,
    "ref_match_score": 14,
    "ref_id": 11,
@@ -31080,7 +32047,7 @@
     8,
     5,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -31188,8 +32155,8 @@
    "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 53,
-   "semantic_score": 57,
+   "final_score": 52,
+   "semantic_score": 55,
    "lexical_score": 50,
    "ref_match_score": 11,
    "ref_id": 11,
@@ -31204,7 +32171,7 @@
     8,
     5,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -31316,8 +32283,8 @@
    "core_family_label_fa": "اعتراض، شکاف اجتماعی و پلیس",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 45,
-   "semantic_score": 47,
+   "final_score": 44,
+   "semantic_score": 45,
    "lexical_score": 30,
    "ref_match_score": 12,
    "ref_id": 49,
@@ -31332,7 +32299,7 @@
     10,
     3,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -31441,8 +32408,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 48,
-   "semantic_score": 53,
+   "final_score": 47,
+   "semantic_score": 51,
    "lexical_score": 30,
    "ref_match_score": 12,
    "ref_id": 14,
@@ -31457,7 +32424,7 @@
     8,
     3,
     3,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -31507,7 +32474,8 @@
    "origin": "x_twikit",
    "missing_context": [],
    "gate_failures": [
-    "quotable_ge_6"
+    "quotable_ge_6",
+    "semantic_ge_53"
    ],
    "ref_detail": {
     "topic_score": 10,
@@ -31567,8 +32535,8 @@
    "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 51,
-   "semantic_score": 51,
+   "final_score": 50,
+   "semantic_score": 49,
    "lexical_score": 50,
    "ref_match_score": 13,
    "ref_id": 27,
@@ -31583,7 +32551,7 @@
     8,
     5,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -31697,8 +32665,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 57,
-   "semantic_score": 58,
+   "final_score": 56,
+   "semantic_score": 56,
    "lexical_score": 40,
    "ref_match_score": 16,
    "ref_id": 44,
@@ -31713,7 +32681,7 @@
     8,
     4,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -31822,8 +32790,8 @@
    "core_family_label_fa": "نفوذ، جاسوسی و امنیت داخلی",
    "narrative_angle": "expose",
    "narrative_angle_label_fa": "افشا",
-   "final_score": 52,
-   "semantic_score": 55,
+   "final_score": 50,
+   "semantic_score": 53,
    "lexical_score": 30,
    "ref_match_score": 14,
    "ref_id": 18,
@@ -31838,7 +32806,7 @@
     8,
     3,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -31945,8 +32913,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 36,
-   "semantic_score": 43,
+   "final_score": 35,
+   "semantic_score": 41,
    "lexical_score": 10,
    "ref_match_score": 9,
    "ref_id": 14,
@@ -31961,7 +32929,7 @@
     5,
     4,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -32073,8 +33041,8 @@
    "core_family_label_fa": "نفوذ، جاسوسی و امنیت داخلی",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 41,
-   "semantic_score": 55,
+   "final_score": 39,
+   "semantic_score": 53,
    "lexical_score": 50,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -32089,7 +33057,7 @@
     8,
     2,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -32189,8 +33157,8 @@
    "core_family_label_fa": "توان نظامی و تجربهٔ عینی تهدید",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 38,
-   "semantic_score": 41,
+   "final_score": 37,
+   "semantic_score": 39,
    "lexical_score": 10,
    "ref_match_score": 12,
    "ref_id": 20,
@@ -32205,7 +33173,7 @@
     10,
     2,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -32229,9 +33197,9 @@
    "coverage": "TEXT_ONLY",
    "coverage_label_fa": "فقط متن/کپشن خوانده شد",
    "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
-   "pipeline_state": "REVIEW",
-   "editorial_status": "REVIEW",
-   "editorial_status_label_fa": "بازبینی سردبیر",
+   "pipeline_state": "ARCHIVE",
+   "editorial_status": "ARCHIVE",
+   "editorial_status_label_fa": "آرشیو (ارزش تحریریه‌ای پایین)",
    "confidence": "low",
    "confidence_label_fa": "کم",
    "urgency": "low",
@@ -32313,8 +33281,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 43,
-   "semantic_score": 49,
+   "final_score": 42,
+   "semantic_score": 47,
    "lexical_score": 30,
    "ref_match_score": 9,
    "ref_id": 14,
@@ -32329,7 +33297,7 @@
     8,
     6,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -32435,8 +33403,8 @@
    "core_family_label_fa": "",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 15,
-   "semantic_score": 23,
+   "final_score": 14,
+   "semantic_score": 21,
    "lexical_score": 10,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -32451,7 +33419,7 @@
     2,
     3,
     3,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -32549,8 +33517,8 @@
    "core_family_label_fa": "اعتراض، شکاف اجتماعی و پلیس",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 20,
-   "semantic_score": 30,
+   "final_score": 18,
+   "semantic_score": 28,
    "lexical_score": 10,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -32565,7 +33533,7 @@
     2,
     5,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -32663,8 +33631,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 31,
-   "semantic_score": 44,
+   "final_score": 30,
+   "semantic_score": 42,
    "lexical_score": 30,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -32679,7 +33647,7 @@
     5,
     5,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -32777,8 +33745,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 36,
-   "semantic_score": 43,
+   "final_score": 35,
+   "semantic_score": 41,
    "lexical_score": 10,
    "ref_match_score": 9,
    "ref_id": 54,
@@ -32793,7 +33761,7 @@
     5,
     4,
     3,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -32898,8 +33866,8 @@
    "core_family_label_fa": "توان نظامی و تجربهٔ عینی تهدید",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 38,
-   "semantic_score": 39,
+   "final_score": 37,
+   "semantic_score": 37,
    "lexical_score": 10,
    "ref_match_score": 13,
    "ref_id": 48,
@@ -32914,7 +33882,7 @@
     8,
     5,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -33021,8 +33989,8 @@
    "core_family_label_fa": "توان نظامی و تجربهٔ عینی تهدید",
    "narrative_angle": "testimony",
    "narrative_angle_label_fa": "شهادت",
-   "final_score": 34,
-   "semantic_score": 30,
+   "final_score": 32,
+   "semantic_score": 28,
    "lexical_score": 10,
    "ref_match_score": 14,
    "ref_id": 48,
@@ -33037,7 +34005,7 @@
     2,
     7,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -33141,8 +34109,8 @@
    "core_family_label_fa": "اعتراض، شکاف اجتماعی و پلیس",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 27,
-   "semantic_score": 38,
+   "final_score": 26,
+   "semantic_score": 36,
    "lexical_score": 30,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -33157,7 +34125,7 @@
     2,
     5,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -33256,8 +34224,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 24,
-   "semantic_score": 35,
+   "final_score": 23,
+   "semantic_score": 33,
    "lexical_score": 20,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -33272,7 +34240,7 @@
     5,
     2,
     1,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -33372,8 +34340,8 @@
    "core_family_label_fa": "اعتراض، شکاف اجتماعی و پلیس",
    "narrative_angle": "expose",
    "narrative_angle_label_fa": "افشا",
-   "final_score": 39,
-   "semantic_score": 39,
+   "final_score": 38,
+   "semantic_score": 37,
    "lexical_score": 25,
    "ref_match_score": 12,
    "ref_id": 49,
@@ -33388,7 +34356,7 @@
     5,
     5,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -40941,13 +41909,13 @@
    ],
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T17:17:08+00:00",
-   "dup_count": 54,
+   "dup_count": 56,
    "dup_sources": [
     "Benjamin Netanyahu - בנימין נתניהו",
     "ליאור הררי - Lior harari 🐼",
     "מלוכדים News"
    ],
-   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ کلیدواژه‌ها: آیزنکוט، نتانیاهو، دولت؛ به‌دلیل کلیدواژه‌های حساس در سطح «فوق‌العاده مهم و فوری» قرار گرفته است. · پوشش هم‌زمان در 54 منبع دیگر",
+   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ کلیدواژه‌ها: آیزنکוט، نتانیاهو، دولت؛ به‌دلیل کلیدواژه‌های حساس در سطح «فوق‌العاده مهم و فوری» قرار گرفته است. · پوشش هم‌زمان در 56 منبع دیگر",
    "title_fa": "لیکود:",
    "summary_fa": "لیکود: آیزنکوت جان و زندگی خانواده نتانیاهو، نخست وزیر سابق، در معرض خطرترین فرد جهان را به خطر می اندازد. او یک کمیته امنیتی شخصی را منصوب کرد که متشکل از افرادی از چپ های افراطی است که بارها و بارها علیه نتانیاهو در اعتراضات کاپلان صحبت کرده اند و با نفرت شخصی سوزان از او و خانواده اش متنفرند. حتی قبل از تشکیل کمیته مشورتی امنیتی",
    "translation_source": "google_free",
@@ -67336,8 +68304,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "testimony",
    "narrative_angle_label_fa": "شهادت",
-   "final_score": 49,
-   "semantic_score": 48,
+   "final_score": 48,
+   "semantic_score": 47,
    "lexical_score": 75,
    "ref_match_score": 9,
    "ref_id": 14,
@@ -67352,7 +68320,7 @@
     5,
     6,
     5,
-    2
+    1
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",

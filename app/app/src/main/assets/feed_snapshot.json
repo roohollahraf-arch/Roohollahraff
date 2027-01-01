@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T02:48:44+00:00",
- "generated_at_tehran": "2027-01-01T06:18:44+03:30",
- "generated_at_jalali_fa": "۱۴۰۵/۱۰/۱۱ ۰۶:۱۸",
+ "generated_at": "2027-01-01T03:47:55+00:00",
+ "generated_at_tehran": "2027-01-01T07:17:55+03:30",
+ "generated_at_jalali_fa": "۱۴۰۵/۱۰/۱۱ ۰۷:۱۷",
  "timezone": "Asia/Tehran",
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
  "total_items": 500,
- "new_items_this_run": 2,
+ "new_items_this_run": 0,
  "editorial_version": "1.2.0",
  "categories": {
   "iran": {
@@ -2032,8 +2032,8 @@
    "core_family_label_fa": "توان نظامی و تجربهٔ عینی تهدید",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 37,
-   "semantic_score": 39,
+   "final_score": 36,
+   "semantic_score": 38,
    "lexical_score": 10,
    "ref_match_score": 12,
    "ref_id": 20,
@@ -2048,7 +2048,7 @@
     10,
     2,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -2159,7 +2159,7 @@
    "narrative_angle": "expose",
    "narrative_angle_label_fa": "افشا",
    "final_score": 52,
-   "semantic_score": 62,
+   "semantic_score": 61,
    "lexical_score": 40,
    "ref_match_score": 9,
    "ref_id": 49,
@@ -2174,7 +2174,7 @@
     2,
     10,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -2279,7 +2279,7 @@
    "narrative_angle": "critique",
    "narrative_angle_label_fa": "نقد",
    "final_score": 43,
-   "semantic_score": 46,
+   "semantic_score": 45,
    "lexical_score": 30,
    "ref_match_score": 11,
    "ref_id": 17,
@@ -2294,7 +2294,7 @@
     5,
     7,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -2401,8 +2401,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "mechanism",
    "narrative_angle_label_fa": "سازوکار",
-   "final_score": 39,
-   "semantic_score": 39,
+   "final_score": 38,
+   "semantic_score": 38,
    "lexical_score": 30,
    "ref_match_score": 11,
    "ref_id": 46,
@@ -2417,7 +2417,7 @@
     5,
     2,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -2524,8 +2524,8 @@
    "core_family_label_fa": "نفوذ، جاسوسی و امنیت داخلی",
    "narrative_angle": "expose",
    "narrative_angle_label_fa": "افشا",
-   "final_score": 44,
-   "semantic_score": 48,
+   "final_score": 43,
+   "semantic_score": 47,
    "lexical_score": 40,
    "ref_match_score": 9,
    "ref_id": 18,
@@ -2540,7 +2540,7 @@
     5,
     8,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -2647,8 +2647,8 @@
    "core_family_label_fa": "اعتراض، شکاف اجتماعی و پلیس",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 43,
-   "semantic_score": 42,
+   "final_score": 42,
+   "semantic_score": 41,
    "lexical_score": 30,
    "ref_match_score": 13,
    "ref_id": 33,
@@ -2663,7 +2663,7 @@
     8,
     2,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -2772,7 +2772,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 26,
-   "semantic_score": 41,
+   "semantic_score": 40,
    "lexical_score": 10,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -2787,7 +2787,7 @@
     2,
     4,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -2886,8 +2886,8 @@
    "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
    "narrative_angle": "testimony",
    "narrative_angle_label_fa": "شهادت",
-   "final_score": 54,
-   "semantic_score": 60,
+   "final_score": 53,
+   "semantic_score": 59,
    "lexical_score": 60,
    "ref_match_score": 9,
    "ref_id": 14,
@@ -2902,7 +2902,7 @@
     8,
     10,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -3007,8 +3007,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 35,
-   "semantic_score": 40,
+   "final_score": 34,
+   "semantic_score": 39,
    "lexical_score": 10,
    "ref_match_score": 9,
    "ref_id": 14,
@@ -3023,7 +3023,7 @@
     5,
     3,
     3,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -3047,9 +3047,9 @@
    "coverage": "TEXT_ONLY",
    "coverage_label_fa": "فقط متن/کپشن خوانده شد",
    "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
-   "pipeline_state": "REVIEW",
-   "editorial_status": "REVIEW",
-   "editorial_status_label_fa": "بازبینی سردبیر",
+   "pipeline_state": "ARCHIVE",
+   "editorial_status": "ARCHIVE",
+   "editorial_status_label_fa": "آرشیو (ارزش تحریریه‌ای پایین)",
    "confidence": "low",
    "confidence_label_fa": "کم",
    "urgency": "low",
@@ -3129,8 +3129,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 56,
-   "semantic_score": 51,
+   "final_score": 55,
+   "semantic_score": 50,
    "lexical_score": 60,
    "ref_match_score": 16,
    "ref_id": 17,
@@ -3145,7 +3145,7 @@
     5,
     7,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -3254,8 +3254,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "qa",
    "narrative_angle_label_fa": "پرسش‌وپاسخ",
-   "final_score": 29,
-   "semantic_score": 40,
+   "final_score": 28,
+   "semantic_score": 39,
    "lexical_score": 30,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -3270,7 +3270,7 @@
     5,
     3,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -3296,9 +3296,9 @@
    "coverage": "TEXT_ONLY",
    "coverage_label_fa": "فقط متن/کپشن خوانده شد",
    "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
-   "pipeline_state": "REVIEW",
-   "editorial_status": "REVIEW",
-   "editorial_status_label_fa": "بازبینی سردبیر",
+   "pipeline_state": "ARCHIVE",
+   "editorial_status": "ARCHIVE",
+   "editorial_status_label_fa": "آرشیو (ارزش تحریریه‌ای پایین)",
    "confidence": "low",
    "confidence_label_fa": "کم",
    "urgency": "low",
@@ -3369,8 +3369,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 28,
-   "semantic_score": 39,
+   "final_score": 27,
+   "semantic_score": 38,
    "lexical_score": 30,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -3385,7 +3385,7 @@
     5,
     2,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -3484,8 +3484,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 46,
-   "semantic_score": 50,
+   "final_score": 45,
+   "semantic_score": 49,
    "lexical_score": 30,
    "ref_match_score": 11,
    "ref_id": 26,
@@ -3500,7 +3500,7 @@
     5,
     7,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -3607,7 +3607,7 @@
    "narrative_angle": "conditional_forecast",
    "narrative_angle_label_fa": "پیش‌بینی مشروط",
    "final_score": 41,
-   "semantic_score": 46,
+   "semantic_score": 45,
    "lexical_score": 30,
    "ref_match_score": 9,
    "ref_id": 27,
@@ -3622,7 +3622,7 @@
     5,
     3,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -3728,8 +3728,8 @@
    "core_family_label_fa": "توان نظامی و تجربهٔ عینی تهدید",
    "narrative_angle": "qa",
    "narrative_angle_label_fa": "پرسش‌وپاسخ",
-   "final_score": 20,
-   "semantic_score": 30,
+   "final_score": 19,
+   "semantic_score": 29,
    "lexical_score": 10,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -3744,7 +3744,7 @@
     5,
     3,
     3,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -3844,8 +3844,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "critique",
    "narrative_angle_label_fa": "نقد",
-   "final_score": 62,
-   "semantic_score": 62,
+   "final_score": 61,
+   "semantic_score": 61,
    "lexical_score": 50,
    "ref_match_score": 17,
    "ref_id": 17,
@@ -3860,7 +3860,7 @@
     8,
     5,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -3969,7 +3969,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 27,
-   "semantic_score": 38,
+   "semantic_score": 37,
    "lexical_score": 30,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -3984,7 +3984,7 @@
     5,
     3,
     3,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -7028,11 +7028,11 @@
    ],
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T20:20:21+00:00",
-   "dup_count": 8,
+   "dup_count": 9,
    "dup_sources": [
     "C14"
    ],
-   "note_fa": "به افشاگری، گزارش تحقیقی یا روایت‌های متناقض مربوط است؛ کلیدواژه‌ها: نتانیاهو، دولت؛ به‌دلیل کلیدواژه‌های حساس در سطح «فوق‌العاده مهم و فوری» قرار گرفته است. · پوشش هم‌زمان در 8 منبع دیگر",
+   "note_fa": "به افشاگری، گزارش تحقیقی یا روایت‌های متناقض مربوط است؛ کلیدواژه‌ها: نتانیاهو، دولت؛ به‌دلیل کلیدواژه‌های حساس در سطح «فوق‌العاده مهم و فوری» قرار گرفته است. · پوشش هم‌زمان در 9 منبع دیگر",
    "title_fa": "بنیامین نتانیاهو، نخست وزیر سابق، در استودیوی «میهن پرستان» در شبکه 14 با تشویق های رعد و برق مورد استقبال قرار گرفت.",
    "summary_fa": "بنیامین نتانیاهو، نخست وزیر سابق، در استودیوی «میهن پرستان» در شبکه 14 با تشویق های رعد و برق مورد استقبال قرار گرفت.",
    "translation_source": "google_free",
@@ -8794,7 +8794,7 @@
    "title_fa": "نخست وزیر گادی آیزنکوت تبریک می گوید: عید نوروز مبارک!",
    "summary_fa": "نخست وزیر گادی آیزنکوت تبریک می گوید: عید نوروز مبارک!",
    "translation_source": "google_free",
-   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ کلیدواژه‌ها: آیزنکוט، دولت؛ در سطح «بسیار مهم» قرار گرفته است. · پوشش هم‌زمان در 2 منبع دیگر",
+   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ کلیدواژه‌ها: آیزنکוט، دولت؛ در سطح «بسیار مهم» قرار گرفته است. · پوشش هم‌زمان در 3 منبع دیگر",
    "claim_status_fa": "ادعای رسانه‌ای / پست ایکس (بررسی مستقل نشده)",
    "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
    "source_name_fa": "חדשות הסקופים",
@@ -8889,7 +8889,7 @@
     "structure_hits": []
    },
    "duplicate_of": null,
-   "dup_count": 2,
+   "dup_count": 3,
    "dup_sources": [
     "pnina-katz"
    ]
@@ -17803,12 +17803,12 @@
    ],
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T17:17:08+00:00",
-   "dup_count": 25,
+   "dup_count": 27,
    "dup_sources": [
     "Benjamin Netanyahu - בנימין נתניהו",
     "ליאור הררי - Lior harari 🐼"
    ],
-   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ کلیدواژه‌ها: آیزنکוט، نتانیاهو، دولت؛ به‌دلیل کلیدواژه‌های حساس در سطح «فوق‌العاده مهم و فوری» قرار گرفته است. · پوشش هم‌زمان در 25 منبع دیگر",
+   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ کلیدواژه‌ها: آیزنکוט، نتانیاهو، دولت؛ به‌دلیل کلیدواژه‌های حساس در سطح «فوق‌العاده مهم و فوری» قرار گرفته است. · پوشش هم‌زمان در 27 منبع دیگر",
    "title_fa": "لیکود:",
    "summary_fa": "لیکود: آیزنکوت جان و زندگی خانواده نتانیاهو، نخست وزیر سابق، در معرض خطرترین فرد جهان را به خطر می اندازد. او یک کمیته امنیتی شخصی را منصوب کرد که متشکل از افرادی از چپ های افراطی است که بارها و بارها علیه نتانیاهو در اعتراضات کاپلان صحبت کرده اند و با نفرت شخصی سوزان از او و خانواده اش متنفرند. حتی قبل از تشکیل کمیته مشورتی امنیتی",
    "translation_source": "google_free",
@@ -42104,8 +42104,8 @@
    "core_family_label_fa": "اعتراض، شکاف اجتماعی و پلیس",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 35,
-   "semantic_score": 40,
+   "final_score": 33,
+   "semantic_score": 38,
    "lexical_score": 10,
    "ref_match_score": 9,
    "ref_id": 36,
@@ -42120,7 +42120,7 @@
     5,
     5,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -42144,9 +42144,9 @@
    "coverage": "TEXT_ONLY",
    "coverage_label_fa": "فقط متن/کپشن خوانده شد",
    "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
-   "pipeline_state": "REVIEW",
-   "editorial_status": "REVIEW",
-   "editorial_status_label_fa": "بازبینی سردبیر",
+   "pipeline_state": "ARCHIVE",
+   "editorial_status": "ARCHIVE",
+   "editorial_status_label_fa": "آرشیو (ارزش تحریریه‌ای پایین)",
    "confidence": "medium",
    "confidence_label_fa": "متوسط",
    "urgency": "low",

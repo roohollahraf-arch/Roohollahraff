@@ -49,6 +49,34 @@
   .he .he-title { font-weight: bold; direction: rtl; text-align: right; unicode-bidi: plaintext; }
   .he .he-sum { color: #94A3B8; margin-top: 4px; text-align: right; unicode-bidi: plaintext; }
   .open { display: inline-block; margin-top: 8px; color: #4F8CFF; font-size: 12px; font-weight: bold; text-decoration: none; }
+  .tabbar { display: flex; gap: 6px; flex-wrap: wrap; padding: 8px 16px 2px; max-width: 900px; margin: 0 auto; }
+  .tab { border: 1px solid #2B375C; background: #131B31; color: #94A3B8; border-radius: 10px; padding: 6px 12px; font-size: 12.5px; cursor: pointer; font-family: inherit; font-weight: bold; }
+  .tab.on { border-color: #4F8CFF; background: rgba(79,140,255,.22); color: #fff; }
+  .segbar { display: flex; gap: 6px; flex-wrap: wrap; padding: 4px 16px 2px; max-width: 900px; margin: 0 auto; }
+  .kpi-row { display: flex; gap: 8px 16px; flex-wrap: wrap; padding: 4px 16px; max-width: 900px; margin: 0 auto; font-size: 11.5px; color: #94A3B8; }
+  .kpi-row b { color: #4F8CFF; }
+  .pill-acc { display: inline-block; margin: 2px 16px 4px; padding: 4px 11px; border-radius: 99px; background: rgba(79,140,255,.2); border: 1px solid #4F8CFF; color: #fff; font-size: 11.5px; font-weight: bold; font-family: inherit; cursor: pointer; }
+  .acc { background: #131B31; border: 1px solid #2B375C; border-radius: 14px; padding: 11px 12px; display: grid; gap: 6px; }
+  .acc.off { border-color: rgba(255,59,78,.55); }
+  .acc-head { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+  .acc-name { font-weight: bold; font-size: 13px; line-height: 1.7; }
+  .acc-handle { color: #22D3EE; font-size: 11.5px; direction: ltr; text-align: right; font-family: ui-monospace, Consolas, monospace; }
+  .acc-status { font-size: 10.5px; font-weight: bold; border-radius: 99px; padding: 2px 8px; border: 1px solid; white-space: nowrap; }
+  .acc-status.on { color: #34D399; border-color: rgba(52,211,153,.5); background: rgba(52,211,153,.1); }
+  .acc-status.watch { color: #FFD166; border-color: rgba(255,209,102,.5); background: rgba(255,209,102,.1); }
+  .acc-status.off { color: #FF8A95; border-color: rgba(255,59,78,.6); background: rgba(255,59,78,.12); }
+  .acc-role { color: #B6C2D6; font-size: 11.5px; line-height: 1.8; }
+  .acc-tags { display: flex; gap: 5px; flex-wrap: wrap; }
+  .acc-tag { font-size: 10.5px; color: #94A3B8; background: #1B2542; border: 1px solid #2B375C; border-radius: 6px; padding: 1px 6px; }
+  .acc-tag.cat { color: #8DB8FF; border-color: rgba(79,140,255,.4); }
+  .acc-posts { font-size: 11px; color: #34D399; font-weight: bold; }
+  .acc-posts.zero { color: #64748B; font-weight: normal; }
+  .acc-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+  .btn2 { border: 1px solid #2B375C; background: #1B2542; color: #E6ECF7; border-radius: 9px; padding: 5px 10px; font-size: 11.5px; font-family: inherit; font-weight: bold; cursor: pointer; text-decoration: none; display: inline-block; }
+  .btn2.pri { background: rgba(79,140,255,.25); border-color: #4F8CFF; color: #fff; }
+  .subcat-hdr { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 12px 0 4px; padding-bottom: 5px; border-bottom: 1px solid #2B375C; font-weight: bold; font-size: 13.5px; }
+  .subcat-hdr .cnt { font-size: 11px; color: #4F8CFF; white-space: nowrap; }
+  .hidden { display: none !important; }
   footer { color: #64748B; font-size: 11px; padding: 0 16px 30px; text-align: center; max-width: 900px; margin: 0 auto; line-height: 1.9; }
 </style>
 </head>
@@ -58,24 +86,47 @@
   <div class="sub" id="sub">در حال بارگذاری…</div>
 </header>
 <div class="stat" id="stat"></div>
+<div class="tabbar" id="tierBar"></div>
+<div class="segbar hidden" id="segBar"></div>
+<div class="kpi-row hidden" id="tierKpi"></div>
+<div id="accPill"></div>
 <div class="bar" id="prioBar"></div>
 <div class="bar" id="catBar"></div>
+<div class="bar hidden" id="subBar"></div>
 <div class="bar" id="grpBar"></div>
 <input class="search" id="search" type="search" placeholder="جست‌وجو در عنوان و خلاصهٔ فارسی یا متن اصلی عبری…">
 <main id="list"></main>
+<input class="search hidden" id="dirSearch" type="search" placeholder="جست‌وجو در نام فارسی/عبری، @handle، نقش، وابستگی یا حوزهٔ تخصصی…">
+<div class="hidden" id="dirListWrap">
+  <div class="kpi-row" id="dirCount"></div>
+  <div id="dirList" style="padding:6px 16px 40px; display:grid; gap:12px; max-width:900px; margin:0 auto;"></div>
+</div>
 <footer>
   فقط ایکس — هیچ RSS خبری، Google News یا تلگرامی وجود ندارد.
-  ترجمهٔ فارسی: <span id="trSrc">—</span>. این صفحه از <code>data/feed.json</code> ساخته می‌شود و هر ۳۰ دقیقه با GitHub Actions به‌روز می‌شود.
+  ترجمهٔ فارسی: <span id="trSrc">—</span>. این صفحه از <code>data/feed.json</code> ساخته می‌شود و هر ۳۰ دقیقه با GitHub Actions به‌روز می‌شود. • نسخهٔ ۱٫۳٫۰ — دو تب جداگانهٔ «اولویت ۱» و «اولویت ۲» (اخبار زنده + فهرست منابع).
 </footer>
 
 <script>
 (function () {
   var feed = null, prio = 'all', cat = 'all', grp = 'all', q = '';
+  var sx = null, tier = 'all', seg = 'news', sub = 'all', handle = '', dirQ = '';
   var PRIORITY = { critical: '🔴 فوق‌العاده مهم و فوری', high: '🟠 بسیار مهم', medium: '🟡 مهم', supplemental: '⚪ تکمیلی' };
   var CATS = { iran: 'ایران و تحولات مرتبط', conflict: 'جنگ و تقابل ایران و اسرائیل', resistance: 'محور مقاومت و جبهه‌های منطقه‌ای', internal: 'بحران‌ها و اختلافات داخلی اسرائیل', intel: 'اطلاعات، جاسوسی و نفوذ', cyber: 'حملات سایبری و هک', expose: 'افشاگری‌ها و گزارش‌های اختصاصی' };
   var TR = { gemini: 'هوش مصنوعی Gemini', groq: 'هوش مصنوعی Groq', google_free: 'ترجمهٔ رایگان Google Translate', untranslated: 'بدون ترجمه' };
   var ANGLE = { contrast: 'تضاد', expose: 'افشا', critique: 'نقد', testimony: 'شهادت', identity: 'هویت', conditional_forecast: 'پیش‌بینی مشروط', mechanism: 'سازوکار', qa: 'پرسش‌وپاسخ' };
   var COV = { TEXT_ONLY: 'فقط متن/کپشن', MEDIA_UNAVAILABLE: 'رسانه در دسترس نیست', THREAD_PARTIAL: 'رشته ناقص', INCONCLUSIVE: 'نتیجه نامعین' };
+  var SUBCAT_SHORT = {
+    'تلویزیون و شبکه‌های خبری': 'تلویزیون و شبکهٔ خبری',
+    'روزنامه‌ها و پایگاه‌های خبری': 'روزنامه و پایگاه خبری',
+    'رادیو و پادکست‌های خبری': 'رادیو و پادکست',
+    'نهادهای رسمی، نظامی، امنیتی و کنست': 'نهاد رسمی/نظامی/کنست',
+    'خبرنگاران و روزنامه‌نگاران سیاسی و عمومی': 'خبرنگاران سیاسی/عمومی',
+    'خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی': 'نظامی/امنیتی/اطلاعاتی',
+    'خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل': 'عربی/ایران/بین‌الملل',
+    'تحلیلگران و کارشناسان سیاست، امنیت و سایبر': 'تحلیلگران سیاست/سایبر',
+    'سیاستمداران (ائتلاف، دولت و اپوزیسیون)': 'سیاستمداران',
+    'بلاگران و مفسران عبری‌زبان': 'بلاگران عبری‌زبان'
+  };
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -95,9 +146,47 @@
     var arr = (feed && Array.isArray(feed.items)) ? feed.items : [];
     return arr.filter(function (it) { return it && it.source_type === 'x'; });
   }
+  function handleOf(url) {
+    var m = String(url || '').match(/^https?:\/\/(?:www\.)?(?:x|twitter)\.com\/([^\/]+)\/status\//i);
+    if (!m) return '';
+    var h = String(m[1] || '').toLowerCase();
+    return (!h || h === 'i' || h === 'web' || h === 'intent') ? '' : h;
+  }
+  function tierIndex() {
+    var map = {}, list = { 1: [], 2: [] };
+    ((sx && Array.isArray(sx.accounts)) ? sx.accounts : []).forEach(function (a) {
+      var t = Number(a.priority_tier);
+      if (t !== 1 && t !== 2) return;
+      var h = String(a.handle || '').toLowerCase().replace(/^@/, '');
+      if (!h) return;
+      map[h] = a;
+      list[t].push(a);
+    });
+    return { map: map, list: list };
+  }
+  function tierItems() {
+    if (tier === 'all') return items();
+    var idx = tierIndex();
+    return items().filter(function (it) {
+      var a = idx.map[handleOf(it.url)];
+      return !!a && Number(a.priority_tier) === Number(tier);
+    });
+  }
+  function subcatOrder(t, accounts) {
+    var order = [];
+    accounts.forEach(function (a) { var sc = a.sub_category || ''; if (sc && order.indexOf(sc) === -1) order.push(sc); });
+    return order;
+  }
   function filtered() {
     var qq = q.trim().toLowerCase();
+    var idx = tier === 'all' ? null : tierIndex();
     return items().filter(function (it) {
+      if (tier !== 'all') {
+        var ta = idx.map[handleOf(it.url)];
+        if (!ta || Number(ta.priority_tier) !== Number(tier)) return false;
+        if (handle && handleOf(it.url) !== handle) return false;
+        if (sub !== 'all' && ta.sub_category !== sub) return false;
+      }
       if (prio !== 'all' && it.priority !== prio) return false;
       if (cat !== 'all' && it.category !== cat) return false;
       if (grp === 'REVIEW') { if (it.editorial_status !== 'REVIEW') return false; }
@@ -191,9 +280,167 @@
     gb.appendChild(chip('بازبینی (REVIEW) (' + faDigits(nRev) + ')', grp === 'REVIEW', function () { grp = 'REVIEW'; render(); }));
   }
 
+  function tabBtn(text, on, fn) {
+    var b = el('button', 'tab' + (on ? ' on' : ''), text);
+    b.type = 'button';
+    b.addEventListener('click', fn);
+    return b;
+  }
+  function addKpi(box, label, value) {
+    var s = el('span', null, label + ': ');
+    s.appendChild(el('b', null, value));
+    box.appendChild(s);
+  }
+  function renderTierControls() {
+    var tb = document.getElementById('tierBar');
+    tb.innerHTML = '';
+    var idx = tierIndex();
+    var n1 = idx.list[1].length, n2 = idx.list[2].length;
+    tb.appendChild(tabBtn('📰 همهٔ اخبار', tier === 'all', function () { tier = 'all'; seg = 'news'; sub = 'all'; handle = ''; resetGeneric(); render(); }));
+    function pick(t) {
+      return function () {
+        tier = t; seg = 'news'; sub = 'all'; handle = ''; dirQ = '';
+        resetGeneric();
+        document.getElementById('dirSearch').value = '';
+        render();
+      };
+    }
+    tb.appendChild(tabBtn('🥇 اولویت ۱ (' + faDigits(n1 || 57) + ')', tier === '1', pick('1')));
+    tb.appendChild(tabBtn('🥈 اولویت ۲ (' + faDigits(n2 || 106) + ')', tier === '2', pick('2')));
+    var isTier = tier !== 'all';
+    var isDir = isTier && seg === 'dir';
+    var sb = document.getElementById('segBar');
+    var kpi = document.getElementById('tierKpi');
+    var subBar = document.getElementById('subBar');
+    var dirSearch = document.getElementById('dirSearch');
+    var dirWrap = document.getElementById('dirListWrap');
+    var list = document.getElementById('list');
+    var searchEl = document.getElementById('search');
+    sb.classList.toggle('hidden', !isTier);
+    kpi.classList.toggle('hidden', !isTier || isDir);
+    subBar.classList.toggle('hidden', !isTier || isDir);
+    dirSearch.classList.toggle('hidden', !isDir);
+    dirWrap.classList.toggle('hidden', !isDir);
+    document.getElementById('catBar').classList.toggle('hidden', isTier);
+    document.getElementById('stat').classList.toggle('hidden', isDir);
+    searchEl.classList.toggle('hidden', isDir);
+    list.classList.toggle('hidden', isDir);
+    document.getElementById('prioBar').classList.toggle('hidden', isDir);
+    document.getElementById('grpBar').classList.toggle('hidden', isDir);
+    var pillBox = document.getElementById('accPill');
+    pillBox.innerHTML = '';
+    if (!isTier) { subBar.innerHTML = ''; kpi.innerHTML = ''; sb.innerHTML = ''; return; }
+    var accs = idx.list[tier] || [];
+    var its = tierItems();
+    sb.innerHTML = '';
+    sb.appendChild(chip('📰 اخبار زنده (' + faDigits(its.length) + ')', seg === 'news', function () { seg = 'news'; render(); }));
+    sb.appendChild(chip('📚 فهرست منابع (' + faDigits(accs.length) + ')', seg === 'dir', function () { seg = 'dir'; render(); }));
+    if (handle) {
+      var pa = idx.map[handle];
+      var p = el('button', 'pill-acc', 'حساب: @' + handle + (pa && pa.name ? ' — ' + pa.name : '') + '  ✕');
+      p.type = 'button';
+      p.addEventListener('click', function () { handle = ''; render(); });
+      pillBox.appendChild(p);
+    }
+    if (seg === 'dir') return;
+    var counts = {};
+    its.forEach(function (it) { var a = idx.map[handleOf(it.url)]; var sc = a ? a.sub_category : ''; counts[sc] = (counts[sc] || 0) + 1; });
+    subBar.innerHTML = '';
+    subBar.appendChild(chip('همه زیردسته‌ها (' + faDigits(its.length) + ')', sub === 'all', function () { sub = 'all'; render(); }));
+    subcatOrder(tier, accs).forEach(function (sc) {
+      subBar.appendChild(chip((SUBCAT_SHORT[sc] || sc) + ' (' + faDigits(counts[sc] || 0) + ')', sub === sc, function () { sub = sc; render(); }));
+    });
+    var urgent = its.filter(function (i) { return i.priority === 'critical'; }).length;
+    var byH = {};
+    its.forEach(function (i) { var h = handleOf(i.url); byH[h] = (byH[h] || 0) + 1; });
+    var latestIt = null, latestMs = 0;
+    its.forEach(function (i) { var t = Date.parse(i.published_at) || 0; if (t > latestMs) { latestMs = t; latestIt = i; } });
+    kpi.innerHTML = '';
+    addKpi(kpi, 'پست زندهٔ این سطح', faDigits(its.length));
+    addKpi(kpi, '🔴 فوری', faDigits(urgent));
+    addKpi(kpi, 'حساب دارای پست', faDigits(Object.keys(byH).length) + ' از ' + faDigits(accs.length));
+    addKpi(kpi, 'آخرین خبر (تهران)', latestIt ? (latestIt.published_at_jalali_fa || latestIt.published_at_tehran || String(latestIt.published_at || '').slice(0, 16).replace('T', ' ')) : '—');
+  }
+  function resetGeneric() {
+    prio = 'all'; cat = 'all'; grp = 'all'; q = '';
+    document.getElementById('search').value = '';
+  }
+  function renderDirectory() {
+    var wrap = document.getElementById('dirList');
+    var cnt = document.getElementById('dirCount');
+    wrap.innerHTML = '';
+    if (!sx || !Array.isArray(sx.accounts)) {
+      cnt.textContent = 'فهرست منابع بارگذاری نشد — اتصال به data/sources_x.json برقرار نشد.';
+      return;
+    }
+    var idx = tierIndex();
+    var accounts = idx.list[tier] || [];
+    var qq = String(dirQ || '').trim().toLowerCase().replace(/^@/, '');
+    var filtered = accounts.filter(function (a) {
+      if (!qq) return true;
+      return [a.handle, a.name, a.affiliation, a.focus, a.source_type, a.sub_category, a.status].join(' ').toLowerCase().indexOf(qq) >= 0;
+    });
+    var postByHandle = {};
+    items().forEach(function (it) { var h = handleOf(it.url); postByHandle[h] = (postByHandle[h] || 0) + 1; });
+    var order = subcatOrder(tier, accounts);
+    var groups = [];
+    order.forEach(function (sc) { var l = filtered.filter(function (a) { return a.sub_category === sc; }); if (l.length) groups.push([sc, l]); });
+    var others = filtered.filter(function (a) { return !a.sub_category || order.indexOf(a.sub_category) === -1; });
+    if (others.length) groups.push(['سایر حساب‌ها', others]);
+    cnt.textContent = faDigits(filtered.length) + ' حساب از ' + faDigits(accounts.length) + ' حساب این سطح' + (qq ? ' (فیلترشده)' : '') + ' • ' + faDigits(groups.length) + ' زیردسته';
+    if (!groups.length) { wrap.appendChild(el('div', 'card', 'حسابی پیدا نشد.')); return; }
+    groups.forEach(function (g) {
+      var hdr = el('div', 'subcat-hdr');
+      hdr.appendChild(el('span', null, '📂 ' + g[0]));
+      hdr.appendChild(el('span', 'cnt', faDigits(g[1].length) + ' حساب'));
+      wrap.appendChild(hdr);
+      g[1].forEach(function (a) {
+        var hh = String(a.handle || '').toLowerCase().replace(/^@/, '');
+        var off = String(a.lifecycle_status || '').toUpperCase() === 'OFF' || !!a.off_locked;
+        var watch = !off && String(a.lifecycle_status || '').toUpperCase() === 'WATCH';
+        var stLabel = off ? 'غیرفعال' : (watch ? 'کم‌فعالیت' : 'فعال');
+        var card = el('article', 'acc' + (off ? ' off' : ''));
+        var head = el('div', 'acc-head');
+        var nameBox = el('div');
+        nameBox.appendChild(el('div', 'acc-name', a.name || ('@' + hh)));
+        nameBox.appendChild(el('div', 'acc-handle', '@' + hh));
+        head.appendChild(nameBox);
+        head.appendChild(el('span', 'acc-status ' + (off ? 'off' : (watch ? 'watch' : 'on')), stLabel));
+        card.appendChild(head);
+        var tags = el('div', 'acc-tags');
+        if (a.sub_category) tags.appendChild(el('span', 'acc-tag cat', SUBCAT_SHORT[a.sub_category] || a.sub_category));
+        if (a.source_type) tags.appendChild(el('span', 'acc-tag', a.source_type));
+        if (a.affiliation) tags.appendChild(el('span', 'acc-tag', '🏛 ' + a.affiliation));
+        card.appendChild(tags);
+        if (a.status && a.status !== stLabel) card.appendChild(el('div', 'acc-role', 'وضعیت منبع: ' + a.status));
+        if (a.focus) card.appendChild(el('div', 'acc-role', '🎯 ' + a.focus));
+        var n = postByHandle[hh] || 0;
+        card.appendChild(el('div', 'acc-posts' + (n ? '' : ' zero'), n ? '📰 ' + faDigits(n) + ' پست زنده در فید فعلی' : '📰 بدون پست در فید فعلی'));
+        var acts = el('div', 'acc-actions');
+        var bShow = el('button', 'btn2 pri', '📰 نمایش اخبار این حساب');
+        bShow.type = 'button';
+        bShow.addEventListener('click', function () {
+          seg = 'news'; handle = hh; sub = 'all';
+          resetGeneric();
+          render();
+          try { window.scrollTo(0, 0); } catch (e) {}
+        });
+        acts.appendChild(bShow);
+        var aOpen = el('a', 'btn2', 'باز کردن در ایکس ↗');
+        aOpen.href = a.url || ('https://x.com/' + hh);
+        aOpen.target = '_blank';
+        aOpen.rel = 'noopener';
+        acts.appendChild(aOpen);
+        card.appendChild(acts);
+        wrap.appendChild(card);
+      });
+    });
+  }
   function render() {
     if (!feed) return;
+    renderTierControls();
     renderBars();
+    if (tier !== 'all' && seg === 'dir') { renderDirectory(); return; }
     var list = document.getElementById('list');
     list.innerHTML = '';
     var arr = filtered();
@@ -204,12 +451,18 @@
     var nCore = items().filter(function (it) { return String(it.editorial_group || '').toUpperCase() === 'CORE'; }).length;
     var nExp = items().filter(function (it) { return String(it.editorial_group || '').toUpperCase() === 'EXPLORE'; }).length;
     var b3 = el('span', null, 'نسبت ۷۰/۳۰ اصلی/اکتشافی: '); b3.appendChild(el('b', null, faDigits(nCore) + ' / ' + faDigits(nExp))); stat.appendChild(b3);
-    document.getElementById('sub').textContent = 'آرشیو زندهٔ ویدئوهای عبری‌زبان ایکس — آخرین به‌روزرسانی (تهران): ' + String(feed.generated_at_jalali_fa || feed.generated_at_tehran || feed.generated_at || '—') + ' — ' + faDigits(items().length) + ' مورد';
+    document.getElementById('sub').textContent = 'آرشیو زندهٔ ویدئوهای عبری‌زبان ایکس — آخرین به‌روزرسانی (تهران): ' + String(feed.generated_at_jalali_fa || feed.generated_at_tehran || feed.generated_at || '—') + ' — ' + faDigits(items().length) + ' مورد' +
+      (tier === 'all' ? '' : (' • تب ' + (tier === '1' ? 'اولویت ۱' : 'اولویت ۲') + (handle ? (' • حساب @' + handle) : '')));
     if (!arr.length) { list.appendChild(el('div', 'card', 'موردی با این فیلترها پیدا نشد.')); return; }
     arr.forEach(function (it) { list.appendChild(card(it)); });
   }
 
   document.getElementById('search').addEventListener('input', function (e) { q = e.target.value || ''; render(); });
+  document.getElementById('dirSearch').addEventListener('input', function (e) { dirQ = e.target.value || ''; render(); });
+  fetch('data/sources_x.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (j) { if (j && Array.isArray(j.accounts)) { sx = j; if (feed) render(); } })
+    .catch(function () { sx = null; if (feed) render(); });
 
   fetch('data/feed.json?t=' + Date.now(), { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })

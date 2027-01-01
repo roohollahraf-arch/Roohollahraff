@@ -7,10 +7,13 @@ import com.hebreuosint.monitor.data.AppDatabase
 import com.hebreuosint.monitor.data.FeedItem
 import com.hebreuosint.monitor.data.Repository
 import com.hebreuosint.monitor.data.SettingsStore
+import com.hebreuosint.monitor.data.SourcesRepository
+import com.hebreuosint.monitor.data.XAccount
 import com.hebreuosint.monitor.data.toModel
 import com.hebreuosint.monitor.util.Notifier
 import com.hebreuosint.monitor.util.TimeFormat
 import com.hebreuosint.monitor.work.SyncWorker
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -18,6 +21,7 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 data class SyncUiState(
     val syncing: Boolean = false,
@@ -35,6 +39,10 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     val items: StateFlow<List<FeedItem>> = dao.observeAll()
         .map { list -> list.map { it.toModel() } }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
+
+    /** v1.3.0: 163-account two-tier directory (bundled asset + live GitHub refresh when reachable). */
+    private val _accounts = MutableStateFlow<List<XAccount>>(emptyList())
+    val accounts: StateFlow<List<XAccount>> = _accounts.asStateFlow()
 
     private val _syncState = MutableStateFlow(SyncUiState())
     val syncState: StateFlow<SyncUiState> = _syncState.asStateFlow()
@@ -62,6 +70,27 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             // First launch: give the user a ready dataset from the bundled snapshot.
             repo.seedFromAssetsIfEmpty()
         }
+        // v1.3.0: load the 163-account directory (cached live copy or bundled asset),
+        // then try a silent live refresh of collector/sources_x.json in the background.
+        viewModelScope.launch {
+            _accounts.value = withContext(Dispatchers.IO) {
+                SourcesRepository.loadXAccounts(getApplication())
+            }
+        }
+        viewModelScope.launch {
+            val live = withContext(Dispatchers.IO) {
+                SourcesRepository.syncLiveAccounts(getApplication())
+            }
+            if (live != null && live.isNotEmpty()) _accounts.value = live
+        }
+    }
+
+    /** v1.3.0: refresh the account directory from GitHub; keeps the current list on failure. */
+    private suspend fun refreshAccountsLive() {
+        val live = withContext(Dispatchers.IO) {
+            SourcesRepository.syncLiveAccounts(getApplication())
+        }
+        if (live != null && live.isNotEmpty()) _accounts.value = live
     }
 
     fun clearSyncMessage() {
@@ -107,6 +136,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
                 if (settings.notifyCritical && res.newCritical > 0) {
                     Notifier.notifyCritical(getApplication(), res.newCritical, res.firstCriticalTitleFa)
                 }
+                refreshAccountsLive()
                 val msg = if (res.newCount > 0) {
                     "همگام‌سازی موفق: ${TimeFormat.toFaDigits(res.count.toString())} مورد، ${TimeFormat.toFaDigits(res.newCount.toString())} مورد جدید"
                 } else {

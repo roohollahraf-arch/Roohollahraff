@@ -141,6 +141,17 @@ data class FeedItem(
     val isEditorialActive: Boolean get() = editorialStatus.equals("ACTIVE", ignoreCase = true)
     val isEditorialReview: Boolean get() = editorialStatus.equals("REVIEW", ignoreCase = true)
     val hasEditorial: Boolean get() = editorialGroup.isNotBlank() || editorialStatus.isNotBlank() || finalScore > 0
+    /** v1.3.0: lowercase X handle parsed from the post URL (https://x.com/<handle>/status/<id>). */
+    val authorHandle: String get() = handleFromXUrl(url)
+}
+
+/** v1.3.0: extracts the lowercase author handle from an X/Twitter status URL; "" when not parseable. */
+fun handleFromXUrl(url: String): String {
+    val m = Regex("^https?://(?:www\\.)?(?:x|twitter)\\.com/([^/]+)/status/", RegexOption.IGNORE_CASE)
+        .find(url.trim()) ?: return ""
+    val h = m.groupValues[1].trim().lowercase()
+    if (h.isEmpty() || h == "i" || h == "web" || h == "intent") return ""
+    return h
 }
 
 fun FeedEntity.toModel(): FeedItem = FeedItem(
@@ -215,7 +226,17 @@ data class XAccount(
     val videoHistory: String,
     val category: String,
     val searchUrlX: String,
-)
+    // ---- v1.3.0 tier fields (defaults keep older source files readable) ----
+    val priorityTier: Int = 0,
+    val subCategory: String = "",
+    val lifecycleStatus: String = "ACTIVE",
+    val offLocked: Boolean = false,
+) {
+    /** v1.3.0: true only for lifecycle OFF accounts (e.g. @mossad_career, @ilanadayan1). */
+    val isInactive: Boolean get() = lifecycleStatus.equals("OFF", ignoreCase = true) || offLocked
+    /** v1.3.0: WATCH (کم‌فعالیت) accounts are not OFF but are flagged amber. */
+    val isWatch: Boolean get() = !isInactive && lifecycleStatus.equals("WATCH", ignoreCase = true)
+}
 
 /** Result of a sync attempt. */
 data class SyncResult(
@@ -345,6 +366,70 @@ object CoverageLabels {
         "INCONCLUSIVE" -> "نتیجه نامعین"
         else -> code
     }
+}
+
+/** v1.3.0: Priority Tier 1 (57 official media/official accounts) and Tier 2 (106 journalists/analysts/politicians/bloggers). */
+object PriorityTiers {
+    const val TIER1 = 1
+    const val TIER2 = 2
+
+    fun title(tier: Int): String = when (tier) {
+        TIER1 -> "اولویت ۱"
+        TIER2 -> "اولویت ۲"
+        else -> "اولویت $tier"
+    }
+
+    fun subtitle(tier: Int): String = when (tier) {
+        TIER1 -> "۵۷ حساب رسمی: تلویزیون و شبکه‌های خبری، روزنامه‌ها و پایگاه‌های خبری، رادیو و پادکست، نهادهای رسمی/نظامی/امنیتی/کنست"
+        TIER2 -> "۱۰۶ حساب: خبرنگاران سیاسی و عمومی، نظامی/امنیتی/اطلاعاتی، عربی/ایران/بین‌الملل، تحلیلگران سیاست و سایبر، سیاستمداران و بلاگران عبری‌زبان"
+        else -> ""
+    }
+
+    /** Short chip label for a sub_category value from sources_x.json. */
+    fun subCategoryShortLabel(sub: String): String = when (sub.trim()) {
+        "تلویزیون و شبکه‌های خبری" -> "تلویزیون و شبکهٔ خبری"
+        "روزنامه‌ها و پایگاه‌های خبری" -> "روزنامه و پایگاه خبری"
+        "رادیو و پادکست‌های خبری" -> "رادیو و پادکست"
+        "نهادهای رسمی، نظامی، امنیتی و کنست" -> "نهاد رسمی/نظامی/کنست"
+        "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی" -> "خبرنگاران سیاسی/عمومی"
+        "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی" -> "نظامی/امنیتی/اطلاعاتی"
+        "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل" -> "عربی/ایران/بین‌الملل"
+        "تحلیلگران و کارشناسان سیاست، امنیت و سایبر" -> "تحلیلگران سیاست/سایبر"
+        "سیاستمداران (ائتلاف، دولت و اپوزیسیون)" -> "سیاستمداران"
+        "بلاگران و مفسران عبری‌زبان" -> "بلاگران عبری‌زبان"
+        else -> sub.trim()
+    }
+
+    /** Canonical sub-category order per tier (matches sources_x.json order; extras are appended after). */
+    fun subCategoryOrder(tier: Int): List<String> = when (tier) {
+        TIER1 -> listOf(
+            "تلویزیون و شبکه‌های خبری",
+            "روزنامه‌ها و پایگاه‌های خبری",
+            "رادیو و پادکست‌های خبری",
+            "نهادهای رسمی، نظامی، امنیتی و کنست",
+        )
+        TIER2 -> listOf(
+            "خبرنگاران و روزنامه‌نگاران سیاسی و عمومی",
+            "خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی",
+            "خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل",
+            "تحلیلگران و کارشناسان سیاست، امنیت و سایبر",
+            "سیاستمداران (ائتلاف، دولت و اپوزیسیون)",
+            "بلاگران و مفسران عبری‌زبان",
+        )
+        else -> emptyList()
+    }
+
+    fun statusLabel(acc: XAccount): String = when {
+        acc.isInactive -> "غیرفعال"
+        acc.isWatch -> "کم‌فعالیت"
+        else -> "فعال"
+    }
+
+    fun splitFocus(focus: String): List<String> = focus
+        .split('،', ',', '؛', ';', '|')
+        .map { it.trim() }
+        .filter { it.isNotEmpty() }
+        .take(6)
 }
 
 object NarrativeAngles {

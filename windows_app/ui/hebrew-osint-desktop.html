@@ -334,6 +334,51 @@ main{max-width:1440px; margin:0 auto; padding:20px 22px 46px}
 .acc-hist{margin:0; font-size:10.5px; color:var(--muted); line-height:1.8}
 .acc-actions{display:flex; gap:6px; flex-wrap:wrap; margin-top:2px}
 
+
+/* ---------- v1.3.0 priority tabs (اولویت ۱ / اولویت ۲) ---------- */
+.hidden{display:none !important}
+.seg-row{display:flex; gap:8px; flex-wrap:wrap; margin:0 0 12px}
+.seg-btn{appearance:none; cursor:pointer; font-family:inherit; font-size:12.5px; font-weight:700; color:var(--text2); background:var(--surface2); border:1px solid var(--outline); border-radius:99px; padding:7px 16px; display:inline-flex; align-items:center; gap:7px; transition:.15s; line-height:1.7}
+.seg-btn:hover{color:var(--text); border-color:#3a4a7a}
+.seg-btn.on{background:rgba(79,140,255,.22); border-color:var(--primary); color:#fff; box-shadow:0 0 0 2px rgba(79,140,255,.12)}
+.seg-btn .n{font-size:10.5px; font-weight:400; color:var(--muted)}
+.seg-btn.on .n{color:#bfdbfe}
+.ptier-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(175px,1fr)); gap:10px; margin-bottom:12px}
+.ptier-stat{appearance:none; position:relative; overflow:hidden; background:linear-gradient(160deg, rgba(27,37,66,.92), rgba(19,27,49,.96)); border:1px solid var(--outline); border-radius:14px; padding:11px 13px 10px; display:flex; flex-direction:column; gap:1px}
+.ptier-stat::before{content:""; position:absolute; inset:0 0 auto 0; height:2.5px; background:var(--pc,var(--primary)); opacity:.9}
+.ptier-stat.k-primary{--pc:#4F8CFF} .ptier-stat.k-critical{--pc:#FF3B4E}
+.ptier-stat.k-secondary{--pc:#22D3EE} .ptier-stat.k-success{--pc:#34D399}
+.ptier-stat .ps-label{font-size:11px; color:var(--text2); font-weight:600}
+.ptier-stat .ps-val{font-size:22px; font-weight:900; letter-spacing:-.3px; color:var(--pc,var(--text)); line-height:1.5; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.ptier-stat .ps-val.sm{font-size:15px; padding:4px 0}
+.ptier-stat .ps-hint{font-size:10.5px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.account-pill{appearance:none; display:inline-flex; align-items:center; gap:8px; margin:0 0 10px; padding:5px 13px; border-radius:99px; font-family:inherit; font-size:12px; font-weight:700; color:#fff; background:rgba(79,140,255,.2); border:1px solid var(--primary); cursor:pointer; line-height:1.8; max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.account-pill:hover{background:rgba(79,140,255,.34)}
+.subcat-hdr{display:flex; align-items:center; justify-content:space-between; gap:10px; margin:16px 0 8px; padding-bottom:7px; border-bottom:1px solid rgba(43,55,92,.8); scroll-margin-top:110px}
+.subcat-hdr:first-child{margin-top:4px}
+.subcat-hdr h3{margin:0; font-size:14.5px; font-weight:800; display:flex; align-items:center; gap:7px; line-height:1.8}
+.subcat-hdr .cnt{font-size:11px; font-weight:700; color:var(--primary); background:rgba(79,140,255,.14); border:1px solid rgba(79,140,255,.35); border-radius:99px; padding:2px 10px; white-space:nowrap}
+.dir-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(335px,1fr)); gap:11px}
+.dir-card{background:var(--surface); border:1px solid var(--outline); border-radius:14px; padding:12px 13px; display:flex; flex-direction:column; gap:7px; transition:.15s}
+.dir-card:hover{border-color:#3d4f85; box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.dir-card.inactive{border-color:rgba(255,59,78,.55); background:linear-gradient(150deg, rgba(255,59,78,.07), var(--surface) 52%)}
+.dir-head{display:flex; align-items:flex-start; justify-content:space-between; gap:8px}
+.dir-name{font-weight:800; font-size:13px; line-height:1.75; color:var(--text)}
+.dir-handle{font-size:11.5px; color:var(--secondary); direction:ltr; text-align:right; font-family:ui-monospace,Consolas,monospace}
+.dir-status{font-size:10.5px; font-weight:800; border-radius:99px; padding:2px 9px; border:1px solid; white-space:nowrap; flex:none; line-height:1.8}
+.dir-status.on{color:#6EE7B7; background:rgba(52,211,153,.12); border-color:rgba(52,211,153,.45)}
+.dir-status.watch{color:#FFE08A; background:rgba(255,209,102,.12); border-color:rgba(255,209,102,.45)}
+.dir-status.off{color:#FF8A95; background:rgba(255,59,78,.16); border-color:rgba(255,59,78,.6)}
+.dir-role{font-size:11.5px; color:#B6C2D6; line-height:1.85; margin:0}
+.dir-role b{color:var(--text)}
+.dir-tags{display:flex; gap:5px; flex-wrap:wrap}
+.dir-tag{font-size:10px; color:var(--text2); background:rgba(11,16,32,.5); border:1px solid rgba(43,55,92,.8); border-radius:6px; padding:1px 7px; white-space:nowrap}
+.dir-tag.cat{color:#8DB8FF; background:rgba(79,140,255,.13); border-color:rgba(79,140,255,.38)}
+.dir-posts{font-size:11px; font-weight:700; color:#6EE7B7}
+.dir-posts.zero{color:var(--muted); font-weight:500}
+.dir-note{font-size:10.5px; color:var(--muted); line-height:1.8; margin:0}
+.dir-actions{display:flex; gap:7px; flex-wrap:wrap; margin-top:2px}
+
 /* ---------- loading / empty ---------- */
 @keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
 .skel{background:linear-gradient(90deg, var(--surface) 25%, var(--surface2) 50%, var(--surface) 75%); background-size:200% 100%; animation:shimmer 1.4s infinite; border-radius:14px; border:1px solid rgba(43,55,92,.5)}
@@ -373,6 +418,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
   .fc-body{order:1}
   .kpi-grid{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
   .sources-grid{grid-template-columns:1fr; max-height:none}
+  .dir-grid{grid-template-columns:1fr}
   .hl-card{flex-wrap:wrap}
   .hl-actions{flex-direction:row; align-items:center}
 }
@@ -409,6 +455,8 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     <div class="tabs-inner">
       <button type="button" class="tab active" data-view="dashboard"><span class="ti">📊</span>داشبورد</button>
       <button type="button" class="tab" data-view="feed"><span class="ti">📰</span>فید اخبار<span class="tab-count" id="tabCount-feed" style="display:none"></span></button>
+      <button type="button" class="tab" data-view="priority1"><span class="ti">🥇</span>اولویت ۱<span class="tab-count" id="tabCount-priority1" style="display:none"></span></button>
+      <button type="button" class="tab" data-view="priority2"><span class="ti">🥈</span>اولویت ۲<span class="tab-count" id="tabCount-priority2" style="display:none"></span></button>
       <button type="button" class="tab" data-view="videos"><span class="ti">🎬</span>ویدئوها<span class="tab-count" id="tabCount-videos" style="display:none"></span></button>
       <button type="button" class="tab" data-view="saved"><span class="ti">★</span>نشان‌شده‌ها<span class="tab-count" id="tabCount-saved" style="display:none"></span></button>
       <button type="button" class="tab" data-view="settings"><span class="ti">⚙️</span>منابع و تنظیمات</button>
@@ -443,6 +491,80 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     </div>
     <div id="feedList" class="feed-list"></div>
     <div id="feedMore" class="more-wrap"></div>
+  </section>
+
+  <!-- ===== اولویت ۱ ===== -->
+  <section id="view-priority1" class="view hidden">
+    <div class="view-head">
+      <div><h2>🥇 اولویت ۱</h2><p class="sub">۵۷ حساب رسمی: تلویزیون و شبکه‌های خبری، روزنامه‌ها و پایگاه‌های خبری، رادیو و پادکست‌های خبری، نهادهای رسمی/نظامی/امنیتی/کنست — اخبار زنده و فهرست کامل منابع در دو نمای جداگانه</p></div>
+      <div class="feed-count" id="p1Count">—</div>
+    </div>
+    <div class="seg-row" id="p1Seg">
+      <button type="button" class="seg-btn on" data-act="pf-seg" data-tier="1" data-seg="news">📰 اخبار زنده <span class="n" id="p1NewsN"></span></button>
+      <button type="button" class="seg-btn" data-act="pf-seg" data-tier="1" data-seg="dir">📚 فهرست منابع <span class="n" id="p1DirN"></span></button>
+    </div>
+    <div id="p1Stats" class="ptier-grid"></div>
+    <div id="p1News">
+      <div class="filter-panel compact">
+        <div class="search-row">
+          <div class="search-box"><span class="si">🔎</span><input id="p1Search" type="search" autocomplete="off" placeholder="جست‌وجو در عنوان و خلاصهٔ فارسی، متن اصلی عبری، نام حساب یا @handle…"></div>
+          <button type="button" class="btn btn-ghost btn-sm" data-act="pf-clear-filters" data-tier="1">✕ پاک‌کردن فیلترها</button>
+        </div>
+        <div class="filter-row"><span class="filter-label">زیردسته</span><div class="chips" id="p1SubChips"></div></div>
+        <div class="filter-row"><span class="filter-label">اولویت</span><div class="chips" id="p1PrioChips"></div></div>
+        <div class="filter-row"><span class="filter-label">تحریریه</span><div class="chips" id="p1EdChips"></div></div>
+      </div>
+      <div id="p1PillWrap"></div>
+      <div class="sources-count" id="p1ResultCount" style="margin:0 0 8px">—</div>
+      <div id="p1List" class="feed-list"></div>
+      <div id="p1More" class="more-wrap"></div>
+    </div>
+    <div id="p1Dir" class="hidden">
+      <div class="filter-panel compact">
+        <div class="search-row">
+          <div class="search-box"><span class="si">🔎</span><input id="p1DirSearch" type="search" autocomplete="off" placeholder="جست‌وجو در نام فارسی/عبری، @handle، نقش، وابستگی یا حوزهٔ تخصصی…"></div>
+        </div>
+      </div>
+      <div class="sources-count" id="p1DirCount" style="margin:0 0 8px">—</div>
+      <div id="p1DirList"></div>
+    </div>
+  </section>
+
+  <!-- ===== اولویت ۲ ===== -->
+  <section id="view-priority2" class="view hidden">
+    <div class="view-head">
+      <div><h2>🥈 اولویت ۲</h2><p class="sub">۱۰۶ حساب: خبرنگاران و روزنامه‌نگاران سیاسی، نظامی/امنیتی/اطلاعاتی، عربی/ایران/بین‌الملل، تحلیلگران سیاست و سایبر، سیاستمداران و بلاگران عبری‌زبان — اخبار زنده و فهرست کامل منابع در دو نمای جداگانه</p></div>
+      <div class="feed-count" id="p2Count">—</div>
+    </div>
+    <div class="seg-row" id="p2Seg">
+      <button type="button" class="seg-btn on" data-act="pf-seg" data-tier="2" data-seg="news">📰 اخبار زنده <span class="n" id="p2NewsN"></span></button>
+      <button type="button" class="seg-btn" data-act="pf-seg" data-tier="2" data-seg="dir">📚 فهرست منابع <span class="n" id="p2DirN"></span></button>
+    </div>
+    <div id="p2Stats" class="ptier-grid"></div>
+    <div id="p2News">
+      <div class="filter-panel compact">
+        <div class="search-row">
+          <div class="search-box"><span class="si">🔎</span><input id="p2Search" type="search" autocomplete="off" placeholder="جست‌وجو در عنوان و خلاصهٔ فارسی، متن اصلی عبری، نام حساب یا @handle…"></div>
+          <button type="button" class="btn btn-ghost btn-sm" data-act="pf-clear-filters" data-tier="2">✕ پاک‌کردن فیلترها</button>
+        </div>
+        <div class="filter-row"><span class="filter-label">زیردسته</span><div class="chips" id="p2SubChips"></div></div>
+        <div class="filter-row"><span class="filter-label">اولویت</span><div class="chips" id="p2PrioChips"></div></div>
+        <div class="filter-row"><span class="filter-label">تحریریه</span><div class="chips" id="p2EdChips"></div></div>
+      </div>
+      <div id="p2PillWrap"></div>
+      <div class="sources-count" id="p2ResultCount" style="margin:0 0 8px">—</div>
+      <div id="p2List" class="feed-list"></div>
+      <div id="p2More" class="more-wrap"></div>
+    </div>
+    <div id="p2Dir" class="hidden">
+      <div class="filter-panel compact">
+        <div class="search-row">
+          <div class="search-box"><span class="si">🔎</span><input id="p2DirSearch" type="search" autocomplete="off" placeholder="جست‌وجو در نام فارسی/عبری، @handle، نقش، وابستگی یا حوزهٔ تخصصی…"></div>
+        </div>
+      </div>
+      <div class="sources-count" id="p2DirCount" style="margin:0 0 8px">—</div>
+      <div id="p2DirList"></div>
+    </div>
   </section>
 
   <!-- ===== ویدئوها ===== -->
@@ -549,7 +671,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
 </main>
 
 <footer>
-  <div>فقط ایکس — هیچ RSS خبری، Google News یا تلگرامی وجود ندارد. · دادهٔ زنده از GitHub Actions (هر ۳۰ دقیقه) · «رصد عبری · ایکس» — نسخهٔ دسکتاپ ویندوز ۱٫۲٫۰ — رایگان و مستقل</div>
+  <div>فقط ایکس — هیچ RSS خبری، Google News یا تلگرامی وجود ندارد. · دادهٔ زنده از GitHub Actions (هر ۳۰ دقیقه) · «رصد عبری · ایکس» — نسخهٔ دسکتاپ ویندوز ۱٫۳٫۰ — رایگان و مستقل</div>
 </footer>
 
 <div id="toasts" class="toasts" aria-live="polite"></div>
@@ -642,6 +764,26 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
   var PAGE_SIZE = 24;
   var H24 = 24 * 60 * 60 * 1000;
 
+  /* v1.3.0 priority tiers */
+  var SX_FALLBACK = {"total":163,"tier1_count":57,"tier2_count":106,"accounts":[{"handle":"kann_news","name":"کان ۱۱ — اخبار (כאן חדשות)","source_type":"شبکه تلویزیونی/خبری","focus":"اخبار، امنیت، ایران، جبهه شمالی","affiliation":"کان ۱۱ / سازمان پخش عمومی اسرائیل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"تلویزیون و شبکه‌های خبری","category":"iran","url":"https://x.com/kann_news"},{"handle":"kann","name":"کان ۱۱ (کانال رسمی)","source_type":"شبکه تلویزیونی/خبری","focus":"برنامه‌های خبری و تحلیلی، سیاست داخلی، امنیت","affiliation":"کان ۱۱ / כאן","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"تلویزیون و شبکه‌های خبری","category":"internal","url":"https://x.com/kann"},{"handle":"N12News","name":"شبکه ۱۲ — اخبار (חדשות 12)","source_type":"شبکه تلویزیونی/خبری","focus":"اخبار اصلی، امنیت، سیاست داخلی","affiliation":"کانال ۱۲ / کشت (Keshet)","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"تلویزیون و شبکه‌های خبری","category":"internal","url":"https://x.com/N12News"},{"handle":"newsisrael13","name":"شبکه ۱۳ — اخبار (חדשות 13)","source_type":"شبکه تلویزیونی/خبری","focus":"اخبار، امنیت، لبنان، سیاست داخلی","affiliation":"کانال ۱۳ (رشت ۱۳)","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"تلویزیون و شبکه‌های خبری","category":"resistance","url":"https://x.com/newsisrael13"},{"handle":"channel13il","name":"رشت ۱۳ (کانال تلویزیونی ۱۳)","source_type":"شبکه تلویزیونی/خبری","focus":"برنامه‌ها و اخبار کانال ۱۳","affiliation":"رشت ۱۳ / Reshet 13","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"تلویزیون و شبکه‌های خبری","category":"internal","url":"https://x.com/channel13il"},{"handle":"C14_news","name":"شبکه ۱۴ — اخبار (עכשיו ۱۴)","source_type":"شبکه تلویزیونی/خبری","focus":"اخبار، امنیت، گزارش اختصاصی، سیاست","affiliation":"کانال ۱۴ / Now 14","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"تلویزیون و شبکه‌های خبری","category":"conflict","url":"https://x.com/C14_news"},{"handle":"Now14Israel","name":"کانال ۱۴ — حساب رسمی شبکه (עכשיו 14)","source_type":"شبکه تلویزیونی/خبری","focus":"اخبار و برنامه‌های کانال ۱۴","affiliation":"کانال ۱۴ / Now 14","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"تلویزیون و شبکه‌های خبری","category":"internal","url":"https://x.com/Now14Israel"},{"handle":"i24NEWS_HE","name":"i24NEWS عبری","source_type":"شبکه تلویزیونی/خبری","focus":"اخبار، ایران، حماس، سوریه، سیاست داخلی","affiliation":"i24NEWS (کانال ۱۵)","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"تلویزیون و شبکه‌های خبری","category":"iran","url":"https://x.com/i24NEWS_HE"},{"handle":"Knesset99","name":"کانال تلویزیونی کنست (ערוץ הכנסת)","source_type":"شبکه تلویزیونی/خبری","focus":"جلسات کنست، سیاست داخلی، مصاحبه نمایندگان","affiliation":"کنست اسرائیل / کانال ۹۹","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"تلویزیون و شبکه‌های خبری","category":"internal","url":"https://x.com/Knesset99"},{"handle":"tv10israel","name":"عروتس ۱۰ — تلویزیون اقتصادی (ערוץ 10)","source_type":"شبکه تلویزیونی/خبری","focus":"اقتصاد، بازار سرمایه، فناوری، امنیت سایبری","affiliation":"TV10 Israel","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"تلویزیون و شبکه‌های خبری","category":"cyber","url":"https://x.com/tv10israel"},{"handle":"ynet","name":"یدیعوت آحرونوت / ynet","source_type":"روزنامه/پایگاه خبری","focus":"اخبار عمومی، سیاست، امنیت، جهان","affiliation":"یدیعوت آحرونوت / ynet","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/ynet"},{"handle":"ynetalerts","name":"ynet — خبرهای فوری (עדכוני)","source_type":"روزنامه/پایگاه خبری","focus":"خبرهای فوری، امنیت، سیاست","affiliation":"یدیعوت آحرونوت / ynet","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/ynetalerts"},{"handle":"YediotAhronot","name":"یدیعوت آحرونوت (روزنامه چاپی)","source_type":"روزنامه/پایگاه خبری","focus":"اخبار عمومی، سیاست، تحلیل","affiliation":"یدیعوت آحرونوت","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/YediotAhronot"},{"handle":"IsraelHayomHeb","name":"اسرائیل هیوم (ישראל היום)","source_type":"روزنامه/پایگاه خبری","focus":"اخبار عمومی، سیاست، امنیت","affiliation":"اسرائیل هیوم","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/IsraelHayomHeb"},{"handle":"Haaretz","name":"هاآرتص (הארץ)","source_type":"روزنامه/پایگاه خبری","focus":"اخبار، سیاست، امنیت، تحلیل","affiliation":"هاآرتص","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/Haaretz"},{"handle":"MaarivOnline","name":"معاریو (מעריב)","source_type":"روزنامه/پایگاه خبری","focus":"اخبار عمومی، سیاست، امنیت","affiliation":"معاریو","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/MaarivOnline"},{"handle":"WallaNews","name":"والا نیوز (וואלה)","source_type":"روزنامه/پایگاه خبری","focus":"اخبار عمومی، سیاست، امنیت","affiliation":"والا نیوز","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/WallaNews"},{"handle":"mako_feed","name":"ماکو (mako)","source_type":"روزنامه/پایگاه خبری","focus":"اخبار، برنامه‌های کانال ۱۲","affiliation":"ماکو / گروه کشت","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/mako_feed"},{"handle":"calcalist","name":"کالکالیست (כלכליסט)","source_type":"روزنامه/پایگاه خبری","focus":"اقتصاد، بازارها، فناوری","affiliation":"کالکالیست","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/calcalist"},{"handle":"globesnews","name":"گلوبس (גלובס)","source_type":"روزنامه/پایگاه خبری","focus":"اقتصاد، بازارها، فناوری","affiliation":"گلوبس","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/globesnews"},{"handle":"TheMarker","name":"دهمارکر (TheMarker)","source_type":"روزنامه/پایگاه خبری","focus":"اقتصاد، بازارها، سیاست اقتصادی","affiliation":"TheMarker / هاآرتص","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/TheMarker"},{"handle":"MakorRishon","name":"مکور ریشون (מקור ראשון)","source_type":"روزنامه/پایگاه خبری","focus":"اخبار، سیاست، امنیت، دین و دولت","affiliation":"مکور ریشون","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/MakorRishon"},{"handle":"davarnews","name":"دوار (דבר)","source_type":"روزنامه/پایگاه خبری","focus":"جامعه، سیاست، اقتصاد","affiliation":"دوار","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/davarnews"},{"handle":"SrugimNews","name":"سروگیم (סרוגים)","source_type":"روزنامه/پایگاه خبری","focus":"اخبار، سیاست، مذهب","affiliation":"سروگیم","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/SrugimNews"},{"handle":"kikarhashabat","name":"کیکار هشبات (כיכר השבת)","source_type":"روزنامه/پایگاه خبری","focus":"اخبار حریدی، سیاست، دین و دولت","affiliation":"کیکار هشبات","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/kikarhashabat"},{"handle":"behadrei_bhol","name":"بحدری هردیم / Bhol (בחדרי חרדים)","source_type":"روزنامه/پایگاه خبری","focus":"اخبار حریدی، سیاست، جامعه","affiliation":"Bhol / בחדרי חרדים","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/behadrei_bhol"},{"handle":"arutz7heb","name":"عروتس ۷ (ערוץ 7)","source_type":"روزنامه/پایگاه خبری","focus":"اخبار، سیاست، امنیت، یهودیه و سامره","affiliation":"عروتس شِوا / کانال ۷","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/arutz7heb"},{"handle":"HaredimNewsIL","name":"حریدیم نیوز (Haredim News)","source_type":"روزنامه/پایگاه خبری","focus":"سیاست داخلی، جامعه حریدی","affiliation":"HaredimNewsIL","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/HaredimNewsIL"},{"handle":"Mishpacha_M","name":"میشپاخا (משפחה)","source_type":"روزنامه/پایگاه خبری","focus":"سیاست، جامعه حریدی","affiliation":"Mishpacha","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/Mishpacha_M"},{"handle":"the7i","name":"العین هشفیعیت (העין השביעית)","source_type":"روزنامه/پایگاه خبری","focus":"نقد رسانه، سیاست داخلی، شفافیت","affiliation":"העין השביעית","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"expose","url":"https://x.com/the7i"},{"handle":"ha_makom","name":"همقوم (המקום הכי חם בגיהנום)","source_type":"روزنامه/پایگاه خبری","focus":"فساد، جامعه، سیاست، حقوق بشر","affiliation":"HaMakom","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/ha_makom"},{"handle":"ZmanIsrael","name":"زمان اسرائیل (זמן ישראל)","source_type":"روزنامه/پایگاه خبری","focus":"سیاست، امنیت، اقتصاد","affiliation":"זמן ישראל","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/ZmanIsrael"},{"handle":"ice_co_il","name":"آییس (אייס ice)","source_type":"روزنامه/پایگاه خبری","focus":"رسانه، اقتصاد، ارتباطات","affiliation":"ice.co.il","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"روزنامه‌ها و پایگاه‌های خبری","category":"internal","url":"https://x.com/ice_co_il"},{"handle":"GLZRadio","name":"رادیو ارتش اسرائیل — گلِی تسهال (גלי צה״ל)","source_type":"رادیو","focus":"نظامی، امنیت، سیاست، مصاحبه","affiliation":"گلِی تسهال / Galei Tzahal","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"رادیو و پادکست‌های خبری","category":"conflict","url":"https://x.com/GLZRadio"},{"handle":"Galgalatz","name":"گلگلتز 91.8FM (גלגלצ)","source_type":"رادیو","focus":"موسیقی، خبرهای کوتاه","affiliation":"گلگلتز / رادیو ارتش","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"رادیو و پادکست‌های خبری","category":"internal","url":"https://x.com/Galgalatz"},{"handle":"ReshetBet","name":"کان ب — رشت بت 95.5FM (כאן ב)","source_type":"رادیو","focus":"اخبار، سیاست، تحلیل","affiliation":"کان ب / כאן","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"رادیو و پادکست‌های خبری","category":"internal","url":"https://x.com/ReshetBet"},{"handle":"radio103fm","name":"رادیو 103FM","source_type":"رادیو","focus":"سیاست داخلی، مصاحبه‌های رادیویی","affiliation":"103FM","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"رادیو و پادکست‌های خبری","category":"internal","url":"https://x.com/radio103fm"},{"handle":"newskolhai","name":"رادیو کول حی 93FM (קול חי)","source_type":"رادیو","focus":"اخبار فوری، ایران، نظامی، جامعه حریدی","affiliation":"Kol Chai 93FM","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"رادیو و پادکست‌های خبری","category":"iran","url":"https://x.com/newskolhai"},{"handle":"KolBarama","name":"رادیو کول براما (קול ברמה)","source_type":"رادیو","focus":"سیاست، امنیت، مصاحبه","affiliation":"Kol Barama","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"رادیو و پادکست‌های خبری","category":"internal","url":"https://x.com/KolBarama"},{"handle":"IsraelGaley","name":"رادیو گلِی اسرائیل 94FM (גלי ישראל)","source_type":"رادیو","focus":"سیاست، امنیت، مصاحبه","affiliation":"Galei Israel 94FM","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"رادیو و پادکست‌های خبری","category":"internal","url":"https://x.com/IsraelGaley"},{"handle":"TLV102FM","name":"رادیو تل‌آویو 102FM","source_type":"رادیو","focus":"اخبار، سیاست، جامعه","affiliation":"Radio Tel Aviv 102FM","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"رادیو و پادکست‌های خبری","category":"internal","url":"https://x.com/TLV102FM"},{"handle":"radio1045fm","name":"رادیو صفون 104.5FM (רדיו צפון)","source_type":"رادیو","focus":"اخبار شمال، امنیت، سیاست","affiliation":"Radio Tzafon 104.5FM","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"رادیو و پادکست‌های خبری","category":"internal","url":"https://x.com/radio1045fm"},{"handle":"radiodarom97","name":"رادیو داروم 97FM (רדיו דרום)","source_type":"رادیو","focus":"اخبار جنوب، امنیت، جامعه","affiliation":"Radio Darom 97FM","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"رادیو و پادکست‌های خبری","category":"internal","url":"https://x.com/radiodarom97"},{"handle":"idfonline","name":"ارتش اسرائیل — צה״ל (حساب رسمی عبری)","source_type":"نهاد رسمی/نظامی/امنیتی","focus":"عملیات، بیانیه‌ها، جنگ","affiliation":"ارتش اسرائیل (IDF)","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"نهادهای رسمی، نظامی، امنیتی و کنست","category":"conflict","url":"https://x.com/idfonline"},{"handle":"IDFSpokesperson","name":"سخنگوی ارتش اسرائیل (דובר צה״ל)","source_type":"نهاد رسمی/نظامی/امنیتی","focus":"بیانیه‌ها، عملیات، هشدارها","affiliation":"ارتش اسرائیل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"نهادهای رسمی، نظامی، امنیتی و کنست","category":"conflict","url":"https://x.com/IDFSpokesperson"},{"handle":"IAFsite","name":"نیروی هوایی اسرائیل (חיל האוויר)","source_type":"نهاد رسمی/نظامی/امنیتی","focus":"عملیات هوایی، بیانیه‌ها","affiliation":"نیروی هوایی ارتش اسرائیل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"نهادهای رسمی، نظامی، امنیتی و کنست","category":"conflict","url":"https://x.com/IAFsite"},{"handle":"Israel_MOD","name":"وزارت دفاع اسرائیل (משרד הביטחון)","source_type":"نهاد رسمی/نظامی/امنیتی","focus":"امنیت، تسلیحات، سیاست دفاعی","affiliation":"وزارت دفاع اسرائیل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"نهادهای رسمی، نظامی، امنیتی و کنست","category":"conflict","url":"https://x.com/Israel_MOD"},{"handle":"IsraelHebrew","name":"وزارت خارجه اسرائیل — عبری","source_type":"نهاد رسمی/نظامی/امنیتی","focus":"دیپلماسی، بیانیه‌ها، ایران","affiliation":"وزارت امور خارجه اسرائیل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"نهادهای رسمی، نظامی، امنیتی و کنست","category":"internal","url":"https://x.com/IsraelHebrew"},{"handle":"IsraeliPM_heb","name":"دفتر نخست‌وزیری اسرائیل — عبری","source_type":"نهاد رسمی/نظامی/امنیتی","focus":"امنیت ملی، سیاست داخلی، بیانیه‌ها","affiliation":"دفتر نخست‌وزیری (לשכת ראש הממשלה)","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"نهادهای رسمی، نظامی، امنیتی و کنست","category":"intel","url":"https://x.com/IsraeliPM_heb"},{"handle":"Israelgov","name":"دولت اسرائیل / gov.il","source_type":"نهاد رسمی/نظامی/امنیتی","focus":"اطلاعیه‌های رسمی، خدمات دولتی","affiliation":"دولت اسرائیل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"نهادهای رسمی، نظامی، امنیتی و کنست","category":"internal","url":"https://x.com/Israelgov"},{"handle":"KnessetIL","name":"کنست اسرائیل","source_type":"نهاد رسمی/نظامی/امنیتی","focus":"قانون‌گذاری، سیاست داخلی","affiliation":"کنست اسرائیل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"نهادهای رسمی، نظامی، امنیتی و کنست","category":"internal","url":"https://x.com/KnessetIL"},{"handle":"PikudHaoref1","name":"فرماندهی جبهه داخلی (פיקוד העורף)","source_type":"نهاد رسمی/نظامی/امنیتی","focus":"هشدار موشکی/هواپیما، دفاع مدنی","affiliation":"فرماندهی جبهه داخلی","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"نهادهای رسمی، نظامی، امنیتی و کنست","category":"conflict","url":"https://x.com/PikudHaoref1"},{"handle":"IL_police","name":"پلیس اسرائیل (משטרת ישראל)","source_type":"نهاد رسمی/نظامی/امنیتی","focus":"امنیت داخلی، جرایم، رویدادها","affiliation":"پلیس اسرائیل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"نهادهای رسمی، نظامی، امنیتی و کنست","category":"internal","url":"https://x.com/IL_police"},{"handle":"mdais","name":"مگن دیوید آدوم (MDA)","source_type":"نهاد رسمی/نظامی/امنیتی","focus":"اورژانس، هشدارها، امداد","affiliation":"Magen David Adom","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"نهادهای رسمی، نظامی، امنیتی و کنست","category":"internal","url":"https://x.com/mdais"},{"handle":"102_IL","name":"آتش‌نشانی و نجات اسرائیل (כבאות והצלה)","source_type":"نهاد رسمی/نظامی/امنیتی","focus":"آتش‌سوزی، امداد، ایمنی","affiliation":"Israel Fire and Rescue Services","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"نهادهای رسمی، نظامی، امنیتی و کنست","category":"internal","url":"https://x.com/102_IL"},{"handle":"GPOIsrael","name":"دفتر مطبوعات دولت اسرائیل (לשכת העיתונות הממשלתית)","source_type":"نهاد رسمی/نظامی/امنیتی","focus":"اخبار رسمی، رسانه‌ها، دیپلماسی","affiliation":"Government Press Office","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":1,"sub_category":"نهادهای رسمی، نظامی، امنیتی و کنست","category":"internal","url":"https://x.com/GPOIsrael"},{"handle":"mossad_career","name":"موساد — حساب رسمی (غیرفعال)","source_type":"نهاد رسمی/نظامی/امنیتی","focus":"جذب نیرو؛ به‌روزرسانی خبری ندارد","affiliation":"موساد","status":"غیرفعال (از ۲۰۲۰)","lifecycle_status":"OFF","priority_tier":1,"sub_category":"نهادهای رسمی، نظامی، امنیتی و کنست","category":"intel","url":"https://x.com/mossad_career"},{"handle":"bencaspit","name":"بن کسپیت (Ben Caspit)","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، امنیت، انتخابات","affiliation":"معاریو / ۱۰۳FM / کانال ۱۲","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/bencaspit"},{"handle":"Nadav_Eyal","name":"نداو ایال","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست، اقتصاد، امنیت","affiliation":"یدیعوت آحرونوت","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/Nadav_Eyal"},{"handle":"RavivDrucker","name":"راویو دروکر","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست، فساد، انتخابات","affiliation":"کانال ۱۳","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/RavivDrucker"},{"handle":"danawt","name":"دانا ویس","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، امنیت، مصاحبه","affiliation":"کانال ۱۲","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/danawt"},{"handle":"BarakRavid","name":"باراک راوید","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست خارجی، آمریکا، ایران، دیپلماسی","affiliation":"Axios / CNN / کانال ۱۲","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/BarakRavid"},{"handle":"amit_segal","name":"عمیت سگال","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، امنیت، انتخابات","affiliation":"کانال ۱۲ / اسرائیل هیوم","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/amit_segal"},{"handle":"tuchfeld","name":"متی توخفالد","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، کابینه، امنیت","affiliation":"کانال ۱۴ / معاریو","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/tuchfeld"},{"handle":"YinonMagal","name":"ینون مگال","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، امنیت، مصاحبه","affiliation":"کانال ۱۴ / ۱۰۳FM","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/YinonMagal"},{"handle":"Riklin10","name":"شمعون ریکلین","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، گفت‌وگوی سیاسی","affiliation":"کانال ۱۴","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/Riklin10"},{"handle":"bardugojacob","name":"یعقوب باردوگو","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، امنیت","affiliation":"کانال ۱۴ / لیکود","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/bardugojacob"},{"handle":"bar_peleg","name":"بار پلگ (Bar Peleg)","source_type":"خبرنگار/روزنامه‌نگار","focus":"اعتراضات، پلیس، سیاست، حقوق","affiliation":"هاآرتص","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/bar_peleg"},{"handle":"KalmanLiebskind","name":"کلمان لیبسکایند","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست، فساد، جامعه","affiliation":"کان ۱۱ / معاریو","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/KalmanLiebskind"},{"handle":"ErelSegal","name":"ارل سگال","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، امنیت، طنز سیاسی","affiliation":"کانال ۱۴ / ۱۰۳FM","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/ErelSegal"},{"handle":"talschneider","name":"تل شنایدر","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست، دیپلماسی، انتخابات","affiliation":"زمان اسرائیل / Times of Israel","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/talschneider"},{"handle":"DaphnaLiel","name":"دفنا لیئل","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، کنست، کابینه","affiliation":"کانال ۱۲","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/DaphnaLiel"},{"handle":"yaronavraham","name":"یارون آبراهام","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، کابینه، دیپلماسی","affiliation":"کانال ۱۲","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/yaronavraham"},{"handle":"shemeshmicha","name":"میخائیل شمش (Michael Shemesh)","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، کنست، امنیت","affiliation":"کانال ۱۳","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/shemeshmicha"},{"handle":"SuleimanMas1","name":"سلیمان مسواده","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، آمریکا، جهان عرب","affiliation":"کانال ۱۳","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/SuleimanMas1"},{"handle":"yoeli_brim","name":"یوئلی بریم","source_type":"خبرنگار/روزنامه‌نگار","focus":"جامعه حریدی، دین و دولت","affiliation":"کانال ۱۳","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/yoeli_brim"},{"handle":"sefiova","name":"صفی عوبدیا","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، انتخابات، امنیت","affiliation":"کانال ۱۳","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/sefiova"},{"handle":"amirettin","name":"امیر ایتینگر","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، کنست، حریدی‌ها","affiliation":"ynet / یدیعوت آحرونوت","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/amirettin"},{"handle":"MoriahAsraf","name":"موریا اسراف","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست خارجی، دیپلماسی، سیاست داخلی","affiliation":"کانال ۱۳","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/MoriahAsraf"},{"handle":"gilicohen10","name":"گیلی کوهن","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست خارجی، دیپلماسی، آمریکا","affiliation":"کان ۱۱","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/gilicohen10"},{"handle":"AyalaHasson","name":"آیالا حسون","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، امنیت، مصاحبه","affiliation":"کانال ۱۴","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/AyalaHasson"},{"handle":"ReshefRafi","name":"رافی رشف","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، مصاحبه","affiliation":"کانال ۱۲","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/ReshefRafi"},{"handle":"sharongal","name":"شارون گال","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست داخلی، امنیت، مصاحبه","affiliation":"کانال ۱۴ / رادیو گلِی اسرائیل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/sharongal"},{"handle":"nissim_mishal","name":"نیسیم مشعل","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست، مصاحبه، تاریخ سیاسی","affiliation":"مستقل / رسانه‌های اسرائیل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/nissim_mishal"},{"handle":"RinoZror","name":"رینو تصرور","source_type":"خبرنگار/روزنامه‌نگار","focus":"جامعه، سیاست، مستند","affiliation":"مستقل / رادیو و تلویزیون","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/RinoZror"},{"handle":"JacobEilon","name":"یعقوب ایلون","source_type":"خبرنگار/روزنامه‌نگار","focus":"اخبار، سیاست، فناوری","affiliation":"کانال ۱۶ / کانال کنست","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/JacobEilon"},{"handle":"BDYemini","name":"بن-درور یمینی","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست، جامعه، رسانه","affiliation":"یدیعوت آحرونوت","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/BDYemini"},{"handle":"nivraskin","name":"نیو راسکین","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست، اقتصاد، مصاحبه","affiliation":"کانال ۱۲","status":"کم‌فعالیت","lifecycle_status":"WATCH","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/nivraskin"},{"handle":"rmatsliah","name":"رینا مصلیح","source_type":"خبرنگار/روزنامه‌نگار","focus":"سیاست، جامعه، مصاحبه","affiliation":"کان ب (כאן ב)","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/rmatsliah"},{"handle":"ilanadayan1","name":"ایلانا دایان","source_type":"خبرنگار/روزنامه‌نگار","focus":"تحقیق، امنیت، سیاست","affiliation":"کانال ۱۲","status":"تقریباً غیرفعال (۳ توییت؛ آخرین ۲۰۲۲)","lifecycle_status":"OFF","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/ilanadayan1"},{"handle":"LeviYonit","name":"یونیت لوی","source_type":"خبرنگار/روزنامه‌نگار","focus":"اخبار اصلی، سیاست، دیپلماسی","affiliation":"کانال ۱۲","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/LeviYonit"},{"handle":"DanyCushmaro","name":"دنی کوشمارو","source_type":"خبرنگار/روزنامه‌نگار","focus":"اخبار، سیاست، امنیت","affiliation":"کانال ۱۲","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/DanyCushmaro"},{"handle":"SivanRahav","name":"سیوان رهاو-مئیر","source_type":"خبرنگار/روزنامه‌نگار","focus":"جامعه، یهودیت، سیاست","affiliation":"کانال ۱۲","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/SivanRahav"},{"handle":"avishaigrinzaig","name":"آویشای گرینتسایگ","source_type":"خبرنگار/روزنامه‌نگار","focus":"قضاء، سیاست، فساد","affiliation":"i24NEWS","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"internal","url":"https://x.com/avishaigrinzaig"},{"handle":"orenfu","name":"دکتر اورن فورست (Dr. Oren Fuerst)","source_type":"تحلیلگر/کارشناس","focus":"اقتصاد، بازارها، فناوری، AI","affiliation":"مستقل / کانال ۱۰","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و روزنامه‌نگاران سیاسی و عمومی","category":"cyber","url":"https://x.com/orenfu"},{"handle":"ItayBlumental","name":"ایتای بلومنتال","source_type":"خبرنگار نظامی/امنیتی","focus":"ارتش اسرائیل، جبهه شمالی، لبنان","affiliation":"کان ۱۱","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی","category":"resistance","url":"https://x.com/ItayBlumental"},{"handle":"ndvori","name":"نیر دبوری","source_type":"خبرنگار نظامی/امنیتی","focus":"نظامی، امنیت، کابینه","affiliation":"کانال ۱۲","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی","category":"conflict","url":"https://x.com/ndvori"},{"handle":"yoavzitun","name":"یوآو زیتون","source_type":"خبرنگار نظامی/امنیتی","focus":"نظامی، امنیت، غزه، لبنان","affiliation":"ynet","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی","category":"conflict","url":"https://x.com/yoavzitun"},{"handle":"LimorYoav","name":"یوآو لیمور","source_type":"خبرنگار نظامی/امنیتی","focus":"نظامی، امنیت، راهبرد","affiliation":"مستقل / رسانه‌های اسرائیل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی","category":"conflict","url":"https://x.com/LimorYoav"},{"handle":"alonbd","name":"آلون بن داوید","source_type":"خبرنگار نظامی/امنیتی","focus":"نظامی، امنیت، فناوری دفاعی","affiliation":"کانال ۱۳","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی","category":"conflict","url":"https://x.com/alonbd"},{"handle":"bokeralmog","name":"آلموگ بوکر","source_type":"خبرنگار نظامی/امنیتی","focus":"غزه، جنوب، امنیت","affiliation":"کانال ۱۲","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی","category":"intel","url":"https://x.com/bokeralmog"},{"handle":"Doron_Kadosh","name":"دورون کادوش","source_type":"خبرنگار نظامی/امنیتی","focus":"ارتش، امنیت، غزه، لبنان","affiliation":"گلِی تسهال / کانال ۱۶","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی","category":"internal","url":"https://x.com/Doron_Kadosh"},{"handle":"OrHeller","name":"اور هلر","source_type":"خبرنگار نظامی/امنیتی","focus":"نظامی، امنیت، عملیات","affiliation":"کانال ۱۳","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی","category":"internal","url":"https://x.com/OrHeller"},{"handle":"BittonRosen","name":"هَلل بیتون روزن","source_type":"خبرنگار نظامی/امنیتی","focus":"نظامی، امنیت، عملیات","affiliation":"کانال ۱۴","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی","category":"internal","url":"https://x.com/BittonRosen"},{"handle":"ela1949","name":"کارملا منشه","source_type":"خبرنگار نظامی/امنیتی","focus":"ارتش، امنیت، فرماندهی","affiliation":"کان ۱۱","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی","category":"internal","url":"https://x.com/ela1949"},{"handle":"yossi_melman","name":"یوسی ملمان","source_type":"خبرنگار نظامی/امنیتی","focus":"اطلاعات، موساد، شاباک، امنیت","affiliation":"هاآرتص","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی","category":"intel","url":"https://x.com/yossi_melman"},{"handle":"ronenbergman","name":"رونن برگمن","source_type":"خبرنگار نظامی/امنیتی","focus":"اطلاعات، موساد، امنیت، تحقیقی","affiliation":"New York Times / یدیعوت","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی","category":"intel","url":"https://x.com/ronenbergman"},{"handle":"kaisos1987","name":"روئی کایس","source_type":"خبرنگار/تحلیلگر عربی و بین‌الملل","focus":"لبنان، حزب‌الله، خاورمیانه، عرب","affiliation":"کان ۱۱","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل","category":"resistance","url":"https://x.com/kaisos1987"},{"handle":"Liorbenari1","name":"لیور بن-آری","source_type":"خبرنگار/تحلیلگر عربی و بین‌الملل","focus":"ایران، خاورمیانه، جهان عرب","affiliation":"ynet","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل","category":"iran","url":"https://x.com/Liorbenari1"},{"handle":"sapirlipkin","name":"سپیر لیپکین","source_type":"خبرنگار/تحلیلگر عربی و بین‌الملل","focus":"غزه، حماس، حزب‌الله، حوثی‌ها","affiliation":"کانال ۱۲","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل","category":"resistance","url":"https://x.com/sapirlipkin"},{"handle":"ohadh1","name":"اوهد حمّو (Ohad Hemo)","source_type":"خبرنگار/تحلیلگر عربی و بین‌الملل","focus":"فلسطینی‌ها، غزه، لبنان، ایران","affiliation":"کانال ۱۲","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل","category":"internal","url":"https://x.com/ohadh1"},{"handle":"tzviyehezkely","name":"تصوی یحزقیلی","source_type":"خبرنگار/تحلیلگر عربی و بین‌الملل","focus":"جهان عرب، حماس، ایران، مستند","affiliation":"i24NEWS","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل","category":"internal","url":"https://x.com/tzviyehezkely"},{"handle":"JackyHugi","name":"جکی حوگی","source_type":"خبرنگار/تحلیلگر عربی و بین‌الملل","focus":"مصر، حاشیه خلیج فارس، فلسطینی‌ها","affiliation":"گلِی تسهال / Globes","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل","category":"internal","url":"https://x.com/JackyHugi"},{"handle":"EhudYaariJLM","name":"اهود یعاری","source_type":"خبرنگار/تحلیلگر عربی و بین‌الملل","focus":"جهان عرب، فلسطینی‌ها، راهبرد","affiliation":"کانال ۱۲ / Washington Institute","status":"کم‌فعالیت","lifecycle_status":"WATCH","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل","category":"internal","url":"https://x.com/EhudYaariJLM"},{"handle":"Yoav__Zehavi","name":"یوآو زهاوی","source_type":"خبرنگار/تحلیلگر عربی و بین‌الملل","focus":"جهان، آمریکا، ایران","affiliation":"کان ۱۱","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل","category":"iran","url":"https://x.com/Yoav__Zehavi"},{"handle":"yosefyisrael25","name":"یوسف یسرائیل","source_type":"خبرنگار/تحلیلگر عربی و بین‌الملل","focus":"سیاست خارجی، آمریکا، ایران","affiliation":"کانال ۱۶","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل","category":"resistance","url":"https://x.com/yosefyisrael25"},{"handle":"RamEliBrandts","name":"رم الی برندتس (رمبو)","source_type":"خبرنگار/تحلیلگر عربی و بین‌الملل","focus":"خبرهای خارجی، جهان عرب، امنیت","affiliation":"کان ۱۱ / Rambo News","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل","category":"resistance","url":"https://x.com/RamEliBrandts"},{"handle":"RZimmt","name":"راز زیمت","source_type":"تحلیلگر/کارشناس","focus":"ایران، سیاست داخلی، برنامه هسته‌ای","affiliation":"INSS","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"تحلیلگران و کارشناسان سیاست، امنیت و سایبر","category":"internal","url":"https://x.com/RZimmt"},{"handle":"BeniSabti","name":"بنی سَبتی","source_type":"تحلیلگر/کارشناس","focus":"ایران، جامعه، سیاست","affiliation":"INSS / کانال ۱۲","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"تحلیلگران و کارشناسان سیاست، امنیت و سایبر","category":"iran","url":"https://x.com/BeniSabti"},{"handle":"citrinowicz","name":"دنی سیترینوویچ","source_type":"تحلیلگر/کارشناس","focus":"ایران، اطلاعات، برنامه هسته‌ای","affiliation":"Atlantic Council / INSS","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"تحلیلگران و کارشناسان سیاست، امنیت و سایبر","category":"iran","url":"https://x.com/citrinowicz"},{"handle":"MeirJa","name":"مئیر جاویدانفر","source_type":"تحلیلگر/کارشناس","focus":"ایران، سیاست، اقتصاد","affiliation":"Reichman University","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"تحلیلگران و کارشناسان سیاست، امنیت و سایبر","category":"internal","url":"https://x.com/MeirJa"},{"handle":"SharonaMazalian","name":"شارونا مزالیان","source_type":"تحلیلگر/کارشناس","focus":"ایران، جامعه، رسانه","affiliation":"دانشگاه تل‌آویو / مرکز مطالعات ایرانی","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"تحلیلگران و کارشناسان سیاست، امنیت و سایبر","category":"iran","url":"https://x.com/SharonaMazalian"},{"handle":"thmr","name":"تامار عیلام گیندین","source_type":"تحلیلگر/کارشناس","focus":"ایران، زبان فارسی، جامعه، فرهنگ","affiliation":"دانشگاه حیفا / مرکز عزرا","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"تحلیلگران و کارشناسان سیاست، امنیت و سایبر","category":"iran","url":"https://x.com/thmr"},{"handle":"HaymanTamir","name":"تمیر هیمن","source_type":"تحلیلگر/کارشناس","focus":"امنیت ملی، راهبرد، ایران","affiliation":"INSS","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"تحلیلگران و کارشناسان سیاست، امنیت و سایبر","category":"internal","url":"https://x.com/HaymanTamir"},{"handle":"YadlinAmos","name":"عاموس یادلین","source_type":"تحلیلگر/کارشناس","focus":"امنیت ملی، ایران، راهبرد","affiliation":"MIND Israel","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"تحلیلگران و کارشناسان سیاست، امنیت و سایبر","category":"internal","url":"https://x.com/YadlinAmos"},{"handle":"shaulari","name":"شائول آریئلی","source_type":"تحلیلگر/کارشناس","focus":"مناقشه فلسطینی-اسرائیلی، مرزها، سیاست","affiliation":"مستقل / دانشگاهی","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"تحلیلگران و کارشناسان سیاست، امنیت و سایبر","category":"internal","url":"https://x.com/shaulari"},{"handle":"OferShelah","name":"عوفر شلح","source_type":"تحلیلگر/کارشناس","focus":"امنیت ملی، سیاست دفاعی، کنست","affiliation":"INSS","status":"کم‌فعالیت","lifecycle_status":"WATCH","priority_tier":2,"sub_category":"تحلیلگران و کارشناسان سیاست، امنیت و سایبر","category":"internal","url":"https://x.com/OferShelah"},{"handle":"OmriBarak","name":"عمری براک","source_type":"تحلیلگر/کارشناس","focus":"فناوری، AI، سایبر، واحد ۸۲۰۰","affiliation":"TrashTech / مستقل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"تحلیلگران و کارشناسان سیاست، امنیت و سایبر","category":"cyber","url":"https://x.com/OmriBarak"},{"handle":"gadi_eisenkot","name":"گادی ایزنکوت","source_type":"سیاستمدار","focus":"سیاست، امنیت، ائتلاف، ایران","affiliation":"حزب یاشار / نخست‌وزیری","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/gadi_eisenkot"},{"handle":"netanyahu","name":"بنیامین نتانیاهو","source_type":"سیاستمدار","focus":"سیاست، امنیت، ایران، محاکمه","affiliation":"لیکود","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/netanyahu"},{"handle":"yairlapid","name":"یائیر لاپید","source_type":"سیاستمدار","focus":"دیپلماسی، سیاست، امنیت","affiliation":"یش عتید / وزارت خارجه","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/yairlapid"},{"handle":"AvigdorLiberman","name":"آویگدور لیبرمن","source_type":"سیاستمدار","focus":"دفاع، امنیت، سیاست","affiliation":"یسرائیل بیتنو / وزارت دفاع","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/AvigdorLiberman"},{"handle":"YairGolan1","name":"یائیر گولان","source_type":"سیاستمدار","focus":"امنیت داخلی، سیاست، جامعه","affiliation":"حزب دموکرات‌ها / وزارت امنیت داخلی","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/YairGolan1"},{"handle":"Isaac_Herzog","name":"یتسحاق هرتزوگ","source_type":"سیاستمدار","focus":"دیپلماسی، جامعه، سیاست","affiliation":"ریاست‌جمهوری اسرائیل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/Isaac_Herzog"},{"handle":"YoramCohen_","name":"یورام کوهن","source_type":"سیاستمدار","focus":"امنیت داخلی، سیاست، شاباک","affiliation":"یاشار / دفتر نخست‌وزیری","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/YoramCohen_"},{"handle":"oded_forer","name":"اودد فورر","source_type":"سیاستمدار","focus":"قضاء، قانون اساسی، سیاست","affiliation":"یسرائیل بیتنو / وزارت دادگستری","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/oded_forer"},{"handle":"DemocratsIL","name":"حزب دموکرات‌ها (הדמוקרטים)","source_type":"سیاستمدار","focus":"سیاست، امنیت داخلی، جامعه","affiliation":"حزب دموکرات‌ها","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/DemocratsIL"},{"handle":"mnsorabbas","name":"منصور عباس","source_type":"سیاستمدار","focus":"سیاست، جامعه عرب، ائتلاف","affiliation":"رائم (Ra'am)","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/mnsorabbas"},{"handle":"itamarbengvir","name":"ایتمار بن گویر","source_type":"سیاستمدار","focus":"امنیت داخلی، سیاست، امنیت ملی","affiliation":"عوتسما یهودیت","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/itamarbengvir"},{"handle":"bezalelsm","name":"بتسالل اسموتریچ","source_type":"سیاستمدار","focus":"اقتصاد، سیاست، امنیت","affiliation":"صهیونیسم دینی","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/bezalelsm"},{"handle":"yoavgallant","name":"یوآو گالانت","source_type":"سیاستمدار","focus":"دفاع، امنیت، سیاست","affiliation":"لیکود","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/yoavgallant"},{"handle":"gidonsaar","name":"گیدعون ساعر","source_type":"سیاستمدار","focus":"سیاست، دیپلماسی، امنیت","affiliation":"لیکود","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/gidonsaar"},{"handle":"gantzbe","name":"بنی گانتز","source_type":"سیاستمدار","focus":"سیاست، دفاع، امنیت","affiliation":"کاحول لاون","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/gantzbe"},{"handle":"naftalibennett","name":"نفتالی بنت","source_type":"سیاستمدار","focus":"سیاست، امنیت، اقتصاد","affiliation":"بیاحد (B'Yachad)","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/naftalibennett"},{"handle":"ariyederi","name":"آریه درعی","source_type":"سیاستمدار","focus":"سیاست، جامعه حریدی","affiliation":"شاس","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/ariyederi"},{"handle":"shas_party","name":"حزب شاس","source_type":"سیاستمدار","focus":"سیاست، جامعه حریدی","affiliation":"شاس","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/shas_party"},{"handle":"AmirOhana","name":"امیر اوحانا","source_type":"سیاستمدار","focus":"سیاست، امنیت، قضاء","affiliation":"لیکود","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/AmirOhana"},{"handle":"Israel_katz","name":"یسرائیل کاتس","source_type":"سیاستمدار","focus":"دفاع، امنیت، ایران","affiliation":"لیکود","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"intel","url":"https://x.com/Israel_katz"},{"handle":"regev_miri","name":"میری رِگو","source_type":"سیاستمدار","focus":"سیاست، حمل‌ونقل، امنیت","affiliation":"لیکود","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/regev_miri"},{"handle":"rothmar","name":"سمحا روتمان","source_type":"سیاستمدار","focus":"قضاء، قانون اساسی، سیاست","affiliation":"صهیونیسم دینی","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/rothmar"},{"handle":"AmbDermer","name":"رون درمر","source_type":"سیاستمدار","focus":"سیاست خارجی، آمریکا، راهبرد","affiliation":"لیکود / اپوزیسیون","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/AmbDermer"},{"handle":"elicoh1","name":"الی کوهن","source_type":"سیاستمدار","focus":"انرژی، سیاست، امنیت","affiliation":"لیکود","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/elicoh1"},{"handle":"dannydanon","name":"دنی دانون","source_type":"سیاستمدار","focus":"دیپلماسی، سازمان ملل، امنیت","affiliation":"سفارت اسرائیل در سازمان ملل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/dannydanon"},{"handle":"cohen_meirav","name":"میراو کوهن","source_type":"سیاستمدار","focus":"سیاست، جامعه، حقوق زنان","affiliation":"بیاحد","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/cohen_meirav"},{"handle":"YuliEdelstein","name":"یولی ادلشتاین","source_type":"سیاستمدار","focus":"سیاست، بهداشت، دیپلماسی","affiliation":"مستقل / سابق لیکود","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"سیاستمداران (ائتلاف، دولت و اپوزیسیون)","category":"internal","url":"https://x.com/YuliEdelstein"},{"handle":"Abualiexpress","name":"ابو علی اکسپرس","source_type":"بلاگر/مفسر","focus":"امور عرب، غزه، لبنان، ایران، OSINT","affiliation":"Abu Ali Express","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"بلاگران و مفسران عبری‌زبان","category":"resistance","url":"https://x.com/Abualiexpress"},{"handle":"MeirLayosh","name":"مئیر لیوش","source_type":"بلاگر/مفسر","focus":"OSINT، راهبرد، سیاست، جامعه","affiliation":"Arei Israel / مستقل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"بلاگران و مفسران عبری‌زبان","category":"intel","url":"https://x.com/MeirLayosh"},{"handle":"BenTzionMacales","name":"بن‌صیون مکالس","source_type":"بلاگر/مفسر","focus":"تصاویر ماهواره‌ای، لبنان، ایران، یمن","affiliation":"مستقل (GeoOSINT)","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"بلاگران و مفسران عبری‌زبان","category":"intel","url":"https://x.com/BenTzionMacales"},{"handle":"orfialkov","name":"اور فیالکوف","source_type":"بلاگر/مفسر","focus":"OSINT، حزب‌الله، حوثی‌ها، یمن، لبنان","affiliation":"مستقل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"بلاگران و مفسران عبری‌زبان","category":"resistance","url":"https://x.com/orfialkov"},{"handle":"Refael__Hayun","name":"رفائل حیون","source_type":"بلاگر/مفسر","focus":"ایران، غزه، عرب، امنیت","affiliation":"مستقل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"بلاگران و مفسران عبری‌زبان","category":"iran","url":"https://x.com/Refael__Hayun"},{"handle":"danielamram3","name":"دنیل عمرام","source_type":"بلاگر/مفسر","focus":"افشاگری، جامعه، سیاست","affiliation":"مستقل (Daniel Amram)","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"بلاگران و مفسران عبری‌زبان","category":"internal","url":"https://x.com/danielamram3"},{"handle":"EranEBistritzer","name":"عران عِورون بیستریتسر","source_type":"بلاگر/مفسر","focus":"سیاست، فساد، دموکراسی، مصاحبه","affiliation":"The New Dichotomy / مستقل","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"بلاگران و مفسران عبری‌زبان","category":"conflict","url":"https://x.com/EranEBistritzer"},{"handle":"PelegPriel","name":"پریل پلگ (Priel Peleg)","source_type":"بلاگر/مفسر","focus":"سیاست، آرشیو، مصاحبه","affiliation":"Zauber Media","status":"فعال","lifecycle_status":"ACTIVE","priority_tier":2,"sub_category":"بلاگران و مفسران عبری‌زبان","category":"internal","url":"https://x.com/PelegPriel"}]};
+  var SUBCATS = {
+    1: ['تلویزیون و شبکه‌های خبری', 'روزنامه‌ها و پایگاه‌های خبری', 'رادیو و پادکست‌های خبری', 'نهادهای رسمی، نظامی، امنیتی و کنست'],
+    2: ['خبرنگاران و روزنامه‌نگاران سیاسی و عمومی', 'خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی', 'خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل', 'تحلیلگران و کارشناسان سیاست، امنیت و سایبر', 'سیاستمداران (ائتلاف، دولت و اپوزیسیون)', 'بلاگران و مفسران عبری‌زبان']
+  };
+  var SUBCAT_SHORT = {
+    'تلویزیون و شبکه‌های خبری': 'تلویزیون و شبکهٔ خبری',
+    'روزنامه‌ها و پایگاه‌های خبری': 'روزنامه و پایگاه خبری',
+    'رادیو و پادکست‌های خبری': 'رادیو و پادکست',
+    'نهادهای رسمی، نظامی، امنیتی و کنست': 'نهاد رسمی/نظامی/کنست',
+    'خبرنگاران و روزنامه‌نگاران سیاسی و عمومی': 'خبرنگاران سیاسی/عمومی',
+    'خبرنگاران و تحلیلگران نظامی، امنیتی و اطلاعاتی': 'نظامی/امنیتی/اطلاعاتی',
+    'خبرنگاران و تحلیلگران عربی، ایران و بین‌الملل': 'عربی/ایران/بین‌الملل',
+    'تحلیلگران و کارشناسان سیاست، امنیت و سایبر': 'تحلیلگران سیاست/سایبر',
+    'سیاستمداران (ائتلاف، دولت و اپوزیسیون)': 'سیاستمداران',
+    'بلاگران و مفسران عبری‌زبان': 'بلاگران عبری‌زبان'
+  };
+  var PRIORITY_VIEW = { 1: 'priority1', 2: 'priority2' };
+
   /* ============================ state ============================ */
   var S = {
     repo: DEFAULTS.repo,
@@ -654,6 +796,10 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     feedLimit: PAGE_SIZE, videoLimit: PAGE_SIZE,
     saved: {},
     sourcesTab: 'x', accCat: 'all', accQuery: '',
+    pf: {
+      1: { seg: 'news', q: '', sub: 'all', prio: 'all', ed: 'all', handle: '', dirQ: '', limit: PAGE_SIZE },
+      2: { seg: 'news', q: '', sub: 'all', prio: 'all', ed: 'all', handle: '', dirQ: '', limit: PAGE_SIZE }
+    },
     appInfo: null
   };
   var pyReady = false;
@@ -725,6 +871,60 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     if (!d) return false;
     var delta = feedRefTime() - d.getTime();
     return delta >= -60000 && delta <= H24;
+  }
+
+  /* v1.3.0: handle from X post URL + tier index over the 163-account source bank */
+  function handleFromUrl(url) {
+    var m = String(url || '').match(/^https?:\/\/(?:www\.)?(?:x|twitter)\.com\/([^\/]+)\/status\//i);
+    if (!m) return '';
+    var h = String(m[1] || '').toLowerCase();
+    if (!h || h === 'i' || h === 'web' || h === 'intent') return '';
+    return h;
+  }
+  function sxAccounts() {
+    if (S.sx && Array.isArray(S.sx.accounts) && S.sx.accounts.length) return S.sx.accounts;
+    if (SX_FALLBACK && Array.isArray(SX_FALLBACK.accounts)) return SX_FALLBACK.accounts;
+    return [];
+  }
+  function buildTierIndex() {
+    var idx = { 1: { list: [], map: {} }, 2: { list: [], map: {} } };
+    sxAccounts().forEach(function (a) {
+      var t = Number(a.priority_tier);
+      if (t !== 1 && t !== 2) return;
+      var h = String(a.handle || '').toLowerCase().replace(/^@/, '');
+      if (!h) return;
+      idx[t].list.push(a);
+      idx[t].map[h] = a;
+    });
+    return idx;
+  }
+  function tierCounts() {
+    var idx = buildTierIndex();
+    return { 1: idx[1].list.length, 2: idx[2].list.length };
+  }
+  function tierItems(tier, idx) {
+    var items = (S.feed && Array.isArray(S.feed.items)) ? S.feed.items : [];
+    var map = idx[tier].map;
+    return items.filter(function (it) { return it.source_type === 'x' && !!map[handleFromUrl(it.url)]; });
+  }
+  function subcatOrder(tier, accounts) {
+    var base = (SUBCATS[tier] || []).slice();
+    var order = base.filter(function (sc) { return accounts.some(function (a) { return a.sub_category === sc; }); });
+    accounts.forEach(function (a) { var sc = a.sub_category || ''; if (sc && order.indexOf(sc) === -1) order.push(sc); });
+    return order;
+  }
+  function subcatShort(sc) { return SUBCAT_SHORT[sc] || sc || 'سایر'; }
+  function accIsOff(a) { return String(a.lifecycle_status || '').toUpperCase() === 'OFF' || !!a.off_locked; }
+  function accIsWatch(a) { return !accIsOff(a) && String(a.lifecycle_status || '').toUpperCase() === 'WATCH'; }
+  function splitFocus(s) {
+    return String(s || '').split(/[،,؛;|]/).map(function (x) { return x.trim(); }).filter(function (x) { return !!x; }).slice(0, 6);
+  }
+  function pfStat(cls, icon, label, value, hint, small) {
+    return '<div class="ptier-stat ' + cls + '">' +
+      '<div class="ps-label">' + icon + ' ' + esc(label) + '</div>' +
+      '<div class="ps-val' + (small ? ' sm' : '') + '">' + value + '</div>' +
+      '<div class="ps-hint">' + esc(hint || '') + '</div>' +
+    '</div>';
   }
 
   /* ============================ html snippets ============================ */
@@ -1064,7 +1264,9 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     if (cf && cf.feed && Array.isArray(cf.feed.items)) { S.feed = cf.feed; S.lastFetchAt = cf.ts || null; }
     var cs = LS.get('cacheStats', null);
     if (cs && cs.stats) S.stats = cs.stats;
-    var sx = LS.get('cacheSx', null); if (sx && Array.isArray(sx.accounts)) S.sx = sx;
+    var sx = LS.get('cacheSx', null);
+    if (sx && Array.isArray(sx.accounts) && sx.accounts.length) S.sx = sx;
+    else if (!S.sx || !Array.isArray(S.sx.accounts)) S.sx = SX_FALLBACK;
   }
   function sync(manual) {
     if (S.syncing) { if (manual) toast('همگام‌سازی در حال انجام است…', 'info', 1800); return; }
@@ -1085,9 +1287,14 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
       LS.set('cacheFeed', { ts: S.lastFetchAt, feed: feed });
       LS.set('cacheStats', { ts: S.lastFetchAt, stats: stats || null });
       handleNewCritical(feed);
-      return fetchJson(base + 'app/app/src/main/assets/sources_x.json').then(function (sx) {
-        if (sx && Array.isArray(sx.accounts)) { S.sx = sx; LS.set('cacheSx', sx); }
-      }).catch(function (e1) { console.warn('sources_x', e1); });
+      return fetchJson(base + 'collector/sources_x.json').then(function (sx) {
+        if (sx && Array.isArray(sx.accounts) && sx.accounts.length) { S.sx = sx; LS.set('cacheSx', sx); }
+      }).catch(function (e1) {
+        console.warn('sources_x collector', e1);
+        return fetchJson(base + 'app/app/src/main/assets/sources_x.json').then(function (sx) {
+          if (sx && Array.isArray(sx.accounts) && sx.accounts.length) { S.sx = sx; LS.set('cacheSx', sx); }
+        }).catch(function (e2) { console.warn('sources_x asset', e2); });
+      });
     }).then(function () {
       renderAll();
       if (manual) toast('همگام‌سازی موفق — ' + fa(S.feed.total_items != null ? S.feed.total_items : S.feed.items.length) + ' مورد', 'ok', 2600);
@@ -1168,6 +1375,9 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     setC('feed', S.feed ? items.length : null);
     setC('videos', S.feed ? items.filter(function (i) { return i.is_video !== false; }).length : null);
     setC('saved', Object.keys(S.saved || {}).length);
+    var tc = tierCounts();
+    setC('priority1', tc[1] || null);
+    setC('priority2', tc[2] || null);
   }
   function switchView(v) {
     S.view = v;
@@ -1180,6 +1390,8 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     renderTabs();
     if (S.view === 'dashboard') renderDashboard();
     else if (S.view === 'feed') renderFeed();
+    else if (S.view === 'priority1') renderPriority(1);
+    else if (S.view === 'priority2') renderPriority(2);
     else if (S.view === 'videos') renderVideos();
     else if (S.view === 'saved') renderSaved();
     else if (S.view === 'settings') renderSettings();
@@ -1531,6 +1743,188 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     renderFeedList();
   }
 
+  /* ============================ v1.3.0 priority tabs (اولویت ۱ / اولویت ۲) ============================ */
+  function renderPriorityNews(tier, idx, accounts, tItems, byHandle) {
+    var st = S.pf[tier];
+    var stats = $('#p' + tier + 'Stats');
+    if (stats) {
+      var urg = tItems.filter(function (i) { return i.priority === 'critical'; }).length;
+      var activeAccN = Object.keys(byHandle).length;
+      var latestMs = 0, latestIt = null;
+      tItems.forEach(function (i) { var d = toDate(i.published_at); if (d && d.getTime() > latestMs) { latestMs = d.getTime(); latestIt = i; } });
+      var lastStr = latestIt ? (latestIt.published_at_jalali_fa || tehranJalali(latestIt.published_at)) : '—';
+      stats.innerHTML =
+        pfStat('k-primary', '📰', 'پست زندهٔ این سطح', fa(tItems.length), 'در فید فعلی') +
+        pfStat('k-critical', '🔴', 'فوری', fa(urg), 'اولویت فوق‌العاده مهم و فوری') +
+        pfStat('k-secondary', '👥', 'حساب دارای پست', fa(activeAccN), 'از ' + fa(accounts.length) + ' حساب این سطح') +
+        pfStat('k-success', '🕒', 'آخرین خبر (تهران)', esc(lastStr), 'جدیدترین پست این سطح', true);
+    }
+    var subCounts = {}, prioCounts = {}, edCounts = {};
+    var order = subcatOrder(tier, accounts);
+    tItems.forEach(function (it) {
+      var a = idx[tier].map[handleFromUrl(it.url)];
+      var sc = a ? (a.sub_category || '') : '';
+      subCounts[sc] = (subCounts[sc] || 0) + 1;
+      prioCounts[it.priority] = (prioCounts[it.priority] || 0) + 1;
+      var es = String(it.editorial_status || '').toUpperCase();
+      if (es) edCounts[es] = (edCounts[es] || 0) + 1;
+    });
+    var subEl = $('#p' + tier + 'SubChips');
+    if (subEl) {
+      var hs = chipsHtml('pf-sub', 'all', 'همه زیردسته‌ها', st.sub === 'all', tItems.length);
+      order.forEach(function (sc) { hs += chipsHtml('pf-sub', sc, subcatShort(sc), st.sub === sc, subCounts[sc] || 0); });
+      subEl.innerHTML = hs;
+    }
+    var prioEl = $('#p' + tier + 'PrioChips');
+    if (prioEl) {
+      var hp = chipsHtml('pf-prio', 'all', 'همه اولویت‌ها', st.prio === 'all', tItems.length);
+      hp += chipsHtml('pf-prio', 'critical', '🔴 فوری', st.prio === 'critical', prioCounts.critical || 0);
+      hp += chipsHtml('pf-prio', 'high', '🟠 بسیار مهم', st.prio === 'high', prioCounts.high || 0);
+      hp += chipsHtml('pf-prio', 'medium', '🟡 مهم', st.prio === 'medium', prioCounts.medium || 0);
+      hp += chipsHtml('pf-prio', 'supplemental', '⚪ تکمیلی', st.prio === 'supplemental', prioCounts.supplemental || 0);
+      prioEl.innerHTML = hp;
+    }
+    var edEl = $('#p' + tier + 'EdChips');
+    if (edEl) {
+      var he = chipsHtml('pf-ed', 'all', 'همه وضعیت‌های تحریریه', st.ed === 'all', tItems.length);
+      ['ACTIVE', 'REVIEW', 'ARCHIVE'].forEach(function (s) {
+        he += chipsHtml('pf-ed', s, STATUS_LABEL[s] || s, st.ed === s, edCounts[s] || 0);
+      });
+      edEl.innerHTML = he;
+    }
+    var pillEl = $('#p' + tier + 'PillWrap');
+    if (pillEl) {
+      if (st.handle) {
+        var pa = idx[tier].map[st.handle];
+        pillEl.innerHTML = '<button type="button" class="account-pill" data-act="pf-clear-handle" data-tier="' + tier + '" title="حذف فیلتر حساب">' +
+          'حساب: @' + esc(st.handle) + (pa && pa.name ? ' — ' + esc(pa.name) : '') + '  ✕</button>';
+      } else pillEl.innerHTML = '';
+    }
+    var list = $('#p' + tier + 'List'), more = $('#p' + tier + 'More'), rc = $('#p' + tier + 'ResultCount');
+    if (!list) return;
+    if (!S.feed) {
+      list.innerHTML = loadingHtml('اخبار ' + (tier === 1 ? 'اولویت ۱' : 'اولویت ۲'));
+      if (more) more.innerHTML = '';
+      if (rc) rc.textContent = 'در حال بارگذاری…';
+      return;
+    }
+    var q = String(st.q || '').trim().toLowerCase().replace(/^@/, '');
+    var filtered = tItems.filter(function (it) {
+      var a = idx[tier].map[handleFromUrl(it.url)];
+      if (st.handle && handleFromUrl(it.url) !== st.handle) return false;
+      if (st.sub !== 'all' && (!a || a.sub_category !== st.sub)) return false;
+      if (st.prio !== 'all' && it.priority !== st.prio) return false;
+      if (st.ed !== 'all' && String(it.editorial_status || '').toUpperCase() !== st.ed) return false;
+      if (q) {
+        var hay = [it.title_fa, it.summary_fa, it.note_fa, it.title, it.summary, it.source_name, it.source_name_fa,
+          it.category_label_fa, it.claim_id, handleFromUrl(it.url),
+          a ? [a.name, a.affiliation, a.focus].join(' ') : '',
+          (it.matched_keywords || []).join(' ')].join(' ').toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+    filtered.sort(function (a, b) {
+      var pa = (toDate(a.published_at) || { getTime: function () { return 0; } }).getTime();
+      var pb = (toDate(b.published_at) || { getTime: function () { return 0; } }).getTime();
+      if (pb !== pa) return pb - pa;
+      return prioRank(b.priority) - prioRank(a.priority);
+    });
+    if (rc) rc.textContent = fa(filtered.length) + ' مورد مطابق فیلتر';
+    if (!filtered.length) {
+      list.innerHTML = emptyState('📭', 'موردی با این فیلترها پیدا نشد', tItems.length ? 'فیلترها را پاک کنید یا عبارت جست‌وجو را کوتاه‌تر کنید.' : 'هنوز پستی از حساب‌های این سطح در فید فعلی نیست.');
+      if (more) more.innerHTML = '';
+      return;
+    }
+    var shown = filtered.slice(0, st.limit);
+    list.innerHTML = shown.map(function (it) { return feedCardHtml(it); }).join('');
+    if (more) {
+      if (filtered.length > st.limit) {
+        var step = Math.min(PAGE_SIZE, filtered.length - st.limit);
+        more.innerHTML = '<button type="button" class="btn btn-ghost" data-act="pf-more" data-tier="' + tier + '">نمایش ' + fa(step) + ' مورد بیشتر (' + fa(filtered.length - shown.length) + ' باقی‌مانده)</button>';
+      } else {
+        more.innerHTML = '<div class="list-end">— پایان نتایج (' + fa(filtered.length) + ' مورد) —</div>';
+      }
+    }
+  }
+  function pfAccountCard(a, postCount, tier) {
+    var h = String(a.handle || '').toLowerCase().replace(/^@/, '');
+    var off = accIsOff(a), watch = accIsWatch(a);
+    var cls = off ? ' off' : (watch ? ' watch' : ' on');
+    var label = off ? 'غیرفعال' : (watch ? 'کم‌فعالیت' : 'فعال');
+    var url = safeUrl(a.url || ('https://x.com/' + h));
+    var surl = a.search_url_x ? safeUrl(a.search_url_x) : safeUrl('https://x.com/search?q=from%3A' + encodeURIComponent(h) + '%20filter%3Avideos&src=typed_query&f=live');
+    var tags = splitFocus(a.focus).map(function (tg) { return '<span class="dir-tag">🎯 ' + esc(tg) + '</span>'; }).join('');
+    return '<article class="dir-card' + (off ? ' inactive' : '') + '" data-acc-handle="' + esc(h) + '">' +
+      '<div class="dir-head"><div>' +
+        '<div class="dir-name" dir="auto">' + esc(a.name || ('@' + h)) + '</div>' +
+        '<div class="dir-handle">@' + esc(h) + '</div>' +
+      '</div><span class="dir-status' + cls + '">' + label + '</span></div>' +
+      '<div class="dir-tags">' +
+        (a.sub_category ? '<span class="dir-tag cat">' + esc(subcatShort(a.sub_category)) + '</span>' : '') +
+        (a.source_type ? '<span class="dir-tag">' + esc(a.source_type) + '</span>' : '') +
+        (a.relevance ? '<span class="dir-tag">ارتباط: ' + esc(a.relevance) + '</span>' : '') +
+      '</div>' +
+      (a.affiliation ? '<p class="dir-role">🏛 <b>نقش/وابستگی:</b> ' + esc(a.affiliation) + '</p>' : '') +
+      (tags ? '<div class="dir-tags">' + tags + '</div>' : '') +
+      ((a.status && a.status !== label) ? '<p class="dir-note">وضعیت منبع: ' + esc(a.status) + '</p>' : '') +
+      '<div class="dir-posts' + (postCount ? '' : ' zero') + '">' + (postCount ? '📰 ' + fa(postCount) + ' پست زنده در فید فعلی' : '📰 بدون پست در فید فعلی') + '</div>' +
+      '<div class="dir-actions">' +
+        '<button type="button" class="btn btn-primary btn-sm" data-act="pf-account" data-tier="' + tier + '" data-handle="' + esc(h) + '">📰 نمایش اخبار این حساب</button>' +
+        '<a class="btn btn-ghost btn-sm" data-ext href="' + esc(url) + '">باز کردن در ایکس ↗</a>' +
+        (surl !== '#' ? '<a class="btn btn-ghost btn-sm" data-ext href="' + esc(surl) + '">جست‌وجوی ویدئوهای حساب</a>' : '') +
+      '</div>' +
+    '</article>';
+  }
+  function renderPriorityDir(tier, idx, accounts, byHandle) {
+    var st = S.pf[tier];
+    var listEl = $('#p' + tier + 'DirList'), countEl = $('#p' + tier + 'DirCount');
+    if (!listEl) return;
+    var q = String(st.dirQ || '').trim().toLowerCase().replace(/^@/, '');
+    var filtered = accounts.filter(function (a) {
+      if (!q) return true;
+      var hay = [a.handle, a.name, a.affiliation, a.focus, a.source_type, a.sub_category, a.status, a.video_history, a.relevance].join(' ').toLowerCase();
+      return hay.indexOf(q) !== -1;
+    });
+    var order = subcatOrder(tier, accounts);
+    var groups = [];
+    order.forEach(function (sc) { var l = filtered.filter(function (a) { return a.sub_category === sc; }); if (l.length) groups.push([sc, l]); });
+    var others = filtered.filter(function (a) { return !a.sub_category || order.indexOf(a.sub_category) === -1; });
+    if (others.length) groups.push(['سایر حساب‌ها', others]);
+    if (countEl) countEl.textContent = fa(filtered.length) + ' حساب از ' + fa(accounts.length) + ' حساب این سطح' + (q ? ' (فیلترشده)' : '') + ' • ' + fa(groups.length) + ' زیردسته';
+    if (!groups.length) { listEl.innerHTML = emptyState('🔍', 'حسابی پیدا نشد', 'عبارت جست‌وجو را تغییر دهید یا آن را پاک کنید.'); return; }
+    listEl.innerHTML = groups.map(function (g) {
+      var sc = g[0], l = g[1];
+      return '<div class="subcat-hdr"><h3>📂 ' + esc(sc) + '</h3><span class="cnt">' + fa(l.length) + ' حساب</span></div>' +
+        '<div class="dir-grid">' + l.map(function (a) {
+          var h = String(a.handle || '').toLowerCase().replace(/^@/, '');
+          return pfAccountCard(a, byHandle[h] || 0, tier);
+        }).join('') + '</div>';
+    }).join('');
+  }
+  function renderPriority(tier) {
+    var el = $('#view-priority' + tier);
+    if (!el) return;
+    var st = S.pf[tier];
+    var idx = buildTierIndex();
+    var accounts = idx[tier].list;
+    var tItems = tierItems(tier, idx);
+    var byHandle = {};
+    tItems.forEach(function (it) { var h = handleFromUrl(it.url); byHandle[h] = (byHandle[h] || 0) + 1; });
+    var newsN = $('#p' + tier + 'NewsN'); if (newsN) newsN.textContent = fa(tItems.length);
+    var dirN = $('#p' + tier + 'DirN'); if (dirN) dirN.textContent = fa(accounts.length);
+    var countEl = $('#p' + tier + 'Count');
+    if (countEl) countEl.textContent = st.seg === 'news'
+      ? (S.feed ? 'نمایش ' + fa(tItems.length) + ' پست زنده' : 'در حال بارگذاری…')
+      : (fa(accounts.length) + ' حساب');
+    $$('#p' + tier + 'Seg .seg-btn').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-seg') === st.seg); });
+    var newsBox = $('#p' + tier + 'News'), dirBox = $('#p' + tier + 'Dir');
+    if (newsBox) newsBox.classList.toggle('hidden', st.seg !== 'news');
+    if (dirBox) dirBox.classList.toggle('hidden', st.seg !== 'dir');
+    if (st.seg === 'news') renderPriorityNews(tier, idx, accounts, tItems, byHandle);
+    else renderPriorityDir(tier, idx, accounts, byHandle);
+  }
+
   /* ============================ videos ============================ */
   function videoCardHtml(it) {
     var p = PRIO[it.priority] || PRIO.supplemental;
@@ -1709,8 +2103,9 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
   }
   function xAccHtml(a) {
     var m = catMeta(a.category);
-    var url = safeUrl(a.url);
-    var surl = a.search_url_x ? safeUrl(a.search_url_x) : '#';
+    var hh = String(a.handle || '').toLowerCase().replace(/^@/, '');
+    var url = safeUrl(a.url || ('https://x.com/' + hh));
+    var surl = a.search_url_x ? safeUrl(a.search_url_x) : safeUrl('https://x.com/search?q=from%3A' + encodeURIComponent(hh) + '%20filter%3Avideos&src=typed_query&f=live');
     return '<div class="acc-card">' +
       '<div class="acc-head"><div>' +
         '<div class="acc-name">' + esc(a.affiliation || a.name || a.handle) + '</div>' +
@@ -1766,7 +2161,7 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     if (!el) return;
     var info = S.appInfo || {};
     var parts = [];
-    parts.push('<div>📦 <b>نسخه:</b> ' + esc(info.version || '1.2.0') + ' — نسخهٔ دسکتاپ ویندوز «رصد عبری · ایکس» (رایگان و مستقل)</div>');
+    parts.push('<div>📦 <b>نسخه:</b> ' + esc(info.version || '1.3.0') + ' — نسخهٔ دسکتاپ ویندوز «رصد عبری · ایکس» (رایگان و مستقل)</div>');
     parts.push('<div>🖥️ <b>حالت اجرا:</b> ' + (pyReady ? 'برنامهٔ ویندوزی (pywebview / WebView2)' : 'فایل HTML مستقل در مرورگر') + '</div>');
     parts.push('<div>⭐ <b>محل ذخیرهٔ نشان‌شده‌ها:</b> ' + (pyReady ? '<span dir="ltr">' + esc(info.bookmarks_path || '%APPDATA%\\HebrewOsintMonitor\\bookmarks.json') + '</span>' : 'حافظهٔ محلی مرورگر (localStorage)') + '</div>');
     parts.push('<div>🔒 همهٔ داده‌ها روی همین رایانه می‌مانند؛ هیچ حسابی لازم نیست و هیچ داده‌ای به بیرون فرستاده نمی‌شود — جز دریافت فید عمومی از GitHub.</div>');
@@ -1838,6 +2233,34 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
         renderSources();
         break;
       case 'acc-cat': S.accCat = t.getAttribute('data-val'); renderSources(); break;
+      case 'pf-seg': {
+        var pft = Number(t.getAttribute('data-tier')) || 1;
+        S.pf[pft].seg = t.getAttribute('data-seg') || 'news';
+        renderPriority(pft);
+        break;
+      }
+      case 'pf-sub': { var pft2 = Number(t.getAttribute('data-tier')) || 1; S.pf[pft2].sub = t.getAttribute('data-val') || 'all'; S.pf[pft2].limit = PAGE_SIZE; renderPriority(pft2); break; }
+      case 'pf-prio': { var pft3 = Number(t.getAttribute('data-tier')) || 1; S.pf[pft3].prio = t.getAttribute('data-val') || 'all'; S.pf[pft3].limit = PAGE_SIZE; renderPriority(pft3); break; }
+      case 'pf-ed': { var pft4 = Number(t.getAttribute('data-tier')) || 1; S.pf[pft4].ed = t.getAttribute('data-val') || 'all'; S.pf[pft4].limit = PAGE_SIZE; renderPriority(pft4); break; }
+      case 'pf-clear-handle': { var pft5 = Number(t.getAttribute('data-tier')) || 1; S.pf[pft5].handle = ''; S.pf[pft5].limit = PAGE_SIZE; renderPriority(pft5); break; }
+      case 'pf-clear-filters': {
+        var pft6 = Number(t.getAttribute('data-tier')) || 1;
+        S.pf[pft6].q = ''; S.pf[pft6].sub = 'all'; S.pf[pft6].prio = 'all'; S.pf[pft6].ed = 'all'; S.pf[pft6].handle = ''; S.pf[pft6].limit = PAGE_SIZE;
+        var psi = $('#p' + pft6 + 'Search'); if (psi) psi.value = '';
+        renderPriority(pft6);
+        break;
+      }
+      case 'pf-account': {
+        var pft7 = Number(t.getAttribute('data-tier')) || 1;
+        S.pf[pft7].seg = 'news';
+        S.pf[pft7].handle = String(t.getAttribute('data-handle') || '').toLowerCase().replace(/^@/, '');
+        S.pf[pft7].sub = 'all'; S.pf[pft7].prio = 'all'; S.pf[pft7].ed = 'all'; S.pf[pft7].q = ''; S.pf[pft7].limit = PAGE_SIZE;
+        var psi2 = $('#p' + pft7 + 'Search'); if (psi2) psi2.value = '';
+        renderPriority(pft7);
+        try { var sec7 = $('#view-priority' + pft7); if (sec7 && sec7.scrollIntoView) sec7.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e7) { try { window.scrollTo(0, 0); } catch (e8) {} }
+        break;
+      }
+      case 'pf-more': { var pft8 = Number(t.getAttribute('data-tier')) || 1; S.pf[pft8].limit += PAGE_SIZE; renderPriority(pft8); break; }
       case 'interval': onInterval(t.getAttribute('data-val')); break;
       case 'notify-test': testNotify(); break;
       default: break;
@@ -1871,6 +2294,12 @@ footer{max-width:1440px; margin:0 auto; padding:0 22px 34px; color:var(--muted);
     var nt = $('#notifyTest'); if (nt) nt.addEventListener('click', testNotify);
     var acc = $('#accSearch');
     if (acc) acc.addEventListener('input', debounce(function () { S.accQuery = acc.value || ''; renderSources(); }, 120));
+    [1, 2].forEach(function (ptier) {
+      var ps = $('#p' + ptier + 'Search');
+      if (ps && ps.addEventListener) ps.addEventListener('input', debounce(function () { S.pf[ptier].q = ps.value || ''; S.pf[ptier].limit = PAGE_SIZE; renderPriority(ptier); }, 120));
+      var pds = $('#p' + ptier + 'DirSearch');
+      if (pds && pds.addEventListener) pds.addEventListener('input', debounce(function () { S.pf[ptier].dirQ = pds.value || ''; renderPriority(ptier); }, 120));
+    });
     var imp = $('#importFile');
     if (imp) imp.addEventListener('change', function () { var f = imp.files && imp.files[0]; if (f) importSavedFile(f); imp.value = ''; });
     document.addEventListener('error', function (ev) {

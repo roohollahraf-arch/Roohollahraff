@@ -294,6 +294,15 @@ def http_post_json(url: str, payload: Dict[str, Any], timeout: int, headers: Opt
         return json.loads(resp.read().decode("utf-8", "ignore"))
 
 
+def _ai_router_post(url: str, payload: Dict[str, Any], timeout: int, headers: Optional[Dict[str, str]] = None) -> Any:
+    """Late-bound HTTP wrapper so MultiAIRouter always uses the current http_post_json.
+
+    Resolving ``http_post_json`` at call time keeps unit-test patches of
+    ``monitor.http_post_json`` effective inside the router too.
+    """
+    return http_post_json(url, payload, timeout, headers=headers)
+
+
 def load_json(path: Path, default: Any) -> Any:
     try:
         with open(path, "r", encoding="utf-8") as fh:
@@ -1197,7 +1206,7 @@ class Translator:
     web endpoint (clients5), with translate.googleapis.com and MyMemory fallbacks.
     """
 
-    def __init__(self, cfg: Dict[str, Any], cache: Dict[str, Any]):
+    def __init__(self, cfg: Dict[str, Any], cache: Dict[str, Any], router: Optional[Any] = None):
         self.tcfg = cfg.get("translation", {})
         self.sl = self.tcfg.get("source_lang", "he")
         self.tl = self.tcfg.get("target_lang", "fa")
@@ -1207,7 +1216,22 @@ class Translator:
         self.dirty = False
         self.gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
         self.groq_key = os.environ.get("GROQ_API_KEY", "").strip()
-        self.ai_source = "gemini" if self.gemini_key else ("groq" if self.groq_key else None)
+        self.openrouter_key = os.environ.get("OPENROUTER_API_KEY", "").strip()
+        self.sambanova_key = os.environ.get("SAMBANOVA_API_KEY", "").strip()
+        try:
+            import ai_router as air
+        except ImportError:
+            from . import ai_router as air
+        self.router = router if router is not None else air.MultiAIRouter(cfg, post_json=_ai_router_post)
+        self.ai_keys = {
+            "gemini": self.gemini_key,
+            "groq": self.groq_key,
+            "openrouter": self.openrouter_key,
+            "sambanova": self.sambanova_key,
+        }
+        # First keyed provider in the configured waterfall order (gemini first).
+        self.ai_source = next((name for name in self.router.order if self.ai_keys.get(name)), None)
+        self.ai_provider_used = ""
         self.new_count = 0
         self.failed_this_run = 0
         self.last_errors: List[str] = []
@@ -1342,69 +1366,62 @@ class Translator:
             "Respond ONLY with a JSON object: {\"items\":[{\"id\":1,\"title_fa\":\"...\",\"summary_fa\":\"...\",\"note_fa\":\"...\",\"claim_status_fa\":\"...\"}]}."
         )
         user_payload = {"items": rows}
-        raw_text = ""
-        model = ""
-        if self.ai_source == "gemini":
-            primary = str(t1.get("gemini_model") or "gemini-3.8-flash").strip()
-            fallback = str(t1.get("gemini_fallback_model") or "").strip()
-            models = [primary] + ([fallback] if fallback and fallback != primary else [])
-            thinking_level = str(t1.get("gemini_thinking_level") or "").strip().upper()
-            timeout_s = max(30, int(t1.get("gemini_timeout_seconds", 90) or 90))
-            raw_text, model = gemini_generate_json(
-                prompt + "\n\nINPUT JSON:\n" + json.dumps(user_payload, ensure_ascii=False),
-                models=models,
-                api_key=self.gemini_key,
-                thinking_level=thinking_level,
-                timeout_s=timeout_s,
-                post_json=http_post_json,
-                label="AI tier",
-                on_error=self._err,
-            )
-            self.ai_model_used = model
-            if raw_text is None:
-                return None
-        else:
-            model = str(t1.get("groq_model") or "llama-3.3-70b-versatile")
-            url = "https://api.groq.com/openai/v1/chat/completions"
-            payload = {
-                "model": model,
-                "temperature": 0.2,
-                "response_format": {"type": "json_object"},
-                "messages": [
-                    {"role": "system", "content": prompt},
-                    {"role": "user", "content": json.dumps(user_payload, ensure_ascii=False)},
-                ],
-            }
-            try:
-                resp = http_post_json(url, payload, self.timeout * 3, headers={"Authorization": f"Bearer {self.groq_key}"})
-            except Exception as exc:  # noqa: BLE001
-                detail = self._http_error_detail(exc, self.groq_key)
-                self._err(f"AI tier (groq/{model}) failed: {type(exc).__name__}: {detail}")
-                return None
-            self.ai_model_used = model
-            raw_text = (((resp.get("choices") or [{}])[0].get("message") or {}).get("content") or "")
+        full_prompt = prompt + "\n\nINPUT JSON:\n" + json.dumps(user_payload, ensure_ascii=False)
         try:
-            raw_text = (raw_text or "").strip()
-            if raw_text.startswith("```"):
-                raw_text = re.sub(r"^```[a-zA-Z]*\s*", "", raw_text)
-                raw_text = re.sub(r"```\s*$", "", raw_text).strip()
-            parsed = json.loads(raw_text)
+            import ai_router as air
+        except ImportError:
+            from . import ai_router as air
+        model_overrides: Dict[str, List[str]] = {}
+        primary = str(t1.get("gemini_model") or "gemini-3.8-flash").strip()
+        fallback = str(t1.get("gemini_fallback_model") or "").strip()
+        gemini_models: List[str] = [primary] if primary else []
+        if fallback and fallback != primary:
+            gemini_models.append(fallback)
+        if gemini_models:
+            model_overrides["gemini"] = gemini_models
+        groq_model = str(t1.get("groq_model") or "").strip()
+        if groq_model:
+            base_groq = list((self.router.providers.get("groq") or {}).get("models") or [])
+            model_overrides["groq"] = [groq_model] + [m for m in base_groq if m != groq_model]
+        keys = {
+            "gemini": self.gemini_key,
+            "groq": self.groq_key,
+            "openrouter": self.openrouter_key,
+            "sambanova": self.sambanova_key,
+        }
+        res = self.router.generate_json(
+            full_prompt,
+            label="AI tier",
+            keys=keys,
+            model_overrides=model_overrides,
+            error_sink=self._err,
+        )
+        self.ai_model_used = res.model
+        if res.provider:
+            self.ai_provider_used = res.provider
+        raw_text = res.text
+        provider = res.provider or self.ai_source or "ai"
+        model = res.model
+        if not raw_text:
+            return None
+        try:
+            parsed = air.extract_json(raw_text)
             items = parsed.get("items") if isinstance(parsed, dict) else parsed
             if isinstance(items, list):
                 return items
             self._err(
-                f"AI tier ({self.ai_source}/{model}) returned unexpected JSON shape: "
+                f"AI tier ({provider}/{model}) returned unexpected JSON shape: "
                 f"{self._sanitize_error_text(raw_text, limit=200)}"
             )
-        except json.JSONDecodeError as exc:
+        except ValueError as exc:
             self._err(
-                f"AI tier ({self.ai_source}/{model}) returned non-JSON: {type(exc).__name__}: "
+                f"AI tier ({provider}/{model}) returned non-JSON: {type(exc).__name__}: "
                 f"{self._sanitize_error_text(raw_text, limit=200)}"
             )
         except Exception as exc:  # noqa: BLE001
-            secret = self.gemini_key if self.ai_source == "gemini" else self.groq_key
+            secret = keys.get(res.provider, "")
             self._err(
-                f"AI tier ({self.ai_source}/{model}) failed: {type(exc).__name__}: "
+                f"AI tier ({provider}/{model}) failed: {type(exc).__name__}: "
                 f"{self._sanitize_error_text(str(exc), secret, 200)}"
             )
         return None
@@ -1663,13 +1680,18 @@ class Translator:
                     self.free_used_this_run += 1
         return out
 
+    @staticmethod
+    def _is_ai_source(src: Any) -> bool:
+        """True for cache entries produced by any free AI provider in the router chain."""
+        return str(src or "").startswith(("gemini", "groq", "openrouter", "sambanova", "pollinations"))
+
     def lookup_valid(self, text: str) -> Optional[Dict[str, Any]]:
         """Cache lookup that rejects empty or partially untranslated (Hebrew-left) entries."""
         e = self.lookup(text)
         if not e:
             return None
         src = str(e.get("src", ""))
-        if src.startswith("gemini") or src.startswith("groq"):
+        if self._is_ai_source(src):
             return e
         return e if translation_output_ok(text, e.get("fa", "")) else None
 
@@ -1681,7 +1703,7 @@ class Translator:
         if hebrew_char_count(text) == 0:
             return False
         src = str(e.get("src", ""))
-        if src.startswith("gemini") or src.startswith("groq"):
+        if self._is_ai_source(src):
             return False
         return not translation_output_ok(text, e.get("fa", ""))
 
@@ -1798,15 +1820,18 @@ def run_ai_rescue(
     cfg: Dict[str, Any],
     gemini_key: str,
     now: Optional[datetime] = None,
+    router: Optional[Any] = None,
 ) -> Dict[str, Any]:
     """Free AI second-chance classifier for rejected Priority 1/2 Hebrew videos.
 
     Cached verdicts in ``cache['ai_rescue']['entries']`` (inside the committed
     data/translations_cache.json) are applied first so rejected items are never
-    re-sent to Gemini every run.  Only the remaining candidates go out in ONE
-    batched JSON request (gemini-3.8-flash -> gemini-3.6-flash fallback).  Any
-    API error or malformed JSON fails safe: no rescue is applied and the error is
-    reported in ``errors`` (stats.json ``filter_telemetry.ai_rescue_errors``).
+    re-sent to the AI layer every run.  Only the remaining candidates go out in
+    ONE batched JSON request through the shared ``MultiAIRouter`` waterfall
+    (gemini-3.8-flash -> gemini-3.6-flash -> groq -> openrouter -> sambanova ->
+    pollinations).  Any API error or malformed JSON fails safe: no rescue is
+    applied and the error is reported in ``errors`` (stats.json
+    ``filter_telemetry.ai_rescue_errors``).
     """
     try:
         import ai_rescue as ar
@@ -1828,6 +1853,7 @@ def run_ai_rescue(
         "kept_cached": 0,
         "dropped_fresh": 0,
         "model_used": "",
+        "provider_used": "",
         "errors": [],
         "cache_changed": False,
         "decisions": {},
@@ -1866,30 +1892,34 @@ def run_ai_rescue(
     report["candidates_uncached"] = len(pending_all)
 
     if pending:
-        if not gemini_key:
+        try:
+            import ai_router as air
+        except ImportError:
+            from . import ai_router as air
+        rtr = router if router is not None else air.MultiAIRouter(cfg, post_json=_ai_router_post)
+        rescue_keys = {"gemini": gemini_key}
+        if not rtr.keyed_providers(keys=rescue_keys):
             report["errors"].append(
                 "GEMINI_API_KEY is not set; ai_rescue skipped (fail-safe: keyword verdict kept)"
             )
         else:
             prompt = ar.build_prompt(pending)
-            raw_text, model_used = gemini_generate_json(
+            res = rtr.generate_json(
                 prompt,
-                models=list(rcfg.get("models") or []),
-                api_key=gemini_key,
-                thinking_level=str(rcfg.get("gemini_thinking_level") or "LOW").upper(),
-                timeout_s=max(30, int(rcfg.get("gemini_timeout_seconds", 90) or 90)),
-                post_json=http_post_json,
                 label="AI rescue",
-                on_error=report["errors"].append,
+                keys=rescue_keys,
+                model_overrides={"gemini": list(rcfg.get("models") or [])},
+                error_sink=report["errors"].append,
             )
-            report["model_used"] = model_used or ""
+            report["model_used"] = res.model or ""
+            report["provider_used"] = res.provider or ""
             report["checked"] = len(pending)
-            if raw_text is None:
+            if not res.text:
                 report["errors"].append(
                     "ai_rescue API failed; keeping original keyword verdict (fail-safe)"
                 )
             else:
-                verdicts = ar.parse_verdicts(raw_text, pending)
+                verdicts = ar.parse_verdicts(res.text, pending)
                 if verdicts is None:
                     report["errors"].append(
                         "ai_rescue returned malformed JSON; keeping original keyword verdict (fail-safe)"
@@ -2033,6 +2063,13 @@ def run(args: argparse.Namespace) -> int:
     cache = load_json(DATA_DIR / "translations_cache.json", {"schema": 1, "entries": {}})
     if not isinstance(cache, dict):
         cache = {"schema": 1, "entries": {}}
+    # One shared waterfall router per run: a provider cooled down during
+    # ai_rescue is not retried by Tier-1 translation (and vice versa).
+    try:
+        import ai_router as air
+    except ImportError:
+        from . import ai_router as air
+    ai_router_instance = air.MultiAIRouter(cfg, post_json=_ai_router_post)
 
     try:
         import ai_rescue as ar
@@ -2072,6 +2109,7 @@ def run(args: argparse.Namespace) -> int:
         cfg=cfg,
         gemini_key=os.environ.get("GEMINI_API_KEY", "").strip(),
         now=now,
+        router=ai_router_instance,
     )
     for rid, item in rejected_by_id.items():
         d = rescue["decisions"].get(str(item.get("id")))
@@ -2133,7 +2171,7 @@ def run(args: argparse.Namespace) -> int:
     new_count = sum(1 for it in kept if it.pop("_is_new", False))
 
     # ---- translation (cache-first) ---- #
-    tr = Translator(cfg, cache)
+    tr = Translator(cfg, cache, router=ai_router_instance)
     claim_rules = cfg.get("claim_status_rules_fa", {})
     review_default = claim_rules.get("review_status_fa", "بررسی براساس توضیحات و عنوان ویدئو")
 
@@ -2232,9 +2270,9 @@ def run(args: argparse.Namespace) -> int:
                 note = (r.get("note_fa") or "").strip()
                 claim = (r.get("claim_status_fa") or "").strip()
                 if tfa:
-                    tr.put(it.get("_title_clean", ""), tfa, tr.ai_source, note_fa=note, claim_status_fa=claim)
+                    tr.put(it.get("_title_clean", ""), tfa, tr.ai_provider_used or tr.ai_source, note_fa=note, claim_status_fa=claim)
                 if sfa:
-                    tr.put(it.get("_summary_clean", ""), sfa, tr.ai_source)
+                    tr.put(it.get("_summary_clean", ""), sfa, tr.ai_provider_used or tr.ai_source)
                 tr.ai_used_this_run += 1
 
     # Tier 2: free endpoints for whatever is still missing
@@ -2369,6 +2407,7 @@ def run(args: argparse.Namespace) -> int:
         "ai_rescue_kept": rescue["kept"],
         "ai_rescue_cached_skips": rescue["cached_skips"],
         "ai_rescue_model_used": rescue["model_used"] or None,
+        "ai_rescue_provider_used": rescue.get("provider_used") or None,
         "ai_rescue_errors": rescue["errors"][:10],
         "ai_rescue_enabled": rescue["enabled"],
         "ai_rescue_candidates_selected": rescue["candidates_selected"],
@@ -2479,6 +2518,7 @@ def run(args: argparse.Namespace) -> int:
         "translation": {
             "tier1_configured": bool(tr.ai_source),
             "tier1_provider": tr.ai_source,
+            "tier1_provider_used": tr.ai_provider_used or None,
             "tier1_model_used": tr.ai_model_used,
             "tier2_free_fallback": "translate.googleapis.com gtx (batch) + clients5.google.com + translate.google.com dict-chrome-ex + MyMemory (exponential backoff + jitter, provider rotation, cooldown)",
             "tier2_endpoints": list(tr._providers),
@@ -2495,11 +2535,12 @@ def run(args: argparse.Namespace) -> int:
             "backfill": backfill_stats,
             "errors": tr.last_errors[:10],
         },
+        "ai_router": ai_router_instance.telemetry(),
         "honesty_notes_fa": [
             "این پروژه فقط ایکس (X) را رصد می‌کند؛ هیچ RSS خبری، Google News یا تلگرامی وجود ندارد.",
             f"بدون X_BEARER_TOKEN، جمع‌آوری مستقیم از X API انجام نمی‌شود و لایهٔ رایگان موتور جست‌وجو تأخیر/پوشش ناقص دارد و ممکن است مسدود شود؛ همهٔ {x_accounts_count} حساب واقعی ایکس برای باز کردن دستی و جست‌وجوی ویدئو در اپ موجودند.",
             "بررسی محتوای داخل ویدئو انجام نمی‌شود؛ خلاصه و ترجمه بر اساس عنوان و توضیحات است (وضعیت بررسی: «بررسی براساس توضیحات و عنوان ویدئو»).",
-            "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، GEMINI_API_KEY یا GROQ_API_KEY رایگان را در GitHub Secrets بگذارید.",
+            "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، یکی از کلیدهای رایگان GEMINI_API_KEY / GROQ_API_KEY / OPENROUTER_API_KEY / SAMBANOVA_API_KEY را در GitHub Secrets بگذارید. زنجیرهٔ چندموتورهٔ ai_router خودکار از هر موتوری که سهمیه‌اش تمام یا خطادار شد به موتور رایگان بعدی (و در پایان Pollinations بدون کلید) می‌رود؛ همه بدون کارت بانکی و مستقل از اعتبار اپ هستند.",
             "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود.",
         ],
         "seen_ids_total": len(seen_ids),
@@ -2666,6 +2707,7 @@ def run_backfill_only(args: argparse.Namespace) -> int:
     tstat.update({
         "tier1_configured": bool(tr.ai_source),
         "tier1_provider": tr.ai_source,
+        "tier1_provider_used": tr.ai_provider_used or None,
         "tier1_model_used": tr.ai_model_used,
         "tier2_free_fallback": "translate.googleapis.com gtx (batch) + clients5.google.com + translate.google.com dict-chrome-ex + MyMemory (exponential backoff + jitter, provider rotation, cooldown)",
         "tier2_endpoints": list(tr._providers),
@@ -2683,6 +2725,7 @@ def run_backfill_only(args: argparse.Namespace) -> int:
         "backfill_only_at_utc": iso_utc(now),
     })
     stats["translation"] = tstat
+    stats["ai_router"] = tr.router.telemetry()
     dump_json(DATA_DIR / "stats.json", stats)
     # keep the standalone editorial metrics mirror in sync with the live run's stats
     if isinstance(stats.get("editorial_metrics"), dict):

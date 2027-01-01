@@ -565,7 +565,9 @@ class RunAiRescueTests(unittest.TestCase):
         with mock.patch.object(monitor, "http_post_json", side_effect=fake_post):
             rep = monitor.run_ai_rescue(self.items, handle_tiers=self.tiers, cache=cache,
                                         cfg=self.cfg, gemini_key="KEY123", now=self.now)
-        self.assertEqual(len(calls), 2)  # primary + fallback both tried
+        # 2 Gemini models (primary + fallback) then the keyless Pollinations last resort
+        self.assertEqual(len(calls), 3)
+        self.assertIn("pollinations", calls[-1])
         self.assertEqual(rep["kept"], 0)
         self.assertEqual(rep["decisions"], {})
         self.assertEqual(rep["checked"], 2)

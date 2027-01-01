@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "updated_at": "2027-01-02",
  "timezone": "Asia/Tehran",
  "max_feed_items": 1500,
@@ -939,7 +939,7 @@
   "source_lang": "he",
   "cache_file": "translations_cache.json",
   "tier1": {
-   "note_fa": "در صورت تنظیم GEMINI_API_KEY یا GROQ_API_KEY (هر دو رایگان) ترجمه و خلاصهٔ خبری با هوش مصنوعی انجام می‌شود.",
+   "note_fa": "ترجمه و خلاصهٔ خبری سطح هوش مصنوعی با زنجیرهٔ چندموتورهٔ رایگان ai_router انجام می‌شود: gemini (GEMINI_API_KEY) با پشتیبان خودکار groq (GROQ_API_KEY) → openrouter (OPENROUTER_API_KEY) → sambanova (SAMBANOVA_API_KEY) → pollinations (بدون کلید)؛ در صورت شکست همه، ترجمهٔ رایگان Google Translate تضمین می‌کند هیچ آیتمی ترجمه‌نشده نماند.",
    "gemini_model": "gemini-3.8-flash",
    "gemini_fallback_model": "gemini-3.6-flash",
    "gemini_thinking_level": "LOW",
@@ -970,6 +970,86 @@
   "backfill_max_items_per_run": 30,
   "max_new_translations_per_run": 900
  },
+ "ai_router": {
+  "enabled": true,
+  "order": [
+   "gemini",
+   "groq",
+   "openrouter",
+   "sambanova",
+   "pollinations"
+  ],
+  "max_errors": 40,
+  "providers": {
+   "gemini": {
+    "kind": "gemini",
+    "enabled": true,
+    "requires_key": true,
+    "env_key": "GEMINI_API_KEY",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+    "models": [
+     "gemini-3.8-flash",
+     "gemini-3.6-flash"
+    ],
+    "thinking_level": "LOW",
+    "timeout_seconds": 90
+   },
+   "groq": {
+    "kind": "openai",
+    "enabled": true,
+    "requires_key": true,
+    "env_key": "GROQ_API_KEY",
+    "endpoint": "https://api.groq.com/openai/v1/chat/completions",
+    "models": [
+     "llama-3.3-70b-versatile",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-20b"
+    ],
+    "timeout_seconds": 60,
+    "temperature": 0.2,
+    "json_mode": true
+   },
+   "openrouter": {
+    "kind": "openai",
+    "enabled": true,
+    "requires_key": true,
+    "env_key": "OPENROUTER_API_KEY",
+    "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+    "models": [
+     "openrouter/free"
+    ],
+    "timeout_seconds": 60,
+    "temperature": 0.2
+   },
+   "sambanova": {
+    "kind": "openai",
+    "enabled": true,
+    "requires_key": true,
+    "env_key": "SAMBANOVA_API_KEY",
+    "endpoint": "https://api.sambanova.ai/v1/chat/completions",
+    "models": [
+     "Meta-Llama-3.3-70B-Instruct",
+     "DeepSeek-V3.1"
+    ],
+    "timeout_seconds": 60,
+    "temperature": 0.2
+   },
+   "pollinations": {
+    "kind": "openai",
+    "enabled": true,
+    "requires_key": false,
+    "env_key": "",
+    "endpoint": "https://text.pollinations.ai/openai",
+    "models": [
+     "openai-fast"
+    ],
+    "timeout_seconds": 25,
+    "temperature": 0.2,
+    "max_prompt_chars": 12000
+   }
+  },
+  "note_fa": "زنجیرهٔ چندموتورهٔ هوش مصنوعی رایگان و بدون کارت بانکی (مستقل از اعتبار اپ): هر دو لایهٔ ترجمهٔ خبری سطح ۱ و طبقه‌بند دوم‌فرصت ai_rescue از این زنجیره استفاده می‌کنند و ترتیب تلاش این است: gemini (gemini-3.8-flash با پشتیبان gemini-3.6-flash) → groq (llama-3.3-70b-versatile با پشتیبان openai/gpt-oss-120b و openai/gpt-oss-20b) → openrouter (openrouter/free) → sambanova (Meta-Llama-3.3-70B-Instruct، DeepSeek-V3.1) → pollinations (بدون کلید و بدون ثبت‌نام، مدل openai-fast، فقط برای پرامپت‌های حداکثر ۱۲٬۰۰۰ نویسه). خطای ۴۰۱/۴۰۲/۴۰۳ موتور را تا پایان اجرا خاموش می‌کند؛ ۴۲۹/۵xx/تایم‌اوت/پاسخ خالی مدل را خاموش و به مدل بعدی و سپس موتور بعدی منتقل می‌شود؛ ۴۰۴ یا مدل بازنشسته فقط مدل بعدی همان موتور را امتحان می‌کند و در پایان متوقف می‌شود؛ ۴۱۳ یا پرامپت بلندتر از سقف هر موتور آن موتور را بی‌تلاش دوباره رد می‌کند. اگر هیچ کلید هوش مصنوعی تنظیم نشده باشد، لایهٔ هوش مصنوعی خاموش می‌ماند و ترجمهٔ رایگان Google Translate (بدون کلید) تضمین می‌کند هیچ آیتمی ترجمه‌نشده نماند. GitHub Models (بازنشسته از ۳۰ ژوئیه ۲۰۲۶) و Cerebras (نیازمند کارت بانکی از اکتبر ۲۰۲۶) عمداً اضافه نشده‌اند."
+ },
  "ai_rescue": {
   "enabled": true,
   "max_candidates_per_run": 25,
@@ -977,7 +1057,7 @@
   "cache_max_entries": 3000,
   "gemini_thinking_level": "LOW",
   "gemini_timeout_seconds": 90,
-  "note_fa": "طبقه‌بند دوم‌فرصت رایگان با هوش مصنوعی (ai_rescue): فقط ویدئوهای عبری ردشده از حساب‌های اولویت ۱ و ۲ (sources_x.json) که فیلتر کلیدواژه‌ای آن‌ها را کنار گذاشته بود، در یک درخواست دسته‌ای JSON به Gemini رایگان (gemini-3.8-flash با پشتیبان gemini-3.6-flash روی 404/429/5xx/تایم‌اوت، با کلید GEMINI_API_KEY موجود و thinkingLevel=LOW) بررسی می‌شوند. حداکثر ۲۵ کاندیدا در هر اجرا، اولویت ۱ پیش از اولویت ۲. تصمیم‌ها با کلید SHA-256 متن در بخش ai_rescue فایل data/translations_cache.json کش می‌شوند تا ویدئوی ردشده هر اجرا دوباره به Gemini فرستاده نشود. فقط keep=true با اطمینان >= 0.65 و محور معتبر از محورهای هفت‌گانه (الف–ز) نجات می‌یابد و با filter_source=ai_rescue، ai_rescue_axis و ai_rescue_reason_fa وارد چرخهٔ عادی رفع‌تکرار، تحریریه و ترجمه می‌شود. در صورت نبود کلید، خطای API یا JSON خراب، تصمیم فیلتر کلیدواژه‌ای دست‌نخورده می‌ماند (fail-safe) و خطا در stats.json ثبت می‌شود. سهمیهٔ رایگان Gemini روزانه است، نه بی‌نهایت؛ دسته‌ای بودن درخواست و کش تصمیم‌ها مصرف را در محدودهٔ رایگان نگه می‌دارد."
+  "note_fa": "طبقه‌بند دوم‌فرصت رایگان با هوش مصنوعی (ai_rescue): فقط ویدئوهای عبری ردشده از حساب‌های اولویت ۱ و ۲ (sources_x.json) که فیلتر کلیدواژه‌ای آن‌ها را کنار گذاشته بود، در یک درخواست دسته‌ای JSON از طریق زنجیرهٔ چندموتورهٔ ai_router بررسی می‌شوند (اول gemini-3.8-flash با پشتیبان gemini-3.6-flash، سپس groq، openrouter، sambanova و در پایان pollinations بدون کلید؛ با کلید GEMINI_API_KEY و thinkingLevel=LOW). حداکثر ۲۵ کاندیدا در هر اجرا، اولویت ۱ پیش از اولویت ۲. تصمیم‌ها با کلید SHA-256 متن در بخش ai_rescue فایل data/translations_cache.json کش می‌شوند تا ویدئوی ردشده هر اجرا دوباره به هوش مصنوعی فرستاده نشود. فقط keep=true با اطمینان >= 0.65 و محور معتبر از محورهای هفت‌گانه (الف–ز) نجات می‌یابد و با filter_source=ai_rescue، ai_rescue_axis و ai_rescue_reason_fa وارد چرخهٔ عادی رفع‌تکرار، تحریریه و ترجمه می‌شود. در صورت نبود کلید، خطای API یا JSON خراب، تصمیم فیلتر کلیدواژه‌ای دست‌نخورده می‌ماند (fail-safe) و خطا در stats.json ثبت می‌شود. سهمیهٔ رایگان Gemini روزانه است، نه بی‌نهایت؛ دسته‌ای بودن درخواست و کش تصمیم‌ها مصرف را در محدودهٔ رایگان نگه می‌دارد."
  },
  "claim_status_rules_fa": {
   "default_x": "ادعای رسانه‌ای / پست ایکس (بررسی مستقل نشده)",

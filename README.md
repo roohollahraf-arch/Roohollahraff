@@ -61,7 +61,7 @@ Roohollahraff/
 هر آیتم `feed.json` این فیلدها را دارد: `title` و `summary` (عبری اصلی برای راستی‌آزمایی) + `title_fa`، `summary_fa`، `translation_source`، `note_fa`، `claim_status_fa`، `review_status_fa`، `published_at_tehran`، `published_at_jalali_fa`، `source_name_fa`.
 
 - **کش:** `data/translations_cache.json` با کلید **SHA-256 متن نرمال‌شدهٔ عبری**. متن تکراری هرگز دوباره ترجمه نمی‌شود.
-- **لایهٔ ۱ — هوش مصنوعی (اختیاری، رایگان):** اگر `GEMINI_API_KEY` یا `GROQ_API_KEY` در GitHub Secrets باشد، ترجمهٔ خبری دقیق + `note_fa` + `claim_status_fa` با هوش مصنوعی ساخته می‌شود.
+- **لایهٔ ۱ — هوش مصنوعی (اختیاری، رایگان، بدون کارت بانکی):** اگر `GEMINI_API_KEY` یا `GROQ_API_KEY` یا `OPENROUTER_API_KEY` یا `SAMBANOVA_API_KEY` در GitHub Secrets باشد، ترجمهٔ خبری دقیق + `note_fa` + `claim_status_fa` با هوش مصنوعی ساخته می‌شود. هر دو لایهٔ هوش مصنوعی (ترجمهٔ سطح ۱ و طبقه‌بند دوم‌فرصت `ai_rescue`) از زنجیرهٔ چندموتورهٔ `collector/ai_router.py` استفاده می‌کنند: `gemini` (مدل‌های `gemini-3.8-flash` و پشتیبان `gemini-3.6-flash`) → `groq` (`llama-3.3-70b-versatile`، `openai/gpt-oss-120b`، `openai/gpt-oss-20b`) → `openrouter` (`openrouter/free`) → `sambanova` (`Meta-Llama-3.3-70B-Instruct`، `DeepSeek-V3.1`) → `pollinations` (بدون کلید، `openai-fast`، فقط پرامپت‌های حداکثر ۱۲٬۰۰۰ نویسه). خطای ۴۰۱/۴۰۲/۴۰۳ موتور را تا پایان اجرا خاموش می‌کند، ۴۲۹/۵xx/تایم‌اوت به مدل و سپس موتور بعدی می‌رود و ۴۱۳ یا پرامپت بلند آن موتور را بی‌تلاش دوباره رد می‌کند؛ ته‌متری در `stats.json → ai_router` ثبت می‌شود.
 - **لایهٔ ۲ — بدون هیچ کلیدی (پیش‌فرض فعال):** نقطهٔ پایانی دسته‌ای و رایگان `translate.googleapis.com/translate_a/t?client=gtx` (چند متن در یک درخواست) به‌عنوان مسیر اول، سپس `clients5.google.com/translate_a/t?client=dict-chrome-ex`، سپس تک‌متن‌های `translate.googleapis.com/translate_a/single`، `clients5`، `translate.google.com` و در آخر MyMemory. روی ۴۲۹/۵xx عقب‌نشینی نمایی با jitter انجام می‌شود، ارائه‌دهنده چرخانده می‌شود و ارائه‌دهندهٔ ناموفق برای بقیهٔ اجرا cooldown می‌گیرد؛ خروجی نیمه‌ترجمه (عبری باقی‌مانده) رد می‌شود.
 - **جبران خودکار (backfill):** اگر در یک اجرا (مثلاً به‌دلیل ۴۲۹ روی IP مشترک GitHub Actions) آیتمی `untranslated` بماند، اجرای بعدی اول همان آیتم‌ها را از کش/شبکه جبران می‌کند؛ سقف پیش‌فرض هر اجرا ۳۰ آیتم است (`translation.backfill_max_items_per_run`) و آمار آن در `stats.json → translation.backfill` و `untranslated_items` ثبت می‌شود. اجرای دستی فقط برای جبران: `python3 collector/monitor.py --backfill-only`
 - **بدون هوش مصنوعی:** `note_fa` و `claim_status_fa` با قواعد صادقانه از روی محور، کلیدواژه‌های تطبیق‌یافته (با معادل فارسی) و سطح اولویت ساخته می‌شوند.
@@ -138,8 +138,10 @@ Roohollahraff/
 ### Secretهای اختیاری (همه رایگان)
 | Secret | اثر |
 | --- | --- |
-| `GEMINI_API_KEY` | ترجمه و خلاصهٔ خبری فارسی با هوش مصنوعی (Google AI Studio، رایگان) — `translation_source: gemini` |
-| `GROQ_API_KEY` | همان لایهٔ هوش مصنوعی با Groq (رایگان) — `translation_source: groq` |
+| `GEMINI_API_KEY` | موتور اول ترجمه و خلاصهٔ خبری فارسی با هوش مصنوعی (Google AI Studio، رایگان) — `translation_source: gemini` |
+| `GROQ_API_KEY` | موتور دوم؛ در صورت تمام‌شدن سهمیه یا خطای Gemini خودکار جایگزین می‌شود (رایگان، همین حالا در `monitor.yml` سیم‌کشی شده) — `translation_source: groq` |
+| `OPENROUTER_API_KEY` | موتور سوم زنجیرهٔ `ai_router` (رایگان، `openrouter/free`) — نیازمند افزودن یک خط در `monitor.yml` |
+| `SAMBANOVA_API_KEY` | موتور چهارم زنجیرهٔ `ai_router` (رایگان) — نیازمند افزودن یک خط در `monitor.yml` |
 | `X_BEARER_TOKEN` | فعال‌شدن X API v2 رسمی با ۸ کوئری `has:videos` — `source_type: x` |
 | `X_COOKIES_JSON` | فعال‌شدن لایهٔ رایگان **twikit** با کوکی‌های یک حساب فرعی ایکس — در هر اجرا ۳ دستهٔ `from:` اولویت ۱ (همه)، ۳ دسته از ۵ دستهٔ `from:` اولویت ۲ (چرخشی) و ۴ کوئری موضوعی `filter:videos` (جمعاً ۱۰ کوئری) |
 

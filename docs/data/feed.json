@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T21:10:45+00:00",
- "generated_at_tehran": "2027-01-02T00:40:45+03:30",
- "generated_at_jalali_fa": "۱۴۰۵/۱۰/۱۲ ۰۰:۴۰",
+ "generated_at": "2027-01-01T21:28:25+00:00",
+ "generated_at_tehran": "2027-01-02T00:58:25+03:30",
+ "generated_at_jalali_fa": "۱۴۰۵/۱۰/۱۲ ۰۰:۵۸",
  "timezone": "Asia/Tehran",
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
- "total_items": 571,
- "new_items_this_run": 7,
+ "total_items": 580,
+ "new_items_this_run": 9,
  "editorial_version": "1.2.0",
  "categories": {
   "iran": {
@@ -39,6 +39,595 @@
  },
  "items": [
   {
+   "id": "x_dd271180c59cd08c",
+   "title": "שרידי טיל בעיר נווא שבפרברי דרעא, בדרום סוריה https://t.co/8VH2U4sPeK",
+   "summary": "שרידי טיל בעיר נווא שבפרברי דרעא, בדרום סוריה https://t.co/8VH2U4sPeK",
+   "source_name": "ספיר ליפקין | Sapir Lipkin | سابير ليبكين",
+   "source_type": "x",
+   "published_at": "2027-01-01T21:22:30+00:00",
+   "url": "https://x.com/sapirlipkin/status/2139110037180354856",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139110011687120896/img/-jckM_1v3sdgGpDn.jpg",
+   "video_duration": "0:18",
+   "is_video": true,
+   "language": "iw",
+   "category": "resistance",
+   "category_label_fa": "محور مقاومت و جبهه‌های منطقه‌ای",
+   "category_label_he": "ציר ההתנגדות והזירות",
+   "priority": "high",
+   "priority_label_fa": "🟠 بسیار مهم",
+   "priority_score": 4,
+   "matched_keywords": [
+    "סוריה",
+    "טיל"
+   ],
+   "author_handle": "sapirlipkin",
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T21:28:25+00:00",
+   "title_fa": "تصاویر و گزارش‌هایی از پیدا شدن بقایای یک موشک در شهر نوى واقع در حومه درعا در جنوب سوریه منتشر شده است.",
+   "summary_fa": "تصاویر و گزارش‌هایی از پیدا شدن بقایای یک موشک در شهر نوى واقع در حومه درعا در جنوب سوریه منتشر شده است.",
+   "translation_source": "gemini",
+   "note_fa": "این گزارش نشان‌دهنده تداوم فعالیت‌های نظامی و پرتاب پرتابه‌ها در منطقه جنوب سوریه است.",
+   "claim_status_fa": "گزارش رسانه‌ای",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "ספיר ליפקין | Sapir Lipkin | سابير ليبكين",
+   "published_at_tehran": "2027-01-02T00:52:30+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۲ ۰۰:۵۲",
+   "priority_rank": 3,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "EXPLORE",
+   "editorial_group_label_fa": "اکتشافی (EXPLORE)",
+   "core_family": null,
+   "core_family_label_fa": "",
+   "narrative_angle": "contrast",
+   "narrative_angle_label_fa": "تضاد",
+   "final_score": 24,
+   "semantic_score": 38,
+   "lexical_score": 10,
+   "ref_match_score": 0,
+   "ref_id": 0,
+   "ref_title_fa": "",
+   "ref_diff_fa": "",
+   "rubric": [
+    5,
+    8,
+    2,
+    3,
+    1,
+    8,
+    3,
+    3,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 0,
+    "narrative_pts": 0,
+    "length_pts": 10,
+    "digit_pts": 0,
+    "packs_hit": [],
+    "word_count": 16
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "ARCHIVE",
+   "editorial_status": "ARCHIVE",
+   "editorial_status_label_fa": "آرشیو (ارزش تحریریه‌ای پایین)",
+   "confidence": "medium",
+   "confidence_label_fa": "متوسط",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_3a1352e2923539ba",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": false,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. تناسب تحریریه‌ای زیر حد نصاب است. امتیاز نهایی زیر آستانهٔ ارسال است.",
+   "attribution_fa": "سطح انتساب: «ספיר ליפקין | Sapir Lipkin | سابير ليبكين» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «ספיר ליפקין | Sapir Lipkin | سابير ليبكين» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «ספיר ליפקין | Sapir Lipkin | سابير ليبكين» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "fit_ge_10",
+    "quotable_ge_6",
+    "semantic_ge_53"
+   ],
+   "ref_detail": {},
+   "duplicate_of": null
+  },
+  {
+   "id": "x_47fd908501d3ab78",
+   "title": "מקורות סוריים מדווחים על פיצוץ עז שאירע באזור העיירה נווא במחוז דרעא בדרום סוריה בו זמנית עם הגיחות של מטוסי חיל האוויר. שריפה פרצה במקום https://t.co/WClJttPdpz",
+   "summary": "מקורות סוריים מדווחים על פיצוץ עז שאירע באזור העיירה נווא במחוז דרעא בדרום סוריה בו זמנית עם הגיחות של מטוסי חיל האוויר. שריפה פרצה במקום https://t.co/WClJttPdpz",
+   "source_name": "roi kais • روعي كايس • רועי קייס",
+   "source_type": "x",
+   "published_at": "2027-01-01T21:19:16+00:00",
+   "url": "https://x.com/kaisos1987/status/2139109225229951188",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139109200814866432/img/NPfJ-O8I5iSNVER0.jpg",
+   "video_duration": "0:10",
+   "is_video": true,
+   "language": "iw",
+   "category": "conflict",
+   "category_label_fa": "جنگ و تقابل ایران و اسرائیل",
+   "category_label_he": "מלחמה ותקיפות",
+   "priority": "high",
+   "priority_label_fa": "🟠 بسیار مهم",
+   "priority_score": 4,
+   "matched_keywords": [
+    "סוריה",
+    "פיצוץ"
+   ],
+   "author_handle": "kaisos1987",
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T21:28:25+00:00",
+   "dup_count": 1,
+   "dup_sources": [
+    "Shai Levy (שי לוי)"
+   ],
+   "note_fa": "همزمانی پرواز جنگنده‌ها با انفجار در جنوب سوریه نشان‌دهنده احتمال حمله هوایی اسرائیل به مواضعی در درعا است. · پوشش هم‌زمان در 1 منبع دیگر",
+   "title_fa": "منابع سوری از وقوع یک انفجار مهیب در منطقه شهرک نوی واقع در استان درعا در جنوب سوریه، همزمان با پرواز جنگنده‌های نیروی هوایی اسرائیل و وقوع آتش‌سوزی در محل خبر دادند.",
+   "summary_fa": "منابع سوری از وقوع یک انفجار مهیب در منطقه شهرک نوی واقع در استان درعا در جنوب سوریه، همزمان با پرواز جنگنده‌های نیروی هوایی اسرائیل و وقوع آتش‌سوزی در محل خبر دادند.",
+   "translation_source": "gemini",
+   "claim_status_fa": "گزارش رسانه‌ای",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "roi kais • روعي كايس • רועי קייס",
+   "published_at_tehran": "2027-01-02T00:49:16+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۲ ۰۰:۴۹",
+   "priority_rank": 3,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "CORE",
+   "editorial_group_label_fa": "توان نظامی و تجربهٔ عینی تهدید",
+   "core_family": "E",
+   "core_family_label_fa": "توان نظامی و تجربهٔ عینی تهدید",
+   "narrative_angle": "contrast",
+   "narrative_angle_label_fa": "تضاد",
+   "final_score": 26,
+   "semantic_score": 40,
+   "lexical_score": 10,
+   "ref_match_score": 0,
+   "ref_id": 0,
+   "ref_title_fa": "",
+   "ref_diff_fa": "",
+   "rubric": [
+    5,
+    5,
+    2,
+    3,
+    4,
+    8,
+    3,
+    5,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 0,
+    "narrative_pts": 0,
+    "length_pts": 10,
+    "digit_pts": 0,
+    "packs_hit": [],
+    "word_count": 50
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "REVIEW",
+   "editorial_status": "REVIEW",
+   "editorial_status_label_fa": "بازبینی سردبیر",
+   "confidence": "medium",
+   "confidence_label_fa": "متوسط",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_e24bba0646904c59",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": false,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. تناسب تحریریه‌ای زیر حد نصاب است. امتیاز نهایی زیر آستانهٔ ارسال است.",
+   "attribution_fa": "سطح انتساب: «roi kais • روعي كايس • רועי קייס» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «roi kais • روعي كايس • רועי קייס» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «roi kais • روعي كايس • רועי קייס» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "fit_ge_10",
+    "quotable_ge_6",
+    "semantic_ge_53"
+   ],
+   "ref_detail": {},
+   "duplicate_of": null
+  },
+  {
+   "id": "x_697aefa491247536",
+   "title": "אתמול עוכב יעקב מצלאווי בגלל שסנט באשה מסוג מפגרת עם תסרוקת מוזרה",
+   "summary": "אתמול עוכב יעקב מצלאווי בגלל שסנט באשה מסוג מפגרת עם תסרוקת מוזרה ספטמבר 25 נעצרת יולנדה יבור הבכלל לא פסיכית בחשד להסתה לאלימות נגד נתניהו דצמבר 25 הוגשה הצהרת תובע שבדרך כלל לוקח שבועיים גג מרגע ההצהרה עד הגשת כתב האישום בפועל 16 אוגוסט הליכוד פונה לגלי הזונה ושואל אותה https://t.co/bckevP9BGw",
+   "source_name": "Alex the autistic incel",
+   "source_type": "x",
+   "published_at": "2027-01-01T21:19:15+00:00",
+   "url": "https://x.com/ARotmensh/status/2139109221883081195",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139108989430304768/img/do9zJdXOMiOLHmgR.jpg",
+   "video_duration": "6:27",
+   "is_video": true,
+   "language": "iw",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "category_label_he": "משבר פנימי בישראל",
+   "priority": "high",
+   "priority_label_fa": "🟠 بسیار مهم",
+   "priority_score": 4,
+   "matched_keywords": [
+    "נתניהו"
+   ],
+   "author_handle": "ARotmensh",
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T21:28:25+00:00",
+   "title_fa": "تنش‌ها و حواشی بازداشت‌های مرتبط با پرونده‌های تحریک به خشونت علیه نتانیاهو",
+   "summary_fa": "پست انتقادی در شبکه‌های اجتماعی به ماجرای بازداشت یعقوب متسلاوی، بازداشت یولاندا یفور به اتهام تحریک به خشونت علیه نتانیاهو و روند کند صدور کیفرخواست از سوی دادستانی اشاره دارد.",
+   "translation_source": "gemini",
+   "note_fa": "این مطلب بیانگر تشدید دوقطبی و انتقادات طرفداران جناح راست اسرائیل به عملکرد دستگاه قضایی است.",
+   "claim_status_fa": "اظهارنظر شخصی",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "Alex the autistic incel",
+   "published_at_tehran": "2027-01-02T00:49:15+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۲ ۰۰:۴۹",
+   "priority_rank": 3,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "CORE",
+   "editorial_group_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
+   "core_family": "D",
+   "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
+   "narrative_angle": "contrast",
+   "narrative_angle_label_fa": "تضاد",
+   "final_score": 39,
+   "semantic_score": 51,
+   "lexical_score": 55,
+   "ref_match_score": 0,
+   "ref_id": 0,
+   "ref_title_fa": "",
+   "ref_diff_fa": "",
+   "rubric": [
+    13,
+    8,
+    1,
+    6,
+    4,
+    5,
+    4,
+    5,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 20,
+    "narrative_pts": 15,
+    "length_pts": 10,
+    "digit_pts": 10,
+    "packs_hit": [
+     "politics_leadership"
+    ],
+    "word_count": 62
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "REVIEW",
+   "editorial_status": "REVIEW",
+   "editorial_status_label_fa": "بازبینی سردبیر",
+   "confidence": "low",
+   "confidence_label_fa": "کم",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_3d565a6f70b945c9",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": true,
+   "high_risk_unverified": true,
+   "caution_fa": "موضوع پرخطر با منبع مبهم/تأییدنشده است؛ پیش از انتشار به بازبینی سردبیر نیاز دارد. برچسب احتیاط: ادعای محتمل/تأییدنشده (לכאורה/شنیده)؛ شاهد مستقل ندارد و نباید قطعی نقل شود. فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است.",
+   "attribution_fa": "سطح انتساب: «Alex the autistic incel» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+   "event_status_fa": "سطح رخداد: ادعای تأییدنشده و محتمل است؛ شاهد مستقل، سند یا تأیید بیرونی در دسترس نیست.",
+   "two_level_note_fa": "سطح انتساب: «Alex the autistic incel» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است. | سطح رخداد: ادعای تأییدنشده و محتمل است؛ شاهد مستقل، سند یا تأیید بیرونی در دسترس نیست.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «Alex the autistic incel» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+    "event_status_fa": "سطح رخداد: ادعای تأییدنشده و محتمل است؛ شاهد مستقل، سند یا تأیید بیرونی در دسترس نیست."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "quotable_ge_6",
+    "semantic_ge_53"
+   ],
+   "ref_detail": {},
+   "duplicate_of": null
+  },
+  {
+   "id": "x_7a1768a0ae1b2bd5",
+   "title": "\"עכשיו אתם רוצים להציג אותנו כתומכי טרור?\" באוקטובר 2021, במליאת הכנסת ששודרה בערוץ כנסת (@Knesset99), הטיח יו\"ר רע\"מ מנסור עבאס (@mnsorabbas) בשר החינוך לשעבר יואב קיש (@YoavKisch) וביו\"ר האופוזיציה ויו\"ר הליכוד בנימין נתניהו (@netanyahu)…",
+   "summary": "\"עכשיו אתם רוצים להציג אותנו כתומכי טרור?\" באוקטובר 2021, במליאת הכנסת ששודרה בערוץ כנסת (@Knesset99), הטיח יו\"ר רע\"מ מנסור עבאס (@mnsorabbas) בשר החינוך לשעבר יואב קיש (@YoavKisch) וביו\"ר האופוזיציה ויו\"ר הליכוד בנימין נתניהו (@netanyahu) את מה שקרה בבלפור: \"את הנאום שקרא אותו https://t.co/F8AMdLBtAN",
+   "source_name": "ביבי השקרן",
+   "source_type": "x",
+   "published_at": "2027-01-01T21:17:47+00:00",
+   "url": "https://x.com/Bibi_the_Liar/status/2139108852767269184",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139108658633969664/img/6oiTqZLOmmrPbu_o.jpg",
+   "video_duration": "0:40",
+   "is_video": true,
+   "language": "iw",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "category_label_he": "משבר פנימי בישראל",
+   "priority": "high",
+   "priority_label_fa": "🟠 بسیار مهم",
+   "priority_score": 4,
+   "matched_keywords": [
+    "נתניהו",
+    "אופוזיציה",
+    "כנסת"
+   ],
+   "author_handle": "Bibi_the_Liar",
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T21:28:25+00:00",
+   "title_fa": "منصور عباس به کیش و نتانیاهو: «حالا می‌خواهید ما را حامی تروریسم جلوه دهید؟»",
+   "summary_fa": "در بازنشر ویدئویی از کنست مربوط به اکتبر ۲۰۲۱، منصور عباس رهبر فهرست متحد عربی با انتقاد شدید از یوآو کیش و بنیامین نتانیاهو، تلاش آن‌ها برای تروریست خواندن حزبش پس از مذاکرات پیشین را زیر سوال برد.",
+   "translation_source": "gemini",
+   "note_fa": "این اظهارات به اختلافات سیاسی داخلی اسرائیل و تناقضات رفتاری احزاب راست‌گرا با احزاب عربی اشاره دارد.",
+   "claim_status_fa": "گزارش رسانه‌ای",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "ביבי השקרן",
+   "published_at_tehran": "2027-01-02T00:47:47+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۲ ۰۰:۴۷",
+   "priority_rank": 3,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "CORE",
+   "editorial_group_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
+   "core_family": "D",
+   "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
+   "narrative_angle": "qa",
+   "narrative_angle_label_fa": "پرسش‌وپاسخ",
+   "final_score": 55,
+   "semantic_score": 61,
+   "lexical_score": 40,
+   "ref_match_score": 12,
+   "ref_id": 14,
+   "ref_title_fa": "شعار علیه نخست‌وزیر در رادیو",
+   "ref_diff_fa": "تفاوت کلیدی با نمونهٔ 14 («شعار علیه نخست‌وزیر در رادیو»): شاهد این مورد متن پست است، در حالی که نمونهٔ مرجع با شاهد صوت/ضبط ساخته شده؛ شباهت بیشتر ساختاری/موضوعی است نه شاهدی.",
+   "rubric": [
+    13,
+    11,
+    5,
+    5,
+    1,
+    9,
+    7,
+    5,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 20,
+    "narrative_pts": 0,
+    "length_pts": 10,
+    "digit_pts": 10,
+    "packs_hit": [
+     "politics_leadership"
+    ],
+    "word_count": 76
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "SCREENED",
+   "editorial_status": "ACTIVE",
+   "editorial_status_label_fa": "منتخب/فعال",
+   "confidence": "low",
+   "confidence_label_fa": "کم",
+   "urgency": "medium",
+   "urgency_label_fa": "مهم",
+   "claim_id": "clm_46e975978ff32180",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": true,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. حساب در بانک ۱۶۳ حساب تأییدشدهٔ ایکس نیست؛ اعتبار حساب مستقل تأیید نشده است.",
+   "attribution_fa": "سطح انتساب: «ביבי השקרן» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «ביבי השקרן» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «ביבי השקרן» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [],
+   "ref_detail": {
+    "topic_score": 10,
+    "structure_score": 0,
+    "evidence_score": 2,
+    "topic_hits": [
+     "אופוזיציה",
+     "כנסת",
+     "נתניהו",
+     "שר"
+    ],
+    "structure_hits": []
+   },
+   "duplicate_of": null
+  },
+  {
+   "id": "x_ac9195d22d7f8d33",
+   "title": "דרעא בדרום סוריה https://t.co/kVvnCDmZ4N",
+   "summary": "דרעא בדרום סוריה https://t.co/kVvnCDmZ4N",
+   "source_name": "🟢or keren",
+   "source_type": "x",
+   "published_at": "2027-01-01T21:16:18+00:00",
+   "url": "https://x.com/Wq0oQJmUSfZunt5/status/2139108479696884056",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139108456145518593/img/4QaG3xob3UNwUIrJ.jpg",
+   "video_duration": "0:20",
+   "is_video": true,
+   "language": "iw",
+   "category": "resistance",
+   "category_label_fa": "محور مقاومت و جبهه‌های منطقه‌ای",
+   "category_label_he": "ציר ההתנגדות והזירות",
+   "priority": "high",
+   "priority_label_fa": "🟠 بسیار مهم",
+   "priority_score": 4,
+   "matched_keywords": [
+    "סוריה"
+   ],
+   "author_handle": "Wq0oQJmUSfZunt5",
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T21:28:25+00:00",
+   "title_fa": "گزارش‌های تصویری منتشرشده تحولات و وضعیت میدانی در درعا واقع در جنوب سوریه را نشان می‌دهد.",
+   "summary_fa": "گزارش‌های تصویری منتشرشده تحولات و وضعیت میدانی در درعا واقع در جنوب سوریه را نشان می‌دهد.",
+   "translation_source": "gemini",
+   "note_fa": "این خبر به ثبت وضعیت میدانی در منطقه حساس جنوب سوریه مربوط می‌شود.",
+   "claim_status_fa": "گزارش رسانه‌ای",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "🟢or keren",
+   "published_at_tehran": "2027-01-02T00:46:18+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۲ ۰۰:۴۶",
+   "priority_rank": 3,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "EXPLORE",
+   "editorial_group_label_fa": "اکتشافی (EXPLORE)",
+   "core_family": null,
+   "core_family_label_fa": "",
+   "narrative_angle": "contrast",
+   "narrative_angle_label_fa": "تضاد",
+   "final_score": 17,
+   "semantic_score": 28,
+   "lexical_score": 0,
+   "ref_match_score": 0,
+   "ref_id": 0,
+   "ref_title_fa": "",
+   "ref_diff_fa": "",
+   "rubric": [
+    5,
+    5,
+    2,
+    1,
+    1,
+    5,
+    3,
+    1,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 0,
+    "narrative_pts": 0,
+    "length_pts": 0,
+    "digit_pts": 0,
+    "packs_hit": [],
+    "word_count": 6
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "ARCHIVE",
+   "editorial_status": "ARCHIVE",
+   "editorial_status_label_fa": "آرشیو (ارزش تحریریه‌ای پایین)",
+   "confidence": "low",
+   "confidence_label_fa": "کم",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_a2cf65c5ea7fb2c6",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": true,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. حساب در بانک ۱۶۳ حساب تأییدشدهٔ ایکس نیست؛ اعتبار حساب مستقل تأیید نشده است. تناسب تحریریه‌ای زیر حد نصاب است.",
+   "attribution_fa": "سطح انتساب: «🟢or keren» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «🟢or keren» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «🟢or keren» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "fit_ge_10",
+    "quotable_ge_6",
+    "standalone_ge_3",
+    "semantic_ge_53"
+   ],
+   "ref_detail": {},
+   "duplicate_of": null
+  },
+  {
    "id": "x_e1ea107c37a542e8",
    "title": "תיעוד: להק מסוקים חולף בשמי סוריה",
    "summary": "תיעוד: להק מסוקים חולף בשמי סוריה @guy_telaviv https://t.co/um6NZRSDOn",
@@ -60,6 +649,7 @@
     "סוריה",
     "תיעוד"
    ],
+   "author_handle": "kann_news",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T21:10:45+00:00",
    "title_fa": "تصاویر منتشرشده عبور دسته‌ای از بالگردها را از آسمان سوریه به تصویر کشیده‌اند.",
@@ -174,6 +764,7 @@
     "עיראק",
     "צפו"
    ],
+   "author_handle": "kann_news",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T21:10:45+00:00",
    "title_fa": "گزارش‌های خبری از عراق حاکی از مشاهده و پرواز جنگنده‌های آمریکایی در حریم هوایی شهر اربیل در اقلیم کردستان است.",
@@ -289,6 +880,7 @@
     "עיראק",
     "סוריה"
    ],
+   "author_handle": "Saher_News_24_7",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T21:10:45+00:00",
    "title_fa": "گزارش‌های عربی از پروازها در اردن، سوریه و کردستان عراق",
@@ -405,6 +997,7 @@
     "צבא",
     "צהל"
    ],
+   "author_handle": "presamiga",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T21:10:45+00:00",
    "title_fa": "ارتش اسرائیل اعلام کرد امروز طی حملات هوایی به چند منطقه در نوار غزه، نیروهایی از حماس و جهاد اسلامی فلسطین را که برای بازسازی توانمندی‌های نظامی تلاش می‌کردند، هدف قرار داده و ترور کرده است.",
@@ -529,6 +1122,7 @@
    "matched_keywords": [
     "נתניהו"
    ],
+   "author_handle": "sageeb",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T21:10:45+00:00",
    "title_fa": "مردخای داوید در اظهاراتی منسوب به تنش‌های سیاسی داخلی اسرائیل، به حضور حامیان نتانیاهو در خیابان‌ها به درخواست وی واکنش نشان داد.",
@@ -780,6 +1374,7 @@
     "נתניהו",
     "הפגנות"
    ],
+   "author_handle": "keshetnili",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T21:10:45+00:00",
    "title_fa": "انتقاد شدید از نحوه پوشش رسانه‌ای تظاهرات راست‌گرایان در اسرائیل",
@@ -895,6 +1490,7 @@
     "דרום לבנון",
     "לבנון"
    ],
+   "author_handle": "Shmueli_Sigal",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T20:29:44+00:00",
    "title_fa": "به یاد یا دماری، دست در غرش هاری در جنوب لبنان در 26/8/3 افتاد.",
@@ -1008,6 +1604,7 @@
     "סוריה",
     "צפו"
    ],
+   "author_handle": "Wq0oQJmUSfZunt5",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T20:29:44+00:00",
    "title_fa": "اعراب گزارش می دهند که جت های هایا در منطقه قنیطره و درعا در جنوب سوریه مشاهده شده است.",
@@ -1119,6 +1716,7 @@
    "priority_label_fa": "⚪ تکمیلی",
    "priority_score": 0,
    "matched_keywords": [],
+   "author_handle": "newsisrael13",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T20:29:44+00:00",
    "title_fa": "دانیل زیلبرشتاین، خبرنگار نیوز 13 که در تظاهرات جناح راست مورد حمله قرار گرفت، درخواست غیرعادی همسرش را بازگو می کند: \"دیگر بیرون نرو، می ترسم لبخند بزنم.\"",
@@ -1243,6 +1841,7 @@
     "דרום לבנון",
     "לבנון"
    ],
+   "author_handle": "presamiga",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T20:29:44+00:00",
    "title_fa": "لبنان: یک پهپاد انفجاری زیرساخت‌های ارتباطی/رصدی را بر روی پشت بام (این سومین خانه است) در روستاهای شوکین و مدون در جنوب لبنان نابود کرد...",
@@ -1366,6 +1965,7 @@
    "matched_keywords": [
     "קואליציה"
    ],
+   "author_handle": "newsisrael13",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T20:29:44+00:00",
    "title_fa": "اعضای یک ائتلاف، از جمله MKs از یهودیت تورات، مخالف قانون شهرک سازی هستند: \"ما با اصلاحات کشاورزی مبارزه خواهیم کرد\".",
@@ -1490,6 +2090,7 @@
     "איראני",
     "טיל"
    ],
+   "author_handle": "kann_news",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T20:29:44+00:00",
    "title_fa": "«آن‌ها با من طوری رفتار می‌کنند که انگار می‌خواهم پول را از دولت خارج کنم»: شراگا زیگر، که خانه‌اش هنوز ویران شده و توسط موشک ایرانی بازسازی نشده است، ادعا می‌کند که دولت کمک‌هایش را متوقف کرده است. به گفته وی، به وی اطلاع داده شده که غرامتی که دریافت خواهد کرد تنها به 49 هزار مثقال محدود شده است",
@@ -1613,6 +2214,7 @@
     "ישראל",
     "ממשלה"
    ],
+   "author_handle": "liorharari100",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T20:29:44+00:00",
    "title_fa": "بنیامین نتانیاهو، رهبر مخالفان و نخست وزیر بعدی: من برای اسرائیل ابدی کار کردم. پیشنهاد خود را به آیزنکوت قبل از تشکیل یک دولت چپگرا از دروغگویان ضدصهیونیستی که همه ما به دلیل آن در یک کابوس دائمی هستیم به اختصار توضیح می دهد.",
@@ -1739,6 +2341,7 @@
     "ישראל",
     "ממשלה"
    ],
+   "author_handle": "MoranT555",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T20:29:44+00:00",
    "title_fa": "تو رئیس جمهور من نیستی اسماعیلی!",
@@ -1860,6 +2463,7 @@
    "matched_keywords": [
     "נתניהו"
    ],
+   "author_handle": "yuval_ganor",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T19:37:31+00:00",
    "title_fa": "تحریک نتانیاهو چگونه عمل می کند؟",
@@ -1981,6 +2585,7 @@
    "matched_keywords": [
     "נתניהו"
    ],
+   "author_handle": "abuuyair",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T19:37:31+00:00",
    "title_fa": "🩷",
@@ -2103,6 +2708,7 @@
     "שבכ",
     "משטרה"
    ],
+   "author_handle": "i24NEWS_HE",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T19:37:31+00:00",
    "title_fa": "افشای i24NEWS: سند آماده سازی پلیس برای اعتراضات - مسدود کردن مسیرهای تردد، همکاری با شین بت در موارد اصطکاک، و حتی نجات مقامات منتخب از جمعیت |",
@@ -2223,6 +2829,7 @@
     "חמאס",
     "נתניהו"
    ],
+   "author_handle": "citizen_no_6",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T19:37:31+00:00",
    "title_fa": "برادر داغدیده نتانیاهو با علم به اینکه پول به دست تروریسم می رود، حماس را تامین مالی کرد ♂️ 🤷",
@@ -2337,6 +2944,7 @@
    "matched_keywords": [
     "איראן"
    ],
+   "author_handle": "N12News",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T19:37:31+00:00",
    "title_fa": "مقصد اصلی ایران کوه مشوش است",
@@ -2459,6 +3067,7 @@
    "matched_keywords": [
     "משטרה"
    ],
+   "author_handle": "i24NEWS_HE",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T19:37:31+00:00",
    "title_fa": "سرهنگ رونان کوهن: \"اگر پلیس در آیالون رفتاری را داشت که در تظاهرات کاپلان رفتار کرد - خشونتی وجود نداشت، آنها اجازه فرود به آیالون را می‌دهند و جلوی آن را می‌گیرند - و به یک منطقه نابودی تبدیل می‌شد.\"",
@@ -2581,6 +3190,7 @@
    "priority_label_fa": "⚪ تکمیلی",
    "priority_score": 0,
    "matched_keywords": [],
+   "author_handle": "i24NEWS_HE",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T19:37:31+00:00",
    "title_fa": "اخبار نژادپرستانه: دولت ستمگر دست راستی - راست گراها پست تر دیده می شوند، چپ ها برترند - این آپارتاید است | جبهه جنوبی",
@@ -2695,6 +3305,7 @@
    "matched_keywords": [
     "משטרה"
    ],
+   "author_handle": "i24NEWS_HE",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T19:37:31+00:00",
    "title_fa": "تظاهرات جناح راست در موچاش: پلیس از نارنجک های شوکر جدید استفاده خواهد کرد که برای کاهش خطر طراحی شده اند |",
@@ -2808,6 +3419,7 @@
    "matched_keywords": [
     "שבכ"
    ],
+   "author_handle": "i24NEWS_HE",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T19:37:31+00:00",
    "title_fa": "یارون حامیاس، ارشد سابق شین بت: \"سربازان غزه مجبور شدند با یک دشمن ظالم مقابله کنند و راه حلی خلاقانه و کاملا قانونی پیدا کردند - و به جای حمایت 100٪ از آنها، ما در مورد اینکه آیا تحقیق درباره ماگادیم درست است یا خیر\" بحث می کنیم.",
@@ -2907,6 +3519,126 @@
    "duplicate_of": null
   },
   {
+   "id": "x_f8cc86659eaba940",
+   "title": "אל\"מ במיל' רונן כהן על חקירת המג\"דים: \"כשאין מנהיגות ואין פיקוד, זורקים את המפקדים לשיניים של המשטרה הצבאית והפרקליטות\"",
+   "summary": "אל\"מ במיל' רונן כהן על חקירת המג\"דים: \"כשאין מנהיגות ואין פיקוד, זורקים את המפקדים לשיניים של המשטרה הצבאית והפרקליטות\" #קבינטשישי עם @NavehDromi https://t.co/BgWJJy7rdr",
+   "source_name": "i24NEWS",
+   "source_type": "x",
+   "published_at": "2027-01-01T18:45:26+00:00",
+   "url": "https://x.com/i24NEWS_HE/status/2139070512932556934",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139070279565373440/img/-H8C9Q61xuuLSAJp.jpg",
+   "video_duration": "0:40",
+   "is_video": true,
+   "language": "iw",
+   "category": "internal",
+   "category_label_fa": "بحران‌ها و اختلافات داخلی اسرائیل",
+   "category_label_he": "משבר פנימי בישראל",
+   "priority": "supplemental",
+   "priority_label_fa": "⚪ تکمیلی",
+   "priority_score": 0,
+   "matched_keywords": [
+    "משטרה",
+    "צבא"
+   ],
+   "author_handle": "i24NEWS_HE",
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T21:28:25+00:00",
+   "filter_source": "ai_rescue",
+   "ai_rescue_axis": "internal",
+   "ai_rescue_reason_fa": "انتقاد از نحوه برخورد قضایی با فرماندهان ارتش و بحران مدیریت نظامی اسرائیل.",
+   "ai_rescue_confidence": 0.9,
+   "ai_rescue_cache_source": "fresh",
+   "title_fa": "سرهنگ ذخیره رونن کوهن درباره بازجویی از فرماندهان گردان: «در نبود رهبری، فرماندهان را قربانی پلیس نظامی می‌کنند»",
+   "summary_fa": "سرهنگ ذخیره رونن کوهن در مصاحبه با i24NEWS با انتقاد از بازجویی فرماندهان ارتش اسرائیل اعلام کرد که در غیاب رهبری قاطع، فرماندهان جلوی پلیس نظامی و دادستانی تنها رها می‌شوند.",
+   "translation_source": "gemini",
+   "note_fa": "انتقاد مستقیم از فرماندهی ارشد ارتش اسرائیل در مواجهه با تحقیقات قضایی از افسران میدانی.",
+   "claim_status_fa": "مصاحبه",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "i24NEWS",
+   "published_at_tehran": "2027-01-01T22:15:26+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۱ ۲۲:۱۵",
+   "priority_rank": 1,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "CORE",
+   "editorial_group_label_fa": "اعتراض، شکاف اجتماعی و پلیس",
+   "core_family": "C",
+   "core_family_label_fa": "اعتراض، شکاف اجتماعی و پلیس",
+   "narrative_angle": "contrast",
+   "narrative_angle_label_fa": "تضاد",
+   "final_score": 22,
+   "semantic_score": 34,
+   "lexical_score": 10,
+   "ref_match_score": 0,
+   "ref_id": 0,
+   "ref_title_fa": "",
+   "ref_diff_fa": "",
+   "rubric": [
+    5,
+    2,
+    3,
+    3,
+    1,
+    5,
+    5,
+    5,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 0,
+    "narrative_pts": 0,
+    "length_pts": 10,
+    "digit_pts": 0,
+    "packs_hit": [],
+    "word_count": 41
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "ARCHIVE",
+   "editorial_status": "ARCHIVE",
+   "editorial_status_label_fa": "آرشیو (ارزش تحریریه‌ای پایین)",
+   "confidence": "medium",
+   "confidence_label_fa": "متوسط",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_f9cc7ce08ffd13d1",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": false,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. تناسب تحریریه‌ای زیر حد نصاب است. امتیاز نهایی زیر آستانهٔ ارسال است.",
+   "attribution_fa": "سطح انتساب: «i24NEWS» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «i24NEWS» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «i24NEWS» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "fit_ge_10",
+    "quotable_ge_6",
+    "semantic_ge_53"
+   ],
+   "ref_detail": {},
+   "duplicate_of": null
+  },
+  {
    "id": "x_b60f10c7579338ba",
    "title": "מחמוד מאבו גוש מדייק באופן כירורגי את אינתיפאדת נתניהו.",
    "summary": "מחמוד מאבו גוש מדייק באופן כירורגי את אינתיפאדת נתניהו. מקור: חדשות 12. https://t.co/dULUSml8Av",
@@ -2927,6 +3659,7 @@
    "matched_keywords": [
     "נתניהו"
    ],
+   "author_handle": "Guitaryahu",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T19:37:31+00:00",
    "title_fa": "محمود مابو قوش از نظر جراحی در مورد انتفاضه نتانیاهو دقیق است.",
@@ -3041,6 +3774,7 @@
    "matched_keywords": [
     "תקיפה"
    ],
+   "author_handle": "SuleimanMas1",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T19:37:31+00:00",
    "title_fa": "اگر تمام متغیرهای آخر را در یک معادله قرار دهید، نتیجه این است که ترامپ خیلی زود در مورد حمله تصمیم می گیرد.",
@@ -3167,6 +3901,7 @@
     "מילואים",
     "צהל"
    ],
+   "author_handle": "i24NEWS_HE",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T18:41:37+00:00",
    "title_fa": "ادعای مخالفت ۷۰ درصدی فرماندهان ذخیره میدانی با عقب‌نشینی ارتش اسرائیل از جبهه‌های عملیاتی",
@@ -3289,6 +4024,7 @@
     "הפגנות",
     "ישראל"
    ],
+   "author_handle": "RedRevDanny",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T18:41:37+00:00",
    "title_fa": "انتقاد شدید از هواداران نتانیاهو و بن‌گویر در پی اقدامات غیرقانونی در تظاهرات نتانیا",
@@ -3412,6 +4148,7 @@
    "matched_keywords": [
     "איזנקוט"
    ],
+   "author_handle": "i24NEWS_HE",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T18:41:37+00:00",
    "title_fa": "سرهنگ دوم رونن کوهن: راهبرد آیزنکوت همیشه «مهار در سکوت» بوده است",
@@ -3535,6 +4272,7 @@
     "איראני",
     "תקיפה"
    ],
+   "author_handle": "newsisrael13",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T18:41:37+00:00",
    "title_fa": "شبکه ۱۳ تلویزیون اسرائیل گزارش داد که ایران پیامی به ایالات متحده ارسال کرده مبنی بر اینکه در صورت عدم اقدام نظامی علیه آن، حمله‌ای انجام نخواهد داد، همزمان با اینکه شواهد میدانی از احتمال وقوع درگیری نظامی حکایت دارد.",
@@ -3658,6 +4396,7 @@
    "matched_keywords": [
     "איזנקוט"
    ],
+   "author_handle": "TanniIDF0700",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T18:41:37+00:00",
    "dup_count": 1,
@@ -3775,6 +4514,7 @@
    "matched_keywords": [
     "נתניהו"
    ],
+   "author_handle": "yuval_ganor",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T18:41:37+00:00",
    "title_fa": "انتشار ویدیوی مخفی از پیوند تحریکات نتانیاهو با خشونت‌های خیابانی",
@@ -3879,6 +4619,136 @@
    "duplicate_of": null
   },
   {
+   "id": "x_fe22d6d9007bff7a",
+   "title": "גורמים ביטחוניים: אין לנו אפשרות לתקוף לבד, אין לנו שום שיקול דעת. ההחלטה של ישראל תלויה באמריקנים - וטראמפ טרם החליט | הדיווח של @ela1949",
+   "summary": "גורמים ביטחוניים: אין לנו אפשרות לתקוף לבד, אין לנו שום שיקול דעת. ההחלטה של ישראל תלויה באמריקנים - וטראמפ טרם החליט | הדיווח של @ela1949 #חדשותשישי עם @MoavVardi https://t.co/2A5zmFYMjS",
+   "source_name": "כאן חדשות",
+   "source_type": "x",
+   "published_at": "2027-01-01T18:31:12+00:00",
+   "url": "https://x.com/kann_news/status/2139066928488415685",
+   "thumbnail_url": "https://pbs.twimg.com/media/Ha99zDeWcAAepGk.jpg",
+   "video_duration": "1:34",
+   "is_video": true,
+   "language": "iw",
+   "category": "conflict",
+   "category_label_fa": "جنگ و تقابل ایران و اسرائیل",
+   "category_label_he": "מלחמה ותקיפות",
+   "priority": "supplemental",
+   "priority_label_fa": "⚪ تکمیلی",
+   "priority_score": 0,
+   "matched_keywords": [
+    "ישראל"
+   ],
+   "author_handle": "kann_news",
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T21:28:25+00:00",
+   "filter_source": "ai_rescue",
+   "ai_rescue_axis": "conflict",
+   "ai_rescue_reason_fa": "گزارش منابع امنیتی اسرائیل درباره وابستگی حمله نظامی به تصمیم آمریکا و ترامپ.",
+   "ai_rescue_confidence": 0.95,
+   "ai_rescue_cache_source": "fresh",
+   "title_fa": "منابع امنیتی اسرائیل: امکان حمله مستقل را نداریم و تصمیم نهایی کاملاً وابسته به آمریکا و ترامپ است",
+   "summary_fa": "منابع امنیتی به شبکه کان ۱۱ اعلام کردند که اسرائیل امکان اقدام نظامی مستقل را ندارد، هیچ اختیاری برای عمل انفرادی نداشته و هرگونه تصمیم به نظر ایالات متحده و تصمیم شخص ترامپ بستگی دارد.",
+   "translation_source": "gemini",
+   "note_fa": "این گزارش بر وابستگی ساختاری و استراتژیک اسرائیل به تایید و حمایت آمریکا در اقدامات بزرگ نظامی تاکید می‌کند.",
+   "claim_status_fa": "گزارش اختصاصی",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "כאן חדשות",
+   "published_at_tehran": "2027-01-01T22:01:12+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۱ ۲۲:۰۱",
+   "priority_rank": 1,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "CORE",
+   "editorial_group_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
+   "core_family": "A",
+   "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
+   "narrative_angle": "contrast",
+   "narrative_angle_label_fa": "تضاد",
+   "final_score": 50,
+   "semantic_score": 46,
+   "lexical_score": 40,
+   "ref_match_score": 16,
+   "ref_id": 30,
+   "ref_title_fa": "تردید در تصمیم‌گیری ترامپ",
+   "ref_diff_fa": "تفاوت کلیدی با نمونهٔ 30 («تردید در تصمیم‌گیری ترامپ»): جنس شاهد یکی است (متن پست) اما زاویهٔ این مورد «تضاد» و موضوع آن متفاوت با نمونهٔ مرجع است.",
+   "rubric": [
+    13,
+    2,
+    4,
+    6,
+    1,
+    5,
+    5,
+    5,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 20,
+    "narrative_pts": 0,
+    "length_pts": 10,
+    "digit_pts": 10,
+    "packs_hit": [
+     "iran_confrontation"
+    ],
+    "word_count": 49
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "REVIEW",
+   "editorial_status": "REVIEW",
+   "editorial_status_label_fa": "بازبینی سردبیر",
+   "confidence": "medium",
+   "confidence_label_fa": "متوسط",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_6da0e8b7f857b8cf",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": false,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است.",
+   "attribution_fa": "سطح انتساب: «כאן חדשות» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «כאן חדשות» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «כאן חדשות» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "quotable_ge_6",
+    "semantic_ge_53"
+   ],
+   "ref_detail": {
+    "topic_score": 4,
+    "structure_score": 7,
+    "evidence_score": 5,
+    "topic_hits": [
+     "טראמפ"
+    ],
+    "structure_hits": [
+     "החלטה"
+    ]
+   },
+   "duplicate_of": null
+  },
+  {
    "id": "x_fcb61f84207d0127",
    "title": "\"כשהממשלה הזאת פועלת כמו שצריך - תגידו, גם כשהיא פועלת בצורה שערורייתית עם חוק ההשתמטות\" | @YehoshuaYosi",
    "summary": "\"כשהממשלה הזאת פועלת כמו שצריך - תגידו, גם כשהיא פועלת בצורה שערורייתית עם חוק ההשתמטות\" | @YehoshuaYosi #קבינטשישי עם @NavehDromi https://t.co/WLDTB8E5Un",
@@ -3899,6 +4769,7 @@
    "matched_keywords": [
     "ממשלה"
    ],
+   "author_handle": "i24NEWS_HE",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T18:41:37+00:00",
    "title_fa": "تاکید بر لزوم ارزیابی منصفانه دولت در کنار انتقاد از قانون معافیت سربازی حریدی‌ها",
@@ -4021,6 +4892,7 @@
    "matched_keywords": [
     "חמאס"
    ],
+   "author_handle": "New_Dichotomy",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T18:41:37+00:00",
    "title_fa": "انتقاد دانی الگرت از سیاست‌های بلندمدت تقویت حماس توسط دولت اسرائیل",
@@ -4142,6 +5014,7 @@
     "נתניהו",
     "אופוזיציה"
    ],
+   "author_handle": "Bibi_the_Liar",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T18:41:37+00:00",
    "title_fa": "تنش کلامی و حملات تند به یک مادر داغدار در جریان درگیری‌های سیاسی اسرائیل",
@@ -5017,6 +5890,7 @@
     "תקיפה",
     "צהל"
    ],
+   "author_handle": "i24NEWS_HE",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T18:41:37+00:00",
    "title_fa": "برآورد ارتش اسرائیل: حمله به ایران جبهه‌ای جدید با حزب‌الله خواهد گشود",
@@ -5366,6 +6240,7 @@
     "תקיפה",
     "ביטחון"
    ],
+   "author_handle": "EranEBistritzer",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T17:58:59+00:00",
    "title_fa": "«مردم اهمیت آن را درک نمی‌کنند»: ارزیابی تهدید زیردریایی‌های تهاجمی مصر در دریای مدیترانه",
@@ -5613,6 +6488,7 @@
     "צבא",
     "צהל"
    ],
+   "author_handle": "idfonline",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T17:58:59+00:00",
    "dup_count": 1,
@@ -5983,7 +6859,7 @@
    "title_fa": "راستی‌آزمایی ادعاهای مطرح‌شده در کانال ۱۴؛ بخش چهارم: نمونه‌های ۲۵ تا ۳۲",
    "summary_fa": "پاسخ به ادعای ایال بسارگلیک در کانال ۱۴ درباره کمیته تحقیق و دوران ریاست آیزنکوت بر ستاد کل ارتش؛ فکت‌ها نشان می‌دهد بازه زمانی کمیته با زمان آغاز دوره آیزنکوت متفاوت است.",
    "translation_source": "gemini",
-   "note_fa": "کشمکش‌های حقوقی و تبلیغاتی پیرامون کمیته‌های تحقیق و عملکرد فرماندهان ارشد پیشین ارتش اسرائیل. · پوشش هم‌زمان در 1 منبع دیگر",
+   "note_fa": "کشمکش‌های حقوقی و تبلیغاتی پیرامون کمیته‌های تحقیق و عملکرد فرماندهان ارشد پیشین ارتش اسرائیل. · پوشش هم‌زمان در 2 منبع دیگر",
    "claim_status_fa": "گزارش رسانه‌ای",
    "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
    "source_name_fa": "בודקים",
@@ -6079,7 +6955,7 @@
     ]
    },
    "duplicate_of": null,
-   "dup_count": 1,
+   "dup_count": 2,
    "dup_sources": [
     "בודקים"
    ]
@@ -6113,7 +6989,7 @@
    "title_fa": "راستی‌آزمایی اظهارات کانال ۱۴؛ بخش سوم: نمونه‌های ۱۷ تا ۲۴",
    "summary_fa": "پروژه راستی‌آزمایی، ادعای موتی کاستل در کانال ۱۴ مبنی بر اینکه دولت فرضی آیزنکوت متورم‌ترین دولت تاریخ است را با ارائه آمار مقایسه وزرا و معاونان با دولت نتانیاهو رد می‌کند.",
    "translation_source": "gemini",
-   "note_fa": "بررسی و راستی‌آزمایی ادعاهای مطرح‌شده در رسانه‌های جناح راست اسرائیل درباره ساختار دولت و احزاب. · پوشش هم‌زمان در 1 منبع دیگر",
+   "note_fa": "بررسی و راستی‌آزمایی ادعاهای مطرح‌شده در رسانه‌های جناح راست اسرائیل درباره ساختار دولت و احزاب. · پوشش هم‌زمان در 2 منبع دیگر",
    "claim_status_fa": "گزارش رسانه‌ای",
    "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
    "source_name_fa": "בודקים",
@@ -6205,7 +7081,7 @@
     "structure_hits": []
    },
    "duplicate_of": null,
-   "dup_count": 1,
+   "dup_count": 2,
    "dup_sources": [
     "בודקים"
    ]
@@ -6234,7 +7110,7 @@
    "title_fa": "راستی‌آزمایی اخبار کانال ۱۴؛ بخش دوم: نمونه‌های ۹ تا ۱۶",
    "summary_fa": "بررسی ادعای مطرح‌شده در کانال ۱۴ درباره تعطیلی گارد ملی و متوقف شدن آموزش گروه‌های واکنش سریع توسط یائیر گولان، که بر اساس فکت‌ها این ادعا نادرست خوانده شده است.",
    "translation_source": "gemini",
-   "note_fa": "رویارویی رسانه‌ای پیرامون عملکرد شخصیت‌های امنیتی-سیاسی اپوزیسیون در حوزه تسلیح و گروه‌های واکنش سریع. · پوشش هم‌زمان در 1 منبع دیگر",
+   "note_fa": "رویارویی رسانه‌ای پیرامون عملکرد شخصیت‌های امنیتی-سیاسی اپوزیسیون در حوزه تسلیح و گروه‌های واکنش سریع. · پوشش هم‌زمان در 2 منبع دیگر",
    "claim_status_fa": "گزارش رسانه‌ای",
    "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
    "source_name_fa": "בודקים",
@@ -6321,7 +7197,7 @@
    ],
    "ref_detail": {},
    "duplicate_of": null,
-   "dup_count": 1,
+   "dup_count": 2,
    "dup_sources": [
     "בודקים"
    ]
@@ -6354,7 +7230,7 @@
    "title_fa": "بررسی نمونه‌های ادعایی مطرح‌شده در رسانه‌ها؛ بخش اول: نمونه‌های ۱ تا ۸",
    "summary_fa": "بررسی صحت ادعاهای کانال ۱۴، از جمله ادعای جریمه نشدن معترضان و ادعای استفاده از خودروهای آب‌پاش بدبو صرفاً علیه راست‌گرایان، همراه با ذکر فکت‌ها و مستندات نقض‌کننده.",
    "translation_source": "gemini",
-   "note_fa": "افشای موارد نقض حقیقت در مناقشات مربوط به رفتار پلیس با تظاهرات‌کنندگان در اسرائیل. · پوشش هم‌زمان در 1 منبع دیگر",
+   "note_fa": "افشای موارد نقض حقیقت در مناقشات مربوط به رفتار پلیس با تظاهرات‌کنندگان در اسرائیل. · پوشش هم‌زمان در 2 منبع دیگر",
    "claim_status_fa": "گزارش رسانه‌ای",
    "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
    "source_name_fa": "בודקים",
@@ -6447,7 +7323,7 @@
     "structure_hits": []
    },
    "duplicate_of": null,
-   "dup_count": 1,
+   "dup_count": 2,
    "dup_sources": [
     "בודקים"
    ]
@@ -7319,6 +8195,7 @@
     "ממשלה",
     "צבא"
    ],
+   "author_handle": "Lynisr1996",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T16:13:37+00:00",
    "title_fa": "ادعاها و انتقادات تند علیه سیاست دولت در قبال بدوی‌ها",
@@ -7442,6 +8319,7 @@
     "משפחות החטופים",
     "חטופים"
    ],
+   "author_handle": "EranEBistritzer",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T16:13:37+00:00",
    "title_fa": "چگونه برای انحلال ستاد خانواده‌های ربوده‌شدگان تلاش شد",
@@ -7565,6 +8443,7 @@
    "matched_keywords": [
     "סוריה"
    ],
+   "author_handle": "kaisos1987",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T15:16:50+00:00",
    "dup_count": 1,
@@ -7590,8 +8469,8 @@
    "core_family_label_fa": "جامعه، هویت، منطقه و روایت رسانه‌ای",
    "narrative_angle": "conditional_forecast",
    "narrative_angle_label_fa": "پیش‌بینی مشروط",
-   "final_score": 45,
-   "semantic_score": 48,
+   "final_score": 44,
+   "semantic_score": 47,
    "lexical_score": 20,
    "ref_match_score": 13,
    "ref_id": 46,
@@ -7606,7 +8485,7 @@
     5,
     7,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -8431,6 +9310,7 @@
     "לבנון",
     "ישראל"
    ],
+   "author_handle": "newskolhai",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T14:21:33+00:00",
    "title_fa": "در لبنان، گزارش‌هایی مبنی بر انفجار یک پهپاد اسرائیلی بر فراز جاده اصلی شوکین-مفدون، مرکز دراویش در جنوب لبنان وجود دارد.",
@@ -8923,6 +9803,7 @@
     "איראן",
     "לבנון"
    ],
+   "author_handle": "Refael__Hayun",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T14:21:33+00:00",
    "title_fa": "جمعه 1.1.27 بررسی وضعیت - تمرکز ایران و لبنان، شبات شالوم.",
@@ -9167,6 +10048,7 @@
    "matched_keywords": [
     "ממשלה"
    ],
+   "author_handle": "YinonMagal",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T14:21:33+00:00",
    "title_fa": "خاخام آبراهام وبر:",
@@ -9403,6 +10285,7 @@
     "אמן",
     "נתניהו"
    ],
+   "author_handle": "EranEBistritzer",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T14:21:33+00:00",
    "title_fa": "\"این پسر او را نفرین می کند و من با گوش هایم شنیدم\"",
@@ -11118,6 +12001,7 @@
     "תיעוד",
     "מחאה"
    ],
+   "author_handle": "arutz7heb",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T13:28:54+00:00",
    "title_fa": "مستندات: یک پسر در سامره بر اثر نارنجک گازی مجروح شد",
@@ -12573,6 +13457,7 @@
    "matched_keywords": [
     "ישראל"
    ],
+   "author_handle": "EranEBistritzer",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T12:04:19+00:00",
    "title_fa": "«عمالک»، «بی گناهی نیست»: خسارتی که به خودمان وارد کرده ایم 💥",
@@ -12818,6 +13703,7 @@
    "matched_keywords": [
     "נתניהו"
    ],
+   "author_handle": "PelegPriel",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T12:04:19+00:00",
    "title_fa": "هدیه مایر شیتریت به یایر نتانیاهو در سال 1996: \"امیدوارم سیب از درخت دور نشود\"",
@@ -13310,6 +14196,7 @@
     "משמרות המהפכה",
     "צבא"
    ],
+   "author_handle": "sapirlipkin",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T12:04:19+00:00",
    "dup_count": 1,
@@ -13808,6 +14695,7 @@
    "matched_keywords": [
     "משמרות המהפכה"
    ],
+   "author_handle": "sapirlipkin",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T11:12:08+00:00",
    "title_fa": "سخنگوی سپاه پاسداران: دشمن نباید به خاک ما چشم‌داشت داشته باشد",
@@ -14525,6 +15413,7 @@
    "matched_keywords": [
     "ממשלה"
    ],
+   "author_handle": "amit_segal",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T11:12:08+00:00",
    "title_fa": "من ویدیویی را تماشا کردم که در آن یکی از ساکنان رملا، یااکوف ماتزلاوی، ظاهراً \"حمله کلامی\" کرده و گفته می‌شود که تا زمان دستگیری وی علیه وزیر شیرا شاپیرا \"تحریک\" کرده است. این رویداد در رسانه ها به عنوان تحریک توصیف شد و منجر به تماس تلفنی نخست وزیر و پیام قوی حزب وی علیه این تحریک شد.",
@@ -15135,6 +16024,7 @@
     "משמרות המהפכה",
     "איראן"
    ],
+   "author_handle": "Terminal24IL",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T11:12:08+00:00",
    "title_fa": "فرمانده سپاه پاسداران: برای شکستن محاصره دریایی برنامه‌ریزی می‌کنیم",
@@ -16002,6 +16892,7 @@
    "matched_keywords": [
     "ממשלה"
    ],
+   "author_handle": "AmirOhana",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T11:12:08+00:00",
    "title_fa": "شورش؟ دولت قبلی واقعاً با تلاش های شورشی روبرو شد.",
@@ -16231,6 +17122,7 @@
     "איראן",
     "תקיפה"
    ],
+   "author_handle": "RavivDrucker",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T11:12:08+00:00",
    "title_fa": "دانی سیترینوویچ، کارشناس مسائل منطقه‌ای، نتایج و پیامدهای احتمالی حاصل از حمله نظامی به ایران را تشریح می‌کند.",
@@ -17193,6 +18085,7 @@
    "matched_keywords": [
     "ממשלה"
    ],
+   "author_handle": "EranEBistritzer",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T11:12:08+00:00",
    "title_fa": "گلدا چند ماه بعد استعفا داد. و بعد از 7 اکتبر چه اتفاقی افتاد؟",
@@ -18886,6 +19779,7 @@
    "matched_keywords": [
     "צהל"
    ],
+   "author_handle": "orfialkov",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T09:17:12+00:00",
    "title_fa": "🔴 در پایان سال 2024، ارتش اسرائیل ویدئویی را در مورد حمله به پایگاه تروریستی، بیمارستان کمال عدوان در بیت لاهیا منتشر کرد - در این ویدئو پشه ای را می بینید که لباس نظامی پوشیده است.",
@@ -19262,6 +20156,7 @@
    "matched_keywords": [
     "נתניהו"
    ],
+   "author_handle": "EranEBistritzer",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T09:17:12+00:00",
    "title_fa": "ماهی روغنی در دست دارند: چگونه قطر به نتانیاهو بدهکار شد 🐟",
@@ -19387,6 +20282,7 @@
     "הרמטכל",
     "צהל"
    ],
+   "author_handle": "orfialkov",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T09:17:12+00:00",
    "title_fa": "🔴 رویه یاتوش - PKR، سرلشکر ایتای اوفیر، تصمیم به تحقیق در مورد ژنرال ها، یک بزدل بدبخت، شروع به تحقیق در مورد همه اعضای ستاد کل خود، رئیس قبلی ستاد، معاونان ستاد کل، فرماندهان لشکر شد🔴",
@@ -20133,6 +21029,7 @@
    "matched_keywords": [
     "כנסת"
    ],
+   "author_handle": "arutz7heb",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T08:05:34+00:00",
    "title_fa": "MK با آنها در یک تور هوایی: \"توقف اجرای قانون نقف را رها می کند\"",
@@ -20258,6 +21155,7 @@
     "ממשלה",
     "צפו"
    ],
+   "author_handle": "Mishpacha_M",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T08:05:34+00:00",
    "title_fa": "\"من به نتانیاهو هشدار دادم - موضوع وضعیت اعضای یشیوا کمتر از این موضوع انفجاری نیست: MK Elikim Tarek مکالمه ای را که با نخست وزیر انجام داده است برای \"خانواده\" فاش می کند | تماشا کنید 🎥",
@@ -27239,8 +28137,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "critique",
    "narrative_angle_label_fa": "نقد",
-   "final_score": 43,
-   "semantic_score": 45,
+   "final_score": 41,
+   "semantic_score": 43,
    "lexical_score": 30,
    "ref_match_score": 11,
    "ref_id": 17,
@@ -27255,7 +28153,7 @@
     5,
     7,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -27294,7 +28192,7 @@
    "duplicate": false,
    "unverified_lead": true,
    "high_risk_unverified": false,
-   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. حساب در بانک ۱۶۳ حساب تأییدشدهٔ ایکس نیست؛ اعتبار حساب مستقل تأیید نشده است.",
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. حساب در بانک ۱۶۳ حساب تأییدشدهٔ ایکس نیست؛ اعتبار حساب مستقل تأیید نشده است. امتیاز نهایی زیر آستانهٔ ارسال است.",
    "attribution_fa": "سطح انتساب: «מלוכדים News» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
    "two_level_note_fa": "سطح انتساب: «מלוכדים News» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
@@ -27362,8 +28260,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "mechanism",
    "narrative_angle_label_fa": "سازوکار",
-   "final_score": 38,
-   "semantic_score": 38,
+   "final_score": 37,
+   "semantic_score": 36,
    "lexical_score": 30,
    "ref_match_score": 11,
    "ref_id": 46,
@@ -27378,7 +28276,7 @@
     5,
     2,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -27485,8 +28383,8 @@
    "core_family_label_fa": "نفوذ، جاسوسی و امنیت داخلی",
    "narrative_angle": "expose",
    "narrative_angle_label_fa": "افشا",
-   "final_score": 43,
-   "semantic_score": 47,
+   "final_score": 42,
+   "semantic_score": 45,
    "lexical_score": 40,
    "ref_match_score": 9,
    "ref_id": 18,
@@ -27501,7 +28399,7 @@
     5,
     8,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -27608,8 +28506,8 @@
    "core_family_label_fa": "اعتراض، شکاف اجتماعی و پلیس",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 42,
-   "semantic_score": 41,
+   "final_score": 41,
+   "semantic_score": 39,
    "lexical_score": 30,
    "ref_match_score": 13,
    "ref_id": 33,
@@ -27624,7 +28522,7 @@
     8,
     2,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -27650,9 +28548,9 @@
    "coverage": "TEXT_ONLY",
    "coverage_label_fa": "فقط متن/کپشن خوانده شد",
    "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
-   "pipeline_state": "REVIEW",
-   "editorial_status": "REVIEW",
-   "editorial_status_label_fa": "بازبینی سردبیر",
+   "pipeline_state": "ARCHIVE",
+   "editorial_status": "ARCHIVE",
+   "editorial_status_label_fa": "آرشیو (ارزش تحریریه‌ای پایین)",
    "confidence": "low",
    "confidence_label_fa": "کم",
    "urgency": "low",
@@ -27663,7 +28561,7 @@
    "duplicate": false,
    "unverified_lead": true,
    "high_risk_unverified": false,
-   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. حساب در بانک ۱۶۳ حساب تأییدشدهٔ ایکس نیست؛ اعتبار حساب مستقل تأیید نشده است.",
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. حساب در بانک ۱۶۳ حساب تأییدشدهٔ ایکس نیست؛ اعتبار حساب مستقل تأیید نشده است. امتیاز نهایی زیر آستانهٔ ارسال است.",
    "attribution_fa": "سطح انتساب: «נציג ציבור⚡️» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است.",
    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
    "two_level_note_fa": "سطح انتساب: «נציג ציבור⚡️» در بانک حساب‌های تأییدشده نیست؛ متن فقط به همین حساب ایکس منتسب است. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
@@ -27711,6 +28609,7 @@
    "matched_keywords": [
     "איזנקוט"
    ],
+   "author_handle": "netanyahu",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T22:02:05+00:00",
    "title_fa": "به آیزنکوت گفتم - اعتبار را بگیر، اما بیا این کار را بکنیم!",
@@ -29394,6 +30293,7 @@
     "ישראל",
     "כנסת"
    ],
+   "author_handle": "bardugojacob",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T22:02:05+00:00",
    "title_fa": "این هفته از ولید طه، نایب رئیس کنست، در جلسه عمومی پرسیده شد: آیا به دولت اسرائیل وفادار هستید؟",
@@ -29514,6 +30414,7 @@
     "איראן",
     "צהל"
    ],
+   "author_handle": "netanyahu",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T21:05:25+00:00",
    "title_fa": "نتانیاهو: ماه‌ها به ترامپ گفتم باید ضربه‌ای کوبنده به ایران وارد و زمینه سرنگونی رژیم را فراهم کرد",
@@ -29763,6 +30664,7 @@
     "תיעוד",
     "טיל"
    ],
+   "author_handle": "hamoked_il",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T20:34:22+00:00",
    "title_fa": "تصاویر منتشرشده از شب گذشته، جابه‌جایی موشک‌های «خیبر» را بر روی یک دستگاه تریلی در بزرگراه رسالت تهران نشان می‌دهد که توسط خودرویی متعلق به سپاه پاسداران اسکورت می‌شود.",
@@ -31600,6 +32502,7 @@
     "אופוזיציה",
     "קואליציה"
    ],
+   "author_handle": "bezalelsm",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T20:27:27+00:00",
    "title_fa": "حمله ای دیگر به ایران - لازم است!",
@@ -38368,6 +39271,7 @@
    "matched_keywords": [
     "נתניהו"
    ],
+   "author_handle": "KolBarama",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T19:15:49+00:00",
    "title_fa": "ارتباط پنهان دیوید شاپیرا و بنیامین نتانیاهو",
@@ -39592,6 +40496,7 @@
     "תיעוד",
     "פיצוץ"
    ],
+   "author_handle": "HaredimNewsIL",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T19:15:49+00:00",
    "title_fa": "مستندی از تهران: تشییع پیکر رضا شهرابی فرهانی محقق شیمی که در انفجار خودرو کشته شد. بر اساس گزارشی در اکسیوس، او پروژه تسلیحات شیمیایی ایران را رهبری می کرد. وزارت دفاع ایران ادعای ساخت سلاح شیمیایی را رد کرده است. عکس: SNN.",
@@ -39711,6 +40616,7 @@
    "matched_keywords": [
     "ממשלה"
    ],
+   "author_handle": "GLZRadio",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T19:15:49+00:00",
    "title_fa": "تظاهرات علیه دولت در اورشلیم: معترضان به طور متناوب پل طنابی را مسدود کردند",
@@ -40952,6 +41858,7 @@
     "כנסת",
     "צפו"
    ],
+   "author_handle": "Mishpacha_M",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T18:02:41+00:00",
    "title_fa": "چهره های جدید: این هفته در مجله \"خانواده\" - دو نماینده کنست، دو راه، یک ماموریت برای بزرگان اسرائیل دیده بان 🎥",
@@ -42756,13 +43663,13 @@
    ],
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T17:17:08+00:00",
-   "dup_count": 57,
+   "dup_count": 59,
    "dup_sources": [
     "Benjamin Netanyahu - בנימין נתניהו",
     "ליאור הררי - Lior harari 🐼",
     "מלוכדים News"
    ],
-   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ کلیدواژه‌ها: آیزنکוט، نتانیاهو، دولت؛ به‌دلیل کلیدواژه‌های حساس در سطح «فوق‌العاده مهم و فوری» قرار گرفته است. · پوشش هم‌زمان در 57 منبع دیگر",
+   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ کلیدواژه‌ها: آیزنکוט، نتانیاهو، دولت؛ به‌دلیل کلیدواژه‌های حساس در سطح «فوق‌العاده مهم و فوری» قرار گرفته است. · پوشش هم‌زمان در 59 منبع دیگر",
    "title_fa": "لیکود:",
    "summary_fa": "لیکود: آیزنکوت جان و زندگی خانواده نتانیاهو، نخست وزیر سابق، در معرض خطرترین فرد جهان را به خطر می اندازد. او یک کمیته امنیتی شخصی را منصوب کرد که متشکل از افرادی از چپ های افراطی است که بارها و بارها علیه نتانیاهو در اعتراضات کاپلان صحبت کرده اند و با نفرت شخصی سوزان از او و خانواده اش متنفرند. حتی قبل از تشکیل کمیته مشورتی امنیتی",
    "translation_source": "google_free",
@@ -45412,6 +46319,7 @@
    "matched_keywords": [
     "כנסת"
    ],
+   "author_handle": "KnessetIL",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T17:17:08+00:00",
    "title_fa": "یک سال تمام، هزاران لحظه 📸 | 2026 در کنست",
@@ -49072,6 +49980,7 @@
    "matched_keywords": [
     "כנסת"
    ],
+   "author_handle": "KnessetIL",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T15:15:15+00:00",
    "title_fa": "کنست یا بیت لیپفاتیم؟ 💋 | روز زبان عبری، نسخه کنست!",
@@ -51134,6 +52043,7 @@
     "ביטחון",
     "ישראל"
    ],
+   "author_handle": "Saher_News_24_7",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T14:24:47+00:00",
    "title_fa": "عبداللهی، فرمانده ستاد کل نیروهای مسلح ایران، تهدید به انتقام ترور خامنه ای کرد.",
@@ -56229,6 +57139,7 @@
     "ישראל",
     "ממשלה"
    ],
+   "author_handle": "netanyahu",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T11:11:20+00:00",
    "title_fa": "آیزنکوت به فروش نابودی اسرائیل به حامیان تروریسم ادامه می دهد: مجاهدین خلق ابراهیم التوری از راعام گفت که حزب او در حال مذاکره برای ورود به دولت است و برای مسدود کردن ویرانه ها در نقف فشار می آورد و با همکاری دولت روی این موضوع کار می کند.",
@@ -56597,6 +57508,7 @@
    "matched_keywords": [
     "הפגנות"
    ],
+   "author_handle": "KolBarama",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T11:11:20+00:00",
    "title_fa": "برلا کروبی، سازمان‌دهنده اعتراضات جناح راست، به یاکوف گرودکا در کول براما به این سوال پاسخ می‌دهد: \"چرا در تظاهرات با جناح اورشلیم متحد نمی‌شوید؟\"",
@@ -57587,6 +58499,7 @@
     "ביטחון",
     "ישראל"
    ],
+   "author_handle": "netanyahu",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T11:11:20+00:00",
    "title_fa": "هر کس از هدف سرنگونی حکومت ایران دست بردارد به امنیت اسرائیل آسیب می رساند",
@@ -58194,6 +59107,7 @@
    "matched_keywords": [
     "נתניהו"
    ],
+   "author_handle": "KolBarama",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T11:11:20+00:00",
    "title_fa": "یاکوف گرودکا در حمله تند به نتانیاهو: \"دوره آخر کجا بودی؟ اون موقع کی نگهبان یاونه و عقلش بود؟\"",
@@ -58309,6 +59223,7 @@
     "ישראל",
     "ממשלה"
    ],
+   "author_handle": "KolBarama",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T10:14:38+00:00",
    "title_fa": "اسرائیل کاتز، وزیر دفاع سابق، علیه نخست‌وزیر آیزنکوت می‌گوید: ما کشوری را ایجاد نکردیم که تهدید شود، دولت باید اکنون به ایران حمله کند!",
@@ -59534,6 +60449,7 @@
    "priority_label_fa": "⚪ تکمیلی",
    "priority_score": 0,
    "matched_keywords": [],
+   "author_handle": "Israel_MOD",
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T10:14:38+00:00",
    "title_fa": "قابلیت‌های Iron Dome یک جهش بزرگ به جلو دارند: وزارت دفاع اسرائیل و رافائل با ترکیب درس‌های آموخته‌شده از جنگ، آزمون را با موفقیت به پایان رساندند.",
@@ -67902,6 +68818,7 @@
    "matched_keywords": [
     "משמרות המהפכה"
    ],
+   "author_handle": "ZiratNews",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T16:50:31+00:00",
    "title_fa": "کشته شدن سپاه پاسداران در تایلند • انتقام آمریکا.",
@@ -68026,6 +68943,7 @@
     "ביטחון",
     "ממשלה"
    ],
+   "author_handle": "IsraeliPM_heb",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T16:50:31+00:00",
    "title_fa": "نخست وزیر گادی آیزنکوت امروز در چارچوب یک بازدید کاری که به منظور ارائه فعالیت های این وزارتخانه و عملکرد ارگان ها و سازمان های زیرمجموعه آن طراحی شده است، از وزارت امنیت داخلی بازدید کرد.",
@@ -68274,6 +69192,7 @@
     "ישראל",
     "כנסת"
    ],
+   "author_handle": "KnessetIL",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T16:50:31+00:00",
    "title_fa": "ممکن است اسرائیلی باشی و خاطرات کشور دیگری را در خود داشته باشی اولین سخنرانی در پلنوم کنست",
@@ -68395,6 +69314,7 @@
     "משמרות המהפכה",
     "תיעוד"
    ],
+   "author_handle": "Gloz111",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T16:50:31+00:00",
    "title_fa": "سلام آقای ترامپ، می بینید در خلیج فارس چه خبر است؟",
@@ -68518,6 +69438,7 @@
     "חיזבאללה",
     "לבנון"
    ],
+   "author_handle": "IAFsite",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T16:50:31+00:00",
    "dup_count": 1,
@@ -68875,6 +69796,135 @@
    "duplicate_of": null
   },
   {
+   "id": "x_92538425bbd51436",
+   "title": "כאוס בפוקט: אנשי משמרות המהפכה טסו לחופשה אקזוטית - ונתקעו בשדה בגלל סנקציות אמריקניות | https://t.co/ubTl5mxnEe https://t.co/2LiywAHlru",
+   "summary": "כאוס בפוקט: אנשי משמרות המהפכה טסו לחופשה אקזוטית - ונתקעו בשדה בגלל סנקציות אמריקניות | https://t.co/ubTl5mxnEe https://t.co/2LiywAHlru",
+   "source_name": "i24NEWS",
+   "source_type": "x",
+   "published_at": "2026-12-30T11:16:28+00:00",
+   "url": "https://x.com/i24NEWS_HE/status/2138232750167691595",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138232598027505664/img/LbDbYLDY53pljooW.jpg",
+   "video_duration": "1:01",
+   "is_video": true,
+   "language": "iw",
+   "category": "iran",
+   "category_label_fa": "ایران و تحولات مرتبط",
+   "category_label_he": "איראן ומערכה צבאית",
+   "priority": "high",
+   "priority_label_fa": "🟠 بسیار مهم",
+   "priority_score": 5,
+   "matched_keywords": [
+    "משמרות המהפכה"
+   ],
+   "author_handle": "i24NEWS_HE",
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T21:28:25+00:00",
+   "filter_source": "ai_rescue",
+   "ai_rescue_axis": "iran",
+   "ai_rescue_reason_fa": "لغو پرواز نیروهای سپاه پاسداران در پوکت تایلند به دلیل تحریم‌های آمریکا.",
+   "ai_rescue_confidence": 0.95,
+   "ai_rescue_cache_source": "fresh",
+   "title_fa": "گزارش شبکه i24NEWS حاکی از آن است که نیروهای سپاه پاسداران انقلاب اسلامی که برای تعطیلات به پوکت تایلند سفر کرده بودند، بر اثر تحریم‌های ایالات متحده در فرودگاه گرفتار شده‌اند.",
+   "summary_fa": "گزارش شبکه i24NEWS حاکی از آن است که نیروهای سپاه پاسداران انقلاب اسلامی که برای تعطیلات به پوکت تایلند سفر کرده بودند، بر اثر تحریم‌های ایالات متحده در فرودگاه گرفتار شده‌اند.",
+   "translation_source": "gemini",
+   "note_fa": "این رویداد نشان‌دهنده تاثیرات تحریم‌های پروازی و مالی آمریکا بر جابه‌جایی منتسبان به سپاه است.",
+   "claim_status_fa": "گزارش رسانه‌ای",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "i24NEWS",
+   "published_at_tehran": "2026-12-30T14:46:28+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۰۹ ۱۴:۴۶",
+   "priority_rank": 3,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "CORE",
+   "editorial_group_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
+   "core_family": "A",
+   "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
+   "narrative_angle": "mechanism",
+   "narrative_angle_label_fa": "سازوکار",
+   "final_score": 46,
+   "semantic_score": 41,
+   "lexical_score": 30,
+   "ref_match_score": 17,
+   "ref_id": 30,
+   "ref_title_fa": "تردید در تصمیم‌گیری ترامپ",
+   "ref_diff_fa": "تفاوت کلیدی با نمونهٔ 30 («تردید در تصمیم‌گیری ترامپ»): جنس شاهد یکی است (متن پست) اما زاویهٔ این مورد «سازوکار» و موضوع آن متفاوت با نمونهٔ مرجع است.",
+   "rubric": [
+    13,
+    5,
+    2,
+    3,
+    1,
+    8,
+    2,
+    5,
+    2
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 20,
+    "narrative_pts": 0,
+    "length_pts": 10,
+    "digit_pts": 0,
+    "packs_hit": [
+     "iran_confrontation"
+    ],
+    "word_count": 26
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "REVIEW",
+   "editorial_status": "REVIEW",
+   "editorial_status_label_fa": "بازبینی سردبیر",
+   "confidence": "medium",
+   "confidence_label_fa": "متوسط",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_e2fa15a1e34df508",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": false,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است.",
+   "attribution_fa": "سطح انتساب: «i24NEWS» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «i24NEWS» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «i24NEWS» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "quotable_ge_6",
+    "semantic_ge_53"
+   ],
+   "ref_detail": {
+    "topic_score": 7,
+    "structure_score": 5,
+    "evidence_score": 5,
+    "topic_hits": [
+     "משמרות המהפכה",
+     "סנקציות"
+    ],
+    "structure_hits": []
+   },
+   "duplicate_of": null
+  },
+  {
    "id": "x_175a867e65f05b61",
    "title": "השופט דרורי, לשעבר יו״ר ועדת הרוגלות: ״איך היועמ״שית רוצה להשתמש ברוגלות כשזה לא מוסדר בחוק?״ האזינו🔥 https://t.co/0CVVqDi2Md",
    "summary": "השופט דרורי, לשעבר יו״ר ועדת הרוגלות: ״איך היועמ״שית רוצה להשתמש ברוגלות כשזה לא מוסדר בחוק?״ האזינו🔥 https://t.co/0CVVqDi2Md",
@@ -69009,6 +70059,7 @@
     "איראנית",
     "איראני"
    ],
+   "author_handle": "embargo1news",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T16:50:31+00:00",
    "title_fa": "تحریم: اسکات بسانت، وزیر خزانه داری آمریکا فاش کرد که واشنگتن با مقامات تایلندی برای تعطیلی پروازهای شرکت هواپیمایی ماهان ایر ایران کار کرده و صدها نفر را بدون امکان بازگشت به تهران سرگردان کرده است. در ویدئویی که وی منتشر کرده، مسافران در حال رویارویی با کارمندان این شرکت در فرودگاه پوکت دیده می شوند. بسانت مدعی شد…",
@@ -69104,6 +70155,135 @@
     "evidence_score": 0,
     "topic_hits": [
      "שר"
+    ],
+    "structure_hits": []
+   },
+   "duplicate_of": null
+  },
+  {
+   "id": "x_4b35bc6c1876f30c",
+   "title": "ארה\"ב ותאילנד ביטלו טיסות של אנשי משמרות המהפכה - שנותרו בפוקט: \"ניסו להימלט לחופשה\"",
+   "summary": "ארה\"ב ותאילנד ביטלו טיסות של אנשי משמרות המהפכה - שנותרו בפוקט: \"ניסו להימלט לחופשה\" @ItayBlumental https://t.co/whA5l6FZaP https://t.co/JL6UoVPeYa",
+   "source_name": "כאן חדשות",
+   "source_type": "x",
+   "published_at": "2026-12-30T07:25:48+00:00",
+   "url": "https://x.com/kann_news/status/2138174698144121220",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138173951289303040/img/bm7WiiTboNuDD4Fd.jpg",
+   "video_duration": "1:01",
+   "is_video": true,
+   "language": "iw",
+   "category": "iran",
+   "category_label_fa": "ایران و تحولات مرتبط",
+   "category_label_he": "איראן ומערכה צבאית",
+   "priority": "high",
+   "priority_label_fa": "🟠 بسیار مهم",
+   "priority_score": 5,
+   "matched_keywords": [
+    "משמרות המהפכה"
+   ],
+   "author_handle": "kann_news",
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-01T21:28:25+00:00",
+   "filter_source": "ai_rescue",
+   "ai_rescue_axis": "iran",
+   "ai_rescue_reason_fa": "زمین‌گیر شدن اعضای سپاه پاسداران در تایلند پس از ابطال پروازها توسط آمریکا.",
+   "ai_rescue_confidence": 0.95,
+   "ai_rescue_cache_source": "fresh",
+   "title_fa": "طبق گزارش شبکه کان ۱۱، مقامات آمریکا و تایلند پروازهای بازگشت افراد منتسب به سپاه پاسداران را در فرودگاه پوکت لغو کرده و آن‌ها را در تایلند متوقف ساختند.",
+   "summary_fa": "طبق گزارش شبکه کان ۱۱، مقامات آمریکا و تایلند پروازهای بازگشت افراد منتسب به سپاه پاسداران را در فرودگاه پوکت لغو کرده و آن‌ها را در تایلند متوقف ساختند.",
+   "translation_source": "gemini",
+   "note_fa": "همکاری امنیتی-دیپلماتیک آمریکا با کشورهای آسیایی به منظور محدودسازی رفت‌وآمد نیروهای نظامی ایران را نمایان می‌کند.",
+   "claim_status_fa": "گزارش اختصاصی",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "כאן חדשות",
+   "published_at_tehran": "2026-12-30T10:55:48+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۰۹ ۱۰:۵۵",
+   "priority_rank": 3,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "CORE",
+   "editorial_group_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
+   "core_family": "A",
+   "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
+   "narrative_angle": "contrast",
+   "narrative_angle_label_fa": "تضاد",
+   "final_score": 46,
+   "semantic_score": 45,
+   "lexical_score": 30,
+   "ref_match_score": 14,
+   "ref_id": 11,
+   "ref_title_fa": "تمثیل فوتبال و برتری مشروط به یک دور",
+   "ref_diff_fa": "تفاوت کلیدی با نمونهٔ 11 («تمثیل فوتبال و برتری مشروط به یک دور»): شاهد این مورد متن پست است، در حالی که نمونهٔ مرجع با شاهد صوت/ضبط ساخته شده؛ شباهت بیشتر ساختاری/موضوعی است نه شاهدی.",
+   "rubric": [
+    13,
+    5,
+    3,
+    3,
+    1,
+    8,
+    5,
+    5,
+    2
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 20,
+    "narrative_pts": 0,
+    "length_pts": 10,
+    "digit_pts": 0,
+    "packs_hit": [
+     "iran_confrontation"
+    ],
+    "word_count": 27
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "REVIEW",
+   "editorial_status": "REVIEW",
+   "editorial_status_label_fa": "بازبینی سردبیر",
+   "confidence": "medium",
+   "confidence_label_fa": "متوسط",
+   "urgency": "low",
+   "urgency_label_fa": "تکمیلی",
+   "claim_id": "clm_a4fe72297bccd922",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": false,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است.",
+   "attribution_fa": "سطح انتساب: «כאן חדשות» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+   "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_note_fa": "سطح انتساب: «כאן חדשות» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «כאן חדשות» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [
+    "quotable_ge_6",
+    "semantic_ge_53"
+   ],
+   "ref_detail": {
+    "topic_score": 7,
+    "structure_score": 5,
+    "evidence_score": 2,
+    "topic_hits": [
+     "ארהב",
+     "משמרות המהפכה"
     ],
     "structure_hits": []
    },
@@ -69255,6 +70435,7 @@
     "תקיפה",
     "צבא"
    ],
+   "author_handle": "iran_news9",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T16:50:31+00:00",
    "title_fa": "فرماندهی مرکزی ارتش آمریکا اعلام کرد که صبح زود یک شناور بدون سرنشین سپاه پاسداران را که از سواحل ایران خارج شده بود و مظنون به مین گذاری بود، در یک حمله دقیق منهدم کرد.",
@@ -69503,6 +70684,7 @@
     "טילים בליסטיים",
     "טיל"
    ],
+   "author_handle": "Navot_Yair",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-01T16:50:31+00:00",
    "title_fa": "🔴🔴 در پنجاه دقیقه گذشته بیش از 25 موشک از انواع مختلف شلیک شده توسط روس ها به کیف و منطقه کیف اصابت کرد. گزارش ها از انفجارهای شدید و قطعی گسترده برق در سراسر شهر. گزارش‌هایی از آسیب به زیرساخت‌های غیرنظامی و همچنین مناطق مسکونی با استفاده از موشک‌های بالستیک مملو از…",

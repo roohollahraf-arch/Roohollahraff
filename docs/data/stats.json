@@ -1,75 +1,93 @@
 {
- "last_run_utc": "2027-01-01T21:10:45+00:00",
- "last_run_tehran": "2027-01-02T00:40:45+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۲ ۰۰:۴۰",
- "last_successful_run_utc": "2027-01-01T21:10:45+00:00",
- "last_successful_run_tehran": "2027-01-02T00:40:45+03:30",
- "duration_seconds": 58.44,
+ "last_run_utc": "2027-01-01T21:28:25+00:00",
+ "last_run_tehran": "2027-01-02T00:58:25+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۲ ۰۰:۵۸",
+ "last_successful_run_utc": "2027-01-01T21:28:25+00:00",
+ "last_successful_run_tehran": "2027-01-02T00:58:25+03:30",
+ "duration_seconds": 71.77,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
- "total_items": 571,
- "new_items_this_run": 7,
- "fetched_items_this_run": 190,
+ "total_items": 580,
+ "new_items_this_run": 9,
+ "fetched_items_this_run": 194,
  "by_source_type": {
-  "x": 571
+  "x": 580
  },
  "by_category": {
-  "internal": 354,
-  "resistance": 84,
-  "iran": 61,
-  "conflict": 28,
+  "internal": 357,
+  "resistance": 86,
+  "iran": 63,
+  "conflict": 30,
   "intel": 25,
   "expose": 18,
   "cyber": 1
  },
  "by_priority": {
-  "high": 299,
+  "high": 306,
   "critical": 199,
-  "supplemental": 73
+  "supplemental": 75
  },
  "by_translation_source": {
-  "gemini": 110,
+  "gemini": 119,
   "google_free": 461
+ },
+ "filter_telemetry": {
+  "evaluated_this_run": 194,
+  "keyword_kept": 119,
+  "keyword_dropped": 75,
+  "t1_t2_dropped_candidates": 59,
+  "ai_rescue_checked": 25,
+  "ai_rescue_kept": 4,
+  "ai_rescue_cached_skips": 0,
+  "ai_rescue_model_used": "gemini-3.8-flash",
+  "ai_rescue_errors": [],
+  "ai_rescue_enabled": true,
+  "ai_rescue_candidates_selected": 25,
+  "ai_rescue_candidates_uncached": 59,
+  "ai_rescue_kept_fresh": 4,
+  "ai_rescue_kept_cached": 0,
+  "ai_rescue_dropped_fresh": 21,
+  "note_fa": "تله‌متری فیلتر و بازیابی: evaluated_this_run تعداد آیتم‌های تازه‌بررسی‌شده در این اجرا؛ keyword_kept / keyword_dropped تصمیم فیلتر کلیدواژه‌ای؛ t1_t2_dropped_candidates ویدئوهای عبری ردشده از حساب‌های اولویت ۱ و ۲؛ ai_rescue_checked تعداد ارسالی به Gemini در این اجرا (بدون کش)؛ ai_rescue_kept تعداد کل نجات‌یافته (تازه + کش)؛ ai_rescue_cached_skips تعداد تصمیم‌های بازیابی‌شده از کش (بدون تماس با API)؛ ai_rescue_kept_fresh / ai_rescue_kept_cached / ai_rescue_dropped_fresh تفکیک نتایج تازه. در خطای API یا JSON خراب، تصمیم فیلتر کلیدواژه‌ای دست‌نخورده می‌ماند (fail-safe)."
  },
  "editorial_metrics": {
   "editorial_version": "1.2.0",
-  "generated_at_utc": "2027-01-01T21:10:45+00:00",
-  "total_items": 571,
+  "generated_at_utc": "2027-01-01T21:28:25+00:00",
+  "total_items": 580,
   "editorial_group_counts": {
-   "CORE": 537,
-   "EXPLORE": 34
+   "CORE": 544,
+   "EXPLORE": 36
   },
   "editorial_status_counts": {
-   "ACTIVE": 63,
-   "REVIEW": 322,
-   "ARCHIVE": 186
+   "ACTIVE": 64,
+   "REVIEW": 326,
+   "ARCHIVE": 190
   },
-  "active_count": 63,
-  "review_count": 322,
-  "archive_count": 186,
+  "active_count": 64,
+  "review_count": 326,
+  "archive_count": 190,
   "by_angle": {
-   "contrast": 317,
-   "qa": 117,
+   "contrast": 324,
+   "qa": 118,
    "testimony": 43,
    "expose": 33,
    "conditional_forecast": 31,
    "critique": 18,
    "identity": 9,
-   "mechanism": 3
+   "mechanism": 4
   },
   "by_core_family": {
-   "D": 270,
-   "E": 95,
-   "A": 73,
-   "C": 69,
+   "D": 272,
+   "E": 96,
+   "A": 76,
+   "C": 70,
    "B": 20,
    "F": 10
   },
   "by_urgency": {
-   "low": 506,
-   "medium": 65
+   "low": 514,
+   "medium": 66
   },
   "coverage_counts": {
-   "TEXT_ONLY": 571,
+   "TEXT_ONLY": 580,
    "MEDIA_UNAVAILABLE": 0,
    "THREAD_PARTIAL": 0,
    "INCONCLUSIVE": 0
@@ -106,22 +124,22 @@
   "scoring_formula_fa": "final = round(0.60 * semantic + ref_match + 0.15 * lexical), max 99"
  },
  "last_24h": {
-  "total": 227,
+  "total": 230,
   "by_priority": {
-   "high": 121,
-   "critical": 76,
-   "supplemental": 30
+   "high": 123,
+   "critical": 75,
+   "supplemental": 32
   },
   "by_category": {
    "internal": 139,
-   "resistance": 41,
+   "resistance": 43,
    "iran": 19,
-   "conflict": 12,
-   "intel": 9,
+   "conflict": 14,
+   "intel": 8,
    "expose": 7
   },
   "by_source_type": {
-   "x": 227
+   "x": 230
   }
  },
  "sources": {
@@ -144,21 +162,23 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 190,
+ "x_twikit_items": 194,
  "x_twikit_errors": [],
- "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
+ "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا؛ از ۲۰۲۷-۰۱-۰۲ سقف هر کوئری ۴۰ نتیجه و در صورت وجود cursor صفحهٔ دوم هم (حداکثر ۲ صفحه) دریافت می‌شود. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 3,
-  "tier2_cursor": 3,
+  "cursor": 1,
+  "tier2_cursor": 1,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 86,
-  "runs": 86,
+  "sequence": 87,
+  "runs": 87,
   "queries_per_run": 10,
+  "max_results_per_query": 40,
+  "pagination_pages": 2,
   "handles_total": 161,
   "tier1_handles_total": 56,
   "tier2_handles_total": 105,
@@ -166,9 +186,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_04",
+   "from_t2_05",
    "from_t2_01",
-   "from_t2_02",
-   "from_t2_03",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -178,9 +198,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_04",
+   "from_t2_05",
    "from_t2_01",
-   "from_t2_02",
-   "from_t2_03",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -192,14 +212,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_01",
-   "from_t2_02",
-   "from_t2_03"
+   "from_t2_04",
+   "from_t2_05",
+   "from_t2_01"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_01",
-   "from_t2_02",
-   "from_t2_03"
+   "from_t2_04",
+   "from_t2_05",
+   "from_t2_01"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -208,7 +228,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2027-01-01T21:10:45.986781+00:00",
+  "last_run_utc": "2027-01-01T21:28:25.675575+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -253,13 +273,13 @@
   ],
   "providers_used_this_run": {},
   "http_requests_this_run": 0,
-  "cache_entries": 3904,
-  "translated_this_run": 14,
-  "ai_items_this_run": 7,
+  "cache_entries": 3917,
+  "translated_this_run": 18,
+  "ai_items_this_run": 9,
   "free_calls_this_run": 0,
   "failed_this_run": 0,
   "by_source_in_feed": {
-   "gemini": 110,
+   "gemini": 119,
    "google_free": 461
   },
   "untranslated_items": 0,
@@ -282,15 +302,15 @@
   "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، GEMINI_API_KEY یا GROQ_API_KEY رایگان را در GitHub Secrets بگذارید.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 4772,
+ "seen_ids_total": 4778,
  "dedup": {
-  "input_items": 581,
-  "output_items": 571,
-  "removed_this_run": 10,
-  "clusters_merged": 10,
+  "input_items": 592,
+  "output_items": 580,
+  "removed_this_run": 12,
+  "clusters_merged": 11,
   "cross_platform_clusters": 0,
   "removed_by_source_type": {
-   "x": 10
+   "x": 12
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
@@ -336,12 +356,12 @@
     "name": "ביבי השקרן",
     "url": "https://x.com/Bibi_the_Liar",
     "status": "recommended",
-    "count": 18,
+    "count": 19,
     "critical_count": 8,
-    "high_count": 10,
+    "high_count": 11,
     "sample_title_fa": "توجیه بن‌گویر برای ارتقای افسر پرتاب‌کننده نارنجک صوتی به سوی تظاهرات‌کنندگان",
     "sample_url": "https://x.com/Bibi_the_Liar/status/2139034254415663177",
-    "last_seen_at": "2027-01-01T18:41:37+00:00"
+    "last_seen_at": "2027-01-01T21:28:25+00:00"
    },
    {
     "source_type": "x",
@@ -515,8 +535,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 99,
-  "updated_at_utc": "2027-01-01T21:10:45+00:00",
+  "sequence": 100,
+  "updated_at_utc": "2027-01-01T21:28:25+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -650,7 +670,8 @@
      "x_2d122a084268fcf4",
      "x_f014bab69e21599b",
      "x_f3635ab83bc6d450",
-     "x_c46a12c43a2c317e"
+     "x_c46a12c43a2c317e",
+     "x_7a1768a0ae1b2bd5"
     ],
     "item_id_hashes": [
      "46fe0c880e389c93",
@@ -670,17 +691,18 @@
      "f9a7052aff722c59",
      "d33cdcd8a3cee2d5",
      "a93d3c2c7a80c09a",
-     "fa861ac2f659a8c5"
+     "fa861ac2f659a8c5",
+     "57ab582184981ee4"
     ],
-    "count": 18,
+    "count": 19,
     "critical_count": 8,
-    "high_count": 10,
+    "high_count": 11,
     "categories": {
-     "internal": 16,
+     "internal": 17,
      "expose": 2
     },
     "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2027-01-01T18:41:37+00:00",
+    "last_seen_at": "2027-01-01T21:28:25+00:00",
     "sample_title_fa": "توجیه بن‌گویر برای ارتقای افسر پرتاب‌کننده نارنجک صوتی به سوی تظاهرات‌کنندگان",
     "sample_url": "https://x.com/Bibi_the_Liar/status/2139034254415663177",
     "sample_priority": "critical",
@@ -2251,6 +2273,38 @@
    },
    {
     "source_type": "x",
+    "key": "x:wq0oqjmusfzunt5",
+    "handle_or_id": "Wq0oQJmUSfZunt5",
+    "name": "🟢or keren",
+    "url": "https://x.com/Wq0oQJmUSfZunt5",
+    "item_ids": [
+     "x_155817872a9f09e8",
+     "x_88d45d612bdbb205",
+     "x_57d4e97d28b7d598",
+     "x_ac9195d22d7f8d33"
+    ],
+    "item_id_hashes": [
+     "2aebbf208af0e122",
+     "ab0bef06530678bd",
+     "a55e77d1831d05a9",
+     "2ed0e35280e029d0"
+    ],
+    "count": 4,
+    "critical_count": 1,
+    "high_count": 3,
+    "categories": {
+     "internal": 2,
+     "resistance": 2
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2027-01-01T21:28:25+00:00",
+    "sample_title_fa": "اظهارات نتانیاهو در کانال ۱۴ درباره گفت‌وگو با ترامپ پیرامون برنامه ضربه قاطع به ایران",
+    "sample_url": "https://x.com/Wq0oQJmUSfZunt5/status/2138734448988299379",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:msrdqst47036",
     "handle_or_id": "MsrdQst47036",
     "name": "smadar__58",
@@ -2473,36 +2527,6 @@
     "last_seen_at": "2026-12-30T12:40:47+00:00",
     "sample_title_fa": "در ژوئیه 2023، مشاور حقوقی دولت، گالی بهاروف-میارا، در یک جلسه طوفانی کابینه گفت که \"هیچ اعتراض موثری بدون آزار و اذیت و اخلال در نظم عمومی وجود ندارد\"، به عنوان بخشی از بحث در مورد نحوه اجرای اعتراضات توسط پلیس. تظاهرات، سد معبر و اخلال در",
     "sample_url": "https://x.com/TaliSimak2841/status/2137694405595218166",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:wq0oqjmusfzunt5",
-    "handle_or_id": "Wq0oQJmUSfZunt5",
-    "name": "🟢or keren",
-    "url": "https://x.com/Wq0oQJmUSfZunt5",
-    "item_ids": [
-     "x_155817872a9f09e8",
-     "x_88d45d612bdbb205",
-     "x_57d4e97d28b7d598"
-    ],
-    "item_id_hashes": [
-     "2aebbf208af0e122",
-     "ab0bef06530678bd",
-     "a55e77d1831d05a9"
-    ],
-    "count": 3,
-    "critical_count": 1,
-    "high_count": 2,
-    "categories": {
-     "internal": 2,
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2027-01-01T20:29:44+00:00",
-    "sample_title_fa": "اظهارات نتانیاهو در کانال ۱۴ درباره گفت‌وگو با ترامپ پیرامون برنامه ضربه قاطع به ایران",
-    "sample_url": "https://x.com/Wq0oQJmUSfZunt5/status/2138734448988299379",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -6021,6 +6045,88 @@
    },
    {
     "source_type": "x",
+    "key": "x:bensabo_",
+    "handle_or_id": "BenSabo_",
+    "name": "בן יעקב סבו - Ben Sabo",
+    "url": "https://x.com/BenSabo_",
+    "item_ids": [
+     "x_59e41967da9d70a7",
+     "x_fdc41d88afe3e4c2"
+    ],
+    "item_id_hashes": [
+     "b80199dcb284ba64",
+     "05e311f3874bba2b"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "resistance": 2
+    },
+    "first_seen_at": "2027-01-01T21:28:25+00:00",
+    "last_seen_at": "2027-01-01T21:28:25+00:00",
+    "sample_title_fa": "خلاصه تقریبا یک هفته",
+    "sample_url": "https://x.com/BenSabo_/status/2138686605074342054",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:dana12341080931",
+    "handle_or_id": "Dana12341080931",
+    "name": "Dana1234",
+    "url": "https://x.com/Dana12341080931",
+    "item_ids": [
+     "x_d7fafd6e7ac180dc",
+     "x_ac13a95ef7c2fb79"
+    ],
+    "item_id_hashes": [
+     "29ba5c35fde19d12",
+     "7a6ab73247d93823"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2027-01-01T21:28:25+00:00",
+    "last_seen_at": "2027-01-01T21:28:25+00:00",
+    "sample_title_fa": "نتانیاهو در «میهن پرستان» درباره یهودیت تورات: «ظاهراً می آیند تا یاونه و حکیمانش را نجات دهند، در واقع دارند طیبه و هاوانیا را نجات می دهند.",
+    "sample_url": "https://x.com/Dana12341080931/status/2138791051389227194",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:nava07584528",
+    "handle_or_id": "Nava07584528",
+    "name": "Nava",
+    "url": "https://x.com/Nava07584528",
+    "item_ids": [
+     "x_d531a3c49d91d12c",
+     "x_e579dae1e13937b6"
+    ],
+    "item_id_hashes": [
+     "e32f002c45496d2d",
+     "4dc9979a0b1a53ea"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "intel": 1,
+     "internal": 1
+    },
+    "first_seen_at": "2027-01-01T21:28:25+00:00",
+    "last_seen_at": "2027-01-01T21:28:25+00:00",
+    "sample_title_fa": "در این مطلب ادعا شده است که اعتراضات ساختگی همواره با ایجاد اخلال در نظم عمومی همراه است.",
+    "sample_url": "https://x.com/Nava07584528/status/2138864938483421685",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:bash_racheli",
     "handle_or_id": "bash_racheli",
     "name": "Racheli bash",
@@ -6321,89 +6427,8 @@
     "sample_url": "https://x.com/ishayhadas/status/2138919721487483247",
     "sample_priority": "high",
     "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:feldman_gil",
-    "handle_or_id": "feldman_gil",
-    "name": "Gil Feldman",
-    "url": "https://x.com/feldman_gil",
-    "item_ids": [
-     "x_935d19bd2c182d43",
-     "x_88dab8ab9dbb1f26"
-    ],
-    "item_id_hashes": [
-     "e1ad30ce7aacfe11",
-     "63bfa6f510d839ba"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "internal": 2
-    },
-    "first_seen_at": "2027-01-01T08:05:34+00:00",
-    "last_seen_at": "2027-01-01T08:05:34+00:00",
-    "sample_title_fa": "قاتل سیاسی بعدی از یکی از چهارراه هایی خواهد آمد که فرستادگان نتانیاهو در آن ایستاده اند و زیر رادار رسانه ها علیه اعراب تحریک می کنند.",
-    "sample_url": "https://x.com/feldman_gil/status/2138892200373100807",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:narkopuexj51",
-    "handle_or_id": "narkopuexj51",
-    "name": "נרקו",
-    "url": "https://x.com/narkopuexj51",
-    "item_ids": [
-     "x_4627170efcd003f1",
-     "x_d7e9382f982f11a6"
-    ],
-    "item_id_hashes": [
-     "25a01640df03f2ee",
-     "cce470a5d684245c"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "resistance": 2
-    },
-    "first_seen_at": "2027-01-01T08:05:34+00:00",
-    "last_seen_at": "2027-01-01T08:05:34+00:00",
-    "sample_title_fa": "هی حامی حماس و دولت قتل عام ... خون یهودیان ریخته نمی شود..... در بسا... آیا برای شما سخت است که سربازان کشته نشوند و یهودیان در کشتار دیگری سلاخی نشوند؟..... اممم.... ترشی .... فیلم شما تمام شد...",
-    "sample_url": "https://x.com/narkopuexj51/status/2138903888585519593",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:doraharond",
-    "handle_or_id": "Doraharond",
-    "name": "Dor aharon",
-    "url": "https://x.com/Doraharond",
-    "item_ids": [
-     "x_0cf9bb98fa8fddd6",
-     "x_4f93db9134c601bb"
-    ],
-    "item_id_hashes": [
-     "3ec2d971e21c84ff",
-     "c45e058a8e6b5e1a"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "internal": 2
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2027-01-01T06:55:31+00:00",
-    "sample_title_fa": "انتقاد از نقش خاخام‌ها و جریان حریدی در تصمیم‌گیری‌های ژئوپلیتیک",
-    "sample_url": "https://x.com/Doraharond/status/2138876954111529420",
-    "sample_priority": "high",
-    "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2027-01-01T21:10:45+00:00"
+ "candidate_sources_updated_utc": "2027-01-01T21:28:25+00:00"
 }

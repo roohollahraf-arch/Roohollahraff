@@ -1,82 +1,82 @@
 {
- "last_run_utc": "2027-01-01T16:13:37+00:00",
- "last_run_tehran": "2027-01-01T19:43:37+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۱ ۱۹:۴۳",
- "last_successful_run_utc": "2027-01-01T16:13:37+00:00",
- "last_successful_run_tehran": "2027-01-01T19:43:37+03:30",
- "duration_seconds": 208.12,
+ "last_run_utc": "2027-01-01T16:50:31+00:00",
+ "last_run_tehran": "2027-01-01T20:20:31+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۱ ۲۰:۲۰",
+ "last_successful_run_utc": "2027-01-01T16:50:31+00:00",
+ "last_successful_run_tehran": "2027-01-01T20:20:31+03:30",
+ "duration_seconds": 60.06,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
- "total_items": 500,
- "new_items_this_run": 5,
- "fetched_items_this_run": 195,
+ "total_items": 518,
+ "new_items_this_run": 19,
+ "fetched_items_this_run": 193,
  "by_source_type": {
-  "x": 500
+  "x": 518
  },
  "by_category": {
-  "internal": 315,
-  "resistance": 74,
-  "iran": 51,
+  "internal": 325,
+  "resistance": 75,
+  "iran": 56,
+  "conflict": 22,
   "intel": 22,
-  "conflict": 20,
   "expose": 17,
   "cyber": 1
  },
  "by_priority": {
-  "high": 268,
-  "critical": 171,
-  "supplemental": 61
+  "high": 275,
+  "critical": 180,
+  "supplemental": 63
  },
  "by_translation_source": {
-  "gemini": 72,
-  "google_free": 428
+  "gemini": 81,
+  "google_free": 437
  },
  "editorial_metrics": {
   "editorial_version": "1.2.0",
-  "generated_at_utc": "2027-01-01T16:13:37+00:00",
-  "total_items": 500,
+  "generated_at_utc": "2027-01-01T16:50:31+00:00",
+  "total_items": 518,
   "editorial_group_counts": {
-   "CORE": 473,
-   "EXPLORE": 27
+   "CORE": 490,
+   "EXPLORE": 28
   },
   "editorial_status_counts": {
-   "ACTIVE": 59,
-   "REVIEW": 285,
-   "ARCHIVE": 156
+   "ACTIVE": 61,
+   "REVIEW": 298,
+   "ARCHIVE": 159
   },
-  "active_count": 59,
-  "review_count": 285,
-  "archive_count": 156,
+  "active_count": 61,
+  "review_count": 298,
+  "archive_count": 159,
   "by_angle": {
-   "contrast": 272,
-   "qa": 108,
+   "contrast": 284,
+   "qa": 111,
    "testimony": 38,
-   "expose": 28,
+   "expose": 29,
    "conditional_forecast": 27,
-   "critique": 17,
-   "identity": 7,
+   "critique": 18,
+   "identity": 8,
    "mechanism": 3
   },
   "by_core_family": {
-   "D": 244,
-   "E": 85,
+   "D": 253,
+   "E": 87,
    "C": 63,
-   "A": 57,
-   "B": 16,
+   "A": 62,
+   "B": 17,
    "F": 8
   },
   "by_urgency": {
-   "low": 434,
+   "low": 452,
    "medium": 66
   },
   "coverage_counts": {
-   "TEXT_ONLY": 500,
+   "TEXT_ONLY": 518,
    "MEDIA_UNAVAILABLE": 0,
    "THREAD_PARTIAL": 0,
    "INCONCLUSIVE": 0
   },
   "core_explore_100": {
-   "total": 48,
-   "core": 48,
+   "total": 46,
+   "core": 46,
    "explore": 0,
    "core_pct": 100.0,
    "explore_pct": 0.0,
@@ -87,8 +87,8 @@
    "status_fa": "همهٔ موارد منتخب فعلی اصلی (CORE) هستند؛ سهم اکتشافی (EXPLORE) صفر است."
   },
   "core_explore_24h": {
-   "total": 28,
-   "core": 28,
+   "total": 26,
+   "core": 26,
    "explore": 0,
    "core_pct": 100.0,
    "explore_pct": 0.0,
@@ -106,15 +106,15 @@
   "scoring_formula_fa": "final = round(0.60 * semantic + ref_match + 0.15 * lexical), max 99"
  },
  "last_24h": {
-  "total": 316,
+  "total": 311,
   "by_priority": {
-   "high": 178,
-   "critical": 103,
-   "supplemental": 35
+   "high": 173,
+   "critical": 105,
+   "supplemental": 33
   },
   "by_category": {
    "internal": 193,
-   "resistance": 56,
+   "resistance": 51,
    "iran": 30,
    "conflict": 13,
    "intel": 13,
@@ -122,7 +122,7 @@
    "cyber": 1
   },
   "by_source_type": {
-   "x": 316
+   "x": 311
   }
  },
  "sources": {
@@ -145,20 +145,20 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 195,
+ "x_twikit_items": 193,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 2,
-  "tier2_cursor": 2,
+  "cursor": 0,
+  "tier2_cursor": 0,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 79,
-  "runs": 79,
+  "sequence": 80,
+  "runs": 80,
   "queries_per_run": 10,
   "handles_total": 161,
   "tier1_handles_total": 56,
@@ -167,9 +167,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_03",
+   "from_t2_04",
    "from_t2_05",
-   "from_t2_01",
-   "from_t2_02",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -179,9 +179,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_03",
+   "from_t2_04",
    "from_t2_05",
-   "from_t2_01",
-   "from_t2_02",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -193,14 +193,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_05",
-   "from_t2_01",
-   "from_t2_02"
+   "from_t2_03",
+   "from_t2_04",
+   "from_t2_05"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_05",
-   "from_t2_01",
-   "from_t2_02"
+   "from_t2_03",
+   "from_t2_04",
+   "from_t2_05"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -209,7 +209,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2027-01-01T16:13:37.299634+00:00",
+  "last_run_utc": "2027-01-01T16:50:31.955401+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -242,7 +242,7 @@
  "translation": {
   "tier1_configured": true,
   "tier1_provider": "gemini",
-  "tier1_model_used": "gemini-3.6-flash",
+  "tier1_model_used": "gemini-3.8-flash",
   "tier2_free_fallback": "translate.googleapis.com gtx (batch) + clients5.google.com + translate.google.com dict-chrome-ex + MyMemory (exponential backoff + jitter, provider rotation, cooldown)",
   "tier2_endpoints": [
    "google_gtx_batch",
@@ -254,14 +254,14 @@
   ],
   "providers_used_this_run": {},
   "http_requests_this_run": 0,
-  "cache_entries": 3808,
-  "translated_this_run": 12,
-  "ai_items_this_run": 6,
+  "cache_entries": 3825,
+  "translated_this_run": 18,
+  "ai_items_this_run": 9,
   "free_calls_this_run": 0,
   "failed_this_run": 0,
   "by_source_in_feed": {
-   "gemini": 72,
-   "google_free": 428
+   "gemini": 81,
+   "google_free": 437
   },
   "untranslated_items": 0,
   "items_with_untranslated_fields": 0,
@@ -274,9 +274,7 @@
    "translated_this_run": 0,
    "remaining_after": 0
   },
-  "errors": [
-   "AI tier (gemini/gemini-3.8-flash) failed after 90.1s: TimeoutError: The read operation timed out"
-  ]
+  "errors": []
  },
  "honesty_notes_fa": [
   "این پروژه فقط ایکس (X) را رصد می‌کند؛ هیچ RSS خبری، Google News یا تلگرامی وجود ندارد.",
@@ -285,15 +283,15 @@
   "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، GEMINI_API_KEY یا GROQ_API_KEY رایگان را در GitHub Secrets بگذارید.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 4692,
+ "seen_ids_total": 4704,
  "dedup": {
-  "input_items": 528,
-  "output_items": 520,
-  "removed_this_run": 8,
+  "input_items": 527,
+  "output_items": 518,
+  "removed_this_run": 9,
   "clusters_merged": 8,
   "cross_platform_clusters": 0,
   "removed_by_source_type": {
-   "x": 8
+   "x": 9
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
@@ -339,12 +337,12 @@
     "name": "ביבי השקרן",
     "url": "https://x.com/Bibi_the_Liar",
     "status": "recommended",
-    "count": 16,
-    "critical_count": 7,
+    "count": 17,
+    "critical_count": 8,
     "high_count": 9,
-    "sample_title_fa": "برو از قطر پول بگیر.",
-    "sample_url": "https://x.com/Bibi_the_Liar/status/2138959444398530920",
-    "last_seen_at": "2027-01-01T12:04:19+00:00"
+    "sample_title_fa": "توجیه بن‌گویر برای ارتقای افسر پرتاب‌کننده نارنجک صوتی به سوی تظاهرات‌کنندگان",
+    "sample_url": "https://x.com/Bibi_the_Liar/status/2139034254415663177",
+    "last_seen_at": "2027-01-01T16:50:31+00:00"
    },
    {
     "source_type": "x",
@@ -432,6 +430,20 @@
    },
    {
     "source_type": "x",
+    "key": "x:bodkim2022",
+    "handle_or_id": "bodkim2022",
+    "name": "בודקים",
+    "url": "https://x.com/bodkim2022",
+    "status": "recommended",
+    "count": 7,
+    "critical_count": 5,
+    "high_count": 2,
+    "sample_title_fa": "راستی‌آزمایی اظهارات کانال ۱۴؛ بخش سوم: نمونه‌های ۱۷ تا ۲۴",
+    "sample_url": "https://x.com/bodkim2022/status/2139038298865533262",
+    "last_seen_at": "2027-01-01T16:50:31+00:00"
+   },
+   {
+    "source_type": "x",
     "key": "x:yosishahbar",
     "handle_or_id": "yosishahbar",
     "name": "יוסי שחבר",
@@ -499,27 +511,13 @@
     "sample_title_fa": "ستمگر ملعون اسرائیل هیچ حقی ندارد. فرشته خرابکاری، روان پریشان فاسد، اسرائیل را با کینه توزی و کینه توزی از درون درهم شکست و ادامه می دهد و قتل عام وحشتناک نتانیاهو و ربوده شدن ربوده شدگان را بر سر ما آورد.",
     "sample_url": "https://x.com/BaruchSharon1/status/2138976797207273593",
     "last_seen_at": "2027-01-01T13:28:54+00:00"
-   },
-   {
-    "source_type": "x",
-    "key": "x:lazarfibich",
-    "handle_or_id": "LazarFibich",
-    "name": "Ruchama Lazar & Sigal Lazar Fibich",
-    "url": "https://x.com/LazarFibich",
-    "status": "recommended",
-    "count": 7,
-    "critical_count": 3,
-    "high_count": 4,
-    "sample_title_fa": "هنگامی که برادر نتانیاهو به شدت جو بایدن، آخرین رئیس جمهور صهیونیست در کاخ سفید را مسخره کرد، من تعجب نکردم، زیرا این DNA خانواده است.",
-    "sample_url": "https://x.com/LazarFibich/status/2138978117280788650",
-    "last_seen_at": "2027-01-01T13:28:54+00:00"
    }
   ]
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 92,
-  "updated_at_utc": "2027-01-01T16:13:37+00:00",
+  "sequence": 93,
+  "updated_at_utc": "2027-01-01T16:50:31+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -651,7 +649,8 @@
      "x_c1438f8bb58a7d5b",
      "x_c00f04dac94eb9a5",
      "x_2d122a084268fcf4",
-     "x_f014bab69e21599b"
+     "x_f014bab69e21599b",
+     "x_f3635ab83bc6d450"
     ],
     "item_id_hashes": [
      "46fe0c880e389c93",
@@ -669,19 +668,20 @@
      "17004e8a700e17ec",
      "949b180ddc0a127b",
      "f9a7052aff722c59",
-     "d33cdcd8a3cee2d5"
+     "d33cdcd8a3cee2d5",
+     "a93d3c2c7a80c09a"
     ],
-    "count": 16,
-    "critical_count": 7,
+    "count": 17,
+    "critical_count": 8,
     "high_count": 9,
     "categories": {
-     "internal": 14,
+     "internal": 15,
      "expose": 2
     },
     "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2027-01-01T12:04:19+00:00",
-    "sample_title_fa": "برو از قطر پول بگیر.",
-    "sample_url": "https://x.com/Bibi_the_Liar/status/2138959444398530920",
+    "last_seen_at": "2027-01-01T16:50:31+00:00",
+    "sample_title_fa": "توجیه بن‌گویر برای ارتقای افسر پرتاب‌کننده نارنجک صوتی به سوی تظاهرات‌کنندگان",
+    "sample_url": "https://x.com/Bibi_the_Liar/status/2139034254415663177",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -999,6 +999,44 @@
     "last_seen_at": "2026-12-31T23:02:40+00:00",
     "sample_title_fa": "تصاویر منتشرشده از شب گذشته، جابه‌جایی موشک‌های «خیبر» را بر روی یک دستگاه تریلی در بزرگراه رسالت تهران نشان می‌دهد که توسط خودرویی متعلق به سپاه پاسداران اسکورت می‌شود.",
     "sample_url": "https://x.com/hamoked_il/status/2138735136074035213",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:bodkim2022",
+    "handle_or_id": "bodkim2022",
+    "name": "בודקים",
+    "url": "https://x.com/bodkim2022",
+    "item_ids": [
+     "x_e73d7e18477744c1",
+     "x_b64e22f03f080abc",
+     "x_fd1d9a819f0f7634",
+     "x_aae821668d85394e",
+     "x_d5fa29862344474f",
+     "x_eabd277d0a28909b",
+     "x_40eb2da7380b69e0"
+    ],
+    "item_id_hashes": [
+     "3dcb227903263626",
+     "e3db4c80adbfade9",
+     "b6a9fe0d00501a69",
+     "1598b4f9b1b9db97",
+     "7723ccfb35d7d871",
+     "8d3a2303ec6e10f2",
+     "714e4772e6b8cd3a"
+    ],
+    "count": 7,
+    "critical_count": 5,
+    "high_count": 2,
+    "categories": {
+     "internal": 6,
+     "intel": 1
+    },
+    "first_seen_at": "2026-12-29T19:43:17+00:00",
+    "last_seen_at": "2027-01-01T16:50:31+00:00",
+    "sample_title_fa": "راستی‌آزمایی اظهارات کانال ۱۴؛ بخش سوم: نمونه‌های ۱۷ تا ۲۴",
+    "sample_url": "https://x.com/bodkim2022/status/2139038298865533262",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -1447,38 +1485,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:bodkim2022",
-    "handle_or_id": "bodkim2022",
-    "name": "בודקים",
-    "url": "https://x.com/bodkim2022",
-    "item_ids": [
-     "x_e73d7e18477744c1",
-     "x_b64e22f03f080abc",
-     "x_fd1d9a819f0f7634",
-     "x_aae821668d85394e"
-    ],
-    "item_id_hashes": [
-     "3dcb227903263626",
-     "e3db4c80adbfade9",
-     "b6a9fe0d00501a69",
-     "1598b4f9b1b9db97"
-    ],
-    "count": 4,
-    "critical_count": 3,
-    "high_count": 1,
-    "categories": {
-     "internal": 3,
-     "intel": 1
-    },
-    "first_seen_at": "2026-12-29T19:43:17+00:00",
-    "last_seen_at": "2027-01-01T12:04:19+00:00",
-    "sample_title_fa": "بواز گولان در شبکه 14: به خانه نخست وزیر تیراندازی شد و کاری انجام نشد.",
-    "sample_url": "https://x.com/bodkim2022/status/2138664600581124461",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
     "key": "x:terminal24il",
     "handle_or_id": "Terminal24IL",
     "name": "טרמינל Terminal 24",
@@ -1602,6 +1608,49 @@
    },
    {
     "source_type": "x",
+    "key": "x:liorharari100",
+    "handle_or_id": "liorharari100",
+    "name": "ליאור הררי - Lior harari 🐼",
+    "url": "https://x.com/liorharari100",
+    "item_ids": [
+     "x_a8a111afb256d44c",
+     "x_f7a6222aded05ad3",
+     "x_9d1899af5722e1ae",
+     "x_bbf886800e61ed1c",
+     "x_f2c8b065e414b105",
+     "x_d8e64b790a866e85",
+     "x_3bb1546eb22cb511",
+     "x_fe6dba48944a9047",
+     "x_7999f4e10a250c2c",
+     "x_bac3f4c1951e290b"
+    ],
+    "item_id_hashes": [
+     "be9bf3a11e47a8f4",
+     "b50f1993845a2126",
+     "7db70974027cd78d",
+     "199d2909d8e7e89f",
+     "c6d8d65368f7be18",
+     "91fe67702c05fa7a",
+     "48a4e5127edaa2ea",
+     "bd2a92022cde12ad",
+     "8ac6e47189b01786",
+     "3240ac2caa2fdf69"
+    ],
+    "count": 10,
+    "critical_count": 2,
+    "high_count": 8,
+    "categories": {
+     "internal": 10
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2027-01-01T16:50:31+00:00",
+    "sample_title_fa": "لیکود:",
+    "sample_url": "https://x.com/liorharari100/status/2138684743323374065",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:dday200125",
     "handle_or_id": "Dday200125",
     "name": "OrKarni",
@@ -1684,47 +1733,6 @@
     "last_seen_at": "2026-12-31T16:14:33+00:00",
     "sample_title_fa": "نعمه لازیمی، وزیر کار و رفاه، «کشنده» تیز، شوخ و سریع در دولت اسرائیل است.",
     "sample_url": "https://x.com/RedRevDanny/status/2138660060502892693",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:liorharari100",
-    "handle_or_id": "liorharari100",
-    "name": "ליאור הררי - Lior harari 🐼",
-    "url": "https://x.com/liorharari100",
-    "item_ids": [
-     "x_a8a111afb256d44c",
-     "x_f7a6222aded05ad3",
-     "x_9d1899af5722e1ae",
-     "x_bbf886800e61ed1c",
-     "x_f2c8b065e414b105",
-     "x_d8e64b790a866e85",
-     "x_3bb1546eb22cb511",
-     "x_fe6dba48944a9047",
-     "x_7999f4e10a250c2c"
-    ],
-    "item_id_hashes": [
-     "be9bf3a11e47a8f4",
-     "b50f1993845a2126",
-     "7db70974027cd78d",
-     "199d2909d8e7e89f",
-     "c6d8d65368f7be18",
-     "91fe67702c05fa7a",
-     "48a4e5127edaa2ea",
-     "bd2a92022cde12ad",
-     "8ac6e47189b01786"
-    ],
-    "count": 9,
-    "critical_count": 2,
-    "high_count": 7,
-    "categories": {
-     "internal": 9
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-31T20:05:36+00:00",
-    "sample_title_fa": "لیکود:",
-    "sample_url": "https://x.com/liorharari100/status/2138684743323374065",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -3836,6 +3844,31 @@
     "last_seen_at": "2026-12-29T18:40:17+00:00",
     "sample_title_fa": "از ولید، رئیس کنست پرسیده شد: \"آیا شما اینجا روی یک صندلی مهم نشسته اید و کنست را اداره می کنید؟\"",
     "sample_url": "https://x.com/73584DKL/status/2137814515873923513",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:originalpeshko",
+    "handle_or_id": "OriginalPeshko",
+    "name": "Peshko",
+    "url": "https://x.com/OriginalPeshko",
+    "item_ids": [
+     "x_26df8cb257a96e74"
+    ],
+    "item_id_hashes": [
+     "fd03199c22ac227c"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2027-01-01T16:50:31+00:00",
+    "last_seen_at": "2027-01-01T16:50:31+00:00",
+    "sample_title_fa": "سه شبکه آموزشی که تهدیدی وجودی برای اسرائیل تلقی شده‌اند",
+    "sample_url": "https://x.com/OriginalPeshko/status/2139041084693262584",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -6357,36 +6390,8 @@
     "sample_url": "https://x.com/OyVey_ru/status/2138433460096086264",
     "sample_priority": "high",
     "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:ansbacheryair",
-    "handle_or_id": "AnsbacherYair",
-    "name": "🧡יאיר אנסבכר",
-    "url": "https://x.com/AnsbacherYair",
-    "item_ids": [
-     "x_5b388d49eba18923",
-     "x_cfe28bddb029cb48"
-    ],
-    "item_id_hashes": [
-     "c7a6cbd0bef2d647",
-     "915d17fdc52e550a"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "internal": 1,
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-30T19:43:17+00:00",
-    "sample_title_fa": "آنها نیروهای خود را در غزه کاهش می دهند زیرا سربازان کافی وجود ندارد. نه به این دلیل که ماموریت ها تمام شده اند و نه به این دلیل که حماس در حال خلع سلاح است.",
-    "sample_url": "https://x.com/AnsbacherYair/status/2138355738741465474",
-    "sample_priority": "high",
-    "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2027-01-01T16:13:37+00:00"
+ "candidate_sources_updated_utc": "2027-01-01T16:50:31+00:00"
 }

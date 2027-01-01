@@ -1,98 +1,95 @@
 {
- "last_run_utc": "2027-01-01T22:36:39+00:00",
- "last_run_tehran": "2027-01-02T02:06:39+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۲ ۰۲:۰۶",
- "last_successful_run_utc": "2027-01-01T22:36:39+00:00",
- "last_successful_run_tehran": "2027-01-02T02:06:39+03:30",
- "duration_seconds": 203.82,
+ "last_run_utc": "2027-01-01T22:44:24+00:00",
+ "last_run_tehran": "2027-01-02T02:14:24+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۲ ۰۲:۱۴",
+ "last_successful_run_utc": "2027-01-01T22:44:24+00:00",
+ "last_successful_run_tehran": "2027-01-02T02:14:24+03:30",
+ "duration_seconds": 164.45,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
- "total_items": 613,
- "new_items_this_run": 16,
- "fetched_items_this_run": 192,
+ "total_items": 616,
+ "new_items_this_run": 3,
+ "fetched_items_this_run": 191,
  "by_source_type": {
-  "x": 613
+  "x": 616
  },
  "by_category": {
   "internal": 369,
   "resistance": 91,
-  "iran": 75,
+  "iran": 77,
   "conflict": 32,
   "intel": 27,
-  "expose": 18,
+  "expose": 19,
   "cyber": 1
  },
  "by_priority": {
   "high": 314,
-  "critical": 210,
+  "critical": 213,
   "supplemental": 89
  },
  "by_translation_source": {
-  "untranslated": 15,
+  "gemini": 137,
   "google_free": 468,
-  "pollinations": 11,
-  "gemini": 119
+  "pollinations": 11
  },
  "filter_telemetry": {
-  "evaluated_this_run": 192,
-  "keyword_kept": 130,
-  "keyword_dropped": 62,
-  "t1_t2_dropped_candidates": 50,
-  "ai_rescue_checked": 7,
-  "ai_rescue_kept": 15,
-  "ai_rescue_cached_skips": 43,
-  "ai_rescue_model_used": "gemini-3.6-flash",
+  "evaluated_this_run": 191,
+  "keyword_kept": 128,
+  "keyword_dropped": 63,
+  "t1_t2_dropped_candidates": 47,
+  "ai_rescue_checked": 3,
+  "ai_rescue_kept": 12,
+  "ai_rescue_cached_skips": 44,
+  "ai_rescue_model_used": "gemini-3.8-flash",
   "ai_rescue_provider_used": "gemini",
-  "ai_rescue_errors": [
-   "AI rescue (gemini/gemini-3.8-flash) failed after 2.8s: HTTPError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }"
-  ],
+  "ai_rescue_errors": [],
   "ai_rescue_enabled": true,
-  "ai_rescue_candidates_selected": 7,
-  "ai_rescue_candidates_uncached": 7,
-  "ai_rescue_kept_fresh": 4,
-  "ai_rescue_kept_cached": 11,
-  "ai_rescue_dropped_fresh": 3,
+  "ai_rescue_candidates_selected": 3,
+  "ai_rescue_candidates_uncached": 3,
+  "ai_rescue_kept_fresh": 2,
+  "ai_rescue_kept_cached": 10,
+  "ai_rescue_dropped_fresh": 1,
   "note_fa": "تله‌متری فیلتر و بازیابی: evaluated_this_run تعداد آیتم‌های تازه‌بررسی‌شده در این اجرا؛ keyword_kept / keyword_dropped تصمیم فیلتر کلیدواژه‌ای؛ t1_t2_dropped_candidates ویدئوهای عبری ردشده از حساب‌های اولویت ۱ و ۲؛ ai_rescue_checked تعداد ارسالی به Gemini در این اجرا (بدون کش)؛ ai_rescue_kept تعداد کل نجات‌یافته (تازه + کش)؛ ai_rescue_cached_skips تعداد تصمیم‌های بازیابی‌شده از کش (بدون تماس با API)؛ ai_rescue_kept_fresh / ai_rescue_kept_cached / ai_rescue_dropped_fresh تفکیک نتایج تازه. در خطای API یا JSON خراب، تصمیم فیلتر کلیدواژه‌ای دست‌نخورده می‌ماند (fail-safe)."
  },
  "editorial_metrics": {
   "editorial_version": "1.2.0",
-  "generated_at_utc": "2027-01-01T22:36:39+00:00",
-  "total_items": 613,
+  "generated_at_utc": "2027-01-01T22:44:24+00:00",
+  "total_items": 616,
   "editorial_group_counts": {
-   "CORE": 565,
+   "CORE": 568,
    "EXPLORE": 48
   },
   "editorial_status_counts": {
-   "ACTIVE": 66,
-   "REVIEW": 340,
+   "ACTIVE": 65,
+   "REVIEW": 344,
    "ARCHIVE": 207
   },
-  "active_count": 66,
-  "review_count": 340,
+  "active_count": 65,
+  "review_count": 344,
   "archive_count": 207,
   "by_angle": {
-   "contrast": 344,
+   "contrast": 346,
    "qa": 122,
    "testimony": 43,
-   "expose": 39,
+   "expose": 40,
    "conditional_forecast": 32,
    "critique": 18,
    "identity": 10,
    "mechanism": 5
   },
   "by_core_family": {
-   "D": 277,
+   "D": 278,
    "E": 96,
-   "A": 88,
+   "A": 90,
    "C": 71,
    "B": 20,
    "F": 13
   },
   "by_urgency": {
-   "low": 546,
-   "medium": 67
+   "low": 548,
+   "medium": 68
   },
   "coverage_counts": {
-   "TEXT_ONLY": 613,
+   "TEXT_ONLY": 616,
    "MEDIA_UNAVAILABLE": 0,
    "THREAD_PARTIAL": 0,
    "INCONCLUSIVE": 0
@@ -129,22 +126,22 @@
   "scoring_formula_fa": "final = round(0.60 * semantic + ref_match + 0.15 * lexical), max 99"
  },
  "last_24h": {
-  "total": 248,
+  "total": 251,
   "by_priority": {
    "high": 128,
-   "critical": 79,
+   "critical": 82,
    "supplemental": 41
   },
   "by_category": {
    "internal": 142,
    "resistance": 45,
-   "iran": 30,
+   "iran": 32,
    "conflict": 16,
    "intel": 9,
-   "expose": 6
+   "expose": 7
   },
   "by_source_type": {
-   "x": 248
+   "x": 251
   }
  },
  "sources": {
@@ -167,20 +164,20 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 192,
+ "x_twikit_items": 191,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا؛ از ۲۰۲۷-۰۱-۰۲ سقف هر کوئری ۴۰ نتیجه و در صورت وجود cursor صفحهٔ دوم هم (حداکثر ۲ صفحه) دریافت می‌شود. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 0,
-  "tier2_cursor": 0,
+  "cursor": 3,
+  "tier2_cursor": 3,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 90,
-  "runs": 90,
+  "sequence": 91,
+  "runs": 91,
   "queries_per_run": 10,
   "max_results_per_query": 40,
   "pagination_pages": 2,
@@ -191,9 +188,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_01",
+   "from_t2_02",
    "from_t2_03",
-   "from_t2_04",
-   "from_t2_05",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -203,9 +200,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_01",
+   "from_t2_02",
    "from_t2_03",
-   "from_t2_04",
-   "from_t2_05",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -217,14 +214,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_03",
-   "from_t2_04",
-   "from_t2_05"
+   "from_t2_01",
+   "from_t2_02",
+   "from_t2_03"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_03",
-   "from_t2_04",
-   "from_t2_05"
+   "from_t2_01",
+   "from_t2_02",
+   "from_t2_03"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -233,7 +230,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2027-01-01T22:36:39.086781+00:00",
+  "last_run_utc": "2027-01-01T22:44:24.405571+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -266,8 +263,8 @@
  "translation": {
   "tier1_configured": true,
   "tier1_provider": "gemini",
-  "tier1_provider_used": null,
-  "tier1_model_used": "openai-fast",
+  "tier1_provider_used": "gemini",
+  "tier1_model_used": "gemini-3.8-flash",
   "tier2_free_fallback": "translate.googleapis.com gtx (batch) + clients5.google.com + translate.google.com dict-chrome-ex + MyMemory (exponential backoff + jitter, provider rotation, cooldown)",
   "tier2_endpoints": [
    "google_gtx_batch",
@@ -277,41 +274,35 @@
    "translate_google_dict_single",
    "mymemory"
   ],
-  "providers_used_this_run": {},
-  "http_requests_this_run": 18,
-  "cache_entries": 3946,
-  "translated_this_run": 0,
-  "ai_items_this_run": 0,
-  "free_calls_this_run": 0,
-  "failed_this_run": 18,
-  "by_source_in_feed": {
-   "untranslated": 15,
-   "google_free": 468,
-   "pollinations": 11,
-   "gemini": 119
+  "providers_used_this_run": {
+   "clients5_batch": 1
   },
-  "untranslated_items": 15,
-  "items_with_untranslated_fields": 16,
+  "http_requests_this_run": 4,
+  "cache_entries": 3968,
+  "translated_this_run": 37,
+  "ai_items_this_run": 18,
+  "free_calls_this_run": 1,
+  "failed_this_run": 0,
+  "by_source_in_feed": {
+   "gemini": 137,
+   "google_free": 468,
+   "pollinations": 11
+  },
+  "untranslated_items": 0,
+  "items_with_untranslated_fields": 0,
   "backfill": {
-   "candidates": 0,
+   "candidates": 16,
    "cap_this_run": 30,
    "resolved_from_cache": 0,
-   "selected_for_retry": 0,
+   "selected_for_retry": 16,
    "deferred": 0,
-   "translated_this_run": 0,
+   "translated_this_run": 16,
    "remaining_after": 0
   },
   "errors": [
-   "AI tier (gemini/gemini-3.6-flash) failed after 90.1s: TimeoutError: The read operation timed out",
-   "AI tier (pollinations/openai-fast) failed after 0.6s: HTTPError: HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 30 replies a day per network. It resets at 00:00 UTC, in 2 hours. Get unlimited replies with a Pollinations API key at https://enter.pollinations.ai/?ref=text\",\"timestamp\":\"2027-01-01T22:38:40.322Z\",\"fixUrl\":\"h",
    "google_gtx_batch: HTTPError: HTTP Error 429: Too Many Requests",
    "google_gtx_batch: HTTPError: HTTP Error 429: Too Many Requests",
-   "google_gtx_batch: HTTPError: HTTP Error 429: Too Many Requests",
-   "clients5_batch: HTTPError: HTTP Error 429: Too Many Requests",
-   "clients5_batch: HTTPError: HTTP Error 429: Too Many Requests",
-   "clients5_batch: HTTPError: HTTP Error 429: Too Many Requests",
-   "google_gtx_single: HTTPError: HTTP Error 429: Too Many Requests",
-   "google_gtx_single: HTTPError: HTTP Error 429: Too Many Requests"
+   "google_gtx_batch: HTTPError: HTTP Error 429: Too Many Requests"
   ]
  },
  "ai_router": {
@@ -325,30 +316,20 @@
   ],
   "providers_configured": [
    "gemini",
+   "groq",
    "pollinations"
   ],
   "providers_used": [
    "gemini"
   ],
-  "providers_cooled_down": [
-   "gemini",
-   "pollinations"
-  ],
-  "models_cooled_down": [
-   "gemini/gemini-3.6-flash",
-   "gemini/gemini-3.8-flash"
-  ],
+  "providers_cooled_down": [],
+  "models_cooled_down": [],
   "calls_by_provider": {
-   "gemini": 3,
-   "pollinations": 1
+   "gemini": 3
   },
-  "last_provider_used": "",
-  "last_model_used": "openai-fast",
-  "errors": [
-   "AI rescue (gemini/gemini-3.8-flash) failed after 2.8s: HTTPError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "AI tier (gemini/gemini-3.6-flash) failed after 90.1s: TimeoutError: The read operation timed out",
-   "AI tier (pollinations/openai-fast) failed after 0.6s: HTTPError: HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 30 replies a day per network. It resets at 00:00 UTC, in 2 hours. Get unlimited replies with a Pollinations API key at https://enter.pollinations.ai/?ref=text\",\"timestamp\":\"2027-01-01T22:38:40.322Z\",\"fixUrl\":\"h"
-  ],
+  "last_provider_used": "gemini",
+  "last_model_used": "gemini-3.8-flash",
+  "errors": [],
   "note_fa": "زنجیرهٔ چندموتورهٔ هوش مصنوعی رایگان بدون کارت بانکی و مستقل از اعتبار اپ: ترتیب تلاش gemini → groq → openrouter → sambanova → pollinations (بدون کلید، آخرین پناه). خطای ۴۰۱/۴۰۲/۴۰۳ موتور را تا پایان اجرا خاموش می‌کند؛ ۴۲۹/۵xx/تایم‌اوت یا پاسخ خالی، مدل را خاموش و به مدل بعدی و سپس موتور بعدی منتقل می‌شود؛ ۴۱۳ یا پرامپت بیش از ۱۲٬۰۰۰ نویسه Pollinations را بدون تلاش دوباره رد می‌کند. providers_configured موتورهای آمادهٔ دارای کلید (و Pollinations بدون کلید) و providers_used موتورهایی است که در این اجرا پاسخ معتبر دادند."
  },
  "honesty_notes_fa": [
@@ -358,15 +339,15 @@
   "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، یکی از کلیدهای رایگان GEMINI_API_KEY / GROQ_API_KEY / OPENROUTER_API_KEY / SAMBANOVA_API_KEY را در GitHub Secrets بگذارید. زنجیرهٔ چندموتورهٔ ai_router خودکار از هر موتوری که سهمیه‌اش تمام یا خطادار شد به موتور رایگان بعدی (و در پایان Pollinations بدون کلید) می‌رود؛ همه بدون کارت بانکی و مستقل از اعتبار اپ هستند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 4802,
+ "seen_ids_total": 4805,
  "dedup": {
-  "input_items": 629,
-  "output_items": 613,
-  "removed_this_run": 16,
-  "clusters_merged": 14,
+  "input_items": 628,
+  "output_items": 616,
+  "removed_this_run": 12,
+  "clusters_merged": 11,
   "cross_platform_clusters": 0,
   "removed_by_source_type": {
-   "x": 16
+   "x": 12
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
@@ -591,8 +572,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 103,
-  "updated_at_utc": "2027-01-01T22:36:39+00:00",
+  "sequence": 104,
+  "updated_at_utc": "2027-01-01T22:44:24+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -4029,6 +4010,31 @@
    },
    {
     "source_type": "x",
+    "key": "x:yaeldan10",
+    "handle_or_id": "yaeldan10",
+    "name": "yael dan",
+    "url": "https://x.com/yaeldan10",
+    "item_ids": [
+     "x_38f5d50d8dd52d5d"
+    ],
+    "item_id_hashes": [
+     "e887b95348663d58"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "iran": 1
+    },
+    "first_seen_at": "2027-01-01T22:44:24+00:00",
+    "last_seen_at": "2027-01-01T22:44:24+00:00",
+    "sample_title_fa": "فدای نخست‌وزیر نتانیاهو؛ ادعای حملات متقابل در منطقه",
+    "sample_url": "https://x.com/yaeldan10/status/2139130034598072365",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:lizi_89_89",
     "handle_or_id": "Lizi_89_89",
     "name": "💎✡️Lizi💎🦋🇮🇱",
@@ -6154,6 +6160,116 @@
    },
    {
     "source_type": "x",
+    "key": "x:chagaid",
+    "handle_or_id": "CHAGAID",
+    "name": "CHAGAI DOTAN",
+    "url": "https://x.com/CHAGAID",
+    "item_ids": [
+     "x_a6ea0265593fe6d9",
+     "x_e8e4bf39cdc5501b"
+    ],
+    "item_id_hashes": [
+     "c67b7c2b7208142a",
+     "5bc3ed42a225e6e3"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2027-01-01T22:44:24+00:00",
+    "last_seen_at": "2027-01-01T22:44:24+00:00",
+    "sample_title_fa": "سپس چند دقیقه بعد لپسوس ها رسیدند. خنده دار و اینجا نتانیاهو هم به خودش می خندد و به ابتدای سخنرانی اشاره می کند. فقط آنهایی که از ابتدا تماشا کردند فهمیدند آنجا چه اتفاقی افتاده است. و کسانی که تا آخر تماشا کردند، سخنرانی یک رئیس مخالف مبا",
+    "sample_url": "https://x.com/CHAGAID/status/2138627401643098521",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:oyvey_ru",
+    "handle_or_id": "OyVey_ru",
+    "name": "Ой Вей 🇮🇱❤️ אוֹי וֵיי",
+    "url": "https://x.com/OyVey_ru",
+    "item_ids": [
+     "x_e063b84a8e75fc26",
+     "x_43d2212565fa737f"
+    ],
+    "item_id_hashes": [
+     "25b4b43488151de4",
+     "c6ff88480b75d2a0"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2027-01-01T22:44:24+00:00",
+    "last_seen_at": "2027-01-01T22:44:24+00:00",
+    "sample_title_fa": "چرا حامیان نتانیاهو اینقدر علاقه مند به توجیه خشونت در خیابان های کشور یهودی هستند؟",
+    "sample_url": "https://x.com/OyVey_ru/status/2138433460096086264",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yuval_ganor",
+    "handle_or_id": "yuval_ganor",
+    "name": "Yuval Ganor יובל גנור",
+    "url": "https://x.com/yuval_ganor",
+    "item_ids": [
+     "x_73752b683b802eae",
+     "x_aa3f457917e8e0c2"
+    ],
+    "item_id_hashes": [
+     "a25930e0acc2c4f9",
+     "f2006ea310f6cd7a"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "internal": 1,
+     "intel": 1
+    },
+    "first_seen_at": "2027-01-01T22:44:24+00:00",
+    "last_seen_at": "2027-01-01T22:44:24+00:00",
+    "sample_title_fa": "تحریک نتانیاهو چگونه عمل می کند؟",
+    "sample_url": "https://x.com/yuval_ganor/status/2139080147126899097",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:yzakai",
+    "handle_or_id": "yzakai",
+    "name": "Yaron Zakai-Or",
+    "url": "https://x.com/yzakai",
+    "item_ids": [
+     "x_5da1666e20cbc32f",
+     "x_171e236f3a3e2a21"
+    ],
+    "item_id_hashes": [
+     "2cef1f405e3b0a8b",
+     "d9f62a04fa5ec956"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "resistance": 1,
+     "internal": 1
+    },
+    "first_seen_at": "2027-01-01T22:44:24+00:00",
+    "last_seen_at": "2027-01-01T22:44:24+00:00",
+    "sample_title_fa": "وقتی شرکای شما در \"اعتراض\" مردخای دیوید و گله او باشند، این یک انتفاضه است، نه اعتراض.",
+    "sample_url": "https://x.com/yzakai/status/2139010124618539304",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:adi_l",
     "handle_or_id": "adi_l",
     "name": "Adi L",
@@ -6343,145 +6459,8 @@
     "sample_url": "https://x.com/feldman_gil/status/2138892200373100807",
     "sample_priority": "high",
     "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:bensabo_",
-    "handle_or_id": "BenSabo_",
-    "name": "בן יעקב סבו - Ben Sabo",
-    "url": "https://x.com/BenSabo_",
-    "item_ids": [
-     "x_59e41967da9d70a7",
-     "x_fdc41d88afe3e4c2"
-    ],
-    "item_id_hashes": [
-     "b80199dcb284ba64",
-     "05e311f3874bba2b"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "resistance": 2
-    },
-    "first_seen_at": "2027-01-01T21:28:25+00:00",
-    "last_seen_at": "2027-01-01T21:28:25+00:00",
-    "sample_title_fa": "خلاصه تقریبا یک هفته",
-    "sample_url": "https://x.com/BenSabo_/status/2138686605074342054",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:dana12341080931",
-    "handle_or_id": "Dana12341080931",
-    "name": "Dana1234",
-    "url": "https://x.com/Dana12341080931",
-    "item_ids": [
-     "x_d7fafd6e7ac180dc",
-     "x_ac13a95ef7c2fb79"
-    ],
-    "item_id_hashes": [
-     "29ba5c35fde19d12",
-     "7a6ab73247d93823"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "internal": 2
-    },
-    "first_seen_at": "2027-01-01T21:28:25+00:00",
-    "last_seen_at": "2027-01-01T21:28:25+00:00",
-    "sample_title_fa": "نتانیاهو در «میهن پرستان» درباره یهودیت تورات: «ظاهراً می آیند تا یاونه و حکیمانش را نجات دهند، در واقع دارند طیبه و هاوانیا را نجات می دهند.",
-    "sample_url": "https://x.com/Dana12341080931/status/2138791051389227194",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:nava07584528",
-    "handle_or_id": "Nava07584528",
-    "name": "Nava",
-    "url": "https://x.com/Nava07584528",
-    "item_ids": [
-     "x_d531a3c49d91d12c",
-     "x_e579dae1e13937b6"
-    ],
-    "item_id_hashes": [
-     "e32f002c45496d2d",
-     "4dc9979a0b1a53ea"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "intel": 1,
-     "internal": 1
-    },
-    "first_seen_at": "2027-01-01T21:28:25+00:00",
-    "last_seen_at": "2027-01-01T21:28:25+00:00",
-    "sample_title_fa": "در این مطلب ادعا شده است که اعتراضات ساختگی همواره با ایجاد اخلال در نظم عمومی همراه است.",
-    "sample_url": "https://x.com/Nava07584528/status/2138864938483421685",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:bash_racheli",
-    "handle_or_id": "bash_racheli",
-    "name": "Racheli bash",
-    "url": "https://x.com/bash_racheli",
-    "item_ids": [
-     "x_40c2cb9b7b24b2f9",
-     "x_272f995286224682"
-    ],
-    "item_id_hashes": [
-     "fbd53ecf73339218",
-     "364b59e39e641aa7"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "internal": 2
-    },
-    "first_seen_at": "2027-01-01T21:10:45+00:00",
-    "last_seen_at": "2027-01-01T21:10:45+00:00",
-    "sample_title_fa": "این پایان هر دیکتاتوری است",
-    "sample_url": "https://x.com/bash_racheli/status/2138677717776441512",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:harabaleben50",
-    "handle_or_id": "harabaleben50",
-    "name": "harabaleben",
-    "url": "https://x.com/harabaleben50",
-    "item_ids": [
-     "x_0ff6adaa4c8a30e1",
-     "x_85cd19fcd4c9dda6"
-    ],
-    "item_id_hashes": [
-     "c512b5da55f2f40d",
-     "936c08f0ffbf2da4"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "resistance": 1,
-     "internal": 1
-    },
-    "first_seen_at": "2027-01-01T21:10:45+00:00",
-    "last_seen_at": "2027-01-01T21:10:45+00:00",
-    "sample_title_fa": "داستان متنفران نتانیاهو چیزی خواهد بود که صدها سال دیگر (اگر نسل بشر زنده بماند) یاد خواهند گرفت. نام آنها مانند جونزتاون از سر زبان ها خواهد افتاد. مردم روان پریشی توده ای را که گریبانگیر بسیاری از مردم شده است، باور نخواهند کرد. این یک دا",
-    "sample_url": "https://x.com/harabaleben50/status/2138659279317946787",
-    "sample_priority": "high",
-    "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2027-01-01T22:36:39+00:00"
+ "candidate_sources_updated_utc": "2027-01-01T22:44:24+00:00"
 }

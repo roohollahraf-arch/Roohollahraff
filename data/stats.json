@@ -1,55 +1,55 @@
 {
- "last_run_utc": "2027-01-01T17:10:44+00:00",
- "last_run_tehran": "2027-01-01T20:40:44+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۱ ۲۰:۴۰",
- "last_successful_run_utc": "2027-01-01T17:10:44+00:00",
- "last_successful_run_tehran": "2027-01-01T20:40:44+03:30",
- "duration_seconds": 48.18,
+ "last_run_utc": "2027-01-01T17:58:59+00:00",
+ "last_run_tehran": "2027-01-01T21:28:59+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۱ ۲۱:۲۸",
+ "last_successful_run_utc": "2027-01-01T17:58:59+00:00",
+ "last_successful_run_tehran": "2027-01-01T21:28:59+03:30",
+ "duration_seconds": 86.26,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
- "total_items": 523,
- "new_items_this_run": 5,
- "fetched_items_this_run": 192,
+ "total_items": 529,
+ "new_items_this_run": 6,
+ "fetched_items_this_run": 194,
  "by_source_type": {
-  "x": 523
+  "x": 529
  },
  "by_category": {
-  "internal": 329,
-  "resistance": 75,
+  "internal": 333,
+  "resistance": 76,
   "iran": 56,
-  "conflict": 23,
+  "conflict": 24,
   "intel": 22,
   "expose": 17,
   "cyber": 1
  },
  "by_priority": {
-  "high": 278,
-  "critical": 181,
-  "supplemental": 64
+  "high": 280,
+  "critical": 183,
+  "supplemental": 66
  },
  "by_translation_source": {
-  "gemini": 81,
+  "gemini": 87,
   "google_free": 442
  },
  "editorial_metrics": {
   "editorial_version": "1.2.0",
-  "generated_at_utc": "2027-01-01T17:10:44+00:00",
-  "total_items": 523,
+  "generated_at_utc": "2027-01-01T17:58:59+00:00",
+  "total_items": 529,
   "editorial_group_counts": {
-   "CORE": 495,
+   "CORE": 501,
    "EXPLORE": 28
   },
   "editorial_status_counts": {
    "ACTIVE": 60,
-   "REVIEW": 302,
-   "ARCHIVE": 161
+   "REVIEW": 304,
+   "ARCHIVE": 165
   },
   "active_count": 60,
-  "review_count": 302,
-  "archive_count": 161,
+  "review_count": 304,
+  "archive_count": 165,
   "by_angle": {
-   "contrast": 286,
-   "qa": 112,
-   "testimony": 39,
+   "contrast": 290,
+   "qa": 113,
+   "testimony": 40,
    "expose": 29,
    "conditional_forecast": 27,
    "critique": 18,
@@ -57,19 +57,19 @@
    "mechanism": 3
   },
   "by_core_family": {
-   "D": 255,
-   "E": 89,
-   "C": 64,
-   "A": 62,
+   "D": 257,
+   "E": 90,
+   "C": 66,
+   "A": 63,
    "B": 17,
    "F": 8
   },
   "by_urgency": {
-   "low": 457,
+   "low": 463,
    "medium": 66
   },
   "coverage_counts": {
-   "TEXT_ONLY": 523,
+   "TEXT_ONLY": 529,
    "MEDIA_UNAVAILABLE": 0,
    "THREAD_PARTIAL": 0,
    "INCONCLUSIVE": 0
@@ -106,23 +106,23 @@
   "scoring_formula_fa": "final = round(0.60 * semantic + ref_match + 0.15 * lexical), max 99"
  },
  "last_24h": {
-  "total": 304,
+  "total": 292,
   "by_priority": {
-   "high": 171,
-   "critical": 101,
+   "high": 161,
+   "critical": 99,
    "supplemental": 32
   },
   "by_category": {
-   "internal": 188,
-   "resistance": 50,
-   "iran": 30,
+   "internal": 180,
+   "resistance": 47,
+   "iran": 29,
    "intel": 13,
    "conflict": 12,
    "expose": 10,
    "cyber": 1
   },
   "by_source_type": {
-   "x": 304
+   "x": 292
   }
  },
  "sources": {
@@ -145,20 +145,20 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 192,
+ "x_twikit_items": 194,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 3,
-  "tier2_cursor": 3,
+  "cursor": 1,
+  "tier2_cursor": 1,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 81,
-  "runs": 81,
+  "sequence": 82,
+  "runs": 82,
   "queries_per_run": 10,
   "handles_total": 161,
   "tier1_handles_total": 56,
@@ -167,9 +167,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_04",
+   "from_t2_05",
    "from_t2_01",
-   "from_t2_02",
-   "from_t2_03",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -179,9 +179,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_04",
+   "from_t2_05",
    "from_t2_01",
-   "from_t2_02",
-   "from_t2_03",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -193,14 +193,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_01",
-   "from_t2_02",
-   "from_t2_03"
+   "from_t2_04",
+   "from_t2_05",
+   "from_t2_01"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_01",
-   "from_t2_02",
-   "from_t2_03"
+   "from_t2_04",
+   "from_t2_05",
+   "from_t2_01"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -209,7 +209,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2027-01-01T17:10:44.241370+00:00",
+  "last_run_utc": "2027-01-01T17:58:59.171300+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -242,7 +242,7 @@
  "translation": {
   "tier1_configured": true,
   "tier1_provider": "gemini",
-  "tier1_model_used": "",
+  "tier1_model_used": "gemini-3.8-flash",
   "tier2_free_fallback": "translate.googleapis.com gtx (batch) + clients5.google.com + translate.google.com dict-chrome-ex + MyMemory (exponential backoff + jitter, provider rotation, cooldown)",
   "tier2_endpoints": [
    "google_gtx_batch",
@@ -254,13 +254,13 @@
   ],
   "providers_used_this_run": {},
   "http_requests_this_run": 0,
-  "cache_entries": 3825,
-  "translated_this_run": 0,
-  "ai_items_this_run": 0,
+  "cache_entries": 3836,
+  "translated_this_run": 12,
+  "ai_items_this_run": 6,
   "free_calls_this_run": 0,
   "failed_this_run": 0,
   "by_source_in_feed": {
-   "gemini": 81,
+   "gemini": 87,
    "google_free": 442
   },
   "untranslated_items": 0,
@@ -283,15 +283,15 @@
   "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، GEMINI_API_KEY یا GROQ_API_KEY رایگان را در GitHub Secrets بگذارید.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 4704,
+ "seen_ids_total": 4715,
  "dedup": {
-  "input_items": 530,
-  "output_items": 523,
-  "removed_this_run": 7,
-  "clusters_merged": 7,
+  "input_items": 539,
+  "output_items": 529,
+  "removed_this_run": 10,
+  "clusters_merged": 9,
   "cross_platform_clusters": 0,
   "removed_by_source_type": {
-   "x": 7
+   "x": 10
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
@@ -516,8 +516,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 94,
-  "updated_at_utc": "2027-01-01T17:10:44+00:00",
+  "sequence": 95,
+  "updated_at_utc": "2027-01-01T17:58:59+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -6393,5 +6393,5 @@
    }
   ]
  },
- "candidate_sources_updated_utc": "2027-01-01T17:10:44+00:00"
+ "candidate_sources_updated_utc": "2027-01-01T17:58:59+00:00"
 }

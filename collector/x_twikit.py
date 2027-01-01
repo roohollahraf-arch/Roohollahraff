@@ -738,7 +738,9 @@ def _install_twikit_compat() -> None:
         pass
 
 
-async def _search_by_raw_query(client: Any, query: str, count: int) -> Tuple[List[Any], str]:
+async def _search_by_raw_query(
+    client: Any, query: str, count: int, cursor: Optional[str] = None
+) -> Tuple[List[Any], str, Optional[str]]:
     """Fallback for twikit 2.3.3's stale SearchTimeline operation.
 
     x.com (2026) serves search through the Relay operation `SearchByRawQuery`
@@ -748,7 +750,7 @@ async def _search_by_raw_query(client: Any, query: str, count: int) -> Tuple[Lis
     operation with twikit's authenticated session and reuse twikit's own
     timeline-entry parser.
 
-    Returns (tweets, sanitized diagnostic string for empty results).
+    Returns (tweets, sanitized diagnostic string for empty results, bottom cursor).
     """
     from twikit.constants import FEATURES
     from twikit.tweet import tweet_from_data
@@ -761,17 +763,19 @@ async def _search_by_raw_query(client: Any, query: str, count: int) -> Tuple[Lis
         "product": "Latest",
         "withMediaGridTweet": False,
     }
+    if cursor:
+        variables["cursor"] = cursor
     for name in _SEARCH_RAW_QUERY_RELAY_VARS:
         variables[name] = name.endswith("appviewerisloggedinrelayprovider")
     response, _ = await client.gql.gql_get(_SEARCH_BY_RAW_QUERY_URL, variables, FEATURES)
     if not isinstance(response, dict):
-        return [], f"response_type={type(response).__name__} len={len(str(response))}"
+        return [], f"response_type={type(response).__name__} len={len(str(response))}", None
 
+    bottom_cursor = _extract_bottom_cursor(response)
     raw_diag = _raw_query_diag(response)
     instructions = find_dict(response, "instructions", find_one=True)
     if not instructions:
-        return [], raw_diag + " no_instructions"
-
+        return [], raw_diag + " no_instructions", bottom_cursor
     # 2026 timeline entries no longer carry `entryId`-prefixed ids (X renamed
     # them to snake_case and the entry content shape changed).  Instead of
     # matching entry ids, walk the whole instruction tree and parse every
@@ -804,7 +808,37 @@ async def _search_by_raw_query(client: Any, query: str, count: int) -> Tuple[Lis
     diag = raw_diag + (f" nodes={len(nodes)} parse_errors={parse_errors} first_err=[{first_err}]" if not out else "")
     if not out and nodes:
         diag += _node_diag(nodes)
-    return out, (diag if not out else "")
+    return out, (diag if not out else ""), bottom_cursor
+
+
+def _extract_bottom_cursor(node: Any, depth: int = 0) -> Optional[str]:
+    """Find the bottom pagination cursor string in a SearchByRawQuery response."""
+    if depth > 16:
+        return None
+    if isinstance(node, dict):
+        ctype = node.get("cursorType")
+        if isinstance(ctype, str) and ctype.strip().lower() == "bottom":
+            for key in ("value", "cursor", "cursorValue"):
+                val = node.get(key)
+                if isinstance(val, str) and val:
+                    return val
+        for k, v in node.items():
+            if k in ("user_results", "core", "legacy", "entities", "media"):
+                continue
+            if isinstance(v, str) and k in ("entryId", "cursor") and v.lower().startswith("cursor-bottom-"):
+                val = v.split("cursor-bottom-", 1)[1].strip()
+                if val:
+                    return val
+            if isinstance(v, (dict, list)):
+                found = _extract_bottom_cursor(v, depth + 1)
+                if found:
+                    return found
+    elif isinstance(node, list):
+        for item in node:
+            found = _extract_bottom_cursor(item, depth + 1)
+            if found:
+                return found
+    return None
 
 
 def _parse_tweet_node(node: Any) -> Optional[Any]:
@@ -989,7 +1023,14 @@ def _schema_lines(obj: Any, prefix: str = "", depth: int = 0, out: Optional[List
     return out
 
 
-async def _twikit_query(client: Any, query: str, count: int) -> Tuple[List[Any], Optional[str]]:
+async def _twikit_query(
+    client: Any,
+    query: str,
+    count: int,
+    *,
+    max_pages: int = 1,
+    page_sleep_s: float = 0.0,
+) -> Tuple[List[Any], Optional[str]]:
     """Run one search query, preferring x.com's current SearchByRawQuery operation.
 
     Why raw-query first (bug fixed 2026-12-31):
@@ -1005,27 +1046,61 @@ async def _twikit_query(client: Any, query: str, count: int) -> Tuple[List[Any],
         parser, and only use twikit's `search_tweet` as a fallback when the
         raw-query call itself fails (non-429).
 
+    Pagination (added 2027-01-02): X often caps one SearchByRawQuery page at ~20
+    tweets even when count=40.  When the first page looks full (>= min(count, 20))
+    and the response carries a bottom cursor, a second page is fetched with that
+    cursor (up to ``max_pages``).  A 429 on any page raises ``_RateLimitHit`` so
+    the caller stops the remaining queries/pagination for this run cleanly.
+
     Returns (tweets, sanitized note for empty results).
     """
-    raw_error: Optional[BaseException] = None
-    try:
-        tweets, rq_diag = await _search_by_raw_query(client, query, count)
-        return tweets, rq_diag
-    except Exception as exc:  # noqa: BLE001
-        if _is_rate_limit_error(exc):
-            raise _RateLimitHit(f"{type(exc).__name__}: {_short(exc, 160)}") from exc
-        raw_error = exc
-
-    try:
-        res = await client.search_tweet(query, "Latest", count=count)
-        return (list(res) if res is not None else []), None
-    except Exception as exc:  # noqa: BLE001
-        if _is_rate_limit_error(exc):
-            raise _RateLimitHit(f"{type(exc).__name__}: {_short(exc, 160)}") from exc
-        raise RuntimeError(
-            f"raw_query={type(raw_error).__name__}: {_short(raw_error, 160)}; "
-            f"legacy={type(exc).__name__}: {_short(exc, 160)}"
-        ) from exc
+    max_pages = max(1, int(max_pages or 1))
+    tweets_all: List[Any] = []
+    seen_ids: set = set()
+    cursor: Optional[str] = None
+    last_diag: Optional[str] = None
+    for page_idx in range(max_pages):
+        try:
+            tweets, rq_diag, bottom_cursor = await _search_by_raw_query(client, query, count, cursor=cursor)
+        except Exception as exc:  # noqa: BLE001
+            if _is_rate_limit_error(exc):
+                raise _RateLimitHit(f"{type(exc).__name__}: {_short(exc, 160)}") from exc
+            if page_idx == 0:
+                raw_error = exc
+                try:
+                    res = await client.search_tweet(query, "Latest", count=count)
+                    return (list(res) if res is not None else []), None
+                except Exception as exc2:  # noqa: BLE001
+                    if _is_rate_limit_error(exc2):
+                        raise _RateLimitHit(f"{type(exc2).__name__}: {_short(exc2, 160)}") from exc2
+                    raise RuntimeError(
+                        f"raw_query={type(raw_error).__name__}: {_short(raw_error, 160)}; "
+                        f"legacy={type(exc2).__name__}: {_short(exc2, 160)}"
+                    ) from exc2
+            # page 2+ failed with a non-429 error: keep the tweets already collected
+            last_diag = f"page{page_idx + 1}_error={type(exc).__name__}: {_short(exc, 120)}"
+            break
+        page_new = 0
+        for tw in tweets:
+            tid = str(getattr(tw, "id", "") or "")
+            if tid and tid in seen_ids:
+                continue
+            if tid:
+                seen_ids.add(tid)
+            tweets_all.append(tw)
+            page_new += 1
+        if page_idx == 0:
+            last_diag = rq_diag or None
+        # X may cap one page below the requested count (~20).  Only ask for the
+        # next page when this page was full and a bottom cursor exists.
+        enough = len(tweets_all) >= count
+        full_page = page_new >= max(1, min(count, 20))
+        if enough or not bottom_cursor or not full_page or page_idx >= max_pages - 1:
+            break
+        if page_sleep_s and page_sleep_s > 0:
+            await asyncio.sleep(page_sleep_s)
+        cursor = bottom_cursor
+    return tweets_all, ("" if tweets_all else last_diag)
 
 
 async def _search_all(
@@ -1038,6 +1113,7 @@ async def _search_all(
     make_item: Callable[..., Optional[Dict[str, Any]]],
     parse_date: Callable[[Any], Optional[datetime]],
     sleep_from_s: Optional[float] = None,
+    max_pages: int = 1,
 ) -> Tuple[List[Dict[str, Any]], List[str], int, List[str], Dict[str, Any]]:
     from twikit import Client  # imported only here so the module is optional
 
@@ -1071,7 +1147,9 @@ async def _search_all(
         if "filter:videos" not in query and "has:videos" not in query:
             query = query + " filter:videos"
         try:
-            tweets, rq_diag = await _twikit_query(client, query, count)
+            tweets, rq_diag = await _twikit_query(
+                client, query, count, max_pages=max_pages, page_sleep_s=sleep_from_s or 0.0
+            )
             succeeded += 1
             if rq_diag:
                 errors.append(f"{qid}: note: {rq_diag}")
@@ -1208,6 +1286,7 @@ def fetch_x_twikit(
 
     tw_cfg = cfg.get("x_twikit", {}) if isinstance(cfg.get("x_twikit"), dict) else {}
     count = max(5, min(50, int(tw_cfg.get("max_results_per_query", 20))))
+    max_pages = max(1, min(2, int(tw_cfg.get("pagination_pages", 1) or 1)))
     sleep_s = float(tw_cfg.get("sleep_between_queries_seconds", 2.0))
     sleep_from_s = float(tw_cfg.get("sleep_between_from_queries_seconds", sleep_s))
     broad_queries = _queries_from_cfg(cfg)
@@ -1260,6 +1339,7 @@ def fetch_x_twikit(
                 cookies, tier1_queries, tier2_queries, broad_queries,
                 count, sleep_s, make_item, parse_date,
                 sleep_from_s=sleep_from_s,
+                max_pages=max_pages,
             )
         )
     except Exception as exc:  # noqa: BLE001
@@ -1283,6 +1363,8 @@ def fetch_x_twikit(
             "tier2_batches_per_run": tier2_per_run,
             "runs": int(rotation_state.get("runs", 0)) + 1,
             "queries_per_run": len(tier1_queries) + len(tier2_queries) + len(broad_queries),
+            "max_results_per_query": count,
+            "pagination_pages": max_pages,
             "handles_total": len(tier1_handles | tier2_handles),
             "tier1_handles_total": len(tier1_handles),
             "tier2_handles_total": len(tier2_handles),

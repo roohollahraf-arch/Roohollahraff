@@ -1104,6 +1104,91 @@ _PROVIDER_METHODS = {
 }
 
 
+# HTTP statuses where the free Gemini tier makes a retry on the fallback model
+# worthwhile: retired/missing model (404) and transient rate-limit / server
+# errors (429, 500, 502, 503, 504).  Network errors / timeouts (code is None)
+# already fell back before this change.
+GEMINI_FALLBACK_HTTP_CODES = (404, 429, 500, 502, 503, 504)
+
+
+def gemini_should_fallback(exc: BaseException) -> bool:
+    """True when a Gemini error on the primary model should try the fallback model."""
+    code = Translator._http_status(exc)
+    if code is None:
+        return True  # timeout / network error
+    return code in GEMINI_FALLBACK_HTTP_CODES
+
+
+def gemini_generate_json(
+    prompt: str,
+    *,
+    models: List[str],
+    api_key: str,
+    thinking_level: str,
+    timeout_s: int,
+    post_json: Optional[Any] = None,
+    label: str = "AI tier",
+    on_error: Optional[Any] = None,
+) -> Tuple[Optional[str], str]:
+    """POST one generateContent prompt to Gemini with safe model fallback.
+
+    Uses header auth (``x-goog-api-key``) so the key never appears in a URL, keeps
+    ``responseMimeType=application/json`` and optional ``thinkingLevel`` (LOW), and
+    falls back from the primary model to the configured fallback model on 404,
+    429, 5xx or network/timeout errors.  Returns ``(raw_text, model_used)``;
+    ``raw_text`` is ``None`` on failure and ``model_used`` is the last model tried.
+    """
+    if post_json is None:
+        post_json = http_post_json
+    models = [str(m).strip() for m in (models or []) if str(m or "").strip()]
+    if not models:
+        return None, ""
+    gen_cfg: Dict[str, Any] = {"responseMimeType": "application/json"}
+    if thinking_level:
+        # Gemini 3+ rejects deprecated sampling params and defaults to medium thinking,
+        # which is too slow for a batch turn; LOW keeps latency bounded.
+        gen_cfg["thinkingConfig"] = {"thinkingLevel": str(thinking_level).upper()}
+    payload = {
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": gen_cfg,
+    }
+    resp: Any = None
+    model = models[-1]
+    for idx, candidate_model in enumerate(models):
+        model = candidate_model
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        t0 = time.time()
+        try:
+            resp = post_json(url, payload, timeout_s, headers={"x-goog-api-key": api_key})
+            break
+        except Exception as exc:  # noqa: BLE001
+            elapsed = time.time() - t0
+            detail = Translator._http_error_detail(exc, api_key)
+            if on_error:
+                on_error(
+                    f"{label} (gemini/{model}) failed after {elapsed:.1f}s: "
+                    f"{type(exc).__name__}: {detail}"
+                )
+            resp = None
+            if gemini_should_fallback(exc) and idx < len(models) - 1:
+                continue
+            return None, model
+    if resp is None:
+        return None, model
+    raw_text, finish = Translator._gemini_extract_text(resp)
+    if not raw_text.strip():
+        block = ""
+        if isinstance(resp, dict):
+            block = str((resp.get("promptFeedback") or {}).get("blockReason") or "")
+        if on_error:
+            on_error(
+                f"{label} (gemini/{model}) returned empty text "
+                f"(finishReason={finish or 'n/a'}, blockReason={block or 'n/a'})"
+            )
+        return None, model
+    return raw_text, model
+
+
 class Translator:
     """Two-tier Hebrew->Persian translator with persistent SHA-256 cache.
 
@@ -1265,47 +1350,18 @@ class Translator:
             models = [primary] + ([fallback] if fallback and fallback != primary else [])
             thinking_level = str(t1.get("gemini_thinking_level") or "").strip().upper()
             timeout_s = max(30, int(t1.get("gemini_timeout_seconds", 90) or 90))
-            gen_cfg: Dict[str, Any] = {"responseMimeType": "application/json"}
-            if thinking_level:
-                # Gemini 3+ rejects deprecated sampling params and defaults to medium thinking,
-                # which is too slow for a batch translation turn; LOW keeps latency bounded.
-                gen_cfg["thinkingConfig"] = {"thinkingLevel": thinking_level}
-            payload = {
-                "contents": [{"role": "user", "parts": [{"text": prompt + "\n\nINPUT JSON:\n" + json.dumps(user_payload, ensure_ascii=False)}]}],
-                "generationConfig": gen_cfg,
-            }
-            resp: Any = None
-            for idx, candidate_model in enumerate(models):
-                model = candidate_model
-                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-                t0 = time.time()
-                try:
-                    # header auth keeps the key out of the URL (and out of any error text)
-                    resp = http_post_json(url, payload, timeout_s, headers={"x-goog-api-key": self.gemini_key})
-                    break
-                except Exception as exc:  # noqa: BLE001
-                    elapsed = time.time() - t0
-                    detail = self._http_error_detail(exc, self.gemini_key)
-                    self._err(
-                        f"AI tier (gemini/{model}) failed after {elapsed:.1f}s: "
-                        f"{type(exc).__name__}: {detail}"
-                    )
-                    resp = None
-                    # 404 (retired model) or a network/timeout error: try the fallback model if one is configured
-                    code = self._http_status(exc)
-                    if (code == 404 or code is None) and idx < len(models) - 1:
-                        continue
-                    return None
+            raw_text, model = gemini_generate_json(
+                prompt + "\n\nINPUT JSON:\n" + json.dumps(user_payload, ensure_ascii=False),
+                models=models,
+                api_key=self.gemini_key,
+                thinking_level=thinking_level,
+                timeout_s=timeout_s,
+                post_json=http_post_json,
+                label="AI tier",
+                on_error=self._err,
+            )
             self.ai_model_used = model
-            raw_text, finish = self._gemini_extract_text(resp)
-            if not raw_text.strip():
-                block = ""
-                if isinstance(resp, dict):
-                    block = str((resp.get("promptFeedback") or {}).get("blockReason") or "")
-                self._err(
-                    f"AI tier (gemini/{model}) returned empty text "
-                    f"(finishReason={finish or 'n/a'}, blockReason={block or 'n/a'})"
-                )
+            if raw_text is None:
                 return None
         else:
             model = str(t1.get("groq_model") or "llama-3.3-70b-versatile")
@@ -1685,6 +1741,8 @@ def enrich(item: Dict[str, Any], clf: Classifier) -> Dict[str, Any]:
     views = item.pop("_views", None)
     if views is not None:
         item["views"] = views
+    if item.get("_x_handle") and not item.get("author_handle"):
+        item["author_handle"] = str(item["_x_handle"]).lstrip("@")
     for k in list(item.keys()):
         if k.startswith("_") and k not in ("_discovered_by",):
             item.pop(k, None)
@@ -1732,6 +1790,145 @@ def _apply_editorial_layer(items: List[Dict[str, Any]], sources_x: Dict[str, Any
     return metrics
 
 
+def run_ai_rescue(
+    rejected_items: List[Dict[str, Any]],
+    *,
+    handle_tiers: Dict[str, int],
+    cache: Dict[str, Any],
+    cfg: Dict[str, Any],
+    gemini_key: str,
+    now: Optional[datetime] = None,
+) -> Dict[str, Any]:
+    """Free AI second-chance classifier for rejected Priority 1/2 Hebrew videos.
+
+    Cached verdicts in ``cache['ai_rescue']['entries']`` (inside the committed
+    data/translations_cache.json) are applied first so rejected items are never
+    re-sent to Gemini every run.  Only the remaining candidates go out in ONE
+    batched JSON request (gemini-3.8-flash -> gemini-3.6-flash fallback).  Any
+    API error or malformed JSON fails safe: no rescue is applied and the error is
+    reported in ``errors`` (stats.json ``filter_telemetry.ai_rescue_errors``).
+    """
+    try:
+        import ai_rescue as ar
+    except ImportError:
+        from . import ai_rescue as ar
+
+    now_dt = now or now_utc()
+    now_iso = iso_utc(now_dt)
+    rcfg = ar.effective_cfg(cfg)
+    report: Dict[str, Any] = {
+        "enabled": bool(rcfg.get("enabled", True)),
+        "candidates_total": 0,
+        "candidates_selected": 0,
+        "candidates_uncached": 0,
+        "checked": 0,
+        "cached_skips": 0,
+        "kept": 0,
+        "kept_fresh": 0,
+        "kept_cached": 0,
+        "dropped_fresh": 0,
+        "model_used": "",
+        "errors": [],
+        "cache_changed": False,
+        "decisions": {},
+    }
+    if not report["enabled"]:
+        return report
+
+    block = ar.ensure_cache_block(cache)
+    entries = block["entries"]
+    # Every unique qualifying candidate is considered so cached verdicts are
+    # applied to all of them; the per-run cap below applies to FRESH (uncached)
+    # candidates only, so each run reaches new videos instead of re-selecting
+    # the same cached 25 forever.
+    all_candidates, total = ar.plan_candidates(rejected_items, handle_tiers, max_candidates=None)
+    report["candidates_total"] = total
+
+    min_conf = float(rcfg.get("min_confidence", 0.65))
+    decisions: Dict[str, Dict[str, Any]] = report["decisions"]
+    pending_all: List[Dict[str, Any]] = []
+    for item in all_candidates:
+        key = ar.verdict_key(item)
+        cached = entries.get(key)
+        if isinstance(cached, dict) and ("keep" in cached):
+            d = ar.decide(cached, min_conf)
+            if d is not None:
+                d["source"] = "cache"
+                decisions[str(item.get("id"))] = d
+                report["cached_skips"] += 1
+                if d["keep"]:
+                    report["kept_cached"] += 1
+                continue
+        pending_all.append(item)
+    max_fresh = max(0, int(rcfg.get("max_candidates_per_run", 25)))
+    pending = pending_all[:max_fresh]
+    report["candidates_selected"] = len(pending)
+    report["candidates_uncached"] = len(pending_all)
+
+    if pending:
+        if not gemini_key:
+            report["errors"].append(
+                "GEMINI_API_KEY is not set; ai_rescue skipped (fail-safe: keyword verdict kept)"
+            )
+        else:
+            prompt = ar.build_prompt(pending)
+            raw_text, model_used = gemini_generate_json(
+                prompt,
+                models=list(rcfg.get("models") or []),
+                api_key=gemini_key,
+                thinking_level=str(rcfg.get("gemini_thinking_level") or "LOW").upper(),
+                timeout_s=max(30, int(rcfg.get("gemini_timeout_seconds", 90) or 90)),
+                post_json=http_post_json,
+                label="AI rescue",
+                on_error=report["errors"].append,
+            )
+            report["model_used"] = model_used or ""
+            report["checked"] = len(pending)
+            if raw_text is None:
+                report["errors"].append(
+                    "ai_rescue API failed; keeping original keyword verdict (fail-safe)"
+                )
+            else:
+                verdicts = ar.parse_verdicts(raw_text, pending)
+                if verdicts is None:
+                    report["errors"].append(
+                        "ai_rescue returned malformed JSON; keeping original keyword verdict (fail-safe)"
+                    )
+                else:
+                    for idx, item in enumerate(pending, 1):
+                        v = verdicts.get(idx)
+                        if v is None:
+                            continue
+                        key = ar.verdict_key(item)
+                        entries[key] = {
+                            "keep": bool(v.get("keep")),
+                            "axis": v.get("axis"),
+                            "confidence": v.get("confidence", 0.0),
+                            "reason_fa": v.get("reason_fa", ""),
+                            "at": now_iso,
+                            "handle": ar.extract_handle(item),
+                            "item_id": str(item.get("id") or ""),
+                        }
+                        report["cache_changed"] = True
+                        d = ar.decide(entries[key], min_conf)
+                        d["source"] = "fresh"
+                        decisions[str(item.get("id"))] = d
+                        if d["keep"]:
+                            report["kept_fresh"] += 1
+                        else:
+                            report["dropped_fresh"] += 1
+                    if report["cache_changed"]:
+                        block["updated_at"] = now_iso
+                        block["note_fa"] = (
+                            "کش تصمیم‌های طبقه‌بند دوم‌فرصت هوش مصنوعی (ai_rescue) با کلید SHA-256 متن؛ "
+                            "برای جلوگیری از ارسال دوبارهٔ ویدئوهای ردشده به Gemini."
+                        )
+                        if ar.prune_entries(entries, int(rcfg.get("cache_max_entries", 3000))):
+                            block["pruned_at"] = now_iso
+    report["kept"] = report["kept_fresh"] + report["kept_cached"]
+    return report
+
+
 def run(args: argparse.Namespace) -> int:
     started = time.time()
     cfg = load_json(CONFIG_PATH, None)
@@ -1753,6 +1950,11 @@ def run(args: argparse.Namespace) -> int:
     prev_items: Dict[str, Dict[str, Any]] = {}
     for it in prev_feed.get("items", []):
         if not (isinstance(it, dict) and it.get("id") and it.get("source_type") == "x"):
+            continue
+        if it.get("filter_source") == "ai_rescue":
+            # Previously rescued by the free AI second-chance classifier; keep it
+            # until the cached / live AI verdict explicitly says otherwise.
+            prev_items[it["id"]] = it
             continue
         keep_prev, _prev_reason = mission_filter_decision(dict(it))
         if keep_prev:
@@ -1823,7 +2025,21 @@ def run(args: argparse.Namespace) -> int:
     cutoff = now - timedelta(hours=max_age_hours)
     new_count = 0
     fresh_valid = 0
+    evaluated_count = 0
+    keyword_kept_count = 0
+    keyword_dropped_count = 0
 
+    # Shared committed cache (translation entries + ai_rescue verdicts).
+    cache = load_json(DATA_DIR / "translations_cache.json", {"schema": 1, "entries": {}})
+    if not isinstance(cache, dict):
+        cache = {"schema": 1, "entries": {}}
+
+    try:
+        import ai_rescue as ar
+    except ImportError:
+        from . import ai_rescue as ar
+
+    rejected_by_id: Dict[str, Dict[str, Any]] = {}
     for raw in fetched:
         if not raw.get("id"):
             continue
@@ -1834,16 +2050,57 @@ def run(args: argparse.Namespace) -> int:
         else:
             first_seen = iso_utc(now)
         enriched = enrich(raw, clf)
-        if enriched.pop("drop_flag", False):
-            prev_items.pop(raw["id"], None)
-            if is_new_to_seen:
-                seen_ids[raw["id"]] = iso_utc(now)
-            continue
+        drop = bool(enriched.pop("drop_flag", False))
         enriched["first_seen_at"] = first_seen
         enriched["_is_new"] = bool(raw["id"] not in prev_items)
+        evaluated_count += 1
+        if drop:
+            keyword_dropped_count += 1
+            rejected_by_id[raw["id"]] = enriched
+        else:
+            keyword_kept_count += 1
+            prev_items[raw["id"]] = enriched
         if is_new_to_seen:
             seen_ids[raw["id"]] = iso_utc(now)
-        prev_items[raw["id"]] = enriched
+
+    # ---- free AI second-chance classifier (ai_rescue) for Priority 1 & 2 Hebrew videos ---- #
+    handle_tiers = ar.build_tier_map(sources_x)
+    rescue = run_ai_rescue(
+        list(rejected_by_id.values()),
+        handle_tiers=handle_tiers,
+        cache=cache,
+        cfg=cfg,
+        gemini_key=os.environ.get("GEMINI_API_KEY", "").strip(),
+        now=now,
+    )
+    for rid, item in rejected_by_id.items():
+        d = rescue["decisions"].get(str(item.get("id")))
+        if d and d.get("keep"):
+            axis = d.get("axis") if d.get("axis") in CATEGORY_LABEL_FA else None
+            item["filter_source"] = "ai_rescue"
+            item["ai_rescue_axis"] = d.get("axis")
+            item["ai_rescue_reason_fa"] = d.get("reason_fa") or ""
+            item["ai_rescue_confidence"] = d.get("confidence")
+            item["ai_rescue_cache_source"] = d.get("source")
+            if axis:
+                item["category"] = axis
+                item["category_label_fa"] = CATEGORY_LABEL_FA.get(axis, axis)
+                item["category_label_he"] = CATEGORY_LABEL_HE.get(axis, axis)
+            prev_items[item["id"]] = item
+        elif d is not None:
+            prev_items.pop(item["id"], None)
+        else:
+            # No verdict (fail-safe): keep an already-rescued item, drop the rest.
+            prev = prev_items.get(item["id"])
+            if not (isinstance(prev, dict) and prev.get("filter_source") == "ai_rescue"):
+                prev_items.pop(item["id"], None)
+    ai_rescue_dirty = bool(rescue.get("cache_changed"))
+    print(
+        f"[ai_rescue] dropped={keyword_dropped_count} t1t2_candidates={rescue['candidates_total']} "
+        f"selected={rescue['candidates_selected']} checked={rescue['checked']} "
+        f"kept={rescue['kept']} cached_skips={rescue['cached_skips']} "
+        f"model={rescue['model_used'] or '-'} errors={len(rescue['errors'])}"
+    )
 
     kept: List[Dict[str, Any]] = []
     for it in prev_items.values():
@@ -1876,9 +2133,6 @@ def run(args: argparse.Namespace) -> int:
     new_count = sum(1 for it in kept if it.pop("_is_new", False))
 
     # ---- translation (cache-first) ---- #
-    cache = load_json(DATA_DIR / "translations_cache.json", {"schema": 1, "entries": {}})
-    if not isinstance(cache, dict):
-        cache = {"schema": 1, "entries": {}}
     tr = Translator(cfg, cache)
     claim_rules = cfg.get("claim_status_rules_fa", {})
     review_default = claim_rules.get("review_status_fa", "بررسی براساس توضیحات و عنوان ویدئو")
@@ -2106,6 +2360,32 @@ def run(args: argparse.Namespace) -> int:
         f"watching={candidate_summary['watching_count']}"
     )
 
+    filter_telemetry = {
+        "evaluated_this_run": evaluated_count,
+        "keyword_kept": keyword_kept_count,
+        "keyword_dropped": keyword_dropped_count,
+        "t1_t2_dropped_candidates": rescue["candidates_total"],
+        "ai_rescue_checked": rescue["checked"],
+        "ai_rescue_kept": rescue["kept"],
+        "ai_rescue_cached_skips": rescue["cached_skips"],
+        "ai_rescue_model_used": rescue["model_used"] or None,
+        "ai_rescue_errors": rescue["errors"][:10],
+        "ai_rescue_enabled": rescue["enabled"],
+        "ai_rescue_candidates_selected": rescue["candidates_selected"],
+        "ai_rescue_candidates_uncached": rescue.get("candidates_uncached", 0),
+        "ai_rescue_kept_fresh": rescue["kept_fresh"],
+        "ai_rescue_kept_cached": rescue["kept_cached"],
+        "ai_rescue_dropped_fresh": rescue["dropped_fresh"],
+        "note_fa": (
+            "تله‌متری فیلتر و بازیابی: evaluated_this_run تعداد آیتم‌های تازه‌بررسی‌شده در این اجرا؛ "
+            "keyword_kept / keyword_dropped تصمیم فیلتر کلیدواژه‌ای؛ t1_t2_dropped_candidates ویدئوهای عبری ردشده از حساب‌های اولویت ۱ و ۲؛ "
+            "ai_rescue_checked تعداد ارسالی به Gemini در این اجرا (بدون کش)؛ ai_rescue_kept تعداد کل نجات‌یافته (تازه + کش)؛ "
+            "ai_rescue_cached_skips تعداد تصمیم‌های بازیابی‌شده از کش (بدون تماس با API)؛ "
+            "ai_rescue_kept_fresh / ai_rescue_kept_cached / ai_rescue_dropped_fresh تفکیک نتایج تازه. "
+            "در خطای API یا JSON خراب، تصمیم فیلتر کلیدواژه‌ای دست‌نخورده می‌ماند (fail-safe)."
+        ),
+    }
+
     stats = {
         "last_run_utc": iso_utc(now),
         "last_run_tehran": to_tehran_str(now),
@@ -2121,6 +2401,7 @@ def run(args: argparse.Namespace) -> int:
         "by_category": count_by("category", out_items),
         "by_priority": count_by("priority", out_items),
         "by_translation_source": translation_counts,
+        "filter_telemetry": filter_telemetry,
         "editorial_metrics": editorial_metrics,
         "last_24h": {
             "total": len(last_24h),
@@ -2156,7 +2437,7 @@ def run(args: argparse.Namespace) -> int:
             "not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. "
             "ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ "
             "(۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ "
-            "(۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. "
+            "(۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا؛ از ۲۰۲۷-۰۱-۰۲ سقف هر کوئری ۴۰ نتیجه و در صورت وجود cursor صفحهٔ دوم هم (حداکثر ۲ صفحه) دریافت می‌شود. "
             "با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود."
         ),
         "x_twikit_rotation": {
@@ -2171,6 +2452,8 @@ def run(args: argparse.Namespace) -> int:
             "sequence": x_rotation.get("sequence", 0),
             "runs": x_rotation.get("runs", 0),
             "queries_per_run": x_rotation.get("queries_per_run", 0),
+            "max_results_per_query": x_rotation.get("max_results_per_query"),
+            "pagination_pages": x_rotation.get("pagination_pages"),
             "handles_total": x_rotation.get("handles_total", x_accounts_count),
             "tier1_handles_total": x_rotation.get("tier1_handles_total", 0),
             "tier2_handles_total": x_rotation.get("tier2_handles_total", 0),
@@ -2404,7 +2687,7 @@ def run_backfill_only(args: argparse.Namespace) -> int:
     # keep the standalone editorial metrics mirror in sync with the live run's stats
     if isinstance(stats.get("editorial_metrics"), dict):
         dump_json(DATA_DIR / "editorial_metrics.json", stats["editorial_metrics"])
-    if tr.dirty:
+    if tr.dirty or ai_rescue_dirty:
         cache["schema"] = 1
         cache["updated_at"] = iso_utc(now)
         cache["note_fa"] = "کش ترجمهٔ عبری‌فارسی با کلید SHA-256 متن نرمال‌شده؛ برای جلوگیری از تکرار درخواست به سرویس‌های ترجمه."

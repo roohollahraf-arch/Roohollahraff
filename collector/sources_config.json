@@ -1,6 +1,6 @@
 {
- "version": 4,
- "updated_at": "2026-12-31",
+ "version": 5,
+ "updated_at": "2027-01-02",
  "timezone": "Asia/Tehran",
  "max_feed_items": 1500,
  "max_item_age_hours": 240,
@@ -586,7 +586,8 @@
  },
  "x_twikit": {
   "enabled_if_env": "X_COOKIES_JSON",
-  "max_results_per_query": 20,
+  "max_results_per_query": 40,
+  "pagination_pages": 2,
   "sleep_between_queries_seconds": 2.0,
   "sleep_between_from_queries_seconds": 2.5,
   "from_query_max_chars": 480,
@@ -612,7 +613,7 @@
     "query": "(נתניהו OR איזנקוט OR הקבינט OR מחאה OR חטופים) filter:videos -is:retweet"
    }
   ],
-  "note_fa": "لایهٔ اختیاری و رایگان twikit: فقط اگر Secret با نام X_COOKIES_JSON (کوکی‌های یک حساب فرعی و غیرشخصی ایکس) تنظیم شود اجرا می‌شود؛ بدون آن هیچ نصبی انجام نمی‌شود و وضعیت x_twikit_status برابر not_configured می‌ماند. ترتیب اجرای هر run: (۱) همهٔ ۳ دستهٔ from_batches_tier1 — ۵۷ حساب اولویت ۱، منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال، در هر اجرا کامل؛ (۲) ۳ دسته از ۵ دستهٔ from_batches_tier2 با چرخش قطعی cursor — ۱۰۶ حساب اولویت ۲، منهای ilanadayan1 → ۱۰۵ حساب فعال، پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا (همان بودجهٔ ۷+۳ قبلی که با صفر ۴۲۹ اجرا شد). همهٔ دسته‌های from: ≤۴۸۰ کاراکتر و با پسوند «filter:videos -is:retweet»؛ در صورت ۴۲۹ اجرا تمیز متوقف می‌شود و cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود.",
+  "note_fa": "لایهٔ اختیاری و رایگان twikit: فقط اگر Secret با نام X_COOKIES_JSON (کوکی‌های یک حساب فرعی و غیرشخصی ایکس) تنظیم شود اجرا می‌شود؛ بدون آن هیچ نصبی انجام نمی‌شود و وضعیت x_twikit_status برابر not_configured می‌ماند. ترتیب اجرای هر run: (۱) همهٔ ۳ دستهٔ from_batches_tier1 — ۵۷ حساب اولویت ۱، منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال، در هر اجرا کامل؛ (۲) ۳ دسته از ۵ دستهٔ from_batches_tier2 با چرخش قطعی cursor — ۱۰۶ حساب اولویت ۲، منهای ilanadayan1 → ۱۰۵ حساب فعال، پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. از ۲۰۲۷-۰۱-۰۲: max_results_per_query از ۲۰ به ۴۰ افزایش یافت و در صورت پر بودن صفحهٔ اول (حداقل ۲۰ توییت) و وجود cursor پایین، صفحهٔ دوم هم با همان cursor و با فاصلهٔ مؤدبانه (sleep_between_from_queries_seconds) گرفته می‌شود (حداکثر ۲ صفحه در هر کوئری → حداکثر ۲۰ درخواست در هر اجرا). همهٔ دسته‌های from: ≤۴۸۰ کاراکتر و با پسوند «filter:videos -is:retweet»؛ در صورت ۴۲۹ اجرا تمیز متوقف می‌شود (شامل توقف صفحه‌بندی همان کوئری) و cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود.",
   "from_batches_tier1": [
    {
     "id": "from_t1_01",
@@ -968,6 +969,15 @@
   },
   "backfill_max_items_per_run": 30,
   "max_new_translations_per_run": 900
+ },
+ "ai_rescue": {
+  "enabled": true,
+  "max_candidates_per_run": 25,
+  "min_confidence": 0.65,
+  "cache_max_entries": 3000,
+  "gemini_thinking_level": "LOW",
+  "gemini_timeout_seconds": 90,
+  "note_fa": "طبقه‌بند دوم‌فرصت رایگان با هوش مصنوعی (ai_rescue): فقط ویدئوهای عبری ردشده از حساب‌های اولویت ۱ و ۲ (sources_x.json) که فیلتر کلیدواژه‌ای آن‌ها را کنار گذاشته بود، در یک درخواست دسته‌ای JSON به Gemini رایگان (gemini-3.8-flash با پشتیبان gemini-3.6-flash روی 404/429/5xx/تایم‌اوت، با کلید GEMINI_API_KEY موجود و thinkingLevel=LOW) بررسی می‌شوند. حداکثر ۲۵ کاندیدا در هر اجرا، اولویت ۱ پیش از اولویت ۲. تصمیم‌ها با کلید SHA-256 متن در بخش ai_rescue فایل data/translations_cache.json کش می‌شوند تا ویدئوی ردشده هر اجرا دوباره به Gemini فرستاده نشود. فقط keep=true با اطمینان >= 0.65 و محور معتبر از محورهای هفت‌گانه (الف–ز) نجات می‌یابد و با filter_source=ai_rescue، ai_rescue_axis و ai_rescue_reason_fa وارد چرخهٔ عادی رفع‌تکرار، تحریریه و ترجمه می‌شود. در صورت نبود کلید، خطای API یا JSON خراب، تصمیم فیلتر کلیدواژه‌ای دست‌نخورده می‌ماند (fail-safe) و خطا در stats.json ثبت می‌شود. سهمیهٔ رایگان Gemini روزانه است، نه بی‌نهایت؛ دسته‌ای بودن درخواست و کش تصمیم‌ها مصرف را در محدودهٔ رایگان نگه می‌دارد."
  },
  "claim_status_rules_fa": {
   "default_x": "ادعای رسانه‌ای / پست ایکس (بررسی مستقل نشده)",

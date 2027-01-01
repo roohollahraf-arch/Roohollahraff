@@ -1,72 +1,72 @@
 {
- "last_run_utc": "2027-01-01T10:16:31+00:00",
- "last_run_tehran": "2027-01-01T13:46:31+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۱ ۱۳:۴۶",
- "last_successful_run_utc": "2027-01-01T10:16:31+00:00",
- "last_successful_run_tehran": "2027-01-01T13:46:31+03:30",
- "duration_seconds": 192.8,
+ "last_run_utc": "2027-01-01T11:12:08+00:00",
+ "last_run_tehran": "2027-01-01T14:42:08+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۱ ۱۴:۴۲",
+ "last_successful_run_utc": "2027-01-01T11:12:08+00:00",
+ "last_successful_run_tehran": "2027-01-01T14:42:08+03:30",
+ "duration_seconds": 342.95,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
  "total_items": 500,
- "new_items_this_run": 13,
- "fetched_items_this_run": 195,
+ "new_items_this_run": 20,
+ "fetched_items_this_run": 196,
  "by_source_type": {
   "x": 500
  },
  "by_category": {
-  "internal": 323,
-  "resistance": 74,
-  "iran": 45,
+  "internal": 326,
+  "resistance": 69,
+  "iran": 49,
   "intel": 20,
-  "conflict": 19,
-  "expose": 18,
+  "conflict": 18,
+  "expose": 17,
   "cyber": 1
  },
  "by_priority": {
-  "high": 282,
-  "critical": 160,
-  "supplemental": 58
+  "high": 278,
+  "critical": 162,
+  "supplemental": 60
  },
  "by_translation_source": {
-  "google_free": 448,
-  "gemini": 52
+  "gemini": 66,
+  "google_free": 434
  },
  "editorial_metrics": {
   "editorial_version": "1.2.0",
-  "generated_at_utc": "2027-01-01T10:16:31+00:00",
+  "generated_at_utc": "2027-01-01T11:12:08+00:00",
   "total_items": 500,
   "editorial_group_counts": {
-   "CORE": 471,
-   "EXPLORE": 29
+   "CORE": 472,
+   "EXPLORE": 28
   },
   "editorial_status_counts": {
    "ACTIVE": 60,
-   "REVIEW": 281,
-   "ARCHIVE": 159
+   "REVIEW": 286,
+   "ARCHIVE": 154
   },
   "active_count": 60,
-  "review_count": 281,
-  "archive_count": 159,
+  "review_count": 286,
+  "archive_count": 154,
   "by_angle": {
-   "contrast": 274,
-   "qa": 111,
-   "testimony": 31,
-   "conditional_forecast": 29,
-   "expose": 27,
-   "critique": 17,
+   "contrast": 278,
+   "qa": 108,
+   "testimony": 33,
+   "conditional_forecast": 27,
+   "expose": 26,
+   "critique": 18,
    "identity": 7,
-   "mechanism": 4
+   "mechanism": 3
   },
   "by_core_family": {
-   "D": 250,
-   "E": 85,
-   "C": 63,
-   "A": 54,
+   "D": 253,
+   "E": 83,
+   "C": 61,
+   "A": 56,
    "B": 13,
    "F": 6
   },
   "by_urgency": {
-   "low": 436,
-   "medium": 64
+   "low": 437,
+   "medium": 63
   },
   "coverage_counts": {
    "TEXT_ONLY": 500,
@@ -75,8 +75,8 @@
    "INCONCLUSIVE": 0
   },
   "core_explore_100": {
-   "total": 45,
-   "core": 45,
+   "total": 46,
+   "core": 46,
    "explore": 0,
    "core_pct": 100.0,
    "explore_pct": 0.0,
@@ -106,23 +106,23 @@
   "scoring_formula_fa": "final = round(0.60 * semantic + ref_match + 0.15 * lexical), max 99"
  },
  "last_24h": {
-  "total": 347,
+  "total": 346,
   "by_priority": {
-   "high": 188,
-   "critical": 121,
-   "supplemental": 38
+   "high": 184,
+   "critical": 120,
+   "supplemental": 42
   },
   "by_category": {
    "internal": 221,
-   "resistance": 48,
-   "iran": 34,
+   "resistance": 47,
+   "iran": 35,
    "intel": 18,
    "expose": 13,
-   "conflict": 12,
+   "conflict": 11,
    "cyber": 1
   },
   "by_source_type": {
-   "x": 347
+   "x": 346
   }
  },
  "sources": {
@@ -145,20 +145,20 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 195,
+ "x_twikit_items": 196,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 4,
-  "tier2_cursor": 4,
+  "cursor": 2,
+  "tier2_cursor": 2,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 73,
-  "runs": 73,
+  "sequence": 74,
+  "runs": 74,
   "queries_per_run": 10,
   "handles_total": 161,
   "tier1_handles_total": 56,
@@ -167,9 +167,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_05",
+   "from_t2_01",
    "from_t2_02",
-   "from_t2_03",
-   "from_t2_04",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -179,9 +179,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_05",
+   "from_t2_01",
    "from_t2_02",
-   "from_t2_03",
-   "from_t2_04",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -193,14 +193,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_02",
-   "from_t2_03",
-   "from_t2_04"
+   "from_t2_05",
+   "from_t2_01",
+   "from_t2_02"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_02",
-   "from_t2_03",
-   "from_t2_04"
+   "from_t2_05",
+   "from_t2_01",
+   "from_t2_02"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -209,7 +209,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2027-01-01T10:16:31.723145+00:00",
+  "last_run_utc": "2027-01-01T11:12:08.384381+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -242,7 +242,7 @@
  "translation": {
   "tier1_configured": true,
   "tier1_provider": "gemini",
-  "tier1_model_used": "",
+  "tier1_model_used": "gemini-3.6-flash",
   "tier2_free_fallback": "translate.googleapis.com gtx (batch) + clients5.google.com + translate.google.com dict-chrome-ex + MyMemory (exponential backoff + jitter, provider rotation, cooldown)",
   "tier2_endpoints": [
    "google_gtx_batch",
@@ -253,17 +253,17 @@
    "mymemory"
   ],
   "providers_used_this_run": {
-   "google_gtx_batch": 21
+   "google_gtx_batch": 10
   },
-  "http_requests_this_run": 3,
-  "cache_entries": 3684,
-  "translated_this_run": 21,
-  "ai_items_this_run": 0,
-  "free_calls_this_run": 21,
+  "http_requests_this_run": 1,
+  "cache_entries": 3715,
+  "translated_this_run": 38,
+  "ai_items_this_run": 14,
+  "free_calls_this_run": 10,
   "failed_this_run": 0,
   "by_source_in_feed": {
-   "google_free": 448,
-   "gemini": 52
+   "gemini": 66,
+   "google_free": 434
   },
   "untranslated_items": 0,
   "items_with_untranslated_fields": 0,
@@ -277,8 +277,9 @@
    "remaining_after": 0
   },
   "errors": [
-   "AI tier (gemini/gemini-3.8-flash) failed after 90.2s: TimeoutError: The read operation timed out",
-   "AI tier (gemini/gemini-3.6-flash) failed after 1.4s: HTTPError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }"
+   "AI tier (gemini/gemini-3.8-flash) failed after 90.0s: TimeoutError: The read operation timed out",
+   "AI tier (gemini/gemini-3.8-flash) failed after 90.1s: TimeoutError: The read operation timed out",
+   "AI tier (gemini/gemini-3.6-flash) failed after 1.0s: HTTPError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }"
   ]
  },
  "honesty_notes_fa": [
@@ -288,23 +289,23 @@
   "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، GEMINI_API_KEY یا GROQ_API_KEY رایگان را در GitHub Secrets بگذارید.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 4555,
+ "seen_ids_total": 4586,
  "dedup": {
-  "input_items": 541,
-  "output_items": 527,
-  "removed_this_run": 14,
+  "input_items": 543,
+  "output_items": 534,
+  "removed_this_run": 9,
   "clusters_merged": 8,
   "cross_platform_clusters": 0,
   "removed_by_source_type": {
-   "x": 14
+   "x": 9
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
  "candidate_sources_summary": {
   "total_tracked": 200,
-  "recommended_count": 64,
-  "x_recommended_count": 64,
-  "watching_count": 136,
+  "recommended_count": 66,
+  "x_recommended_count": 66,
+  "watching_count": 134,
   "promotion_threshold": 3,
   "top_recommended": [
    {
@@ -412,12 +413,12 @@
     "name": "זירת החדשות",
     "url": "https://x.com/ZiratNews",
     "status": "recommended",
-    "count": 9,
+    "count": 10,
     "critical_count": 6,
-    "high_count": 3,
+    "high_count": 4,
     "sample_title_fa": "حمله در شمال لبنان - در منطقه ای که با حزب الله شناخته نمی شود.",
     "sample_url": "https://x.com/ZiratNews/status/2138398718965780878",
-    "last_seen_at": "2026-12-31T08:01:25+00:00"
+    "last_seen_at": "2027-01-01T11:12:08+00:00"
    },
    {
     "source_type": "x",
@@ -463,6 +464,20 @@
    },
    {
     "source_type": "x",
+    "key": "x:shanie330031",
+    "handle_or_id": "shanie330031",
+    "name": "shanie",
+    "url": "https://x.com/shanie330031",
+    "status": "recommended",
+    "count": 8,
+    "critical_count": 3,
+    "high_count": 5,
+    "sample_title_fa": "انتقاد از نقش نتانیاهو در سازماندهی تظاهرات و بهره‌برداری سیاسی",
+    "sample_url": "https://x.com/shanie330031/status/2138945596216033372",
+    "last_seen_at": "2027-01-01T11:12:08+00:00"
+   },
+   {
+    "source_type": "x",
     "key": "x:yoramcohen123",
     "handle_or_id": "yoramcohen123",
     "name": "יוֹרָם כהן 🎗️",
@@ -502,27 +517,13 @@
     "sample_title_fa": "نتانیاهو تیزبین و در اوج است. از سوالات عصبانی می شود و نیش پس از نیش به آیزنکوت شلیک می کند",
     "sample_url": "https://x.com/moshepargod/status/2138311038533505389",
     "last_seen_at": "2027-01-01T09:17:12+00:00"
-   },
-   {
-    "source_type": "x",
-    "key": "x:embargo1news",
-    "handle_or_id": "embargo1news",
-    "name": "אמברגו",
-    "url": "https://x.com/embargo1news",
-    "status": "recommended",
-    "count": 6,
-    "critical_count": 3,
-    "high_count": 3,
-    "sample_title_fa": "تحریم: اسکات بسانت، وزیر خزانه داری آمریکا فاش کرد که واشنگتن با مقامات تایلندی برای تعطیلی پروازهای شرکت هواپیمایی ماهان ایر ایران کار کرده و صدها نفر را بدون امکان بازگشت به تهران سرگردان کرده است. در ویدئویی که وی منتشر کرده، مسافران در ",
-    "sample_url": "https://x.com/embargo1news/status/2138183643520524336",
-    "last_seen_at": "2026-12-31T20:05:36+00:00"
    }
   ]
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 86,
-  "updated_at_utc": "2027-01-01T10:16:31+00:00",
+  "sequence": 87,
+  "updated_at_utc": "2027-01-01T11:12:08+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -912,7 +913,8 @@
      "x_2b4d2082f374973f",
      "x_9c2b45198357a86a",
      "x_1c6f12b44864f973",
-     "x_3a282250013ae8be"
+     "x_3a282250013ae8be",
+     "x_5293ffb65d72f4cc"
     ],
     "item_id_hashes": [
      "80c395894a2b5210",
@@ -923,19 +925,20 @@
      "8bf59a6094f55f79",
      "f8d114d8861e37c4",
      "026fae83c8d2b960",
-     "d14ed41e550b6e1b"
+     "d14ed41e550b6e1b",
+     "772c66141f4fdee8"
     ],
-    "count": 9,
+    "count": 10,
     "critical_count": 6,
-    "high_count": 3,
+    "high_count": 4,
     "categories": {
-     "internal": 4,
+     "internal": 5,
      "resistance": 3,
      "conflict": 1,
      "iran": 1
     },
     "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-31T08:01:25+00:00",
+    "last_seen_at": "2027-01-01T11:12:08+00:00",
     "sample_title_fa": "حمله در شمال لبنان - در منطقه ای که با حزب الله شناخته نمی شود.",
     "sample_url": "https://x.com/ZiratNews/status/2138398718965780878",
     "sample_priority": "critical",
@@ -1061,6 +1064,46 @@
     "last_seen_at": "2026-12-31T11:11:20+00:00",
     "sample_title_fa": "یک دختر 16 ساله",
     "sample_url": "https://x.com/twwygr/status/2138588892290854922",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:shanie330031",
+    "handle_or_id": "shanie330031",
+    "name": "shanie",
+    "url": "https://x.com/shanie330031",
+    "item_ids": [
+     "x_373379cdac080137",
+     "x_f1bf70e391c844c0",
+     "x_17972046fb6622e8",
+     "x_6713fddf7d2739c5",
+     "x_15965f16aea9a2e7",
+     "x_715bb30c1b6eb5c9",
+     "x_0baf894aae2093da",
+     "x_7d9e3b6e2cee7cc6"
+    ],
+    "item_id_hashes": [
+     "2c0849df4074a9e1",
+     "9b162f4561095fb9",
+     "3b9b8f95aba6530c",
+     "c51d09916d0e0fde",
+     "ebfd23324c3742ca",
+     "d2d50e6091076766",
+     "80bda74c27eccd2b",
+     "ab672436e6e300ba"
+    ],
+    "count": 8,
+    "critical_count": 3,
+    "high_count": 5,
+    "categories": {
+     "internal": 7,
+     "expose": 1
+    },
+    "first_seen_at": "2026-12-29T18:40:17+00:00",
+    "last_seen_at": "2027-01-01T11:12:08+00:00",
+    "sample_title_fa": "انتقاد از نقش نتانیاهو در سازماندهی تظاهرات و بهره‌برداری سیاسی",
+    "sample_url": "https://x.com/shanie330031/status/2138945596216033372",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -1531,44 +1574,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:shanie330031",
-    "handle_or_id": "shanie330031",
-    "name": "shanie",
-    "url": "https://x.com/shanie330031",
-    "item_ids": [
-     "x_373379cdac080137",
-     "x_f1bf70e391c844c0",
-     "x_17972046fb6622e8",
-     "x_6713fddf7d2739c5",
-     "x_15965f16aea9a2e7",
-     "x_715bb30c1b6eb5c9",
-     "x_0baf894aae2093da"
-    ],
-    "item_id_hashes": [
-     "2c0849df4074a9e1",
-     "9b162f4561095fb9",
-     "3b9b8f95aba6530c",
-     "c51d09916d0e0fde",
-     "ebfd23324c3742ca",
-     "d2d50e6091076766",
-     "80bda74c27eccd2b"
-    ],
-    "count": 7,
-    "critical_count": 2,
-    "high_count": 5,
-    "categories": {
-     "internal": 6,
-     "expose": 1
-    },
-    "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-31T18:05:23+00:00",
-    "sample_title_fa": "خیابان ها را می سوزانیم",
-    "sample_url": "https://x.com/shanie330031/status/2138697610059776449",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
     "key": "x:baruchsharon1",
     "handle_or_id": "BaruchSharon1",
     "name": "Baruch Sharon",
@@ -1599,6 +1604,39 @@
     "last_seen_at": "2027-01-01T04:51:29+00:00",
     "sample_title_fa": "حمله آیزنکوت: نتانیاهو باید از بالکن خارج شود!",
     "sample_url": "https://x.com/BaruchSharon1/status/2138615501592879232",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:lazarfibich",
+    "handle_or_id": "LazarFibich",
+    "name": "Ruchama Lazar & Sigal Lazar Fibich",
+    "url": "https://x.com/LazarFibich",
+    "item_ids": [
+     "x_47797858b1f9c8dc",
+     "x_3464bf07025e4300",
+     "x_3609ed4f2b9c1bd8",
+     "x_1aa1572d51581c21",
+     "x_9b4ba5633b4a7960"
+    ],
+    "item_id_hashes": [
+     "f389115b059fbe28",
+     "9dffe5088d94bf03",
+     "e03f7207bd33fe8a",
+     "94a39457a1cf647f",
+     "1329132c4a7c7cc4"
+    ],
+    "count": 5,
+    "critical_count": 2,
+    "high_count": 3,
+    "categories": {
+     "internal": 5
+    },
+    "first_seen_at": "2026-12-29T17:37:58+00:00",
+    "last_seen_at": "2027-01-01T11:12:08+00:00",
+    "sample_title_fa": "خانواده ظالم نتانیاهو باید در زیرزمین های شین بت تحت مراقبت شدید قرار گیرند.",
+    "sample_url": "https://x.com/LazarFibich/status/2138267863332880524",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -1665,37 +1703,6 @@
     "last_seen_at": "2026-12-31T20:20:21+00:00",
     "sample_title_fa": "تظاهرات در لبنان: علاوه بر خشونت‌های حامیان حزب‌الله در تظاهرات عصر امروز، منابعی در این کشور از وقوع یک انفجار در وسط تجمع سربازان ارتش لبنان خبر دادند.",
     "sample_url": "https://x.com/yairgoldblat/status/2138730762199273970",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:lazarfibich",
-    "handle_or_id": "LazarFibich",
-    "name": "Ruchama Lazar & Sigal Lazar Fibich",
-    "url": "https://x.com/LazarFibich",
-    "item_ids": [
-     "x_47797858b1f9c8dc",
-     "x_3464bf07025e4300",
-     "x_3609ed4f2b9c1bd8",
-     "x_1aa1572d51581c21"
-    ],
-    "item_id_hashes": [
-     "f389115b059fbe28",
-     "9dffe5088d94bf03",
-     "e03f7207bd33fe8a",
-     "94a39457a1cf647f"
-    ],
-    "count": 4,
-    "critical_count": 2,
-    "high_count": 2,
-    "categories": {
-     "internal": 4
-    },
-    "first_seen_at": "2026-12-29T17:37:58+00:00",
-    "last_seen_at": "2026-12-31T14:24:47+00:00",
-    "sample_title_fa": "خانواده ظالم نتانیاهو باید در زیرزمین های شین بت تحت مراقبت شدید قرار گیرند.",
-    "sample_url": "https://x.com/LazarFibich/status/2138267863332880524",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -1793,6 +1800,36 @@
     "last_seen_at": "2026-12-30T13:51:02+00:00",
     "sample_title_fa": "بن کاسپیت را در مورد رئیس سابق موساد ددی بارنیا تماشا کنید/ گوش کنید.",
     "sample_url": "https://x.com/ryabetz1/status/2137864111182557383",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:terminal24il",
+    "handle_or_id": "Terminal24IL",
+    "name": "טרמינל Terminal 24",
+    "url": "https://x.com/Terminal24IL",
+    "item_ids": [
+     "x_ed132a67ede00a1c",
+     "x_0f693b0d42bf46f1",
+     "x_6f17dcc08e36901c"
+    ],
+    "item_id_hashes": [
+     "7facbb4d7e4f01d3",
+     "e2d6b13e5f84bebe",
+     "cc6523848236f6f8"
+    ],
+    "count": 3,
+    "critical_count": 2,
+    "high_count": 1,
+    "categories": {
+     "resistance": 2,
+     "iran": 1
+    },
+    "first_seen_at": "2026-12-30T14:44:04+00:00",
+    "last_seen_at": "2027-01-01T11:12:08+00:00",
+    "sample_title_fa": "فرمانده سپاه پاسداران: برای شکستن محاصره دریایی برنامه‌ریزی می‌کنیم",
+    "sample_url": "https://x.com/Terminal24IL/status/2138946665595703651",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -2604,6 +2641,35 @@
    },
    {
     "source_type": "x",
+    "key": "x:mordehaiben",
+    "handle_or_id": "MordehaiBen",
+    "name": "Dr Mordehai Benhamou",
+    "url": "https://x.com/MordehaiBen",
+    "item_ids": [
+     "x_4afd3fa7e245cd13",
+     "x_95d677b1e0b09c59",
+     "x_b4afb32d40be776c"
+    ],
+    "item_id_hashes": [
+     "4ea5d904fd40c582",
+     "a3809bc1003e3f03",
+     "1d404a4306a492b3"
+    ],
+    "count": 3,
+    "critical_count": 0,
+    "high_count": 3,
+    "categories": {
+     "internal": 3
+    },
+    "first_seen_at": "2026-12-31T09:14:34+00:00",
+    "last_seen_at": "2027-01-01T11:12:08+00:00",
+    "sample_title_fa": "گسترش اعتراضات خیابانی و زیر گرفتن معترضان در عراد",
+    "sample_url": "https://x.com/MordehaiBen/status/2138956126213316688",
+    "sample_priority": "high",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:ayeletlash9",
     "handle_or_id": "ayeletlash9",
     "name": "איילת לאש",
@@ -3357,33 +3423,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:terminal24il",
-    "handle_or_id": "Terminal24IL",
-    "name": "טרמינל Terminal 24",
-    "url": "https://x.com/Terminal24IL",
-    "item_ids": [
-     "x_ed132a67ede00a1c",
-     "x_0f693b0d42bf46f1"
-    ],
-    "item_id_hashes": [
-     "7facbb4d7e4f01d3",
-     "e2d6b13e5f84bebe"
-    ],
-    "count": 2,
-    "critical_count": 1,
-    "high_count": 1,
-    "categories": {
-     "resistance": 2
-    },
-    "first_seen_at": "2026-12-30T14:44:04+00:00",
-    "last_seen_at": "2026-12-31T08:01:25+00:00",
-    "sample_title_fa": "یک منبع نظامی تایید کرد: ارتش اسرائیل به یک محموله سلاح در لبنان حمله کرد",
-    "sample_url": "https://x.com/Terminal24IL/status/2138283870462087645",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:sofiakrakorn",
     "handle_or_id": "sofiakrakorn",
     "name": "סופיה קרקובסקי",
@@ -3707,6 +3746,31 @@
     "last_seen_at": "2026-12-29T18:40:17+00:00",
     "sample_title_fa": "از ولید، رئیس کنست پرسیده شد: \"آیا شما اینجا روی یک صندلی مهم نشسته اید و کنست را اداره می کنید؟\"",
     "sample_url": "https://x.com/73584DKL/status/2137814515873923513",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:manuelbaz",
+    "handle_or_id": "manuelbaz",
+    "name": "Emmanuelle Elbaz-Phelps",
+    "url": "https://x.com/manuelbaz",
+    "item_ids": [
+     "x_1cbedcc46fd68d29"
+    ],
+    "item_id_hashes": [
+     "6e245b8db1b39e71"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2027-01-01T11:12:08+00:00",
+    "last_seen_at": "2027-01-01T11:12:08+00:00",
+    "sample_title_fa": "یوآو هوروویتس، مشاور آیزنکوت، برای پاسخگویی به ادعاهای نتانیاهو و اطرافیانش مبنی بر اینکه آیزنکوت مانع تشکیل دولت وحدت شده، در برنامه «آזור بحیرا» حاضر شد.",
+    "sample_url": "https://x.com/manuelbaz/status/2138949983097508291",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -6099,33 +6163,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:mordehaiben",
-    "handle_or_id": "MordehaiBen",
-    "name": "Dr Mordehai Benhamou",
-    "url": "https://x.com/MordehaiBen",
-    "item_ids": [
-     "x_4afd3fa7e245cd13",
-     "x_95d677b1e0b09c59"
-    ],
-    "item_id_hashes": [
-     "4ea5d904fd40c582",
-     "a3809bc1003e3f03"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "internal": 2
-    },
-    "first_seen_at": "2026-12-31T09:14:34+00:00",
-    "last_seen_at": "2026-12-31T10:14:38+00:00",
-    "sample_title_fa": "\"... بالاتر از این...\"",
-    "sample_url": "https://x.com/MordehaiBen/status/2138567193742708903",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:aviasulin6",
     "handle_or_id": "AviAsulin6",
     "name": "Avi Asulin ועדת חקירה של העם למען העם",
@@ -6313,35 +6350,8 @@
     "sample_url": "https://x.com/NewsHerring/status/2138224551146508596",
     "sample_priority": "high",
     "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:strprg87049",
-    "handle_or_id": "StrPrg87049",
-    "name": "אסתי",
-    "url": "https://x.com/StrPrg87049",
-    "item_ids": [
-     "x_da66aa733fa090ba",
-     "x_721b44c4b7bd9e13"
-    ],
-    "item_id_hashes": [
-     "225832691da8995a",
-     "b19d23734c756b3c"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "internal": 2
-    },
-    "first_seen_at": "2026-12-29T17:37:58+00:00",
-    "last_seen_at": "2026-12-30T08:50:56+00:00",
-    "sample_title_fa": "احمد تیبی، رئیس کمیته بهداشت دولت اسرائیل.",
-    "sample_url": "https://x.com/StrPrg87049/status/2138183803227062506",
-    "sample_priority": "high",
-    "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2027-01-01T10:16:31+00:00"
+ "candidate_sources_updated_utc": "2027-01-01T11:12:08+00:00"
 }

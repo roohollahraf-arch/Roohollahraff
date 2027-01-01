@@ -1,102 +1,105 @@
 {
- "last_run_utc": "2027-01-01T21:45:06+00:00",
- "last_run_tehran": "2027-01-02T01:15:06+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۲ ۰۱:۱۵",
- "last_successful_run_utc": "2027-01-01T21:45:06+00:00",
- "last_successful_run_tehran": "2027-01-02T01:15:06+03:30",
- "duration_seconds": 66.26,
+ "last_run_utc": "2027-01-01T22:00:31+00:00",
+ "last_run_tehran": "2027-01-02T01:30:31+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۲ ۰۱:۳۰",
+ "last_successful_run_utc": "2027-01-01T22:00:31+00:00",
+ "last_successful_run_tehran": "2027-01-02T01:30:31+03:30",
+ "duration_seconds": 144.55,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
- "total_items": 591,
- "new_items_this_run": 11,
- "fetched_items_this_run": 190,
+ "total_items": 599,
+ "new_items_this_run": 8,
+ "fetched_items_this_run": 193,
  "by_source_type": {
-  "x": 591
+  "x": 599
  },
  "by_category": {
-  "internal": 361,
-  "resistance": 90,
-  "iran": 64,
-  "conflict": 32,
-  "intel": 25,
+  "internal": 365,
+  "resistance": 92,
+  "iran": 65,
+  "conflict": 31,
+  "intel": 27,
   "expose": 18,
   "cyber": 1
  },
  "by_priority": {
-  "high": 308,
-  "critical": 202,
-  "supplemental": 81
+  "high": 310,
+  "critical": 204,
+  "supplemental": 85
  },
  "by_translation_source": {
+  "google_free": 469,
   "pollinations": 11,
-  "gemini": 119,
-  "google_free": 461
+  "gemini": 119
  },
  "filter_telemetry": {
-  "evaluated_this_run": 190,
-  "keyword_kept": 121,
-  "keyword_dropped": 69,
-  "t1_t2_dropped_candidates": 54,
-  "ai_rescue_checked": 25,
+  "evaluated_this_run": 193,
+  "keyword_kept": 123,
+  "keyword_dropped": 70,
+  "t1_t2_dropped_candidates": 52,
+  "ai_rescue_checked": 18,
   "ai_rescue_kept": 14,
-  "ai_rescue_cached_skips": 25,
-  "ai_rescue_model_used": "gemini-3.8-flash",
-  "ai_rescue_provider_used": "gemini",
-  "ai_rescue_errors": [],
+  "ai_rescue_cached_skips": 34,
+  "ai_rescue_model_used": "openai-fast",
+  "ai_rescue_provider_used": "pollinations",
+  "ai_rescue_errors": [
+   "AI rescue (gemini/gemini-3.8-flash) failed after 0.2s: HTTPError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exce",
+   "AI rescue (gemini/gemini-3.6-flash) failed after 90.1s: TimeoutError: The read operation timed out"
+  ],
   "ai_rescue_enabled": true,
-  "ai_rescue_candidates_selected": 25,
-  "ai_rescue_candidates_uncached": 29,
-  "ai_rescue_kept_fresh": 10,
-  "ai_rescue_kept_cached": 4,
-  "ai_rescue_dropped_fresh": 15,
+  "ai_rescue_candidates_selected": 18,
+  "ai_rescue_candidates_uncached": 18,
+  "ai_rescue_kept_fresh": 5,
+  "ai_rescue_kept_cached": 9,
+  "ai_rescue_dropped_fresh": 13,
   "note_fa": "تله‌متری فیلتر و بازیابی: evaluated_this_run تعداد آیتم‌های تازه‌بررسی‌شده در این اجرا؛ keyword_kept / keyword_dropped تصمیم فیلتر کلیدواژه‌ای؛ t1_t2_dropped_candidates ویدئوهای عبری ردشده از حساب‌های اولویت ۱ و ۲؛ ai_rescue_checked تعداد ارسالی به Gemini در این اجرا (بدون کش)؛ ai_rescue_kept تعداد کل نجات‌یافته (تازه + کش)؛ ai_rescue_cached_skips تعداد تصمیم‌های بازیابی‌شده از کش (بدون تماس با API)؛ ai_rescue_kept_fresh / ai_rescue_kept_cached / ai_rescue_dropped_fresh تفکیک نتایج تازه. در خطای API یا JSON خراب، تصمیم فیلتر کلیدواژه‌ای دست‌نخورده می‌ماند (fail-safe)."
  },
  "editorial_metrics": {
   "editorial_version": "1.2.0",
-  "generated_at_utc": "2027-01-01T21:45:06+00:00",
-  "total_items": 591,
+  "generated_at_utc": "2027-01-01T22:00:31+00:00",
+  "total_items": 599,
   "editorial_group_counts": {
-   "CORE": 550,
-   "EXPLORE": 41
+   "CORE": 557,
+   "EXPLORE": 42
   },
   "editorial_status_counts": {
-   "ACTIVE": 65,
-   "REVIEW": 329,
-   "ARCHIVE": 197
+   "ACTIVE": 66,
+   "REVIEW": 332,
+   "ARCHIVE": 201
   },
-  "active_count": 65,
-  "review_count": 329,
-  "archive_count": 197,
+  "active_count": 66,
+  "review_count": 332,
+  "archive_count": 201,
   "by_angle": {
-   "contrast": 329,
-   "qa": 120,
+   "contrast": 335,
+   "qa": 121,
    "testimony": 43,
    "expose": 36,
    "conditional_forecast": 32,
    "critique": 18,
-   "identity": 9,
+   "identity": 10,
    "mechanism": 4
   },
   "by_core_family": {
-   "D": 274,
+   "D": 276,
    "E": 97,
-   "A": 78,
-   "C": 70,
+   "A": 80,
+   "C": 71,
    "B": 20,
-   "F": 11
+   "F": 13
   },
   "by_urgency": {
-   "low": 525,
-   "medium": 66
+   "low": 532,
+   "medium": 67
   },
   "coverage_counts": {
-   "TEXT_ONLY": 591,
+   "TEXT_ONLY": 599,
    "MEDIA_UNAVAILABLE": 0,
    "THREAD_PARTIAL": 0,
    "INCONCLUSIVE": 0
   },
   "core_explore_100": {
-   "total": 49,
-   "core": 49,
+   "total": 50,
+   "core": 50,
    "explore": 0,
    "core_pct": 100.0,
    "explore_pct": 0.0,
@@ -107,8 +110,8 @@
    "status_fa": "همهٔ موارد منتخب فعلی اصلی (CORE) هستند؛ سهم اکتشافی (EXPLORE) صفر است."
   },
   "core_explore_24h": {
-   "total": 20,
-   "core": 20,
+   "total": 21,
+   "core": 21,
    "explore": 0,
    "core_pct": 100.0,
    "explore_pct": 0.0,
@@ -126,22 +129,22 @@
   "scoring_formula_fa": "final = round(0.60 * semantic + ref_match + 0.15 * lexical), max 99"
  },
  "last_24h": {
-  "total": 235,
+  "total": 240,
   "by_priority": {
    "high": 125,
-   "critical": 74,
-   "supplemental": 36
+   "critical": 76,
+   "supplemental": 39
   },
   "by_category": {
-   "internal": 141,
-   "resistance": 46,
-   "iran": 19,
-   "conflict": 15,
-   "intel": 8,
+   "internal": 143,
+   "resistance": 48,
+   "iran": 20,
+   "conflict": 14,
+   "intel": 9,
    "expose": 6
   },
   "by_source_type": {
-   "x": 235
+   "x": 240
   }
  },
  "sources": {
@@ -164,20 +167,20 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 190,
+ "x_twikit_items": 193,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا؛ از ۲۰۲۷-۰۱-۰۲ سقف هر کوئری ۴۰ نتیجه و در صورت وجود cursor صفحهٔ دوم هم (حداکثر ۲ صفحه) دریافت می‌شود. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 4,
-  "tier2_cursor": 4,
+  "cursor": 2,
+  "tier2_cursor": 2,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 88,
-  "runs": 88,
+  "sequence": 89,
+  "runs": 89,
   "queries_per_run": 10,
   "max_results_per_query": 40,
   "pagination_pages": 2,
@@ -188,9 +191,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_05",
+   "from_t2_01",
    "from_t2_02",
-   "from_t2_03",
-   "from_t2_04",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -200,9 +203,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_05",
+   "from_t2_01",
    "from_t2_02",
-   "from_t2_03",
-   "from_t2_04",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -214,14 +217,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_02",
-   "from_t2_03",
-   "from_t2_04"
+   "from_t2_05",
+   "from_t2_01",
+   "from_t2_02"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_02",
-   "from_t2_03",
-   "from_t2_04"
+   "from_t2_05",
+   "from_t2_01",
+   "from_t2_02"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -230,7 +233,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2027-01-01T21:45:06.490454+00:00",
+  "last_run_utc": "2027-01-01T22:00:31.079054+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -263,7 +266,7 @@
  "translation": {
   "tier1_configured": true,
   "tier1_provider": "gemini",
-  "tier1_provider_used": "pollinations",
+  "tier1_provider_used": null,
   "tier1_model_used": "openai-fast",
   "tier2_free_fallback": "translate.googleapis.com gtx (batch) + clients5.google.com + translate.google.com dict-chrome-ex + MyMemory (exponential backoff + jitter, provider rotation, cooldown)",
   "tier2_endpoints": [
@@ -274,17 +277,19 @@
    "translate_google_dict_single",
    "mymemory"
   ],
-  "providers_used_this_run": {},
-  "http_requests_this_run": 0,
-  "cache_entries": 3933,
-  "translated_this_run": 22,
-  "ai_items_this_run": 11,
-  "free_calls_this_run": 0,
+  "providers_used_this_run": {
+   "google_gtx_batch": 13
+  },
+  "http_requests_this_run": 2,
+  "cache_entries": 3946,
+  "translated_this_run": 13,
+  "ai_items_this_run": 0,
+  "free_calls_this_run": 13,
   "failed_this_run": 0,
   "by_source_in_feed": {
+   "google_free": 469,
    "pollinations": 11,
-   "gemini": 119,
-   "google_free": 461
+   "gemini": 119
   },
   "untranslated_items": 0,
   "items_with_untranslated_fields": 0,
@@ -298,8 +303,7 @@
    "remaining_after": 0
   },
   "errors": [
-   "AI tier (gemini/gemini-3.8-flash) failed after 0.1s: HTTPError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exce",
-   "AI tier (gemini/gemini-3.6-flash) failed after 2.4s: HTTPError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }"
+   "AI tier (pollinations/openai-fast) failed after 0.2s: HTTPError: HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 reply every 45 seconds per network. Retry after 39s, or get unlimited replies with a Pollinations API key at https://enter.pollinations.ai/?ref=text\",\"timestamp\":\"2027-01-01T22:02:08.754Z\",\"fixUrl\":\"https://e"
   ]
  },
  "ai_router": {
@@ -316,25 +320,26 @@
    "pollinations"
   ],
   "providers_used": [
-   "gemini",
    "pollinations"
   ],
   "providers_cooled_down": [
-   "gemini"
+   "gemini",
+   "pollinations"
   ],
   "models_cooled_down": [
    "gemini/gemini-3.6-flash",
    "gemini/gemini-3.8-flash"
   ],
   "calls_by_provider": {
-   "gemini": 3,
-   "pollinations": 1
+   "gemini": 2,
+   "pollinations": 2
   },
-  "last_provider_used": "pollinations",
+  "last_provider_used": "",
   "last_model_used": "openai-fast",
   "errors": [
-   "AI tier (gemini/gemini-3.8-flash) failed after 0.1s: HTTPError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exce",
-   "AI tier (gemini/gemini-3.6-flash) failed after 2.4s: HTTPError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }"
+   "AI rescue (gemini/gemini-3.8-flash) failed after 0.2s: HTTPError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exce",
+   "AI rescue (gemini/gemini-3.6-flash) failed after 90.1s: TimeoutError: The read operation timed out",
+   "AI tier (pollinations/openai-fast) failed after 0.2s: HTTPError: HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 reply every 45 seconds per network. Retry after 39s, or get unlimited replies with a Pollinations API key at https://enter.pollinations.ai/?ref=text\",\"timestamp\":\"2027-01-01T22:02:08.754Z\",\"fixUrl\":\"https://e"
   ],
   "note_fa": "زنجیرهٔ چندموتورهٔ هوش مصنوعی رایگان بدون کارت بانکی و مستقل از اعتبار اپ: ترتیب تلاش gemini → groq → openrouter → sambanova → pollinations (بدون کلید، آخرین پناه). خطای ۴۰۱/۴۰۲/۴۰۳ موتور را تا پایان اجرا خاموش می‌کند؛ ۴۲۹/۵xx/تایم‌اوت یا پاسخ خالی، مدل را خاموش و به مدل بعدی و سپس موتور بعدی منتقل می‌شود؛ ۴۱۳ یا پرامپت بیش از ۱۲٬۰۰۰ نویسه Pollinations را بدون تلاش دوباره رد می‌کند. providers_configured موتورهای آمادهٔ دارای کلید (و Pollinations بدون کلید) و providers_used موتورهایی است که در این اجرا پاسخ معتبر دادند."
  },
@@ -345,15 +350,15 @@
   "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، یکی از کلیدهای رایگان GEMINI_API_KEY / GROQ_API_KEY / OPENROUTER_API_KEY / SAMBANOVA_API_KEY را در GitHub Secrets بگذارید. زنجیرهٔ چندموتورهٔ ai_router خودکار از هر موتوری که سهمیه‌اش تمام یا خطادار شد به موتور رایگان بعدی (و در پایان Pollinations بدون کلید) می‌رود؛ همه بدون کارت بانکی و مستقل از اعتبار اپ هستند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 4782,
+ "seen_ids_total": 4785,
  "dedup": {
-  "input_items": 605,
-  "output_items": 591,
-  "removed_this_run": 14,
-  "clusters_merged": 13,
+  "input_items": 611,
+  "output_items": 599,
+  "removed_this_run": 12,
+  "clusters_merged": 12,
   "cross_platform_clusters": 0,
   "removed_by_source_type": {
-   "x": 14
+   "x": 12
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
@@ -578,8 +583,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 101,
-  "updated_at_utc": "2027-01-01T21:45:06+00:00",
+  "sequence": 102,
+  "updated_at_utc": "2027-01-01T22:00:31+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -3988,6 +3993,31 @@
    },
    {
     "source_type": "x",
+    "key": "x:tal_talz",
+    "handle_or_id": "TAL_TALZ",
+    "name": "Tal Z 🖤⚜",
+    "url": "https://x.com/TAL_TALZ",
+    "item_ids": [
+     "x_6049497656a67184"
+    ],
+    "item_id_hashes": [
+     "96ec1cdc04e8cbc6"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2027-01-01T22:00:31+00:00",
+    "last_seen_at": "2027-01-01T22:00:31+00:00",
+    "sample_title_fa": "هواپیماهای سوخت‌رسان آمریکایی به‌شدت بین قطر و اسرائیل پرواز می‌کنند و جت‌های جنگنده بر فراز اسرائیل، سوریه، اردن و عراق گزارش شده‌اند، زیرا گمانه‌زنی‌ها در مورد حملات مجدد آمریکا به ایران افزایش می‌یابد.",
+    "sample_url": "https://x.com/TAL_TALZ/status/2139118332787785978",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:keshetnili",
     "handle_or_id": "keshetnili",
     "name": "נילי קשת",
@@ -6088,6 +6118,60 @@
    },
    {
     "source_type": "x",
+    "key": "x:haimon100",
+    "handle_or_id": "Haimon100",
+    "name": "Haimon",
+    "url": "https://x.com/Haimon100",
+    "item_ids": [
+     "x_34a149644760ee39",
+     "x_7ca204519844834c"
+    ],
+    "item_id_hashes": [
+     "4d40fe65369e59b0",
+     "640502cb3fb59666"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "resistance": 2
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2027-01-01T22:00:31+00:00",
+    "sample_title_fa": "شما در مورد ذخیره ها گند می زنید",
+    "sample_url": "https://x.com/Haimon100/status/2138918870845170073",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:ishayhadas",
+    "handle_or_id": "ishayhadas",
+    "name": "ishay hadas ישי הדס crime minister",
+    "url": "https://x.com/ishayhadas",
+    "item_ids": [
+     "x_27c5856b6e39659a",
+     "x_bb13d2ddbb0bdf9f"
+    ],
+    "item_id_hashes": [
+     "86a600004cfc8161",
+     "e73c81a0f5665eb8"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2027-01-01T22:00:31+00:00",
+    "last_seen_at": "2027-01-01T22:00:31+00:00",
+    "sample_title_fa": "منتظر موچاش و کلا.",
+    "sample_url": "https://x.com/ishayhadas/status/2138919721487483247",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:doraharond",
     "handle_or_id": "Doraharond",
     "name": "Dor aharon",
@@ -6386,92 +6470,8 @@
     "sample_url": "https://x.com/yzakai/status/2139010124618539304",
     "sample_priority": "high",
     "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:amalzeen736861",
-    "handle_or_id": "Amalzeen736861",
-    "name": "Amal zeen",
-    "url": "https://x.com/Amalzeen736861",
-    "item_ids": [
-     "x_ae04d85a4474fc4d",
-     "x_d0af619aba11524a"
-    ],
-    "item_id_hashes": [
-     "6faceb6fa3662de9",
-     "5c5f33e9f7d290c8"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "internal": 1,
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2027-01-01T10:16:31+00:00",
-    "sample_title_fa": "ارتش اشغالگر پسر معتز جرادت را از جنین می رباید تا برادرش را تحت فشار قرار دهد تا خودش را تحویل دهد و مادر شش فرزندش را می رباید و خانه آنها را ویران می کند تا پدرشان را مجبور به تسلیم کند.",
-    "sample_url": "https://x.com/Amalzeen736861/status/2138935365666738307",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:bwsqylhly",
-    "handle_or_id": "BwsqylhLy",
-    "name": "אלי בוסקילה",
-    "url": "https://x.com/BwsqylhLy",
-    "item_ids": [
-     "x_659515700cef2b6d",
-     "x_5b29cf4e2cb74047"
-    ],
-    "item_id_hashes": [
-     "72adbec560d4d740",
-     "ab5d6f26382b935b"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "intel": 1,
-     "internal": 1
-    },
-    "first_seen_at": "2027-01-01T10:16:31+00:00",
-    "last_seen_at": "2027-01-01T10:16:31+00:00",
-    "sample_title_fa": "در اینجا اصول یک ظالم است که یهودیان را مانند شما آزار می دهد.",
-    "sample_url": "https://x.com/BwsqylhLy/status/2138940827179069892",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:adi_l",
-    "handle_or_id": "adi_l",
-    "name": "Adi L",
-    "url": "https://x.com/adi_l",
-    "item_ids": [
-     "x_2b5e3e09b9c89c73",
-     "x_0582a7d8c743f407"
-    ],
-    "item_id_hashes": [
-     "8a89f29990aedf11",
-     "a50dbc0d5cef53cb"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "resistance": 1,
-     "internal": 1
-    },
-    "first_seen_at": "2027-01-01T09:17:12+00:00",
-    "last_seen_at": "2027-01-01T09:17:12+00:00",
-    "sample_title_fa": "چرا دولت اسرائیل بنیامین نتانیاهو را به اتهام خیانت محاکمه نمی کند؟",
-    "sample_url": "https://x.com/adi_l/status/2138922483457900920",
-    "sample_priority": "high",
-    "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2027-01-01T21:45:06+00:00"
+ "candidate_sources_updated_utc": "2027-01-01T22:00:31+00:00"
 }

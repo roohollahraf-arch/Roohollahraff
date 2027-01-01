@@ -1,30 +1,30 @@
 {
- "last_run_utc": "2027-01-01T09:17:12+00:00",
- "last_run_tehran": "2027-01-01T12:47:12+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۱ ۱۲:۴۷",
- "last_successful_run_utc": "2027-01-01T09:17:12+00:00",
- "last_successful_run_tehran": "2027-01-01T12:47:12+03:30",
- "duration_seconds": 113.23,
+ "last_run_utc": "2027-01-01T10:16:31+00:00",
+ "last_run_tehran": "2027-01-01T13:46:31+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۱ ۱۳:۴۶",
+ "last_successful_run_utc": "2027-01-01T10:16:31+00:00",
+ "last_successful_run_tehran": "2027-01-01T13:46:31+03:30",
+ "duration_seconds": 192.8,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
  "total_items": 500,
- "new_items_this_run": 18,
- "fetched_items_this_run": 198,
+ "new_items_this_run": 13,
+ "fetched_items_this_run": 195,
  "by_source_type": {
   "x": 500
  },
  "by_category": {
   "internal": 323,
-  "resistance": 75,
+  "resistance": 74,
   "iran": 45,
-  "conflict": 20,
-  "intel": 19,
-  "expose": 17,
+  "intel": 20,
+  "conflict": 19,
+  "expose": 18,
   "cyber": 1
  },
  "by_priority": {
-  "high": 278,
-  "critical": 163,
-  "supplemental": 59
+  "high": 282,
+  "critical": 160,
+  "supplemental": 58
  },
  "by_translation_source": {
   "google_free": 448,
@@ -32,41 +32,41 @@
  },
  "editorial_metrics": {
   "editorial_version": "1.2.0",
-  "generated_at_utc": "2027-01-01T09:17:12+00:00",
+  "generated_at_utc": "2027-01-01T10:16:31+00:00",
   "total_items": 500,
   "editorial_group_counts": {
-   "CORE": 469,
-   "EXPLORE": 31
+   "CORE": 471,
+   "EXPLORE": 29
   },
   "editorial_status_counts": {
-   "ACTIVE": 61,
-   "REVIEW": 279,
-   "ARCHIVE": 160
+   "ACTIVE": 60,
+   "REVIEW": 281,
+   "ARCHIVE": 159
   },
-  "active_count": 61,
-  "review_count": 279,
-  "archive_count": 160,
+  "active_count": 60,
+  "review_count": 281,
+  "archive_count": 159,
   "by_angle": {
-   "contrast": 275,
-   "qa": 110,
+   "contrast": 274,
+   "qa": 111,
    "testimony": 31,
-   "conditional_forecast": 28,
-   "expose": 28,
+   "conditional_forecast": 29,
+   "expose": 27,
    "critique": 17,
    "identity": 7,
    "mechanism": 4
   },
   "by_core_family": {
-   "D": 248,
-   "E": 86,
-   "C": 62,
+   "D": 250,
+   "E": 85,
+   "C": 63,
    "A": 54,
    "B": 13,
    "F": 6
   },
   "by_urgency": {
-   "low": 435,
-   "medium": 65
+   "low": 436,
+   "medium": 64
   },
   "coverage_counts": {
    "TEXT_ONLY": 500,
@@ -75,8 +75,8 @@
    "INCONCLUSIVE": 0
   },
   "core_explore_100": {
-   "total": 47,
-   "core": 47,
+   "total": 45,
+   "core": 45,
    "explore": 0,
    "core_pct": 100.0,
    "explore_pct": 0.0,
@@ -87,8 +87,8 @@
    "status_fa": "همهٔ موارد منتخب فعلی اصلی (CORE) هستند؛ سهم اکتشافی (EXPLORE) صفر است."
   },
   "core_explore_24h": {
-   "total": 32,
-   "core": 32,
+   "total": 30,
+   "core": 30,
    "explore": 0,
    "core_pct": 100.0,
    "explore_pct": 0.0,
@@ -106,23 +106,23 @@
   "scoring_formula_fa": "final = round(0.60 * semantic + ref_match + 0.15 * lexical), max 99"
  },
  "last_24h": {
-  "total": 353,
+  "total": 347,
   "by_priority": {
-   "high": 189,
+   "high": 188,
    "critical": 121,
-   "supplemental": 43
+   "supplemental": 38
   },
   "by_category": {
-   "internal": 225,
-   "resistance": 47,
-   "iran": 37,
+   "internal": 221,
+   "resistance": 48,
+   "iran": 34,
    "intel": 18,
-   "conflict": 13,
-   "expose": 12,
+   "expose": 13,
+   "conflict": 12,
    "cyber": 1
   },
   "by_source_type": {
-   "x": 353
+   "x": 347
   }
  },
  "sources": {
@@ -145,20 +145,20 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 198,
+ "x_twikit_items": 195,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 1,
-  "tier2_cursor": 1,
+  "cursor": 4,
+  "tier2_cursor": 4,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 72,
-  "runs": 72,
+  "sequence": 73,
+  "runs": 73,
   "queries_per_run": 10,
   "handles_total": 161,
   "tier1_handles_total": 56,
@@ -167,9 +167,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_02",
+   "from_t2_03",
    "from_t2_04",
-   "from_t2_05",
-   "from_t2_01",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -179,9 +179,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_02",
+   "from_t2_03",
    "from_t2_04",
-   "from_t2_05",
-   "from_t2_01",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -193,14 +193,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_04",
-   "from_t2_05",
-   "from_t2_01"
+   "from_t2_02",
+   "from_t2_03",
+   "from_t2_04"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_04",
-   "from_t2_05",
-   "from_t2_01"
+   "from_t2_02",
+   "from_t2_03",
+   "from_t2_04"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -209,7 +209,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2027-01-01T09:17:12.307785+00:00",
+  "last_run_utc": "2027-01-01T10:16:31.723145+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -253,13 +253,13 @@
    "mymemory"
   ],
   "providers_used_this_run": {
-   "clients5_batch": 33
+   "google_gtx_batch": 21
   },
-  "http_requests_this_run": 7,
-  "cache_entries": 3663,
-  "translated_this_run": 33,
+  "http_requests_this_run": 3,
+  "cache_entries": 3684,
+  "translated_this_run": 21,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 33,
+  "free_calls_this_run": 21,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 448,
@@ -277,10 +277,8 @@
    "remaining_after": 0
   },
   "errors": [
-   "AI tier (gemini/gemini-3.8-flash) failed after 0.6s: HTTPError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
-   "google_gtx_batch: HTTPError: HTTP Error 429: Too Many Requests",
-   "google_gtx_batch: HTTPError: HTTP Error 429: Too Many Requests",
-   "google_gtx_batch: HTTPError: HTTP Error 429: Too Many Requests"
+   "AI tier (gemini/gemini-3.8-flash) failed after 90.2s: TimeoutError: The read operation timed out",
+   "AI tier (gemini/gemini-3.6-flash) failed after 1.4s: HTTPError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }"
   ]
  },
  "honesty_notes_fa": [
@@ -290,12 +288,12 @@
   "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، GEMINI_API_KEY یا GROQ_API_KEY رایگان را در GitHub Secrets بگذارید.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 4532,
+ "seen_ids_total": 4555,
  "dedup": {
   "input_items": 541,
   "output_items": 527,
   "removed_this_run": 14,
-  "clusters_merged": 9,
+  "clusters_merged": 8,
   "cross_platform_clusters": 0,
   "removed_by_source_type": {
    "x": 14
@@ -339,6 +337,20 @@
    },
    {
     "source_type": "x",
+    "key": "x:hashtiblach",
+    "handle_or_id": "Hashtiblach",
+    "name": "השטיבלאך",
+    "url": "https://x.com/Hashtiblach",
+    "status": "recommended",
+    "count": 13,
+    "critical_count": 7,
+    "high_count": 6,
+    "sample_title_fa": "بنیامین نتانیاهو، نخست وزیر سابق، در استودیوی «میهن پرستان» در شبکه 14 با تشویق های رعد و برق مورد استقبال قرار گرفت.",
+    "sample_url": "https://x.com/Hashtiblach/status/2138731574812164498",
+    "last_seen_at": "2027-01-01T10:16:31+00:00"
+   },
+   {
+    "source_type": "x",
     "key": "x:meluchadim",
     "handle_or_id": "Meluchadim",
     "name": "מלוכדים News",
@@ -350,20 +362,6 @@
     "sample_title_fa": "\"اسنوب های خوب!\" • نتانیاهو سال مدنی مبارکی را آرزو می کند، \"حتی برای کسانی که به اشتباه به لیبرمن رای داده اند\"",
     "sample_url": "https://x.com/Meluchadim/status/2138747927660986740",
     "last_seen_at": "2026-12-31T22:02:05+00:00"
-   },
-   {
-    "source_type": "x",
-    "key": "x:hashtiblach",
-    "handle_or_id": "Hashtiblach",
-    "name": "השטיבלאך",
-    "url": "https://x.com/Hashtiblach",
-    "status": "recommended",
-    "count": 12,
-    "critical_count": 7,
-    "high_count": 5,
-    "sample_title_fa": "بنیامین نتانیاهو، نخست وزیر سابق، در استودیوی «میهن پرستان» در شبکه 14 با تشویق های رعد و برق مورد استقبال قرار گرفت.",
-    "sample_url": "https://x.com/Hashtiblach/status/2138731574812164498",
-    "last_seen_at": "2026-12-31T20:20:21+00:00"
    },
    {
     "source_type": "x",
@@ -386,12 +384,26 @@
     "name": "המצודה",
     "url": "https://x.com/hamtzuda_likud",
     "status": "recommended",
-    "count": 20,
+    "count": 21,
     "critical_count": 6,
-    "high_count": 14,
+    "high_count": 15,
     "sample_title_fa": "بر اساس این گزارش، ددی بارنیا در گفتگو با ایلانا دایان با رد سیاه‌نمایی علیه نتانیاهو تأکید کرده که اولویت قطعی، جلوگیری از دستیابی ایران به سلاح هسته‌ای است.",
     "sample_url": "https://x.com/hamtzuda_likud/status/2138877923327119824",
-    "last_seen_at": "2027-01-01T06:55:31+00:00"
+    "last_seen_at": "2027-01-01T10:16:31+00:00"
+   },
+   {
+    "source_type": "x",
+    "key": "x:bibi_the_liar",
+    "handle_or_id": "Bibi_the_Liar",
+    "name": "ביבי השקרן",
+    "url": "https://x.com/Bibi_the_Liar",
+    "status": "recommended",
+    "count": 15,
+    "critical_count": 6,
+    "high_count": 9,
+    "sample_title_fa": "دهانت را ببند، دهانت را ببند چون من چیزهای بدتری هم برای گفتن دارم.\" اینگونه بود که درگیری بین مجری باراک سری ( ) و نایب رئیس کنست، MK Yaakov Bardugo از لیکود بنیامین نتانیاهو ( ) در استودیوی پادکست \"Seri and Schleslinger\" منفجر شد.",
+    "sample_url": "https://x.com/Bibi_the_Liar/status/2138930514081857802",
+    "last_seen_at": "2027-01-01T10:16:31+00:00"
    },
    {
     "source_type": "x",
@@ -406,20 +418,6 @@
     "sample_title_fa": "حمله در شمال لبنان - در منطقه ای که با حزب الله شناخته نمی شود.",
     "sample_url": "https://x.com/ZiratNews/status/2138398718965780878",
     "last_seen_at": "2026-12-31T08:01:25+00:00"
-   },
-   {
-    "source_type": "x",
-    "key": "x:bibi_the_liar",
-    "handle_or_id": "Bibi_the_Liar",
-    "name": "ביבי השקרן",
-    "url": "https://x.com/Bibi_the_Liar",
-    "status": "recommended",
-    "count": 14,
-    "critical_count": 5,
-    "high_count": 9,
-    "sample_title_fa": "این که نپرسید دولت کیست، بلکه نقش من چیست، حرفه من چیست، قانون چیست؟» این همان چیزی است که یک کشور عادی به نظر می رسد، درست در روزی که بنیامین نتانیاهو، رهبر مخالفان ( ) از تریبون کنست درباره «دولت پلیس» فریاد زد. در جریان سفر کاری نخست وزی",
-    "sample_url": "https://x.com/Bibi_the_Liar/status/2138567155440296194",
-    "last_seen_at": "2026-12-31T19:15:49+00:00"
    },
    {
     "source_type": "x",
@@ -523,8 +521,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 85,
-  "updated_at_utc": "2027-01-01T09:17:12+00:00",
+  "sequence": 86,
+  "updated_at_utc": "2027-01-01T10:16:31+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -630,6 +628,58 @@
    },
    {
     "source_type": "x",
+    "key": "x:hashtiblach",
+    "handle_or_id": "Hashtiblach",
+    "name": "השטיבלאך",
+    "url": "https://x.com/Hashtiblach",
+    "item_ids": [
+     "x_90f63e057b6611b3",
+     "x_2aa1f014baadf765",
+     "x_8bf94e47a778b121",
+     "x_d7a39cb0c5d33e9e",
+     "x_5e07ab06639b3185",
+     "x_d9dfc6bea45c5757",
+     "x_5de35f03778111ae",
+     "x_f6c747260df446ac",
+     "x_d021f58aaac72978",
+     "x_8ca09436c66aec3d",
+     "x_4933be851643cece",
+     "x_6549a095f8df60ff",
+     "x_7458c627346b2e46"
+    ],
+    "item_id_hashes": [
+     "8c8560da417324b3",
+     "e7c27b28624ebda2",
+     "1f492359b051502b",
+     "21ef8ff1a7d5f29b",
+     "97924f3892c7544f",
+     "b0ff27828389fa58",
+     "a6f9f278612d110e",
+     "0c3d0c7bf1392b79",
+     "dfae94363437f263",
+     "fe826a48a1c2b0de",
+     "42d5b60cb0428b5a",
+     "70e88ef9db73f1db",
+     "0f44978474fb7056"
+    ],
+    "count": 13,
+    "critical_count": 7,
+    "high_count": 6,
+    "categories": {
+     "internal": 6,
+     "resistance": 5,
+     "intel": 1,
+     "expose": 1
+    },
+    "first_seen_at": "2026-12-29T18:40:17+00:00",
+    "last_seen_at": "2027-01-01T10:16:31+00:00",
+    "sample_title_fa": "بنیامین نتانیاهو، نخست وزیر سابق، در استودیوی «میهن پرستان» در شبکه 14 با تشویق های رعد و برق مورد استقبال قرار گرفت.",
+    "sample_url": "https://x.com/Hashtiblach/status/2138731574812164498",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:meluchadim",
     "handle_or_id": "Meluchadim",
     "name": "מלוכדים News",
@@ -676,56 +726,6 @@
     "last_seen_at": "2026-12-31T22:02:05+00:00",
     "sample_title_fa": "\"اسنوب های خوب!\" • نتانیاهو سال مدنی مبارکی را آرزو می کند، \"حتی برای کسانی که به اشتباه به لیبرمن رای داده اند\"",
     "sample_url": "https://x.com/Meluchadim/status/2138747927660986740",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:hashtiblach",
-    "handle_or_id": "Hashtiblach",
-    "name": "השטיבלאך",
-    "url": "https://x.com/Hashtiblach",
-    "item_ids": [
-     "x_90f63e057b6611b3",
-     "x_2aa1f014baadf765",
-     "x_8bf94e47a778b121",
-     "x_d7a39cb0c5d33e9e",
-     "x_5e07ab06639b3185",
-     "x_d9dfc6bea45c5757",
-     "x_5de35f03778111ae",
-     "x_f6c747260df446ac",
-     "x_d021f58aaac72978",
-     "x_8ca09436c66aec3d",
-     "x_4933be851643cece",
-     "x_6549a095f8df60ff"
-    ],
-    "item_id_hashes": [
-     "8c8560da417324b3",
-     "e7c27b28624ebda2",
-     "1f492359b051502b",
-     "21ef8ff1a7d5f29b",
-     "97924f3892c7544f",
-     "b0ff27828389fa58",
-     "a6f9f278612d110e",
-     "0c3d0c7bf1392b79",
-     "dfae94363437f263",
-     "fe826a48a1c2b0de",
-     "42d5b60cb0428b5a",
-     "70e88ef9db73f1db"
-    ],
-    "count": 12,
-    "critical_count": 7,
-    "high_count": 5,
-    "categories": {
-     "internal": 5,
-     "resistance": 5,
-     "intel": 1,
-     "expose": 1
-    },
-    "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-31T20:20:21+00:00",
-    "sample_title_fa": "بنیامین نتانیاهو، نخست وزیر سابق، در استودیوی «میهن پرستان» در شبکه 14 با تشویق های رعد و برق مورد استقبال قرار گرفت.",
-    "sample_url": "https://x.com/Hashtiblach/status/2138731574812164498",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -802,7 +802,8 @@
      "x_cb2d4c656852e164",
      "x_146d0b1cf91c42b1",
      "x_8252bef1de14ca9a",
-     "x_6e54591817cdeb9e"
+     "x_6e54591817cdeb9e",
+     "x_0cee8c273f038136"
     ],
     "item_id_hashes": [
      "2a64879ec643bb89",
@@ -824,20 +825,75 @@
      "ec7ceb87a1e865ff",
      "61d04f8701a4873d",
      "c07432e94046077f",
-     "4528d3cd2a962e24"
+     "4528d3cd2a962e24",
+     "eeda850d177c83cb"
     ],
-    "count": 20,
+    "count": 21,
     "critical_count": 6,
-    "high_count": 14,
+    "high_count": 15,
     "categories": {
-     "internal": 18,
+     "internal": 19,
      "iran": 1,
      "intel": 1
     },
     "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2027-01-01T06:55:31+00:00",
+    "last_seen_at": "2027-01-01T10:16:31+00:00",
     "sample_title_fa": "بر اساس این گزارش، ددی بارنیا در گفتگو با ایلانا دایان با رد سیاه‌نمایی علیه نتانیاهو تأکید کرده که اولویت قطعی، جلوگیری از دستیابی ایران به سلاح هسته‌ای است.",
     "sample_url": "https://x.com/hamtzuda_likud/status/2138877923327119824",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:bibi_the_liar",
+    "handle_or_id": "Bibi_the_Liar",
+    "name": "ביבי השקרן",
+    "url": "https://x.com/Bibi_the_Liar",
+    "item_ids": [
+     "x_8f224864438deb48",
+     "x_ed9bb03807813002",
+     "x_3cbef19266f42ea2",
+     "x_40e7a3696d995815",
+     "x_857a093b175ea2ef",
+     "x_57166ac3e2134be5",
+     "x_be3f12a3a62ea813",
+     "x_6288a5ab21a4c699",
+     "x_2205d7f3a9e4ed43",
+     "x_62d6980ff3093bae",
+     "x_fffcb1fb9c09acd8",
+     "x_6f82337cf80d9a76",
+     "x_c1438f8bb58a7d5b",
+     "x_c00f04dac94eb9a5",
+     "x_2d122a084268fcf4"
+    ],
+    "item_id_hashes": [
+     "46fe0c880e389c93",
+     "0d14e98f20c23155",
+     "e5bf26cc38059907",
+     "f16a358e4641a176",
+     "dc2b2874bea485c4",
+     "4cefa93e93460904",
+     "246072e3038c0027",
+     "1e8901e8d33556ff",
+     "db4598f8244ea3c4",
+     "cdb0badc4d6ed190",
+     "34f602319808651f",
+     "4ade1f4804ec06ab",
+     "17004e8a700e17ec",
+     "949b180ddc0a127b",
+     "f9a7052aff722c59"
+    ],
+    "count": 15,
+    "critical_count": 6,
+    "high_count": 9,
+    "categories": {
+     "internal": 14,
+     "expose": 1
+    },
+    "first_seen_at": "2026-12-29T18:40:17+00:00",
+    "last_seen_at": "2027-01-01T10:16:31+00:00",
+    "sample_title_fa": "دهانت را ببند، دهانت را ببند چون من چیزهای بدتری هم برای گفتن دارم.\" اینگونه بود که درگیری بین مجری باراک سری ( ) و نایب رئیس کنست، MK Yaakov Bardugo از لیکود بنیامین نتانیاهو ( ) در استودیوی پادکست \"Seri and Schleslinger\" منفجر شد.",
+    "sample_url": "https://x.com/Bibi_the_Liar/status/2138930514081857802",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -882,58 +938,6 @@
     "last_seen_at": "2026-12-31T08:01:25+00:00",
     "sample_title_fa": "حمله در شمال لبنان - در منطقه ای که با حزب الله شناخته نمی شود.",
     "sample_url": "https://x.com/ZiratNews/status/2138398718965780878",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:bibi_the_liar",
-    "handle_or_id": "Bibi_the_Liar",
-    "name": "ביבי השקרן",
-    "url": "https://x.com/Bibi_the_Liar",
-    "item_ids": [
-     "x_8f224864438deb48",
-     "x_ed9bb03807813002",
-     "x_3cbef19266f42ea2",
-     "x_40e7a3696d995815",
-     "x_857a093b175ea2ef",
-     "x_57166ac3e2134be5",
-     "x_be3f12a3a62ea813",
-     "x_6288a5ab21a4c699",
-     "x_2205d7f3a9e4ed43",
-     "x_62d6980ff3093bae",
-     "x_fffcb1fb9c09acd8",
-     "x_6f82337cf80d9a76",
-     "x_c1438f8bb58a7d5b",
-     "x_c00f04dac94eb9a5"
-    ],
-    "item_id_hashes": [
-     "46fe0c880e389c93",
-     "0d14e98f20c23155",
-     "e5bf26cc38059907",
-     "f16a358e4641a176",
-     "dc2b2874bea485c4",
-     "4cefa93e93460904",
-     "246072e3038c0027",
-     "1e8901e8d33556ff",
-     "db4598f8244ea3c4",
-     "cdb0badc4d6ed190",
-     "34f602319808651f",
-     "4ade1f4804ec06ab",
-     "17004e8a700e17ec",
-     "949b180ddc0a127b"
-    ],
-    "count": 14,
-    "critical_count": 5,
-    "high_count": 9,
-    "categories": {
-     "internal": 13,
-     "expose": 1
-    },
-    "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2026-12-31T19:15:49+00:00",
-    "sample_title_fa": "این که نپرسید دولت کیست، بلکه نقش من چیست، حرفه من چیست، قانون چیست؟» این همان چیزی است که یک کشور عادی به نظر می رسد، درست در روزی که بنیامین نتانیاهو، رهبر مخالفان ( ) از تریبون کنست درباره «دولت پلیس» فریاد زد. در جریان سفر کاری نخست وزی",
-    "sample_url": "https://x.com/Bibi_the_Liar/status/2138567155440296194",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -3708,6 +3712,31 @@
    },
    {
     "source_type": "x",
+    "key": "x:mcl_bgn",
+    "handle_or_id": "mcl_bgn",
+    "name": "Michal Behagen",
+    "url": "https://x.com/mcl_bgn",
+    "item_ids": [
+     "x_9af3f66b85fcfde6"
+    ],
+    "item_id_hashes": [
+     "43c55f9d2db00bae"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "resistance": 1
+    },
+    "first_seen_at": "2027-01-01T10:16:31+00:00",
+    "last_seen_at": "2027-01-01T10:16:31+00:00",
+    "sample_title_fa": "1200 نفر به دست هارتزی، رونان بار، هالیوا، باسیوک، شریل و دیگر رهبرانی که مسئول قتل عام کاپلان هستند به قتل می رسند.",
+    "sample_url": "https://x.com/mcl_bgn/status/2138936397952114958",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:elihais",
     "handle_or_id": "ElihaiS",
     "name": "E/H BS",
@@ -5633,6 +5662,62 @@
    },
    {
     "source_type": "x",
+    "key": "x:amalzeen736861",
+    "handle_or_id": "Amalzeen736861",
+    "name": "Amal zeen",
+    "url": "https://x.com/Amalzeen736861",
+    "item_ids": [
+     "x_ae04d85a4474fc4d",
+     "x_d0af619aba11524a"
+    ],
+    "item_id_hashes": [
+     "6faceb6fa3662de9",
+     "5c5f33e9f7d290c8"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "internal": 1,
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2027-01-01T10:16:31+00:00",
+    "sample_title_fa": "ارتش اشغالگر پسر معتز جرادت را از جنین می رباید تا برادرش را تحت فشار قرار دهد تا خودش را تحویل دهد و مادر شش فرزندش را می رباید و خانه آنها را ویران می کند تا پدرشان را مجبور به تسلیم کند.",
+    "sample_url": "https://x.com/Amalzeen736861/status/2138935365666738307",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:bwsqylhly",
+    "handle_or_id": "BwsqylhLy",
+    "name": "אלי בוסקילה",
+    "url": "https://x.com/BwsqylhLy",
+    "item_ids": [
+     "x_659515700cef2b6d",
+     "x_5b29cf4e2cb74047"
+    ],
+    "item_id_hashes": [
+     "72adbec560d4d740",
+     "ab5d6f26382b935b"
+    ],
+    "count": 2,
+    "critical_count": 0,
+    "high_count": 2,
+    "categories": {
+     "intel": 1,
+     "internal": 1
+    },
+    "first_seen_at": "2027-01-01T10:16:31+00:00",
+    "last_seen_at": "2027-01-01T10:16:31+00:00",
+    "sample_title_fa": "در اینجا اصول یک ظالم است که یهودیان را مانند شما آزار می دهد.",
+    "sample_url": "https://x.com/BwsqylhLy/status/2138940827179069892",
+    "sample_priority": "high",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:adi_l",
     "handle_or_id": "adi_l",
     "name": "Adi L",
@@ -6255,89 +6340,8 @@
     "sample_url": "https://x.com/StrPrg87049/status/2138183803227062506",
     "sample_priority": "high",
     "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:ednabanet",
-    "handle_or_id": "EdnaBanet",
-    "name": "EB@net",
-    "url": "https://x.com/EdnaBanet",
-    "item_ids": [
-     "x_9fac77f58587b0d5",
-     "x_c7acd468c9be0cf8"
-    ],
-    "item_id_hashes": [
-     "4a8a458d11f3e062",
-     "d67fad4df3c1ffe7"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "resistance": 2
-    },
-    "first_seen_at": "2026-12-29T07:48:22+00:00",
-    "last_seen_at": "2026-12-30T07:58:43+00:00",
-    "sample_title_fa": ".",
-    "sample_url": "https://x.com/EdnaBanet/status/2138171942444126532",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:elisulam",
-    "handle_or_id": "elisulam",
-    "name": "Eli Sullam",
-    "url": "https://x.com/elisulam",
-    "item_ids": [
-     "x_2c65f11b40d8e2e7",
-     "x_23d588f2429692f3"
-    ],
-    "item_id_hashes": [
-     "e9f2f485ea6b402e",
-     "eb2204b30594edfe"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "internal": 2
-    },
-    "first_seen_at": "2026-12-29T14:41:45+00:00",
-    "last_seen_at": "2026-12-30T05:45:04+00:00",
-    "sample_title_fa": "حمله به دکتر عرب امروز در ایچیلوف با تحریک نگران کننده در کانال 14 آغاز می شود، \"کانال خانگی بنیامین نتانیاهو\" که توسط گیدئون اوکو عالی تعریف شده است.",
-    "sample_url": "https://x.com/elisulam/status/2138146599356240210",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:winnierottem",
-    "handle_or_id": "WinnieRottem",
-    "name": "🇺🇸 Winnie 🇮🇱",
-    "url": "https://x.com/WinnieRottem",
-    "item_ids": [
-     "x_355d68cc34c9948e",
-     "x_e55684861dffa96b"
-    ],
-    "item_id_hashes": [
-     "3162817cddeff6be",
-     "d4625723dcfc1a8d"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "internal": 2
-    },
-    "first_seen_at": "2026-12-29T16:40:22+00:00",
-    "last_seen_at": "2026-12-29T22:28:01+00:00",
-    "sample_title_fa": "مبارزات انتخاباتی نتانیاهو",
-    "sample_url": "https://x.com/WinnieRottem/status/2138035522656170220",
-    "sample_priority": "high",
-    "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2027-01-01T09:17:12+00:00"
+ "candidate_sources_updated_utc": "2027-01-01T10:16:31+00:00"
 }

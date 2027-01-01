@@ -1,30 +1,30 @@
 {
- "last_run_utc": "2027-01-01T13:28:54+00:00",
- "last_run_tehran": "2027-01-01T16:58:54+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۱ ۱۶:۵۸",
- "last_successful_run_utc": "2027-01-01T13:28:54+00:00",
- "last_successful_run_tehran": "2027-01-01T16:58:54+03:30",
- "duration_seconds": 160.41,
+ "last_run_utc": "2027-01-01T14:21:33+00:00",
+ "last_run_tehran": "2027-01-01T17:51:33+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۱ ۱۷:۵۱",
+ "last_successful_run_utc": "2027-01-01T14:21:33+00:00",
+ "last_successful_run_tehran": "2027-01-01T17:51:33+03:30",
+ "duration_seconds": 286.96,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
  "total_items": 500,
- "new_items_this_run": 13,
- "fetched_items_this_run": 191,
+ "new_items_this_run": 9,
+ "fetched_items_this_run": 193,
  "by_source_type": {
   "x": 500
  },
  "by_category": {
-  "internal": 322,
-  "resistance": 73,
-  "iran": 48,
-  "intel": 20,
+  "internal": 319,
+  "resistance": 74,
+  "iran": 49,
+  "intel": 21,
   "conflict": 19,
   "expose": 17,
   "cyber": 1
  },
  "by_priority": {
-  "high": 274,
-  "critical": 166,
-  "supplemental": 60
+  "high": 267,
+  "critical": 172,
+  "supplemental": 61
  },
  "by_translation_source": {
   "google_free": 434,
@@ -32,41 +32,41 @@
  },
  "editorial_metrics": {
   "editorial_version": "1.2.0",
-  "generated_at_utc": "2027-01-01T13:28:54+00:00",
+  "generated_at_utc": "2027-01-01T14:21:33+00:00",
   "total_items": 500,
   "editorial_group_counts": {
    "CORE": 473,
    "EXPLORE": 27
   },
   "editorial_status_counts": {
-   "ACTIVE": 61,
-   "REVIEW": 289,
-   "ARCHIVE": 150
+   "ACTIVE": 60,
+   "REVIEW": 288,
+   "ARCHIVE": 152
   },
-  "active_count": 61,
-  "review_count": 289,
-  "archive_count": 150,
+  "active_count": 60,
+  "review_count": 288,
+  "archive_count": 152,
   "by_angle": {
-   "contrast": 279,
-   "qa": 108,
-   "testimony": 34,
-   "expose": 27,
+   "contrast": 276,
+   "qa": 107,
+   "testimony": 37,
+   "expose": 28,
    "conditional_forecast": 25,
    "critique": 17,
    "identity": 7,
    "mechanism": 3
   },
   "by_core_family": {
-   "D": 250,
+   "D": 248,
    "E": 87,
    "C": 61,
-   "A": 54,
-   "B": 14,
+   "A": 55,
+   "B": 15,
    "F": 7
   },
   "by_urgency": {
-   "low": 436,
-   "medium": 64
+   "low": 435,
+   "medium": 65
   },
   "coverage_counts": {
    "TEXT_ONLY": 500,
@@ -75,8 +75,8 @@
    "INCONCLUSIVE": 0
   },
   "core_explore_100": {
-   "total": 48,
-   "core": 48,
+   "total": 49,
+   "core": 49,
    "explore": 0,
    "core_pct": 100.0,
    "explore_pct": 0.0,
@@ -87,8 +87,8 @@
    "status_fa": "همهٔ موارد منتخب فعلی اصلی (CORE) هستند؛ سهم اکتشافی (EXPLORE) صفر است."
   },
   "core_explore_24h": {
-   "total": 34,
-   "core": 34,
+   "total": 35,
+   "core": 35,
    "explore": 0,
    "core_pct": 100.0,
    "explore_pct": 0.0,
@@ -106,23 +106,23 @@
   "scoring_formula_fa": "final = round(0.60 * semantic + ref_match + 0.15 * lexical), max 99"
  },
  "last_24h": {
-  "total": 343,
+  "total": 340,
   "by_priority": {
-   "high": 186,
-   "critical": 116,
-   "supplemental": 41
+   "high": 178,
+   "critical": 120,
+   "supplemental": 42
   },
   "by_category": {
-   "internal": 217,
-   "resistance": 53,
+   "internal": 210,
+   "resistance": 55,
    "iran": 33,
-   "intel": 15,
+   "intel": 16,
    "expose": 13,
-   "conflict": 11,
+   "conflict": 12,
    "cyber": 1
   },
   "by_source_type": {
-   "x": 343
+   "x": 340
   }
  },
  "sources": {
@@ -145,20 +145,20 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 191,
+ "x_twikit_items": 193,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 3,
-  "tier2_cursor": 3,
+  "cursor": 1,
+  "tier2_cursor": 1,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 76,
-  "runs": 76,
+  "sequence": 77,
+  "runs": 77,
   "queries_per_run": 10,
   "handles_total": 161,
   "tier1_handles_total": 56,
@@ -167,9 +167,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_04",
+   "from_t2_05",
    "from_t2_01",
-   "from_t2_02",
-   "from_t2_03",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -179,9 +179,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_04",
+   "from_t2_05",
    "from_t2_01",
-   "from_t2_02",
-   "from_t2_03",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -193,14 +193,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_01",
-   "from_t2_02",
-   "from_t2_03"
+   "from_t2_04",
+   "from_t2_05",
+   "from_t2_01"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_01",
-   "from_t2_02",
-   "from_t2_03"
+   "from_t2_04",
+   "from_t2_05",
+   "from_t2_01"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -209,7 +209,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2027-01-01T13:28:54.726637+00:00",
+  "last_run_utc": "2027-01-01T14:21:33.416809+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -253,13 +253,13 @@
    "mymemory"
   ],
   "providers_used_this_run": {
-   "clients5_batch": 24
+   "clients5_batch": 14
   },
-  "http_requests_this_run": 6,
-  "cache_entries": 3770,
-  "translated_this_run": 24,
+  "http_requests_this_run": 5,
+  "cache_entries": 3784,
+  "translated_this_run": 14,
   "ai_items_this_run": 0,
-  "free_calls_this_run": 24,
+  "free_calls_this_run": 14,
   "failed_this_run": 0,
   "by_source_in_feed": {
    "google_free": 434,
@@ -277,7 +277,8 @@
    "remaining_after": 0
   },
   "errors": [
-   "AI tier (gemini/gemini-3.8-flash) failed after 71.5s: HTTPError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
+   "AI tier (gemini/gemini-3.8-flash) failed after 90.1s: TimeoutError: The read operation timed out",
+   "AI tier (gemini/gemini-3.6-flash) failed after 90.1s: TimeoutError: The read operation timed out",
    "google_gtx_batch: HTTPError: HTTP Error 429: Too Many Requests",
    "google_gtx_batch: HTTPError: HTTP Error 429: Too Many Requests",
    "google_gtx_batch: HTTPError: HTTP Error 429: Too Many Requests"
@@ -290,23 +291,23 @@
   "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، GEMINI_API_KEY یا GROQ_API_KEY رایگان را در GitHub Secrets بگذارید.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 4656,
+ "seen_ids_total": 4672,
  "dedup": {
-  "input_items": 536,
-  "output_items": 528,
-  "removed_this_run": 8,
-  "clusters_merged": 6,
+  "input_items": 529,
+  "output_items": 519,
+  "removed_this_run": 10,
+  "clusters_merged": 8,
   "cross_platform_clusters": 0,
   "removed_by_source_type": {
-   "x": 8
+   "x": 10
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
  "candidate_sources_summary": {
   "total_tracked": 200,
-  "recommended_count": 66,
-  "x_recommended_count": 66,
-  "watching_count": 134,
+  "recommended_count": 67,
+  "x_recommended_count": 67,
+  "watching_count": 133,
   "promotion_threshold": 3,
   "top_recommended": [
    {
@@ -330,12 +331,12 @@
     "name": "חננאל אביב ◇ حننئيل أبيب",
     "url": "https://x.com/h3976a",
     "status": "recommended",
-    "count": 9,
-    "critical_count": 9,
+    "count": 10,
+    "critical_count": 10,
     "high_count": 0,
-    "sample_title_fa": "سوریه: آموزش زرهی و تشکیلات تیپ 2 در بادیه - ادامه ساختمان قدرت سپاه یکم",
-    "sample_url": "https://x.com/h3976a/status/2138653080145072222",
-    "last_seen_at": "2026-12-31T15:15:15+00:00"
+    "sample_title_fa": "\"پیشگویی یاسین - تا سال 2027: اسرائیل وجود نخواهد داشت\"",
+    "sample_url": "https://x.com/h3976a/status/2138991041873080558",
+    "last_seen_at": "2027-01-01T14:21:33+00:00"
    },
    {
     "source_type": "x",
@@ -523,8 +524,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 89,
-  "updated_at_utc": "2027-01-01T13:28:54+00:00",
+  "sequence": 90,
+  "updated_at_utc": "2027-01-01T14:21:33+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -606,7 +607,8 @@
      "x_26791af5bfdbc6d9",
      "x_a9194a010d9f9bd7",
      "x_6371206dfd7a6ab6",
-     "x_4cb28ef5454ca122"
+     "x_4cb28ef5454ca122",
+     "x_e42967485b002300"
     ],
     "item_id_hashes": [
      "26bb2e1f535299f2",
@@ -617,18 +619,19 @@
      "0b1f8c2c8891abd5",
      "5af7c1c976c47e03",
      "defcbba5202bb815",
-     "6325256703b2bd1f"
+     "6325256703b2bd1f",
+     "a46019f6cb81a6d2"
     ],
-    "count": 9,
-    "critical_count": 9,
+    "count": 10,
+    "critical_count": 10,
     "high_count": 0,
     "categories": {
-     "resistance": 9
+     "resistance": 10
     },
     "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-31T15:15:15+00:00",
-    "sample_title_fa": "سوریه: آموزش زرهی و تشکیلات تیپ 2 در بادیه - ادامه ساختمان قدرت سپاه یکم",
-    "sample_url": "https://x.com/h3976a/status/2138653080145072222",
+    "last_seen_at": "2027-01-01T14:21:33+00:00",
+    "sample_title_fa": "\"پیشگویی یاسین - تا سال 2027: اسرائیل وجود نخواهد داشت\"",
+    "sample_url": "https://x.com/h3976a/status/2138991041873080558",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -1347,6 +1350,41 @@
    },
    {
     "source_type": "x",
+    "key": "x:bitonnews999",
+    "handle_or_id": "BitonNews999",
+    "name": "ביטון News (צייד הביביסטים)",
+    "url": "https://x.com/BitonNews999",
+    "item_ids": [
+     "x_0ee1c265ab34bbba",
+     "x_37b45db8be1afdbd",
+     "x_d46f7f06a929162f",
+     "x_967a0ff93252d3cb",
+     "x_64df3fac39a32c7d"
+    ],
+    "item_id_hashes": [
+     "21eda4cdd49f27f8",
+     "ca8c8c80a057b49a",
+     "40684295f5d510d9",
+     "588998be0eed5051",
+     "1016d2100e3fb371"
+    ],
+    "count": 5,
+    "critical_count": 3,
+    "high_count": 2,
+    "categories": {
+     "internal": 2,
+     "expose": 1,
+     "intel": 2
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2027-01-01T14:21:33+00:00",
+    "sample_title_fa": "👆👆👆👆👆👆👆👆👆",
+    "sample_url": "https://x.com/BitonNews999/status/2139001721418351073",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:eladhumi",
     "handle_or_id": "EladHumi",
     "name": "אלעד הוּמינר 🇮🇱 العاد هومينر",
@@ -1791,39 +1829,6 @@
     "last_seen_at": "2026-12-31T20:20:21+00:00",
     "sample_title_fa": "تظاهرات در لبنان: علاوه بر خشونت‌های حامیان حزب‌الله در تظاهرات عصر امروز، منابعی در این کشور از وقوع یک انفجار در وسط تجمع سربازان ارتش لبنان خبر دادند.",
     "sample_url": "https://x.com/yairgoldblat/status/2138730762199273970",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:bitonnews999",
-    "handle_or_id": "BitonNews999",
-    "name": "ביטון News (צייד הביביסטים)",
-    "url": "https://x.com/BitonNews999",
-    "item_ids": [
-     "x_0ee1c265ab34bbba",
-     "x_37b45db8be1afdbd",
-     "x_d46f7f06a929162f",
-     "x_967a0ff93252d3cb"
-    ],
-    "item_id_hashes": [
-     "21eda4cdd49f27f8",
-     "ca8c8c80a057b49a",
-     "40684295f5d510d9",
-     "588998be0eed5051"
-    ],
-    "count": 4,
-    "critical_count": 2,
-    "high_count": 2,
-    "categories": {
-     "internal": 2,
-     "expose": 1,
-     "intel": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-30T22:31:19+00:00",
-    "sample_title_fa": "🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥",
-    "sample_url": "https://x.com/BitonNews999/status/2138289954920841222",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -2695,6 +2700,35 @@
     "last_seen_at": "2026-12-29T20:35:40+00:00",
     "sample_title_fa": "ده ها نفر امروز عصر بیرون خانه رفیع بن شطریت، معاون رئیس کنست در بیت شین آمدند تا از او و دولت آیزنکوت که به احزاب عرب متکی است، حمایت کنند. او خطاب به مخالفان حکومت گفت: «هرچه بر تحریک، نفرت و خشونت بیشتر شود، من در مواضع و رسالت عمومی خود",
     "sample_url": "https://x.com/HezkeiB/status/2138002151356125495",
+    "sample_priority": "high",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:tsadokronit",
+    "handle_or_id": "TsadokRonit",
+    "name": "🇮🇱Ronit Tsadok רונית צדוק",
+    "url": "https://x.com/TsadokRonit",
+    "item_ids": [
+     "x_b21783b3029a966e",
+     "x_fad3cd7b4b4d9a9a",
+     "x_e5ab2a6c716ddf02"
+    ],
+    "item_id_hashes": [
+     "519c66ac1b4e3d7f",
+     "34efb4c9f14166f6",
+     "3703349ac7f3ea64"
+    ],
+    "count": 3,
+    "critical_count": 0,
+    "high_count": 3,
+    "categories": {
+     "internal": 3
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2027-01-01T14:21:33+00:00",
+    "sample_title_fa": "Likudniks Bibists Right رای دهندگان عاشقان کشور اسرائیل شبات شالوم روزهای خوبی بر ما مبارک باد و به یاری خداوند جناب راست به زودی به قدرت باز خواهند گشت.",
+    "sample_url": "https://x.com/TsadokRonit/status/2139001809402302525",
     "sample_priority": "high",
     "status": "recommended"
    },
@@ -6328,33 +6362,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:tsadokronit",
-    "handle_or_id": "TsadokRonit",
-    "name": "🇮🇱Ronit Tsadok רונית צדוק",
-    "url": "https://x.com/TsadokRonit",
-    "item_ids": [
-     "x_b21783b3029a966e",
-     "x_fad3cd7b4b4d9a9a"
-    ],
-    "item_id_hashes": [
-     "519c66ac1b4e3d7f",
-     "34efb4c9f14166f6"
-    ],
-    "count": 2,
-    "critical_count": 0,
-    "high_count": 2,
-    "categories": {
-     "internal": 2
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-30T17:35:38+00:00",
-    "sample_title_fa": "وقتی قدرت قانونی بدون محدودیت متوجه شهروند کوچک می شود، چه اتفاقی در دادستانی می افتد. این دیگر اجرای قانون نیست، ارعاب است. نقش دادستانی خدمت به مردم و اجرای عدالت است، نه ایجاد رعب و وحشت در شهروندان قانونمند. وقتی می بینم چه ظلم وحشتناکی",
-    "sample_url": "https://x.com/TsadokRonit/status/2138325513357672834",
-    "sample_priority": "high",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:ribonistim",
     "handle_or_id": "Ribonistim",
     "name": "הריבוניסטים",
@@ -6382,5 +6389,5 @@
    }
   ]
  },
- "candidate_sources_updated_utc": "2027-01-01T13:28:54+00:00"
+ "candidate_sources_updated_utc": "2027-01-01T14:21:33+00:00"
 }

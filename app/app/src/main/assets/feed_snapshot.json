@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T04:38:48+00:00",
- "generated_at_tehran": "2027-01-02T08:08:48+03:30",
- "generated_at_jalali_fa": "۱۴۰۵/۱۰/۱۲ ۰۸:۰۸",
+ "generated_at": "2027-01-02T05:34:13+00:00",
+ "generated_at_tehran": "2027-01-02T09:04:13+03:30",
+ "generated_at_jalali_fa": "۱۴۰۵/۱۰/۱۲ ۰۹:۰۴",
  "timezone": "Asia/Tehran",
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
- "total_items": 757,
- "new_items_this_run": 13,
+ "total_items": 758,
+ "new_items_this_run": 1,
  "editorial_version": "1.2.0",
  "categories": {
   "iran": {
@@ -38,6 +38,132 @@
   }
  },
  "items": [
+  {
+   "id": "x_4f535705fe01adb9",
+   "title": "תיעוד של סנטקום מתקיפות משגרי טילים באיראן. איכות HD https://t.co/sxyMjpUAOK",
+   "summary": "תיעוד של סנטקום מתקיפות משגרי טילים באיראן. איכות HD https://t.co/sxyMjpUAOK",
+   "source_name": "איתי בלומנטל 🇮🇱 Itay Blumental",
+   "source_type": "x",
+   "published_at": "2027-01-02T04:38:33+00:00",
+   "url": "https://x.com/ItayBlumental/status/2139219775737782534",
+   "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139219755840020480/img/8Ukp5qvnp6hmo9WA.jpg",
+   "video_duration": "0:23",
+   "is_video": true,
+   "language": "iw",
+   "category": "conflict",
+   "category_label_fa": "جنگ و تقابل ایران و اسرائیل",
+   "category_label_he": "מלחמה ותקיפות",
+   "priority": "critical",
+   "priority_label_fa": "🔴 فوق‌العاده مهم و فوری",
+   "priority_score": 7,
+   "matched_keywords": [
+    "איראן",
+    "תיעוד",
+    "טיל"
+   ],
+   "author_handle": "ItayBlumental",
+   "discovered_by": "x_twikit",
+   "first_seen_at": "2027-01-02T05:34:13+00:00",
+   "title_fa": "ضبطی از سِنت‌کام در حملات موشک‌پرهای ایران. کیفیت HD https://t.co/sxyMjpUAOK",
+   "summary_fa": "ضبطی از سِنت‌کام در حملات موشک‌پرهای ایران. کیفیت HD https://t.co/sxyMjpUAOK",
+   "translation_source": "groq",
+   "note_fa": "این ویدئو نشان می‌دهد که سِنت‌کام توانسته است حملات موشک‌پرهای ایران را مستند کند.",
+   "claim_status_fa": "گزارش رسانه‌ای",
+   "review_status_fa": "بررسی براساس توضیحات و عنوان ویدئو",
+   "source_name_fa": "איתי בלומנטל 🇮🇱 Itay Blumental",
+   "published_at_tehran": "2027-01-02T08:08:33+03:30",
+   "published_at_jalali_fa": "۱۴۰۵/۱۰/۱۲ ۰۸:۰۸",
+   "priority_rank": 4,
+   "editorial_version": "1.2.0",
+   "quote_relation": "none",
+   "quote_relation_label_fa": "نقل‌قول نیست",
+   "editorial_group": "CORE",
+   "editorial_group_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
+   "core_family": "A",
+   "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
+   "narrative_angle": "expose",
+   "narrative_angle_label_fa": "افشا",
+   "final_score": 59,
+   "semantic_score": 59,
+   "lexical_score": 65,
+   "ref_match_score": 14,
+   "ref_id": 38,
+   "ref_title_fa": "پرسش از اثربخشی حملات مکرر",
+   "ref_diff_fa": "تفاوت کلیدی با نمونهٔ 38 («پرسش از اثربخشی حملات مکرر»): شاهد این مورد تصویر/توصیف دیداری است، در حالی که نمونهٔ مرجع با شاهد ویدیو ساخته شده؛ شباهت بیشتر ساختاری/موضوعی است نه شاهدی.",
+   "rubric": [
+    17,
+    8,
+    6,
+    3,
+    1,
+    8,
+    6,
+    5,
+    5
+   ],
+   "rubric_labels_fa": [
+    "تناسب تحریریه‌ای",
+    "اهمیت سیاسی، امنیتی یا راهبردی",
+    "ارزش خبری یا افشاگری",
+    "ارتباط و صلاحیت گوینده",
+    "غیرمنتظره بودن",
+    "ارزش برای مخاطب فارسی‌زبان",
+    "صراحت و قابلیت نقل",
+    "استقلال قطعه",
+    "تازگی"
+   ],
+   "lexical_detail": {
+    "keyword_pts": 40,
+    "narrative_pts": 15,
+    "length_pts": 10,
+    "digit_pts": 0,
+    "packs_hit": [
+     "iran_confrontation",
+     "war_capacity_experience"
+    ],
+    "word_count": 18
+   },
+   "coverage": "TEXT_ONLY",
+   "coverage_label_fa": "فقط متن/کپشن خوانده شد",
+   "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
+   "pipeline_state": "SCREENED",
+   "editorial_status": "ACTIVE",
+   "editorial_status_label_fa": "منتخب/فعال",
+   "confidence": "medium",
+   "confidence_label_fa": "متوسط",
+   "urgency": "medium",
+   "urgency_label_fa": "مهم",
+   "claim_id": "clm_b01bd5255cc48948",
+   "related_claim_id": null,
+   "evolution_label": "",
+   "duplicate": false,
+   "unverified_lead": false,
+   "high_risk_unverified": false,
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است.",
+   "attribution_fa": "سطح انتساب: «איתי בלומנטל 🇮🇱 Itay Blumental» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+   "event_status_fa": "سطح رخداد: یک نشانهٔ متنی در پست هست؛ وقوع رخداد مستقل تأیید نشده است.",
+   "two_level_note_fa": "سطح انتساب: «איתי בלומנטל 🇮🇱 Itay Blumental» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود. | سطح رخداد: یک نشانهٔ متنی در پست هست؛ وقوع رخداد مستقل تأیید نشده است.",
+   "two_level_verification": {
+    "attribution_fa": "سطح انتساب: «איתי בלומנטל 🇮🇱 Itay Blumental» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
+    "event_status_fa": "سطح رخداد: یک نشانهٔ متنی در پست هست؛ وقوع رخداد مستقل تأیید نشده است."
+   },
+   "origin": "x_twikit",
+   "missing_context": [],
+   "gate_failures": [],
+   "ref_detail": {
+    "topic_score": 7,
+    "structure_score": 7,
+    "evidence_score": 0,
+    "topic_hits": [
+     "איראן",
+     "טילים"
+    ],
+    "structure_hits": [
+     "תקיפות"
+    ]
+   },
+   "duplicate_of": null
+  },
   {
    "id": "x_5dd6bfd561077f66",
    "title": "תיעוד אמריקני מהתקיפות באיראן",
@@ -1778,13 +1904,12 @@
    "author_handle": "idfonline",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-02T03:38:39+00:00",
-   "dup_count": 3,
+   "dup_count": 2,
    "dup_sources": [
     "i24NEWS",
-    "איתי בלומנטל 🇮🇱 Itay Blumental",
-    "כרמלה מנשה"
+    "איתי בלומנטל 🇮🇱 Itay Blumental"
    ],
-   "note_fa": "بیانیه ارتش اسرائیل درباره گسترش موج حملات به تاسیسات نظامی و پدافندی در خاک ایران. · پوشش هم‌زمان در 3 منبع دیگر",
+   "note_fa": "بیانیه ارتش اسرائیل درباره گسترش موج حملات به تاسیسات نظامی و پدافندی در خاک ایران. · پوشش هم‌زمان در 2 منبع دیگر",
    "title_fa": "تصاویر اولیه از حمله به ایران: موج‌های جدید حملات نیروی هوایی اسرائیل به اهداف نظامی ادامه دارد",
    "summary_fa": "بر اساس اعلام ارتش اسرائیل، نیروی هوایی این کشور در حال انجام موج‌های جدیدی از حملات به اهداف متعدد نظامی در غرب و مرکز ایران از جمله سایت‌های موشکی، انبار‌های سلاح و سامانه‌های پدافندی است و همزمان سامانه‌های پدافند هوایی در حال رهگیری تهدیدات هستند.",
    "translation_source": "gemini",
@@ -9899,13 +10024,14 @@
    "author_handle": "calcalist",
    "discovered_by": "x_twikit",
    "first_seen_at": "2027-01-02T00:48:45+00:00",
-   "dup_count": 3,
+   "dup_count": 4,
    "dup_sources": [
     "ראש ממשלת ישראל",
+    "‏Tal Schneider טל שניידר تال شنايدر",
     "איתי בלומנטל 🇮🇱 Itay Blumental",
     "קובי גרינברגר"
    ],
-   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ کلیدواژه‌ها: ایرانی، آیزنکוט، دولت؛ به‌دلیل کلیدواژه‌های حساس در سطح «فوق‌العاده مهم و فوری» قرار گرفته است. · پوشش هم‌زمان در 3 منبع دیگر",
+   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ کلیدواژه‌ها: ایرانی، آیزنکוט، دولت؛ به‌دلیل کلیدواژه‌های حساس در سطح «فوق‌العاده مهم و فوری» قرار گرفته است. · پوشش هم‌زمان در 4 منبع دیگر",
    "title_fa": "نخست وزیر گادی آیزنکوت: «شهروندان اسرائیل، مدت کوتاهی پیش، دولت اسرائیل به همراه ایالات متحده آمریکا عملیات مشترک، گسترده و هدفمندی را با هدف آسیب رساندن قابل توجهی به ظرفیت‌های هسته‌ای و قابلیت‌های نظامی رژیم ایران در طول زمان آغاز کردند.",
    "summary_fa": "نخست وزیر گادی آیزنکوت: «شهروندان اسرائیل، مدت کوتاهی پیش، دولت اسرائیل همراه با ایالات متحده، عملیات مشترک، گسترده و هدفمندی را با هدف آسیب رساندن قابل توجهی به توانمندی‌های هسته‌ای و قابلیت‌های نظامی رژیم ایران در طول زمان آغاز کردند. اینها تلاش‌هایی هستند که رژیم ایران در ماه‌های اخیر مجدداً تسریع کرده است. در چند هفته اخیر من صحبت کرده‌ام.",
    "translation_source": "google_free",
@@ -14046,8 +14172,8 @@
    "core_family_label_fa": "",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 19,
-   "semantic_score": 29,
+   "final_score": 18,
+   "semantic_score": 28,
    "lexical_score": 10,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -14062,7 +14188,7 @@
     2,
     3,
     3,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -14161,8 +14287,8 @@
    "core_family_label_fa": "توان نظامی و تجربهٔ عینی تهدید",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 37,
-   "semantic_score": 38,
+   "final_score": 36,
+   "semantic_score": 37,
    "lexical_score": 20,
    "ref_match_score": 11,
    "ref_id": 11,
@@ -14177,7 +14303,7 @@
     5,
     3,
     1,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -14289,7 +14415,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 14,
-   "semantic_score": 24,
+   "semantic_score": 23,
    "lexical_score": 0,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -14304,7 +14430,7 @@
     2,
     3,
     1,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -14407,7 +14533,7 @@
    "narrative_angle": "expose",
    "narrative_angle_label_fa": "افشا",
    "final_score": 48,
-   "semantic_score": 53,
+   "semantic_score": 52,
    "lexical_score": 50,
    "ref_match_score": 9,
    "ref_id": 30,
@@ -14422,7 +14548,7 @@
     8,
     6,
     3,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -14449,9 +14575,9 @@
    "coverage": "TEXT_ONLY",
    "coverage_label_fa": "فقط متن/کپشن خوانده شد",
    "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
-   "pipeline_state": "SCREENED",
-   "editorial_status": "ACTIVE",
-   "editorial_status_label_fa": "منتخب/فعال",
+   "pipeline_state": "REVIEW",
+   "editorial_status": "REVIEW",
+   "editorial_status_label_fa": "بازبینی سردبیر",
    "confidence": "medium",
    "confidence_label_fa": "متوسط",
    "urgency": "low",
@@ -14472,7 +14598,9 @@
    },
    "origin": "x_twikit",
    "missing_context": [],
-   "gate_failures": [],
+   "gate_failures": [
+    "semantic_ge_53"
+   ],
    "ref_detail": {
     "topic_score": 7,
     "structure_score": 0,
@@ -14528,8 +14656,8 @@
    "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 39,
-   "semantic_score": 41,
+   "final_score": 38,
+   "semantic_score": 40,
    "lexical_score": 20,
    "ref_match_score": 11,
    "ref_id": 11,
@@ -14544,7 +14672,7 @@
     5,
     3,
     1,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -14658,7 +14786,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 56,
-   "semantic_score": 63,
+   "semantic_score": 62,
    "lexical_score": 30,
    "ref_match_score": 14,
    "ref_id": 11,
@@ -14673,7 +14801,7 @@
     10,
     5,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -14781,7 +14909,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 27,
-   "semantic_score": 43,
+   "semantic_score": 42,
    "lexical_score": 10,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -14796,7 +14924,7 @@
     5,
     6,
     3,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -14897,7 +15025,7 @@
    "narrative_angle": "identity",
    "narrative_angle_label_fa": "هویت",
    "final_score": 42,
-   "semantic_score": 43,
+   "semantic_score": 42,
    "lexical_score": 30,
    "ref_match_score": 12,
    "ref_id": 30,
@@ -14912,7 +15040,7 @@
     5,
     3,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -15021,8 +15149,8 @@
    "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 53,
-   "semantic_score": 52,
+   "final_score": 52,
+   "semantic_score": 51,
    "lexical_score": 50,
    "ref_match_score": 14,
    "ref_id": 11,
@@ -15037,7 +15165,7 @@
     8,
     3,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -15149,7 +15277,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 43,
-   "semantic_score": 46,
+   "semantic_score": 45,
    "lexical_score": 30,
    "ref_match_score": 11,
    "ref_id": 11,
@@ -15164,7 +15292,7 @@
     5,
     4,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -15275,7 +15403,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 23,
-   "semantic_score": 36,
+   "semantic_score": 35,
    "lexical_score": 10,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -15290,7 +15418,7 @@
     2,
     4,
     3,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -15390,8 +15518,8 @@
    "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
    "narrative_angle": "critique",
    "narrative_angle_label_fa": "نقد",
-   "final_score": 51,
-   "semantic_score": 50,
+   "final_score": 50,
+   "semantic_score": 49,
    "lexical_score": 30,
    "ref_match_score": 16,
    "ref_id": 56,
@@ -15406,7 +15534,7 @@
     10,
     2,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -15516,8 +15644,8 @@
    "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 44,
-   "semantic_score": 45,
+   "final_score": 43,
+   "semantic_score": 44,
    "lexical_score": 40,
    "ref_match_score": 11,
    "ref_id": 11,
@@ -15532,7 +15660,7 @@
     5,
     4,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -15641,8 +15769,8 @@
    "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 42,
-   "semantic_score": 40,
+   "final_score": 41,
+   "semantic_score": 39,
    "lexical_score": 30,
    "ref_match_score": 13,
    "ref_id": 38,
@@ -15657,7 +15785,7 @@
     5,
     3,
     3,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -15683,9 +15811,9 @@
    "coverage": "TEXT_ONLY",
    "coverage_label_fa": "فقط متن/کپشن خوانده شد",
    "coverage_note_fa": "فقط متن یا کپشن پست خوانده شده است؛ تصویر/ویدیو/صدا بررسی نشده و هیچ ادعایی دربارهٔ محتوای رسانه نمی‌شود.",
-   "pipeline_state": "REVIEW",
-   "editorial_status": "REVIEW",
-   "editorial_status_label_fa": "بازبینی سردبیر",
+   "pipeline_state": "ARCHIVE",
+   "editorial_status": "ARCHIVE",
+   "editorial_status_label_fa": "آرشیو (ارزش تحریریه‌ای پایین)",
    "confidence": "medium",
    "confidence_label_fa": "متوسط",
    "urgency": "low",
@@ -15696,7 +15824,7 @@
    "duplicate": false,
    "unverified_lead": false,
    "high_risk_unverified": false,
-   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است.",
+   "caution_fa": "فقط متن/کپشن خوانده شده است؛ محتوای رسانه (ویدیو/تصویر/صدا) بررسی نشده است. امتیاز نهایی زیر آستانهٔ ارسال است.",
    "attribution_fa": "سطح انتساب: «אור פיאלקוב» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود.",
    "event_status_fa": "سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
    "two_level_note_fa": "سطح انتساب: «אור פיאלקוב» در بانک ۱۶۳ حساب تأییدشدهٔ ایکس است و این متن به همین حساب منتسب می‌شود. | سطح رخداد: وقوع رخداد به‌طور مستقل تأیید نشده است؛ فقط متن پست در دسترس است.",
@@ -15767,7 +15895,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 19,
-   "semantic_score": 32,
+   "semantic_score": 31,
    "lexical_score": 0,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -15782,7 +15910,7 @@
     8,
     1,
     1,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -15884,7 +16012,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 45,
-   "semantic_score": 41,
+   "semantic_score": 40,
    "lexical_score": 30,
    "ref_match_score": 16,
    "ref_id": 34,
@@ -15899,7 +16027,7 @@
     5,
     2,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -16011,8 +16139,8 @@
    "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
    "narrative_angle": "expose",
    "narrative_angle_label_fa": "افشا",
-   "final_score": 47,
-   "semantic_score": 52,
+   "final_score": 46,
+   "semantic_score": 51,
    "lexical_score": 45,
    "ref_match_score": 9,
    "ref_id": 30,
@@ -16027,7 +16155,7 @@
     8,
     6,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -16133,7 +16261,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 43,
-   "semantic_score": 43,
+   "semantic_score": 42,
    "lexical_score": 30,
    "ref_match_score": 13,
    "ref_id": 38,
@@ -16148,7 +16276,7 @@
     5,
     3,
     3,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -16259,7 +16387,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 40,
-   "semantic_score": 41,
+   "semantic_score": 40,
    "lexical_score": 30,
    "ref_match_score": 11,
    "ref_id": 11,
@@ -16274,7 +16402,7 @@
     5,
     3,
     3,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -16384,7 +16512,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 46,
-   "semantic_score": 46,
+   "semantic_score": 45,
    "lexical_score": 30,
    "ref_match_score": 14,
    "ref_id": 26,
@@ -16399,7 +16527,7 @@
     8,
     3,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -16509,8 +16637,8 @@
    "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 19,
-   "semantic_score": 29,
+   "final_score": 18,
+   "semantic_score": 28,
    "lexical_score": 10,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -16525,7 +16653,7 @@
     2,
     3,
     3,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -16624,8 +16752,8 @@
    "core_family_label_fa": "",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 19,
-   "semantic_score": 29,
+   "final_score": 18,
+   "semantic_score": 28,
    "lexical_score": 10,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -16640,7 +16768,7 @@
     2,
     3,
     3,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -16739,8 +16867,8 @@
    "core_family_label_fa": "",
    "narrative_angle": "expose",
    "narrative_angle_label_fa": "افشا",
-   "final_score": 23,
-   "semantic_score": 32,
+   "final_score": 22,
+   "semantic_score": 31,
    "lexical_score": 25,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -16755,7 +16883,7 @@
     2,
     5,
     1,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -16857,7 +16985,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 23,
-   "semantic_score": 36,
+   "semantic_score": 35,
    "lexical_score": 10,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -16872,7 +17000,7 @@
     8,
     6,
     3,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -16968,7 +17096,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 14,
-   "semantic_score": 24,
+   "semantic_score": 23,
    "lexical_score": 0,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -16983,7 +17111,7 @@
     2,
     3,
     1,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -17082,7 +17210,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 14,
-   "semantic_score": 24,
+   "semantic_score": 23,
    "lexical_score": 0,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -17097,7 +17225,7 @@
     2,
     3,
     1,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -17204,7 +17332,7 @@
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
    "final_score": 67,
-   "semantic_score": 68,
+   "semantic_score": 67,
    "lexical_score": 50,
    "ref_match_score": 19,
    "ref_id": 46,
@@ -17219,7 +17347,7 @@
     10,
     7,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -17332,8 +17460,8 @@
    "core_family_label_fa": "ایران، آمریکا و نتیجهٔ تقابل",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 53,
-   "semantic_score": 54,
+   "final_score": 52,
+   "semantic_score": 53,
    "lexical_score": 30,
    "ref_match_score": 16,
    "ref_id": 46,
@@ -17348,7 +17476,7 @@
     8,
     3,
     5,
-    5
+    4
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -46379,8 +46507,8 @@
    "core_family_label_fa": "رقابت سیاسی و پاسخ‌گویی رهبران",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 48,
-   "semantic_score": 53,
+   "final_score": 47,
+   "semantic_score": 51,
    "lexical_score": 30,
    "ref_match_score": 12,
    "ref_id": 14,
@@ -46395,7 +46523,7 @@
     8,
     3,
     3,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -46445,7 +46573,8 @@
    "origin": "x_twikit",
    "missing_context": [],
    "gate_failures": [
-    "quotable_ge_6"
+    "quotable_ge_6",
+    "semantic_ge_53"
    ],
    "ref_detail": {
     "topic_score": 10,
@@ -46502,8 +46631,8 @@
    "core_family_label_fa": "اعتراض، شکاف اجتماعی و پلیس",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 30,
-   "semantic_score": 42,
+   "final_score": 29,
+   "semantic_score": 40,
    "lexical_score": 30,
    "ref_match_score": 0,
    "ref_id": 0,
@@ -46518,7 +46647,7 @@
     5,
     3,
     5,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -46616,8 +46745,8 @@
    "core_family_label_fa": "اعتراض، شکاف اجتماعی و پلیس",
    "narrative_angle": "contrast",
    "narrative_angle_label_fa": "تضاد",
-   "final_score": 40,
-   "semantic_score": 37,
+   "final_score": 39,
+   "semantic_score": 35,
    "lexical_score": 30,
    "ref_match_score": 13,
    "ref_id": 33,
@@ -46632,7 +46761,7 @@
     5,
     3,
     3,
-    4
+    2
    ],
    "rubric_labels_fa": [
     "تناسب تحریریه‌ای",
@@ -64949,13 +65078,13 @@
    ],
    "discovered_by": "x_twikit",
    "first_seen_at": "2026-12-31T17:17:08+00:00",
-   "dup_count": 77,
+   "dup_count": 78,
    "dup_sources": [
     "Benjamin Netanyahu - בנימין נתניהו",
     "ליאור הררי - Lior harari 🐼",
     "מלוכדים News"
    ],
-   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ کلیدواژه‌ها: آیزنکוט، نتانیاهو، دولت؛ به‌دلیل کلیدواژه‌های حساس در سطح «فوق‌العاده مهم و فوری» قرار گرفته است. · پوشش هم‌زمان در 77 منبع دیگر",
+   "note_fa": "به سیاست و بحران‌های داخلی اسرائیل مربوط است؛ کلیدواژه‌ها: آیزنکוט، نتانیاهو، دولت؛ به‌دلیل کلیدواژه‌های حساس در سطح «فوق‌العاده مهم و فوری» قرار گرفته است. · پوشش هم‌زمان در 78 منبع دیگر",
    "title_fa": "لیکود:",
    "summary_fa": "لیکود: آیزنکوت جان و زندگی خانواده نتانیاهو، نخست وزیر سابق، در معرض خطرترین فرد جهان را به خطر می اندازد. او یک کمیته امنیتی شخصی را منصوب کرد که متشکل از افرادی از چپ های افراطی است که بارها و بارها علیه نتانیاهو در اعتراضات کاپلان صحبت کرده اند و با نفرت شخصی سوزان از او و خانواده اش متنفرند. حتی قبل از تشکیل کمیته مشورتی امنیتی",
    "translation_source": "google_free",

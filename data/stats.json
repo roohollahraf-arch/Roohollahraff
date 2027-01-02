@@ -1,105 +1,103 @@
 {
- "last_run_utc": "2027-01-02T03:38:39+00:00",
- "last_run_tehran": "2027-01-02T07:08:39+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۲ ۰۷:۰۸",
- "last_successful_run_utc": "2027-01-02T03:38:39+00:00",
- "last_successful_run_tehran": "2027-01-02T07:08:39+03:30",
- "duration_seconds": 88.48,
+ "last_run_utc": "2027-01-02T04:38:48+00:00",
+ "last_run_tehran": "2027-01-02T08:08:48+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۲ ۰۸:۰۸",
+ "last_successful_run_utc": "2027-01-02T04:38:48+00:00",
+ "last_successful_run_tehran": "2027-01-02T08:08:48+03:30",
+ "duration_seconds": 76.49,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
- "total_items": 744,
- "new_items_this_run": 8,
- "fetched_items_this_run": 196,
+ "total_items": 757,
+ "new_items_this_run": 13,
+ "fetched_items_this_run": 197,
  "by_source_type": {
-  "x": 744
+  "x": 757
  },
  "by_category": {
-  "internal": 415,
-  "iran": 121,
+  "internal": 419,
+  "iran": 128,
   "resistance": 100,
-  "conflict": 59,
+  "conflict": 61,
   "intel": 27,
   "expose": 21,
   "cyber": 1
  },
  "by_priority": {
-  "high": 362,
-  "critical": 269,
-  "supplemental": 113
+  "high": 365,
+  "critical": 278,
+  "supplemental": 114
  },
  "by_translation_source": {
-  "gemini": 219,
-  "google_free": 506,
+  "gemini": 231,
+  "google_free": 507,
   "groq": 8,
   "pollinations": 11
  },
  "filter_telemetry": {
-  "evaluated_this_run": 196,
-  "keyword_kept": 150,
-  "keyword_dropped": 46,
-  "t1_t2_dropped_candidates": 37,
-  "ai_rescue_checked": 1,
-  "ai_rescue_kept": 10,
-  "ai_rescue_cached_skips": 36,
-  "ai_rescue_model_used": "gemini-3.6-flash",
-  "ai_rescue_provider_used": "gemini",
-  "ai_rescue_errors": [
-   "AI rescue (gemini/gemini-3.8-flash) failed after 0.1s: HTTPError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exce"
-  ],
+  "evaluated_this_run": 197,
+  "keyword_kept": 155,
+  "keyword_dropped": 42,
+  "t1_t2_dropped_candidates": 34,
+  "ai_rescue_checked": 0,
+  "ai_rescue_kept": 11,
+  "ai_rescue_cached_skips": 34,
+  "ai_rescue_model_used": null,
+  "ai_rescue_provider_used": null,
+  "ai_rescue_errors": [],
   "ai_rescue_enabled": true,
-  "ai_rescue_candidates_selected": 1,
-  "ai_rescue_candidates_uncached": 1,
-  "ai_rescue_kept_fresh": 1,
-  "ai_rescue_kept_cached": 9,
+  "ai_rescue_candidates_selected": 0,
+  "ai_rescue_candidates_uncached": 0,
+  "ai_rescue_kept_fresh": 0,
+  "ai_rescue_kept_cached": 11,
   "ai_rescue_dropped_fresh": 0,
   "note_fa": "تله‌متری فیلتر و بازیابی: evaluated_this_run تعداد آیتم‌های تازه‌بررسی‌شده در این اجرا؛ keyword_kept / keyword_dropped تصمیم فیلتر کلیدواژه‌ای؛ t1_t2_dropped_candidates ویدئوهای عبری ردشده از حساب‌های اولویت ۱ و ۲؛ ai_rescue_checked تعداد ارسالی به Gemini در این اجرا (بدون کش)؛ ai_rescue_kept تعداد کل نجات‌یافته (تازه + کش)؛ ai_rescue_cached_skips تعداد تصمیم‌های بازیابی‌شده از کش (بدون تماس با API)؛ ai_rescue_kept_fresh / ai_rescue_kept_cached / ai_rescue_dropped_fresh تفکیک نتایج تازه. در خطای API یا JSON خراب، تصمیم فیلتر کلیدواژه‌ای دست‌نخورده می‌ماند (fail-safe)."
  },
  "editorial_metrics": {
   "editorial_version": "1.2.0",
-  "generated_at_utc": "2027-01-02T03:38:39+00:00",
-  "total_items": 744,
+  "generated_at_utc": "2027-01-02T04:38:48+00:00",
+  "total_items": 757,
   "editorial_group_counts": {
-   "CORE": 668,
-   "EXPLORE": 76
+   "CORE": 680,
+   "EXPLORE": 77
   },
   "editorial_status_counts": {
-   "ACTIVE": 77,
-   "REVIEW": 401,
-   "ARCHIVE": 266
+   "ACTIVE": 80,
+   "REVIEW": 404,
+   "ARCHIVE": 273
   },
-  "active_count": 77,
-  "review_count": 401,
-  "archive_count": 266,
+  "active_count": 80,
+  "review_count": 404,
+  "archive_count": 273,
   "by_angle": {
-   "contrast": 437,
-   "qa": 127,
-   "expose": 60,
+   "contrast": 442,
+   "qa": 129,
+   "expose": 64,
    "testimony": 50,
-   "conditional_forecast": 32,
+   "conditional_forecast": 34,
    "critique": 22,
    "identity": 11,
    "mechanism": 5
   },
   "by_core_family": {
-   "D": 298,
-   "A": 148,
-   "E": 115,
+   "D": 302,
+   "A": 155,
+   "E": 116,
    "C": 71,
    "B": 20,
    "F": 16
   },
   "by_urgency": {
-   "low": 665,
-   "medium": 79
+   "low": 675,
+   "medium": 82
   },
   "coverage_counts": {
-   "TEXT_ONLY": 744,
+   "TEXT_ONLY": 757,
    "MEDIA_UNAVAILABLE": 0,
    "THREAD_PARTIAL": 0,
    "INCONCLUSIVE": 0
   },
   "core_explore_100": {
-   "total": 61,
-   "core": 61,
+   "total": 64,
+   "core": 64,
    "explore": 0,
    "core_pct": 100.0,
    "explore_pct": 0.0,
@@ -110,8 +108,8 @@
    "status_fa": "همهٔ موارد منتخب فعلی اصلی (CORE) هستند؛ سهم اکتشافی (EXPLORE) صفر است."
   },
   "core_explore_24h": {
-   "total": 30,
-   "core": 30,
+   "total": 33,
+   "core": 33,
    "explore": 0,
    "core_pct": 100.0,
    "explore_pct": 0.0,
@@ -129,22 +127,22 @@
   "scoring_formula_fa": "final = round(0.60 * semantic + ref_match + 0.15 * lexical), max 99"
  },
  "last_24h": {
-  "total": 370,
+  "total": 382,
   "by_priority": {
-   "high": 171,
-   "critical": 136,
-   "supplemental": 63
+   "high": 173,
+   "critical": 145,
+   "supplemental": 64
   },
   "by_category": {
-   "internal": 183,
-   "iran": 74,
+   "internal": 186,
+   "iran": 81,
    "resistance": 52,
-   "conflict": 43,
+   "conflict": 45,
    "expose": 9,
    "intel": 9
   },
   "by_source_type": {
-   "x": 370
+   "x": 382
   }
  },
  "sources": {
@@ -167,20 +165,20 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 196,
+ "x_twikit_items": 197,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا؛ از ۲۰۲۷-۰۱-۰۲ سقف هر کوئری ۴۰ نتیجه و در صورت وجود cursor صفحهٔ دوم هم (حداکثر ۲ صفحه) دریافت می‌شود. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 1,
-  "tier2_cursor": 1,
+  "cursor": 4,
+  "tier2_cursor": 4,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 97,
-  "runs": 97,
+  "sequence": 98,
+  "runs": 98,
   "queries_per_run": 10,
   "max_results_per_query": 40,
   "pagination_pages": 2,
@@ -191,9 +189,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_02",
+   "from_t2_03",
    "from_t2_04",
-   "from_t2_05",
-   "from_t2_01",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -203,9 +201,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_02",
+   "from_t2_03",
    "from_t2_04",
-   "from_t2_05",
-   "from_t2_01",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -217,14 +215,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_04",
-   "from_t2_05",
-   "from_t2_01"
+   "from_t2_02",
+   "from_t2_03",
+   "from_t2_04"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_04",
-   "from_t2_05",
-   "from_t2_01"
+   "from_t2_02",
+   "from_t2_03",
+   "from_t2_04"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -233,7 +231,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2027-01-02T03:38:39.019789+00:00",
+  "last_run_utc": "2027-01-02T04:38:48.567158+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -277,16 +275,18 @@
    "translate_google_dict_single",
    "mymemory"
   ],
-  "providers_used_this_run": {},
-  "http_requests_this_run": 0,
-  "cache_entries": 4140,
-  "translated_this_run": 16,
-  "ai_items_this_run": 8,
-  "free_calls_this_run": 0,
+  "providers_used_this_run": {
+   "google_gtx_batch": 2
+  },
+  "http_requests_this_run": 1,
+  "cache_entries": 4160,
+  "translated_this_run": 26,
+  "ai_items_this_run": 12,
+  "free_calls_this_run": 2,
   "failed_this_run": 0,
   "by_source_in_feed": {
-   "gemini": 219,
-   "google_free": 506,
+   "gemini": 231,
+   "google_free": 507,
    "groq": 8,
    "pollinations": 11
   },
@@ -301,7 +301,9 @@
    "translated_this_run": 0,
    "remaining_after": 0
   },
-  "errors": []
+  "errors": [
+   "AI tier (gemini/gemini-3.8-flash) failed after 0.1s: HTTPError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exce"
+  ]
  },
  "ai_router": {
   "enabled": true,
@@ -325,12 +327,12 @@
    "gemini/gemini-3.8-flash"
   ],
   "calls_by_provider": {
-   "gemini": 3
+   "gemini": 2
   },
   "last_provider_used": "gemini",
   "last_model_used": "gemini-3.6-flash",
   "errors": [
-   "AI rescue (gemini/gemini-3.8-flash) failed after 0.1s: HTTPError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exce"
+   "AI tier (gemini/gemini-3.8-flash) failed after 0.1s: HTTPError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exce"
   ],
   "note_fa": "زنجیرهٔ چندموتورهٔ هوش مصنوعی رایگان بدون کارت بانکی و مستقل از اعتبار اپ: ترتیب تلاش gemini → groq → openrouter → sambanova → pollinations (بدون کلید، آخرین پناه). خطای ۴۰۱/۴۰۲/۴۰۳ موتور را تا پایان اجرا خاموش می‌کند؛ ۴۲۹/۵xx/تایم‌اوت یا پاسخ خالی، مدل را خاموش و به مدل بعدی و سپس موتور بعدی منتقل می‌شود؛ ۴۱۳ یا پرامپت بیش از ۱۲٬۰۰۰ نویسه Pollinations را بدون تلاش دوباره رد می‌کند. providers_configured موتورهای آمادهٔ دارای کلید (و Pollinations بدون کلید) و providers_used موتورهایی است که در این اجرا پاسخ معتبر دادند."
  },
@@ -341,23 +343,23 @@
   "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، یکی از کلیدهای رایگان GEMINI_API_KEY / GROQ_API_KEY / OPENROUTER_API_KEY / SAMBANOVA_API_KEY را در GitHub Secrets بگذارید. زنجیرهٔ چندموتورهٔ ai_router خودکار از هر موتوری که سهمیه‌اش تمام یا خطادار شد به موتور رایگان بعدی (و در پایان Pollinations بدون کلید) می‌رود؛ همه بدون کارت بانکی و مستقل از اعتبار اپ هستند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 4952,
+ "seen_ids_total": 4968,
  "dedup": {
-  "input_items": 757,
-  "output_items": 744,
-  "removed_this_run": 13,
+  "input_items": 772,
+  "output_items": 757,
+  "removed_this_run": 15,
   "clusters_merged": 8,
   "cross_platform_clusters": 0,
   "removed_by_source_type": {
-   "x": 13
+   "x": 15
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
  "candidate_sources_summary": {
   "total_tracked": 200,
-  "recommended_count": 72,
-  "x_recommended_count": 72,
-  "watching_count": 128,
+  "recommended_count": 73,
+  "x_recommended_count": 73,
+  "watching_count": 127,
   "promotion_threshold": 3,
   "top_recommended": [
    {
@@ -474,6 +476,20 @@
    },
    {
     "source_type": "x",
+    "key": "x:redrevdanny",
+    "handle_or_id": "RedRevDanny",
+    "name": "Danny Gallant דני גלנט",
+    "url": "https://x.com/RedRevDanny",
+    "status": "recommended",
+    "count": 13,
+    "critical_count": 5,
+    "high_count": 8,
+    "sample_title_fa": "تحلیل: ماشین سم‌پاشی طرفداران نتانیاهو در مسیر تخریب خود",
+    "sample_url": "https://x.com/RedRevDanny/status/2139211834016104754",
+    "last_seen_at": "2027-01-02T04:38:48+00:00"
+   },
+   {
+    "source_type": "x",
     "key": "x:hamoked_il",
     "handle_or_id": "hamoked_il",
     "name": "חדשות המוקד",
@@ -488,6 +504,20 @@
    },
    {
     "source_type": "x",
+    "key": "x:baruchsharon1",
+    "handle_or_id": "BaruchSharon1",
+    "name": "Baruch Sharon",
+    "url": "https://x.com/BaruchSharon1",
+    "status": "recommended",
+    "count": 11,
+    "critical_count": 5,
+    "high_count": 6,
+    "sample_title_fa": "آیا آیزنکوت نمی‌تواند به ایران حمله کند؟",
+    "sample_url": "https://x.com/BaruchSharon1/status/2139211300626665901",
+    "last_seen_at": "2027-01-02T04:38:48+00:00"
+   },
+   {
+    "source_type": "x",
     "key": "x:bodkim2022",
     "handle_or_id": "bodkim2022",
     "name": "בודקים",
@@ -499,34 +529,6 @@
     "sample_title_fa": "راستی‌آزمایی اظهارات کانال ۱۴؛ بخش سوم: نمونه‌های ۱۷ تا ۲۴",
     "sample_url": "https://x.com/bodkim2022/status/2139038298865533262",
     "last_seen_at": "2027-01-01T16:50:31+00:00"
-   },
-   {
-    "source_type": "x",
-    "key": "x:redrevdanny",
-    "handle_or_id": "RedRevDanny",
-    "name": "Danny Gallant דני גלנט",
-    "url": "https://x.com/RedRevDanny",
-    "status": "recommended",
-    "count": 12,
-    "critical_count": 4,
-    "high_count": 8,
-    "sample_title_fa": "بدون راهنمایی من، بدون پدر و مادرم و بدون همسرم، نخست وزیر اسرائیل، در سطح چشم، اهداف جنگ علیه ایران را توضیح می دهد، حتی نام آن، \"اتحاد واقعی\"، اطمینان می دهد و به این اطمینان می افزاید که ما در دستان خوبی هستیم و نه در دست دیوانه من، بنیا",
-    "sample_url": "https://x.com/RedRevDanny/status/2139156702117138943",
-    "last_seen_at": "2027-01-02T00:48:45+00:00"
-   },
-   {
-    "source_type": "x",
-    "key": "x:baruchsharon1",
-    "handle_or_id": "BaruchSharon1",
-    "name": "Baruch Sharon",
-    "url": "https://x.com/BaruchSharon1",
-    "status": "recommended",
-    "count": 10,
-    "critical_count": 4,
-    "high_count": 6,
-    "sample_title_fa": "واکنش به حملات: تأکید بر لزوم دور کردن بمب هسته‌ای ایران و کنایه به آیزنکوت",
-    "sample_url": "https://x.com/BaruchSharon1/status/2139148186648465472",
-    "last_seen_at": "2027-01-02T03:38:39+00:00"
    },
    {
     "source_type": "x",
@@ -574,8 +576,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 110,
-  "updated_at_utc": "2027-01-02T03:38:39+00:00",
+  "sequence": 111,
+  "updated_at_utc": "2027-01-02T04:38:48+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -1016,6 +1018,55 @@
    },
    {
     "source_type": "x",
+    "key": "x:redrevdanny",
+    "handle_or_id": "RedRevDanny",
+    "name": "Danny Gallant דני גלנט",
+    "url": "https://x.com/RedRevDanny",
+    "item_ids": [
+     "x_6cccb463994e8aba",
+     "x_1a3a8812b29f9b0c",
+     "x_312d2d9c50bba911",
+     "x_9284726663fc4c7b",
+     "x_e78f9bb57c7c694b",
+     "x_8d0b814b9650f4c5",
+     "x_332a6b8833dead8c",
+     "x_26ad3650e058473c",
+     "x_5b4be1d08ccc8fcc",
+     "x_b303d78d176520a3",
+     "x_cbfff3986396dede",
+     "x_c24b37a89b00d193",
+     "x_766b9adedc7ef49a"
+    ],
+    "item_id_hashes": [
+     "485c3839084e0a00",
+     "22cf816504fc11ab",
+     "375c9f0bd9412cb5",
+     "d04a7011502ac5fb",
+     "d589e43b0d50556e",
+     "77a3e9ff99612a42",
+     "da12086e832b2116",
+     "427cf6353e0a11bd",
+     "96815c929ea24ff2",
+     "182e879cefb12134",
+     "39d659f2a007989f",
+     "94feb2cb13ee3818",
+     "279d4c4453222b8b"
+    ],
+    "count": 13,
+    "critical_count": 5,
+    "high_count": 8,
+    "categories": {
+     "internal": 13
+    },
+    "first_seen_at": "2026-12-29T18:40:17+00:00",
+    "last_seen_at": "2027-01-02T04:38:48+00:00",
+    "sample_title_fa": "تحلیل: ماشین سم‌پاشی طرفداران نتانیاهو در مسیر تخریب خود",
+    "sample_url": "https://x.com/RedRevDanny/status/2139211834016104754",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:hamoked_il",
     "handle_or_id": "hamoked_il",
     "name": "חדשות המוקד",
@@ -1068,6 +1119,52 @@
    },
    {
     "source_type": "x",
+    "key": "x:baruchsharon1",
+    "handle_or_id": "BaruchSharon1",
+    "name": "Baruch Sharon",
+    "url": "https://x.com/BaruchSharon1",
+    "item_ids": [
+     "x_40cd90d6093e46c3",
+     "x_b59015bb8a593fc8",
+     "x_6dd1989f554d73aa",
+     "x_b92855ff90ba6793",
+     "x_ac6e5671b3862ad0",
+     "x_697fd758bacb4874",
+     "x_79e5b97723f61f4d",
+     "x_fb76fcf4aa797e13",
+     "x_2c5a76b65e58a666",
+     "x_452102af35ff2a63",
+     "x_0120e576eb79f911"
+    ],
+    "item_id_hashes": [
+     "02cac071d82e4100",
+     "b3457536c970eac1",
+     "b71a22bbddf7ef3d",
+     "c55781d18e2580e3",
+     "39c1e62cfcd7e4dc",
+     "8eb8535dd50f68f9",
+     "86a5b084a493b24e",
+     "871107cf93b63d08",
+     "a8ba7d6f1d419e70",
+     "4b325839c460933e",
+     "62696b8537edd6eb"
+    ],
+    "count": 11,
+    "critical_count": 5,
+    "high_count": 6,
+    "categories": {
+     "internal": 10,
+     "iran": 1
+    },
+    "first_seen_at": "2026-12-29T18:40:17+00:00",
+    "last_seen_at": "2027-01-02T04:38:48+00:00",
+    "sample_title_fa": "آیا آیزنکوت نمی‌تواند به ایران حمله کند؟",
+    "sample_url": "https://x.com/BaruchSharon1/status/2139211300626665901",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:bodkim2022",
     "handle_or_id": "bodkim2022",
     "name": "בודקים",
@@ -1101,96 +1198,6 @@
     "last_seen_at": "2027-01-01T16:50:31+00:00",
     "sample_title_fa": "راستی‌آزمایی اظهارات کانال ۱۴؛ بخش سوم: نمونه‌های ۱۷ تا ۲۴",
     "sample_url": "https://x.com/bodkim2022/status/2139038298865533262",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:redrevdanny",
-    "handle_or_id": "RedRevDanny",
-    "name": "Danny Gallant דני גלנט",
-    "url": "https://x.com/RedRevDanny",
-    "item_ids": [
-     "x_6cccb463994e8aba",
-     "x_1a3a8812b29f9b0c",
-     "x_312d2d9c50bba911",
-     "x_9284726663fc4c7b",
-     "x_e78f9bb57c7c694b",
-     "x_8d0b814b9650f4c5",
-     "x_332a6b8833dead8c",
-     "x_26ad3650e058473c",
-     "x_5b4be1d08ccc8fcc",
-     "x_b303d78d176520a3",
-     "x_cbfff3986396dede",
-     "x_c24b37a89b00d193"
-    ],
-    "item_id_hashes": [
-     "485c3839084e0a00",
-     "22cf816504fc11ab",
-     "375c9f0bd9412cb5",
-     "d04a7011502ac5fb",
-     "d589e43b0d50556e",
-     "77a3e9ff99612a42",
-     "da12086e832b2116",
-     "427cf6353e0a11bd",
-     "96815c929ea24ff2",
-     "182e879cefb12134",
-     "39d659f2a007989f",
-     "94feb2cb13ee3818"
-    ],
-    "count": 12,
-    "critical_count": 4,
-    "high_count": 8,
-    "categories": {
-     "internal": 12
-    },
-    "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2027-01-02T00:48:45+00:00",
-    "sample_title_fa": "بدون راهنمایی من، بدون پدر و مادرم و بدون همسرم، نخست وزیر اسرائیل، در سطح چشم، اهداف جنگ علیه ایران را توضیح می دهد، حتی نام آن، \"اتحاد واقعی\"، اطمینان می دهد و به این اطمینان می افزاید که ما در دستان خوبی هستیم و نه در دست دیوانه من، بنیا",
-    "sample_url": "https://x.com/RedRevDanny/status/2139156702117138943",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:baruchsharon1",
-    "handle_or_id": "BaruchSharon1",
-    "name": "Baruch Sharon",
-    "url": "https://x.com/BaruchSharon1",
-    "item_ids": [
-     "x_40cd90d6093e46c3",
-     "x_b59015bb8a593fc8",
-     "x_6dd1989f554d73aa",
-     "x_b92855ff90ba6793",
-     "x_ac6e5671b3862ad0",
-     "x_697fd758bacb4874",
-     "x_79e5b97723f61f4d",
-     "x_fb76fcf4aa797e13",
-     "x_2c5a76b65e58a666",
-     "x_452102af35ff2a63"
-    ],
-    "item_id_hashes": [
-     "02cac071d82e4100",
-     "b3457536c970eac1",
-     "b71a22bbddf7ef3d",
-     "c55781d18e2580e3",
-     "39c1e62cfcd7e4dc",
-     "8eb8535dd50f68f9",
-     "86a5b084a493b24e",
-     "871107cf93b63d08",
-     "a8ba7d6f1d419e70",
-     "4b325839c460933e"
-    ],
-    "count": 10,
-    "critical_count": 4,
-    "high_count": 6,
-    "categories": {
-     "internal": 10
-    },
-    "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2027-01-02T03:38:39+00:00",
-    "sample_title_fa": "واکنش به حملات: تأکید بر لزوم دور کردن بمب هسته‌ای ایران و کنایه به آیزنکوت",
-    "sample_url": "https://x.com/BaruchSharon1/status/2139148186648465472",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -2699,6 +2706,36 @@
    },
    {
     "source_type": "x",
+    "key": "x:yael5545",
+    "handle_or_id": "yael5545",
+    "name": "🐝🐝🦋💙Yael",
+    "url": "https://x.com/yael5545",
+    "item_ids": [
+     "x_10f8f16668d318df",
+     "x_219ade81eed6e93e",
+     "x_366c27fb59579afd"
+    ],
+    "item_id_hashes": [
+     "62f5f7a454c8beb4",
+     "ebd12e835310ec07",
+     "b8e1445068da106e"
+    ],
+    "count": 3,
+    "critical_count": 1,
+    "high_count": 2,
+    "categories": {
+     "resistance": 1,
+     "internal": 2
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2027-01-02T04:38:48+00:00",
+    "sample_title_fa": "اخوان المسلمین یک سازمان تروریستی اعلام شده و در این کشورها غیرقانونی است:",
+    "sample_url": "https://x.com/yael5545/status/2137684300799598639",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:lihistein",
     "handle_or_id": "Lihistein",
     "name": "listein",
@@ -3594,34 +3631,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:yael5545",
-    "handle_or_id": "yael5545",
-    "name": "🐝🐝🦋💙Yael",
-    "url": "https://x.com/yael5545",
-    "item_ids": [
-     "x_10f8f16668d318df",
-     "x_219ade81eed6e93e"
-    ],
-    "item_id_hashes": [
-     "62f5f7a454c8beb4",
-     "ebd12e835310ec07"
-    ],
-    "count": 2,
-    "critical_count": 1,
-    "high_count": 1,
-    "categories": {
-     "resistance": 1,
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2027-01-01T22:36:39+00:00",
-    "sample_title_fa": "اخوان المسلمین یک سازمان تروریستی اعلام شده و در این کشورها غیرقانونی است:",
-    "sample_url": "https://x.com/yael5545/status/2137684300799598639",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:citizen_no_6",
     "handle_or_id": "citizen_no_6",
     "name": "אזרח מס' 6",
@@ -4191,6 +4200,31 @@
     "last_seen_at": "2026-12-29T18:40:17+00:00",
     "sample_title_fa": "از ولید، رئیس کنست پرسیده شد: \"آیا شما اینجا روی یک صندلی مهم نشسته اید و کنست را اداره می کنید؟\"",
     "sample_url": "https://x.com/73584DKL/status/2137814515873923513",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:elikowaz",
+    "handle_or_id": "elikowaz",
+    "name": "Eli Kowaz - איליי קואז",
+    "url": "https://x.com/elikowaz",
+    "item_ids": [
+     "x_347d88762b786955"
+    ],
+    "item_id_hashes": [
+     "a3c61eb6398cf7a8"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2027-01-02T04:38:48+00:00",
+    "last_seen_at": "2027-01-02T04:38:48+00:00",
+    "sample_title_fa": "کلیپ قدیمی لیکود را به یاد دارید؟ مجتبی خامنه‌ای",
+    "sample_url": "https://x.com/elikowaz/status/2139210383567319079",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -6443,33 +6477,8 @@
     "sample_url": "https://x.com/SuleimanMas1/status/2137612811048190443",
     "sample_priority": "critical",
     "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:wachteldan",
-    "handle_or_id": "WachtelDan",
-    "name": "Daniel Wachtel",
-    "url": "https://x.com/WachtelDan",
-    "item_ids": [
-     "x_0cabb1c0ec0680b3"
-    ],
-    "item_id_hashes": [
-     "459c822e5d11efbd"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "resistance": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2026-12-29T07:40:24+00:00",
-    "sample_title_fa": "غسان الدهینی، فرمانده شبه نظامیان \"نیروهای مردمی\" در رفح در کنار تونل حماس که آنها را خنثی کردند:",
-    "sample_url": "https://x.com/WachtelDan/status/2137602517101937143",
-    "sample_priority": "critical",
-    "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2027-01-02T03:38:39+00:00"
+ "candidate_sources_updated_utc": "2027-01-02T04:38:48+00:00"
 }

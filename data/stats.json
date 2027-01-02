@@ -1,103 +1,105 @@
 {
- "last_run_utc": "2027-01-02T10:07:48+00:00",
- "last_run_tehran": "2027-01-02T13:37:48+03:30",
- "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۲ ۱۳:۳۷",
- "last_successful_run_utc": "2027-01-02T10:07:48+00:00",
- "last_successful_run_tehran": "2027-01-02T13:37:48+03:30",
- "duration_seconds": 194.81,
+ "last_run_utc": "2027-01-02T11:00:02+00:00",
+ "last_run_tehran": "2027-01-02T14:30:02+03:30",
+ "last_run_tehran_fa": "۱۴۰۵/۱۰/۱۲ ۱۴:۳۰",
+ "last_successful_run_utc": "2027-01-02T11:00:02+00:00",
+ "last_successful_run_tehran": "2027-01-02T14:30:02+03:30",
+ "duration_seconds": 109.59,
  "mission": "رصد ۲۴/۷ محتوای ویدئویی عبری‌زبان — فقط ایکس (X)",
- "total_items": 856,
- "new_items_this_run": 17,
- "fetched_items_this_run": 192,
+ "total_items": 877,
+ "new_items_this_run": 21,
+ "fetched_items_this_run": 185,
  "by_source_type": {
-  "x": 856
+  "x": 877
  },
  "by_category": {
-  "internal": 461,
-  "iran": 161,
-  "resistance": 109,
-  "conflict": 76,
+  "internal": 470,
+  "iran": 168,
+  "resistance": 110,
+  "conflict": 80,
   "intel": 27,
   "expose": 21,
   "cyber": 1
  },
  "by_priority": {
-  "high": 417,
-  "critical": 317,
-  "supplemental": 122
+  "high": 426,
+  "critical": 328,
+  "supplemental": 123
  },
  "by_translation_source": {
-  "gemini": 260,
-  "google_free": 556,
-  "groq": 29,
+  "gemini": 275,
+  "groq": 34,
+  "google_free": 557,
   "pollinations": 11
  },
  "filter_telemetry": {
-  "evaluated_this_run": 192,
-  "keyword_kept": 146,
-  "keyword_dropped": 46,
-  "t1_t2_dropped_candidates": 33,
-  "ai_rescue_checked": 2,
-  "ai_rescue_kept": 8,
-  "ai_rescue_cached_skips": 31,
-  "ai_rescue_model_used": "gemini-3.8-flash",
+  "evaluated_this_run": 185,
+  "keyword_kept": 149,
+  "keyword_dropped": 36,
+  "t1_t2_dropped_candidates": 30,
+  "ai_rescue_checked": 1,
+  "ai_rescue_kept": 11,
+  "ai_rescue_cached_skips": 29,
+  "ai_rescue_model_used": "gemini-3.6-flash",
   "ai_rescue_provider_used": "gemini",
-  "ai_rescue_errors": [],
+  "ai_rescue_errors": [
+   "AI rescue (gemini/gemini-3.8-flash) failed after 0.9s: HTTPError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }"
+  ],
   "ai_rescue_enabled": true,
-  "ai_rescue_candidates_selected": 2,
-  "ai_rescue_candidates_uncached": 2,
-  "ai_rescue_kept_fresh": 2,
-  "ai_rescue_kept_cached": 6,
-  "ai_rescue_dropped_fresh": 0,
+  "ai_rescue_candidates_selected": 1,
+  "ai_rescue_candidates_uncached": 1,
+  "ai_rescue_kept_fresh": 0,
+  "ai_rescue_kept_cached": 11,
+  "ai_rescue_dropped_fresh": 1,
   "note_fa": "تله‌متری فیلتر و بازیابی: evaluated_this_run تعداد آیتم‌های تازه‌بررسی‌شده در این اجرا؛ keyword_kept / keyword_dropped تصمیم فیلتر کلیدواژه‌ای؛ t1_t2_dropped_candidates ویدئوهای عبری ردشده از حساب‌های اولویت ۱ و ۲؛ ai_rescue_checked تعداد ارسالی به Gemini در این اجرا (بدون کش)؛ ai_rescue_kept تعداد کل نجات‌یافته (تازه + کش)؛ ai_rescue_cached_skips تعداد تصمیم‌های بازیابی‌شده از کش (بدون تماس با API)؛ ai_rescue_kept_fresh / ai_rescue_kept_cached / ai_rescue_dropped_fresh تفکیک نتایج تازه. در خطای API یا JSON خراب، تصمیم فیلتر کلیدواژه‌ای دست‌نخورده می‌ماند (fail-safe)."
  },
  "editorial_metrics": {
   "editorial_version": "1.2.0",
-  "generated_at_utc": "2027-01-02T10:07:48+00:00",
-  "total_items": 856,
+  "generated_at_utc": "2027-01-02T11:00:02+00:00",
+  "total_items": 877,
   "editorial_group_counts": {
-   "CORE": 767,
-   "EXPLORE": 89
+   "CORE": 787,
+   "EXPLORE": 90
   },
   "editorial_status_counts": {
-   "ACTIVE": 85,
-   "REVIEW": 459,
-   "ARCHIVE": 312
+   "ACTIVE": 87,
+   "REVIEW": 472,
+   "ARCHIVE": 318
   },
-  "active_count": 85,
-  "review_count": 459,
-  "archive_count": 312,
+  "active_count": 87,
+  "review_count": 472,
+  "archive_count": 318,
   "by_angle": {
-   "contrast": 502,
-   "qa": 143,
-   "expose": 77,
-   "testimony": 55,
-   "conditional_forecast": 37,
+   "contrast": 514,
+   "qa": 145,
+   "expose": 80,
+   "testimony": 57,
+   "conditional_forecast": 39,
    "critique": 24,
    "identity": 11,
    "mechanism": 7
   },
   "by_core_family": {
-   "D": 327,
-   "A": 198,
-   "E": 131,
-   "C": 73,
+   "D": 334,
+   "A": 208,
+   "E": 133,
+   "C": 74,
    "B": 20,
    "F": 18
   },
   "by_urgency": {
-   "low": 764,
-   "medium": 92
+   "low": 783,
+   "medium": 94
   },
   "coverage_counts": {
-   "TEXT_ONLY": 856,
+   "TEXT_ONLY": 877,
    "MEDIA_UNAVAILABLE": 0,
    "THREAD_PARTIAL": 0,
    "INCONCLUSIVE": 0
   },
   "core_explore_100": {
-   "total": 65,
-   "core": 65,
+   "total": 66,
+   "core": 66,
    "explore": 0,
    "core_pct": 100.0,
    "explore_pct": 0.0,
@@ -127,22 +129,22 @@
   "scoring_formula_fa": "final = round(0.60 * semantic + ref_match + 0.15 * lexical), max 99"
  },
  "last_24h": {
-  "total": 404,
+  "total": 410,
   "by_priority": {
    "high": 181,
-   "critical": 162,
+   "critical": 168,
    "supplemental": 61
   },
   "by_category": {
-   "internal": 176,
-   "iran": 111,
-   "conflict": 57,
+   "internal": 174,
+   "iran": 115,
+   "conflict": 61,
    "resistance": 50,
    "expose": 5,
    "intel": 5
   },
   "by_source_type": {
-   "x": 404
+   "x": 410
   }
  },
  "sources": {
@@ -165,20 +167,20 @@
  "x_api_enabled": false,
  "x_api_items": 0,
  "x_twikit_status": "ok",
- "x_twikit_items": 192,
+ "x_twikit_items": 185,
  "x_twikit_errors": [],
  "x_twikit_note_fa": "لایهٔ اختیاری و رایگان twikit فقط وقتی Secret با نام X_COOKIES_JSON تنظیم شده باشد اجرا می‌شود (کوکی‌های یک حساب فرعی و غیرشخصی ایکس). وضعیت صادقانه در x_twikit_status ثبت می‌شود: not_configured / ok / error: دلیل. کوکی‌ها ممکن است منقضی شوند و ایکس نرخ‌محدودی اعمال می‌کند. ترتیب هر اجرا: (۱) همهٔ ۳ دستهٔ اولویت ۱ (۵۷ حساب؛ منهای حساب غیرفعال mossad_career → ۵۶ حساب فعال) همیشه اول و کامل؛ (۲) ۳ دسته از ۵ دستهٔ اولویت ۲ (۱۰۶ حساب؛ منهای ilanadayan1 → ۱۰۵ حساب فعال) با چرخش قطعی cursor → پوشش کامل در هر ۲ اجرا؛ (۳) ۴ کوئری موضوعی گستردهٔ عبری. جمعاً ۱۰ کوئری در هر اجرا؛ از ۲۰۲۷-۰۱-۰۲ سقف هر کوئری ۴۰ نتیجه و در صورت وجود cursor صفحهٔ دوم هم (حداکثر ۲ صفحه) دریافت می‌شود. با رسیدن به ۴۲۹ اجرا متوقف و بقیه به اجرای بعد موکول می‌شود.",
  "x_twikit_rotation": {
   "version": 2,
-  "cursor": 2,
-  "tier2_cursor": 2,
+  "cursor": 0,
+  "tier2_cursor": 0,
   "batch_count": 5,
   "tier2_batch_count": 5,
   "tier1_batch_count": 3,
   "batches_per_run": 3,
   "tier2_batches_per_run": 3,
-  "sequence": 104,
-  "runs": 104,
+  "sequence": 105,
+  "runs": 105,
   "queries_per_run": 10,
   "max_results_per_query": 40,
   "pagination_pages": 2,
@@ -189,9 +191,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_03",
+   "from_t2_04",
    "from_t2_05",
-   "from_t2_01",
-   "from_t2_02",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -201,9 +203,9 @@
    "from_t1_01",
    "from_t1_02",
    "from_t1_03",
+   "from_t2_03",
+   "from_t2_04",
    "from_t2_05",
-   "from_t2_01",
-   "from_t2_02",
    "tw_iran",
    "tw_conflict",
    "tw_resistance",
@@ -215,14 +217,14 @@
    "from_t1_03"
   ],
   "last_tier2_selected_ids": [
-   "from_t2_05",
-   "from_t2_01",
-   "from_t2_02"
+   "from_t2_03",
+   "from_t2_04",
+   "from_t2_05"
   ],
   "last_tier2_completed_ids": [
-   "from_t2_05",
-   "from_t2_01",
-   "from_t2_02"
+   "from_t2_03",
+   "from_t2_04",
+   "from_t2_05"
   ],
   "last_broad_ids": [
    "tw_iran",
@@ -231,7 +233,7 @@
    "tw_internal"
   ],
   "last_rate_limited": false,
-  "last_run_utc": "2027-01-02T10:07:48.542088+00:00",
+  "last_run_utc": "2027-01-02T11:00:02.458705+00:00",
   "note_fa": "دو سطحی: اولویت ۱ همیشه اول و کامل در هر اجرا (۳ دستهٔ from_t1)؛ اولویت ۲ دوم با چرخش cursor (۳ دسته از ۵ دستهٔ from_t2 در هر اجرا → پوشش کامل در ۲ اجرا)؛ سپس ۴ کوئری موضوعی گسترده. cursor فقط به اندازهٔ دسته‌های اولویت ۲ که واقعاً مصرف شده‌اند جلو می‌رود و با ۴۲۹ متوقف می‌شود."
  },
  "x_free_search": {
@@ -264,8 +266,8 @@
  "translation": {
   "tier1_configured": true,
   "tier1_provider": "gemini",
-  "tier1_provider_used": "gemini",
-  "tier1_model_used": "gemini-3.8-flash",
+  "tier1_provider_used": "groq",
+  "tier1_model_used": "openai/gpt-oss-120b",
   "tier2_free_fallback": "translate.googleapis.com gtx (batch) + clients5.google.com + translate.google.com dict-chrome-ex + MyMemory (exponential backoff + jitter, provider rotation, cooldown)",
   "tier2_endpoints": [
    "google_gtx_batch",
@@ -279,15 +281,15 @@
    "google_gtx_batch": 1
   },
   "http_requests_this_run": 1,
-  "cache_entries": 4307,
-  "translated_this_run": 33,
-  "ai_items_this_run": 16,
+  "cache_entries": 4337,
+  "translated_this_run": 41,
+  "ai_items_this_run": 20,
   "free_calls_this_run": 1,
   "failed_this_run": 0,
   "by_source_in_feed": {
-   "gemini": 260,
-   "google_free": 556,
-   "groq": 29,
+   "gemini": 275,
+   "groq": 34,
+   "google_free": 557,
    "pollinations": 11
   },
   "untranslated_items": 0,
@@ -301,7 +303,9 @@
    "translated_this_run": 0,
    "remaining_after": 0
   },
-  "errors": []
+  "errors": [
+   "AI tier (gemini/gemini-3.6-flash) failed after 0.3s: HTTPError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }"
+  ]
  },
  "ai_router": {
   "enabled": true,
@@ -318,16 +322,26 @@
    "pollinations"
   ],
   "providers_used": [
+   "gemini",
+   "groq"
+  ],
+  "providers_cooled_down": [
    "gemini"
   ],
-  "providers_cooled_down": [],
-  "models_cooled_down": [],
+  "models_cooled_down": [
+   "gemini/gemini-3.6-flash",
+   "gemini/gemini-3.8-flash"
+  ],
   "calls_by_provider": {
-   "gemini": 3
+   "gemini": 4,
+   "groq": 1
   },
-  "last_provider_used": "gemini",
-  "last_model_used": "gemini-3.8-flash",
-  "errors": [],
+  "last_provider_used": "groq",
+  "last_model_used": "openai/gpt-oss-120b",
+  "errors": [
+   "AI rescue (gemini/gemini-3.8-flash) failed after 0.9s: HTTPError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
+   "AI tier (gemini/gemini-3.6-flash) failed after 0.3s: HTTPError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }"
+  ],
   "note_fa": "زنجیرهٔ چندموتورهٔ هوش مصنوعی رایگان بدون کارت بانکی و مستقل از اعتبار اپ: ترتیب تلاش gemini → groq → openrouter → sambanova → pollinations (بدون کلید، آخرین پناه). خطای ۴۰۱/۴۰۲/۴۰۳ موتور را تا پایان اجرا خاموش می‌کند؛ ۴۲۹/۵xx/تایم‌اوت یا پاسخ خالی، مدل را خاموش و به مدل بعدی و سپس موتور بعدی منتقل می‌شود؛ ۴۱۳ یا پرامپت بیش از ۱۲٬۰۰۰ نویسه Pollinations را بدون تلاش دوباره رد می‌کند. providers_configured موتورهای آمادهٔ دارای کلید (و Pollinations بدون کلید) و providers_used موتورهایی است که در این اجرا پاسخ معتبر دادند."
  },
  "honesty_notes_fa": [
@@ -337,15 +351,15 @@
   "ترجمهٔ پیش‌فرض با سرویس رایگان Google Translate است؛ برای ترجمه و خلاصهٔ خبری سطح هوش مصنوعی، یکی از کلیدهای رایگان GEMINI_API_KEY / GROQ_API_KEY / OPENROUTER_API_KEY / SAMBANOVA_API_KEY را در GitHub Secrets بگذارید. زنجیرهٔ چندموتورهٔ ai_router خودکار از هر موتوری که سهمیه‌اش تمام یا خطادار شد به موتور رایگان بعدی (و در پایان Pollinations بدون کلید) می‌رود؛ همه بدون کارت بانکی و مستقل از اعتبار اپ هستند.",
   "لایهٔ twikit اختیاری است و فقط با X_COOKIES_JSON (کوکی‌های حساب فرعی ایکس) فعال می‌شود؛ بدون آن وضعیت x_twikit_status برابر not_configured است و هیچ ادعایی دربارهٔ پوشش ایکس نمی‌شود."
  ],
- "seen_ids_total": 5082,
+ "seen_ids_total": 5108,
  "dedup": {
-  "input_items": 868,
-  "output_items": 856,
-  "removed_this_run": 12,
-  "clusters_merged": 8,
+  "input_items": 891,
+  "output_items": 877,
+  "removed_this_run": 14,
+  "clusters_merged": 11,
   "cross_platform_clusters": 0,
   "removed_by_source_type": {
-   "x": 12
+   "x": 14
   },
   "note_fa": "حذف تکراری‌ها و هم‌پوشان‌های ایکس: عنوان نرمال‌شدهٔ یکسان، یا هم‌پوشانی توکنی بالا (Jaccard/containment) در بازهٔ ۷۲ ساعت؛ برنده بر اساس اولویت، اعتبار منبع، محتوای غنی‌تر و زمان انتشار زودتر انتخاب می‌شود و تعداد منابع دیگر در dup_count ثبت می‌شود. شناسه‌های seen_ids هرگز حذف نمی‌شوند تا آیتم‌های تکراری دوباره برنگردند."
  },
@@ -372,6 +386,20 @@
    },
    {
     "source_type": "x",
+    "key": "x:saher_news_24_7",
+    "handle_or_id": "Saher_News_24_7",
+    "name": "כל החדשות בזמן אמת",
+    "url": "https://x.com/Saher_News_24_7",
+    "status": "recommended",
+    "count": 14,
+    "critical_count": 10,
+    "high_count": 4,
+    "sample_title_fa": "کانال‌های خبری اسرائیل گزارش دادند که اخباری از حمله به پایگاه نظامی سپاه پاسداران در شهر اهواز در جنوب غربی ایران منتشر شده است.",
+    "sample_url": "https://x.com/Saher_News_24_7/status/2139303325774287184",
+    "last_seen_at": "2027-01-02T11:00:02+00:00"
+   },
+   {
+    "source_type": "x",
     "key": "x:h3976a",
     "handle_or_id": "h3976a",
     "name": "חננאל אביב ◇ حننئيل أبيب",
@@ -386,31 +414,17 @@
    },
    {
     "source_type": "x",
-    "key": "x:saher_news_24_7",
-    "handle_or_id": "Saher_News_24_7",
-    "name": "כל החדשות בזמן אמת",
-    "url": "https://x.com/Saher_News_24_7",
-    "status": "recommended",
-    "count": 13,
-    "critical_count": 9,
-    "high_count": 4,
-    "sample_title_fa": "ویدئوی دراماتیک از سنت‌کام: پرتاب بمب نوع GBU-43 Massive Ordnance Air Blast (معروف به MOAB - بمب همه‌چیز) به یک جزیره ایرانی که توسط سپاه پاسداران انقلاب اسلامی برای تهدید کشورهای همسایه و کشتی‌های تجاری عبوری در مسیر هرمز استفاده می‌شود",
-    "sample_url": "https://x.com/Saher_News_24_7/status/2139290871275176412",
-    "last_seen_at": "2027-01-02T09:29:14+00:00"
-   },
-   {
-    "source_type": "x",
     "key": "x:bibi_the_liar",
     "handle_or_id": "Bibi_the_Liar",
     "name": "ביבי השקרן",
     "url": "https://x.com/Bibi_the_Liar",
     "status": "recommended",
-    "count": 19,
-    "critical_count": 8,
+    "count": 20,
+    "critical_count": 9,
     "high_count": 11,
-    "sample_title_fa": "توجیه بن‌گویر برای ارتقای افسر پرتاب‌کننده نارنجک صوتی به سوی تظاهرات‌کنندگان",
-    "sample_url": "https://x.com/Bibi_the_Liar/status/2139034254415663177",
-    "last_seen_at": "2027-01-01T21:28:25+00:00"
+    "sample_title_fa": "وقتی به نفع نتانیاهو بود، شیكلی هم حزب راعم را شریک مشروع می‌دید",
+    "sample_url": "https://x.com/Bibi_the_Liar/status/2139311734401757421",
+    "last_seen_at": "2027-01-02T11:00:02+00:00"
    },
    {
     "source_type": "x",
@@ -570,8 +584,8 @@
  },
  "candidate_sources_mirror": {
   "version": 1,
-  "sequence": 117,
-  "updated_at_utc": "2027-01-02T10:07:48+00:00",
+  "sequence": 118,
+  "updated_at_utc": "2027-01-02T11:00:02+00:00",
   "entries": [
    {
     "source_type": "x",
@@ -640,6 +654,59 @@
    },
    {
     "source_type": "x",
+    "key": "x:saher_news_24_7",
+    "handle_or_id": "Saher_News_24_7",
+    "name": "כל החדשות בזמן אמת",
+    "url": "https://x.com/Saher_News_24_7",
+    "item_ids": [
+     "x_70819dbce9a7c51b",
+     "x_d6ab64430abae661",
+     "x_dcc13d7c0e9998c9",
+     "x_78c20824322590d9",
+     "x_e3094764bd8e397e",
+     "x_cf208fcdd947d663",
+     "x_ab6a8a31fec208bf",
+     "x_3cd599bb10bf243c",
+     "x_466f613f58723de1",
+     "x_ab608263b58679fb",
+     "x_6481676c25d63dfe",
+     "x_a7ed2f7e96597843",
+     "x_9507dfb0584abb9f",
+     "x_1d1f9ffd401b9b6e"
+    ],
+    "item_id_hashes": [
+     "f2d25931a4500aea",
+     "b48a707ef5445014",
+     "cf42aaa827bfad98",
+     "678cfa8d0253b31f",
+     "126dc27f5eb31d81",
+     "385f432873d205e4",
+     "9bcdaf2d4a1c5868",
+     "95151b4fed844dad",
+     "7ec289e64abf4f33",
+     "c649cbba0d29b119",
+     "60570c37b2be5b38",
+     "0d7d2305864e188e",
+     "394a6e2426d2e06e",
+     "bbf91ff4eb16481a"
+    ],
+    "count": 14,
+    "critical_count": 10,
+    "high_count": 4,
+    "categories": {
+     "iran": 4,
+     "resistance": 9,
+     "internal": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2027-01-02T11:00:02+00:00",
+    "sample_title_fa": "کانال‌های خبری اسرائیل گزارش دادند که اخباری از حمله به پایگاه نظامی سپاه پاسداران در شهر اهواز در جنوب غربی ایران منتشر شده است.",
+    "sample_url": "https://x.com/Saher_News_24_7/status/2139303325774287184",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
     "key": "x:h3976a",
     "handle_or_id": "h3976a",
     "name": "חננאל אביב ◇ حننئيل أبيب",
@@ -683,57 +750,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:saher_news_24_7",
-    "handle_or_id": "Saher_News_24_7",
-    "name": "כל החדשות בזמן אמת",
-    "url": "https://x.com/Saher_News_24_7",
-    "item_ids": [
-     "x_70819dbce9a7c51b",
-     "x_d6ab64430abae661",
-     "x_dcc13d7c0e9998c9",
-     "x_78c20824322590d9",
-     "x_e3094764bd8e397e",
-     "x_cf208fcdd947d663",
-     "x_ab6a8a31fec208bf",
-     "x_3cd599bb10bf243c",
-     "x_466f613f58723de1",
-     "x_ab608263b58679fb",
-     "x_6481676c25d63dfe",
-     "x_a7ed2f7e96597843",
-     "x_9507dfb0584abb9f"
-    ],
-    "item_id_hashes": [
-     "f2d25931a4500aea",
-     "b48a707ef5445014",
-     "cf42aaa827bfad98",
-     "678cfa8d0253b31f",
-     "126dc27f5eb31d81",
-     "385f432873d205e4",
-     "9bcdaf2d4a1c5868",
-     "95151b4fed844dad",
-     "7ec289e64abf4f33",
-     "c649cbba0d29b119",
-     "60570c37b2be5b38",
-     "0d7d2305864e188e",
-     "394a6e2426d2e06e"
-    ],
-    "count": 13,
-    "critical_count": 9,
-    "high_count": 4,
-    "categories": {
-     "iran": 3,
-     "resistance": 9,
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2027-01-02T09:29:14+00:00",
-    "sample_title_fa": "ویدئوی دراماتیک از سنت‌کام: پرتاب بمب نوع GBU-43 Massive Ordnance Air Blast (معروف به MOAB - بمب همه‌چیز) به یک جزیره ایرانی که توسط سپاه پاسداران انقلاب اسلامی برای تهدید کشورهای همسایه و کشتی‌های تجاری عبوری در مسیر هرمز استفاده می‌شود",
-    "sample_url": "https://x.com/Saher_News_24_7/status/2139290871275176412",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
     "key": "x:bibi_the_liar",
     "handle_or_id": "Bibi_the_Liar",
     "name": "ביבי השקרן",
@@ -757,7 +773,8 @@
      "x_f014bab69e21599b",
      "x_f3635ab83bc6d450",
      "x_c46a12c43a2c317e",
-     "x_7a1768a0ae1b2bd5"
+     "x_7a1768a0ae1b2bd5",
+     "x_40830b8e8c63d3ce"
     ],
     "item_id_hashes": [
      "46fe0c880e389c93",
@@ -778,19 +795,20 @@
      "d33cdcd8a3cee2d5",
      "a93d3c2c7a80c09a",
      "fa861ac2f659a8c5",
-     "57ab582184981ee4"
+     "57ab582184981ee4",
+     "36c2565a4dff9fd4"
     ],
-    "count": 19,
-    "critical_count": 8,
+    "count": 20,
+    "critical_count": 9,
     "high_count": 11,
     "categories": {
-     "internal": 17,
+     "internal": 18,
      "expose": 2
     },
     "first_seen_at": "2026-12-29T18:40:17+00:00",
-    "last_seen_at": "2027-01-01T21:28:25+00:00",
-    "sample_title_fa": "توجیه بن‌گویر برای ارتقای افسر پرتاب‌کننده نارنجک صوتی به سوی تظاهرات‌کنندگان",
-    "sample_url": "https://x.com/Bibi_the_Liar/status/2139034254415663177",
+    "last_seen_at": "2027-01-02T11:00:02+00:00",
+    "sample_title_fa": "وقتی به نفع نتانیاهو بود، شیكلی هم حزب راعم را شریک مشروع می‌دید",
+    "sample_url": "https://x.com/Bibi_the_Liar/status/2139311734401757421",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -1924,7 +1942,8 @@
      "x_dcb93094ffb20569",
      "x_d9c5a0f6f358c1db",
      "x_4de0528e73571904",
-     "x_10eca8a44771030d"
+     "x_10eca8a44771030d",
+     "x_9d6a1aacbc988068"
     ],
     "item_id_hashes": [
      "d2d78de4e86bdeb5",
@@ -1936,19 +1955,55 @@
      "49cd2d9e849267f8",
      "7bf3b561184292fd",
      "5a432f8b1b22f4de",
-     "3ab42146e41be8dc"
+     "3ab42146e41be8dc",
+     "81dde7ed7f4b14fc"
     ],
-    "count": 10,
+    "count": 11,
     "critical_count": 2,
-    "high_count": 8,
+    "high_count": 9,
     "categories": {
-     "internal": 8,
+     "internal": 9,
      "resistance": 2
     },
     "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2027-01-01T06:55:31+00:00",
+    "last_seen_at": "2027-01-02T11:00:02+00:00",
     "sample_title_fa": "כשליברמן ישמיד את חמאס דרוקר יקיים את הבטחתו. https://t.co/h8AV1vTARd",
     "sample_url": "https://x.com/Dday200125/status/2138711044998480270",
+    "sample_priority": "critical",
+    "status": "recommended"
+   },
+   {
+    "source_type": "x",
+    "key": "x:wq0oqjmusfzunt5",
+    "handle_or_id": "Wq0oQJmUSfZunt5",
+    "name": "🟢or keren",
+    "url": "https://x.com/Wq0oQJmUSfZunt5",
+    "item_ids": [
+     "x_155817872a9f09e8",
+     "x_88d45d612bdbb205",
+     "x_57d4e97d28b7d598",
+     "x_ac9195d22d7f8d33",
+     "x_6a7ab2868327e0b1"
+    ],
+    "item_id_hashes": [
+     "2aebbf208af0e122",
+     "ab0bef06530678bd",
+     "a55e77d1831d05a9",
+     "2ed0e35280e029d0",
+     "55bf53bc2a03d903"
+    ],
+    "count": 5,
+    "critical_count": 2,
+    "high_count": 3,
+    "categories": {
+     "internal": 2,
+     "resistance": 2,
+     "iran": 1
+    },
+    "first_seen_at": "2026-12-29T07:40:24+00:00",
+    "last_seen_at": "2027-01-02T11:00:02+00:00",
+    "sample_title_fa": "منابع خبری غیررسمی از وقوع بمباران‌های شدید در یک پایگاه متعلق به سپاه پاسداران انقلاب اسلامی در شهر اهواز واقع در جنوب غرب ایران خبر دادند.",
+    "sample_url": "https://x.com/Wq0oQJmUSfZunt5/status/2139303503126237206",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -2642,38 +2697,6 @@
     "last_seen_at": "2027-01-02T10:07:48+00:00",
     "sample_title_fa": "اخوان المسلمین یک سازمان تروریستی اعلام شده و در این کشورها غیرقانونی است:",
     "sample_url": "https://x.com/yael5545/status/2137684300799598639",
-    "sample_priority": "critical",
-    "status": "recommended"
-   },
-   {
-    "source_type": "x",
-    "key": "x:wq0oqjmusfzunt5",
-    "handle_or_id": "Wq0oQJmUSfZunt5",
-    "name": "🟢or keren",
-    "url": "https://x.com/Wq0oQJmUSfZunt5",
-    "item_ids": [
-     "x_155817872a9f09e8",
-     "x_88d45d612bdbb205",
-     "x_57d4e97d28b7d598",
-     "x_ac9195d22d7f8d33"
-    ],
-    "item_id_hashes": [
-     "2aebbf208af0e122",
-     "ab0bef06530678bd",
-     "a55e77d1831d05a9",
-     "2ed0e35280e029d0"
-    ],
-    "count": 4,
-    "critical_count": 1,
-    "high_count": 3,
-    "categories": {
-     "internal": 2,
-     "resistance": 2
-    },
-    "first_seen_at": "2026-12-29T07:40:24+00:00",
-    "last_seen_at": "2027-01-01T21:28:25+00:00",
-    "sample_title_fa": "اظهارات نتانیاهو در کانال ۱۴ درباره گفت‌وگو با ترامپ پیرامون برنامه ضربه قاطع به ایران",
-    "sample_url": "https://x.com/Wq0oQJmUSfZunt5/status/2138734448988299379",
     "sample_priority": "critical",
     "status": "recommended"
    },
@@ -3420,6 +3443,33 @@
    },
    {
     "source_type": "x",
+    "key": "x:dangilboar",
+    "handle_or_id": "dangilboar",
+    "name": "דן גלבוע",
+    "url": "https://x.com/dangilboar",
+    "item_ids": [
+     "x_3f7ee2a4bdbd8af0",
+     "x_03b8a9cc1dc6d92b"
+    ],
+    "item_id_hashes": [
+     "9e12c6b385756712",
+     "7e9168ea58e13c7d"
+    ],
+    "count": 2,
+    "critical_count": 2,
+    "high_count": 0,
+    "categories": {
+     "internal": 2
+    },
+    "first_seen_at": "2026-12-29T09:44:27+00:00",
+    "last_seen_at": "2027-01-02T11:00:02+00:00",
+    "sample_title_fa": "یک کاربر با انتقاد از مواضع آیزنکوت مدعی شد که او خطر ایران را غیرضروری و نتیجه سیاسی‌کاری نتانیاهو می‌دانست، در حالی که موضع واشنگتن متفاوت بود.",
+    "sample_url": "https://x.com/dangilboar/status/2139307907581911216",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
     "key": "x:shmueli_sigal",
     "handle_or_id": "Shmueli_Sigal",
     "name": "Sigal BenHarush Shmueli",
@@ -3856,6 +3906,62 @@
     "last_seen_at": "2026-12-29T07:40:24+00:00",
     "sample_title_fa": "🔴 حضور فرمانده نیروی قدس سپاه پاسداران انقلاب اسلامی در راهپیمایی شبانه در تهران",
     "sample_url": "https://x.com/presstvhebrew/status/2136540061415932238",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:elmasdean",
+    "handle_or_id": "ElmasDean",
+    "name": "Dean Shmuel Elmas",
+    "url": "https://x.com/ElmasDean",
+    "item_ids": [
+     "x_3dcb1a9f84d33afb",
+     "x_81bf95c55f05a7ba"
+    ],
+    "item_id_hashes": [
+     "bec72726296bbd48",
+     "3e38f3dd381e924c"
+    ],
+    "count": 2,
+    "critical_count": 1,
+    "high_count": 1,
+    "categories": {
+     "internal": 1,
+     "resistance": 1
+    },
+    "first_seen_at": "2026-12-31T16:14:33+00:00",
+    "last_seen_at": "2027-01-02T11:00:02+00:00",
+    "sample_title_fa": "هیچ چیز بیشتر از موساد ترک ها را نمی ترساند، به همین دلیل است که آنها هر روز انسجام \"عوامل موساد\" را منفجر می کنند. با این حال، در حال حاضر حتی آنها با یک بحث کامل در یکی از کانال های اصلی، که در آن به این سوال پرداخته اند \"آیا موساد آیزنکو",
+    "sample_url": "https://x.com/ElmasDean/status/2138659754268324134",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:shutup100000",
+    "handle_or_id": "Shutup100000",
+    "name": "קְדוֹשָׁה מְעַנׇה🥃",
+    "url": "https://x.com/Shutup100000",
+    "item_ids": [
+     "x_b1c29158f65fda50",
+     "x_e87f101878a4ec7d"
+    ],
+    "item_id_hashes": [
+     "1f772d7963117797",
+     "164cc105bc101dfe"
+    ],
+    "count": 2,
+    "critical_count": 1,
+    "high_count": 1,
+    "categories": {
+     "internal": 1,
+     "conflict": 1
+    },
+    "first_seen_at": "2027-01-02T11:00:02+00:00",
+    "last_seen_at": "2027-01-02T11:00:02+00:00",
+    "sample_title_fa": "به کسی که نمی‌تواند چهار جمله بدون تله‌پرامپتر بگوید اعتماد ندارم",
+    "sample_url": "https://x.com/Shutup100000/status/2139312113885798872",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -4375,6 +4481,56 @@
     "last_seen_at": "2026-12-29T18:40:17+00:00",
     "sample_title_fa": "از ولید، رئیس کنست پرسیده شد: \"آیا شما اینجا روی یک صندلی مهم نشسته اید و کنست را اداره می کنید؟\"",
     "sample_url": "https://x.com/73584DKL/status/2137814515873923513",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:portalhakarmel",
+    "handle_or_id": "PortalHakarmel",
+    "name": "פורטל הכרמל",
+    "url": "https://x.com/PortalHakarmel",
+    "item_ids": [
+     "x_8c27c247e6a5ee74"
+    ],
+    "item_id_hashes": [
+     "23fb5146f0ce8b73"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2027-01-02T11:00:02+00:00",
+    "last_seen_at": "2027-01-02T11:00:02+00:00",
+    "sample_title_fa": "قدردانی دروزیان سوریه از نتانیاهو و آیزنکوت",
+    "sample_url": "https://x.com/PortalHakarmel/status/2139310728888697188",
+    "sample_priority": "critical",
+    "status": "watching"
+   },
+   {
+    "source_type": "x",
+    "key": "x:sparrownik9034",
+    "handle_or_id": "SparrowNik9034",
+    "name": "Nick naknik",
+    "url": "https://x.com/SparrowNik9034",
+    "item_ids": [
+     "x_d883be996a919867"
+    ],
+    "item_id_hashes": [
+     "3a6e0c6aa7c656fe"
+    ],
+    "count": 1,
+    "critical_count": 1,
+    "high_count": 0,
+    "categories": {
+     "internal": 1
+    },
+    "first_seen_at": "2027-01-02T11:00:02+00:00",
+    "last_seen_at": "2027-01-02T11:00:02+00:00",
+    "sample_title_fa": "انتقاد از تراشیدن تهدیدهای ساختگی برای پاک کردن اعتراضات اجتماعی",
+    "sample_url": "https://x.com/SparrowNik9034/status/2139310047746224236",
     "sample_priority": "critical",
     "status": "watching"
    },
@@ -5430,31 +5586,6 @@
    },
    {
     "source_type": "x",
-    "key": "x:elmasdean",
-    "handle_or_id": "ElmasDean",
-    "name": "Dean Shmuel Elmas",
-    "url": "https://x.com/ElmasDean",
-    "item_ids": [
-     "x_3dcb1a9f84d33afb"
-    ],
-    "item_id_hashes": [
-     "bec72726296bbd48"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-31T16:14:33+00:00",
-    "last_seen_at": "2026-12-31T16:14:33+00:00",
-    "sample_title_fa": "هیچ چیز بیشتر از موساد ترک ها را نمی ترساند، به همین دلیل است که آنها هر روز انسجام \"عوامل موساد\" را منفجر می کنند. با این حال، در حال حاضر حتی آنها با یک بحث کامل در یکی از کانال های اصلی، که در آن به این سوال پرداخته اند \"آیا موساد آیزنکو",
-    "sample_url": "https://x.com/ElmasDean/status/2138659754268324134",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
     "key": "x:netanelgla",
     "handle_or_id": "netanelgla",
     "name": "נתנאל גלסנר 🇮🇱🇮🇱",
@@ -6427,108 +6558,8 @@
     "sample_url": "https://x.com/ourknesset/status/2137889890574475446",
     "sample_priority": "critical",
     "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:yarivop",
-    "handle_or_id": "yarivop",
-    "name": "יריב אופנהיימר",
-    "url": "https://x.com/yarivop",
-    "item_ids": [
-     "x_3565b52420fdb09c"
-    ],
-    "item_id_hashes": [
-     "005c67a30bfe1ba7"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T10:44:13+00:00",
-    "last_seen_at": "2026-12-29T10:44:13+00:00",
-    "sample_title_fa": "نتانیاهو به خشونت در خیابان ها علاقه دارد. اعتراضات خاموش به درد او نمی خورد.",
-    "sample_url": "https://x.com/yarivop/status/2137857888907395488",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:dangilboar",
-    "handle_or_id": "dangilboar",
-    "name": "דן גלבוע",
-    "url": "https://x.com/dangilboar",
-    "item_ids": [
-     "x_3f7ee2a4bdbd8af0"
-    ],
-    "item_id_hashes": [
-     "9e12c6b385756712"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T09:44:27+00:00",
-    "last_seen_at": "2026-12-29T09:44:27+00:00",
-    "sample_title_fa": "MK Yosef Aatouna از لیست مشترک 🤮 ادعا می کند که جنگجویان و مجروحان ارتش اسرائیل فرستادگان بنیامین نتانیاهو هستند - و من نمی دانم که آیا فرستادگان آیزنکوت حامیان تروریسم هستند؟ و با چه جسارتی به خود اجازه می دهد با مبارزان قهرمان ما از جمله ",
-    "sample_url": "https://x.com/dangilboar/status/2137839399752884583",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:zermoran",
-    "handle_or_id": "ZerMoran",
-    "name": "🇮🇱 מורן זר קצנשטיין Moran Zer Katzenstein",
-    "url": "https://x.com/ZerMoran",
-    "item_ids": [
-     "x_6ac7e0e87c9e759d"
-    ],
-    "item_id_hashes": [
-     "f9019da4dac0c4f2"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "internal": 1
-    },
-    "first_seen_at": "2026-12-29T09:44:27+00:00",
-    "last_seen_at": "2026-12-29T09:44:27+00:00",
-    "sample_title_fa": "هیچ محدودیتی برای تحریک وجود ندارد: یانون ماگال اعضای کنست را با تروریست های نوا مقایسه می کند. او فقط فراموش کرد که تروریست هایی که در هفتم اکتبر ما را به قتل رساندند، تجاوز کردند و قتل عام کردند، توسط حامی او، بنیامین - حماس یک دارایی است",
-    "sample_url": "https://x.com/ZerMoran/status/2137845052671963449",
-    "sample_priority": "critical",
-    "status": "watching"
-   },
-   {
-    "source_type": "x",
-    "key": "x:bdm8lm",
-    "handle_or_id": "bdm8lm",
-    "name": "סבא אורי",
-    "url": "https://x.com/bdm8lm",
-    "item_ids": [
-     "x_a9e0185c68eb23f8"
-    ],
-    "item_id_hashes": [
-     "7926834abc54e091"
-    ],
-    "count": 1,
-    "critical_count": 1,
-    "high_count": 0,
-    "categories": {
-     "intel": 1
-    },
-    "first_seen_at": "2026-12-29T07:48:22+00:00",
-    "last_seen_at": "2026-12-29T07:48:22+00:00",
-    "sample_title_fa": "شرط شین در شرط شین",
-    "sample_url": "https://x.com/bdm8lm/status/2137815906097189144",
-    "sample_priority": "critical",
-    "status": "watching"
    }
   ]
  },
- "candidate_sources_updated_utc": "2027-01-02T10:07:48+00:00"
+ "candidate_sources_updated_utc": "2027-01-02T11:00:02+00:00"
 }
